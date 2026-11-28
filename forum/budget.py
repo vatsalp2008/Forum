@@ -53,8 +53,15 @@ class CostMeter:
         self.spent_usd = 0.0
         self.calls: list[tuple[str, int, int, float]] = []  # (model, in_tok, out_tok, usd)
 
-    def charge(self, model: str, input_tokens: int, output_tokens: int) -> float:
-        rates = PRICING.get(model)
+    def charge(
+        self, model: str, input_tokens: int, output_tokens: int, free: bool = False
+    ) -> float:
+        """Record one call and return its cost.
+
+        `free` is for local models (Ollama): the tokens are recorded at $0 and
+        the model needs no PRICING entry, since any pulled tag can be used.
+        """
+        rates = {"input": 0.0, "output": 0.0} if free else PRICING.get(model)
         if rates is None:
             raise ValueError(f"Unknown model {model!r} for pricing.")
         cost = (

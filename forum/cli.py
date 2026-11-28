@@ -161,7 +161,7 @@ def deliberate(
     seed: int = typer.Option(42),
     stub: bool = typer.Option(False, help="Run without LLM calls (canned outputs)"),
     budget: float = typer.Option(5.0, help="USD budget cap for this run"),
-    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic"),
+    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic | ollama"),
 ) -> None:
     """Run a single deliberation on a measure."""
     measure_id = measure_id if measure_id.startswith("wa_") else f"wa_{measure_id}"
@@ -180,7 +180,7 @@ def backtest(
     n: int = typer.Option(12),
     seed: int = typer.Option(42),
     stub: bool = typer.Option(False, help="Run without LLM calls"),
-    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic"),
+    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic | ollama"),
 ) -> None:
     """Run backtest on all (or some) resolved measures."""
     mids = None
@@ -200,7 +200,7 @@ def sensitivity(
     n: int = typer.Option(12),
     seeds: str = typer.Option("1,2,3,4,5", help="Comma-separated seed list"),
     stub: bool = typer.Option(False, help="Run without LLM calls"),
-    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic"),
+    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic | ollama"),
     resume: str = typer.Option(
         None, help="Run id of an interrupted sweep to continue; its finished rooms are reused"
     ),
@@ -249,13 +249,14 @@ def multigroup(
     seed: int = typer.Option(42, help="Base seed (group g uses seed+g)"),
     stub: bool = typer.Option(False, help="Run without LLM calls"),
     budget: float = typer.Option(15.0, help="USD budget cap for this run"),
+    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic | ollama"),
 ) -> None:
     """Run several independent groups on a measure and aggregate them."""
     measure_id = measure_id if measure_id.startswith("wa_") else f"wa_{measure_id}"
     try:
         report = run_multigroup(
             measure_id, n_groups=groups, group_size=size, seed=seed,
-            stub=stub, budget_usd=budget,
+            stub=stub, budget_usd=budget, provider=provider,
         )
     except RefusalError as e:
         console.print(f"[red]REFUSED:[/red] {e}")
@@ -269,7 +270,7 @@ def persuasion_graph(
     n: int = typer.Option(12, help="Number of personas"),
     seed: int = typer.Option(42),
     stub: bool = typer.Option(False, help="Run without LLM calls"),
-    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic"),
+    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic | ollama"),
 ) -> None:
     """Counterfactual leave-one-speaker-out influence on the final vote (§5.5)."""
     from backtest.persuasion import run_persuasion_graph
@@ -294,10 +295,12 @@ def contamination_probe(
     measures: list[str] = typer.Option(None, help="Restrict to specific measure ids"),
     seeds: str = typer.Option("1", help="Comma-separated seed list"),
     stub: bool = typer.Option(False, help="Run without LLM calls"),
+    provider: str = typer.Option("gemini", help="Model family: gemini | anthropic | ollama"),
 ) -> None:
     """Probe the model's cold prior knowledge of each measure's outcome.
 
     Measures LLM-priors contamination — the backtest's central confound.
+    Probe the same provider and model that the backtest deliberates with.
     """
     from backtest.contamination import run_contamination_probe
 
@@ -305,7 +308,8 @@ def contamination_probe(
     if measures:
         mids = [m if m.startswith("wa_") else f"wa_{m}" for m in measures]
     seed_list = [int(s.strip()) for s in seeds.split(",") if s.strip()]
-    results = run_contamination_probe(measure_ids=mids, seeds=seed_list, stub=stub)
+    results = run_contamination_probe(measure_ids=mids, seeds=seed_list, stub=stub,
+                                      provider=provider)
     for r in results:
         my = f"{r.model_yes_pct:.1f}%" if r.model_yes_pct is not None else "—"
         color = "red" if r.flag in ("HIGH", "MODERATE") else "green"

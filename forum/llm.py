@@ -1,13 +1,15 @@
 """Thin, provider-aware LLM client wrapper.
 
-FORUM supports two model families so runs can be audited for cross-model
+FORUM supports several model families so runs can be audited for cross-model
 robustness (methodology §5.6):
 
 - "gemini"    — Google's Gemini API (Gemini and Gemma models) over plain HTTPS
                 (the v0/v1 default)
 - "anthropic" — Claude via the anthropic SDK (v2 cross-model family)
+- "ollama"    — open-weight models (Gemma, Qwen, ...) served on this machine by
+                Ollama: free, no API key, no quota
 
-Both providers share one interface: a `generate(...)` method, a `.meter`, a
+All providers share one interface: a `generate(...)` method, a `.meter`, a
 `.stub` flag, and `.citizen_model` / `.moderator_model` / `.critic_model`
 attributes the graph reads (so the graph is provider-agnostic). A "stub" mode
 returns deterministic canned responses so the whole pipeline runs end-to-end
@@ -61,8 +63,27 @@ JSON_MODE_SUPPORTED_MODELS = {
 DEFAULT_ANTHROPIC_MODEL = os.environ.get("FORUM_ANTHROPIC_MODEL", "claude-opus-5")
 ANTHROPIC_MAX_TOKENS = 4096
 
+# ---- Ollama (local open-weight models) ----
+# FORUM_OLLAMA_MODEL picks the model for every role; FORUM_OLLAMA_URL the server.
+DEFAULT_OLLAMA_MODEL = "gemma4:26b-a4b-it-qat"
+OLLAMA_MODEL_ENV = "FORUM_OLLAMA_MODEL"
+DEFAULT_OLLAMA_URL = "http://localhost:11434"
+# Ollama's default context window is small, and a longer prompt silently loses
+# its beginning: the persona and the briefing. Final votes carry the whole
+# transcript, so FORUM always sets the window (FORUM_OLLAMA_NUM_CTX) and refuses
+# a prompt estimated above OLLAMA_CONTEXT_FILL of it rather than let it be cut.
+DEFAULT_OLLAMA_NUM_CTX = 16384
+OLLAMA_CONTEXT_FILL = 0.8
+OLLAMA_MAX_OUTPUT_TOKENS = 2048   # a runaway reply is cut here and treated as unusable
+DEFAULT_OLLAMA_TIMEOUT_S = 600.0  # the first call loads the model into memory
+
 PROVIDER_GEMINI = "gemini"
 PROVIDER_ANTHROPIC = "anthropic"
+PROVIDER_OLLAMA = "ollama"
+
+# A seeded local model repeats an unusable reply exactly, so a retry after one
+# shifts the seed by this much (still deterministic).
+UNUSABLE_RETRY_SEED_STEP = 7_919
 
 log = logging.getLogger(__name__)
 
@@ -239,6 +260,48 @@ def gemini_answer_text(payload: dict) -> str:
     return text
 
 
+class OllamaHTTPError(RuntimeError):
+    """A non-200 reply from the local Ollama server.
+
+    `status_code` drives _is_retryable: a 5xx (e.g. the model runner crashed)
+    is retried; a 404 (model not pulled) or 400 (bad request) fails at once.
+    """
+
+    def __init__(self, status_code: int, body: str) -> None:
+        super().__init__(f"HTTP {status_code}: {body[:2000]}")
+        self.status_code = status_code
+
+
+class PromptTooLongError(RuntimeError):
+    """A prompt that would overflow the local model's context window.
+
+    Ollama would silently drop the prompt's beginning (the persona and the
+    briefing), so FORUM refuses it instead. The 413 status marks it permanent
+    for _is_retryable: the same prompt never fits on a retry.
+    """
+
+    status_code = 413
+
+
+_THINK_BLOCK = re.compile(r"<think>.*?</think>", re.DOTALL)
+
+
+def ollama_answer_text(payload: dict) -> str:
+    """The answer in an Ollama /api/chat reply, without the model's thinking.
+
+    Thinking models report their reasoning in message.thinking, which is never
+    read. A <think>...</think> block that a model's template leaks into the
+    answer is removed, so reasoning can never become a vote, a statement, or a
+    line in the transcript other personas read.
+    """
+    message = payload.get("message") or {}
+    text = _THINK_BLOCK.sub("", message.get("content") or "").strip()
+    done_reason = payload.get("done_reason", "stop")
+    if done_reason != "stop" or not text or "<think>" in text:
+        raise UnusableReplyError(f"done_reason={done_reason}, answer length {len(text)}")
+    return text
+
+
 def _short_error(err: Exception) -> str:
     """One-line description of a failed call for progress logs."""
     status = getattr(err, "status_code", None)
@@ -248,20 +311,24 @@ def _short_error(err: Exception) -> str:
 def _is_retryable(err: Exception) -> bool:
     """Retry rate limits (429) and server errors (5xx); not permanent 4xx.
 
-    A 400 (bad request / no credit), 401, 403, or 404 will fail identically on
-    every attempt, so retrying just wastes time before the loud abort. Errors
-    without a recognizable status (network/transport) are treated as transient.
+    A 400 (bad request / no credit), 401, 403, 404, or 501 (not implemented)
+    will fail identically on every attempt, so retrying just wastes time before
+    the loud abort. Errors without a recognizable status (network/transport)
+    are treated as transient.
     """
     status = getattr(err, "status_code", None) or getattr(err, "code", None)
     if not isinstance(status, int):
         return True
-    return status == 429 or status == 408 or status >= 500
+    return status == 429 or status == 408 or (status >= 500 and status != 501)
 
 
 class _LLMBase:
     """Shared throttle + retry + fail-loud skeleton for all providers."""
 
     provider = "base"
+    # Paid providers must list every model in forum/budget.py PRICING. Local
+    # providers set this False: any model works and calls are metered at $0.
+    prices_models = True
 
     def __init__(
         self,
@@ -284,7 +351,7 @@ class _LLMBase:
         # Fail before any call on a model the cost meter can't price (e.g. a
         # typo in FORUM_GEMINI_MODEL), rather than after the first one.
         unknown = sorted({citizen_model, moderator_model, critic_model} - PRICING.keys())
-        if unknown:
+        if unknown and self.prices_models:
             raise ValueError(
                 f"Unknown model(s) {unknown}: add them to forum/budget.py PRICING "
                 "(0.0 for free models)."
@@ -311,9 +378,14 @@ class _LLMBase:
         raise NotImplementedError
 
     def _raw_generate(
-        self, model: str, system: str, user: str, json_mode: bool, temperature: float
+        self, model: str, system: str, user: str, json_mode: bool, temperature: float,
+        seed: int | None = None,
     ) -> tuple[str, int, int]:  # pragma: no cover - provider specific
-        """Return (text, input_tokens, output_tokens); raise on failure."""
+        """Return (text, input_tokens, output_tokens); raise on failure.
+
+        `seed` is the call's sampling seed. Providers whose API accepts one
+        (Ollama) pass it on; the others ignore it.
+        """
         raise NotImplementedError
 
     def _throttle(self) -> None:
@@ -338,11 +410,12 @@ class _LLMBase:
 
         last_err: Exception | None = None
         text, in_tok, out_tok = "", 0, 0
+        call_seed = seed
         for attempt in range(self.max_retries):
             self._throttle()
             try:
                 text, in_tok, out_tok = self._raw_generate(
-                    model, system, user, json_mode, temperature
+                    model, system, user, json_mode, temperature, seed=call_seed
                 )
                 last_err = None
                 break
@@ -351,6 +424,8 @@ class _LLMBase:
                 # Don't burn retries on a permanent client error (400/401/403/404).
                 if not _is_retryable(e) or attempt == self.max_retries - 1:
                     break
+                if isinstance(e, UnusableReplyError) and seed is not None:
+                    call_seed = seed + UNUSABLE_RETRY_SEED_STEP * (attempt + 1)
                 # Honor a server-suggested retry delay (rate limits carry one);
                 # otherwise exponential backoff. Free-tier limits need seconds.
                 suggested = _retry_delay_seconds(e)
@@ -367,7 +442,7 @@ class _LLMBase:
             ) from last_err
         if json_mode:
             text = strip_code_fences(text)
-        self.meter.charge(model, in_tok, out_tok)
+        self.meter.charge(model, in_tok, out_tok, free=not self.prices_models)
         return LLMResponse(text=text, input_tokens=in_tok, output_tokens=out_tok)
 
 
@@ -397,7 +472,7 @@ class LLMClient(_LLMBase):
         # The key travels in a header, never in the URL (URLs end up in logs).
         self._client = httpx.Client(timeout=timeout, headers={"x-goog-api-key": self._api_key})
 
-    def _raw_generate(self, model, system, user, json_mode, temperature):
+    def _raw_generate(self, model, system, user, json_mode, temperature, seed=None):
         full_prompt = system + "\n\n" + user
         config: dict[str, Any] = {"temperature": temperature}
         if json_mode and model in JSON_MODE_SUPPORTED_MODELS:
@@ -452,7 +527,7 @@ class AnthropicLLMClient(_LLMBase):
 
         self._client = anthropic.Anthropic(api_key=self._api_key)
 
-    def _raw_generate(self, model, system, user, json_mode, temperature):
+    def _raw_generate(self, model, system, user, json_mode, temperature, seed=None):
         # Sampling params are omitted: temperature/top_p/top_k are rejected on
         # Opus 5 / Sonnet 5 / Fable 5. JSON is requested via the prompt (the
         # templates already say "Output only the JSON object") and fences are
@@ -469,18 +544,145 @@ class AnthropicLLMClient(_LLMBase):
         return text, resp.usage.input_tokens, resp.usage.output_tokens
 
 
+class OllamaLLMClient(_LLMBase):
+    """Local open-weight models served by Ollama: free, no API key, no quota.
+
+    Unlike the cloud providers, every call passes its seed, so a local run can
+    be repeated (methodology §4 records how exactly it repeats per model).
+    """
+
+    provider = PROVIDER_OLLAMA
+    prices_models = False   # any pulled tag works; tokens are metered at $0
+
+    def __init__(self, meter: CostMeter, stub: bool = False, model: str | None = None, **kw):
+        # Read at construction, not import, so .env and test overrides apply.
+        # Explicit per-role kwargs still win.
+        model = model or os.environ.get(OLLAMA_MODEL_ENV) or DEFAULT_OLLAMA_MODEL
+        for role in ("citizen_model", "moderator_model", "critic_model"):
+            kw.setdefault(role, model)
+        # A local server has no rate limit: no pacing unless explicitly asked for.
+        kw.setdefault("min_interval_s", float(os.environ.get("FORUM_LLM_MIN_INTERVAL_S", 0.0)))
+        self.base_url = os.environ.get("FORUM_OLLAMA_URL", DEFAULT_OLLAMA_URL).rstrip("/")
+        self.num_ctx = int(os.environ.get("FORUM_OLLAMA_NUM_CTX", DEFAULT_OLLAMA_NUM_CTX))
+        self._thinking_models: set[str] = set()
+        self._no_structured_output: set[str] = set()
+        super().__init__(meter, stub=stub, api_key=None, **kw)
+
+    def _init_client(self) -> None:
+        import httpx
+
+        timeout = float(os.environ.get("FORUM_LLM_TIMEOUT_S", DEFAULT_OLLAMA_TIMEOUT_S))
+        self._client = httpx.Client(timeout=timeout)
+        # Pre-flight, before any deliberation starts: both problems would fail
+        # every call identically, so say plainly how to fix them.
+        try:
+            self._client.get(f"{self.base_url}/api/version").raise_for_status()
+        except httpx.HTTPError as e:
+            raise LLMError(
+                f"Ollama isn't answering at {self.base_url} ({type(e).__name__}). "
+                "Start it with `brew services start ollama` (or `ollama serve`)."
+            ) from e
+        self._unload_all_models()
+        for m in sorted({self.citizen_model, self.moderator_model, self.critic_model}):
+            r = self._client.post(f"{self.base_url}/api/show", json={"model": m})
+            if r.status_code == 404:
+                raise LLMError(f"Ollama model {m!r} isn't downloaded. Run `ollama pull {m}`.")
+            if r.status_code != 200:
+                raise OllamaHTTPError(r.status_code, r.text)
+            # Thinking is switched off where a model has it; other models are
+            # sent no `think` field at all.
+            if "thinking" in (r.json().get("capabilities") or []):
+                self._thinking_models.add(m)
+
+    def _unload_all_models(self, timeout_s: float = 60.0) -> None:
+        """Start every client (one room) from the same server state.
+
+        A seeded call's output also depends on the server's state: what is
+        cached from the previous prompt, and which models were resident when
+        this one loaded. Measured on gemma4:26b-a4b-it-qat, the same room with
+        the same seeds repeated word for word from a fresh load, but differed
+        when another model had been resident at load time. So every loaded
+        model is unloaded first, and the first call loads the model afresh.
+        """
+        loaded = [m.get("model") or m.get("name")
+                  for m in self._client.get(f"{self.base_url}/api/ps").json().get("models") or []]
+        if not loaded:
+            return
+        log.info("unloading %s so this run starts from a fresh model load", ", ".join(loaded))
+        for name in loaded:
+            self._client.post(f"{self.base_url}/api/generate",
+                              json={"model": name, "keep_alive": 0})
+        deadline = time.monotonic() + timeout_s
+        while self._client.get(f"{self.base_url}/api/ps").json().get("models"):
+            if time.monotonic() > deadline:
+                raise LLMError(f"Ollama did not unload {loaded} within {timeout_s:.0f} s.")
+            time.sleep(0.5)
+
+    def _raw_generate(self, model, system, user, json_mode, temperature, seed=None):
+        estimated = _approx_tokens(system + user)
+        if estimated > OLLAMA_CONTEXT_FILL * self.num_ctx:
+            raise PromptTooLongError(
+                f"prompt is ~{estimated} tokens, over {OLLAMA_CONTEXT_FILL:.0%} of the "
+                f"{self.num_ctx}-token context; raise FORUM_OLLAMA_NUM_CTX"
+            )
+        options: dict[str, Any] = {
+            "temperature": temperature,
+            "num_ctx": self.num_ctx,
+            "num_predict": OLLAMA_MAX_OUTPUT_TOKENS,
+        }
+        if seed is not None:
+            options["seed"] = seed
+        body: dict[str, Any] = {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": system},
+                {"role": "user", "content": user},
+            ],
+            "stream": False,
+            "keep_alive": "30m",
+            "options": options,
+        }
+        if model in self._thinking_models:
+            body["think"] = False
+        if json_mode and model not in self._no_structured_output:
+            body["format"] = "json"
+        resp = self._client.post(f"{self.base_url}/api/chat", json=body)
+        if (resp.status_code == 501 and "format" in body
+                and "structured output" in resp.text.lower()):
+            # Ollama's MLX runner can't constrain output to JSON. Ask by prompt
+            # alone (the templates already demand one JSON object), as the
+            # Gemini path does for Gemma; generate_json still validates every
+            # reply, asks once more, then fails loudly.
+            log.warning("%s: no structured output in Ollama; asking for JSON by prompt only",
+                        model)
+            self._no_structured_output.add(model)
+            del body["format"]
+            resp = self._client.post(f"{self.base_url}/api/chat", json=body)
+        if resp.status_code != 200:
+            raise OllamaHTTPError(resp.status_code, resp.text)
+        payload = resp.json()
+        text = ollama_answer_text(payload)
+        in_tok = payload.get("prompt_eval_count") or estimated
+        out_tok = payload.get("eval_count") or _approx_tokens(text)
+        return text, in_tok, out_tok
+
+
 def make_llm_client(
     provider: str,
     meter: CostMeter,
     stub: bool = False,
     **kw,
 ) -> _LLMBase:
-    """Construct the client for a provider ("gemini" | "anthropic")."""
+    """Construct the client for a provider ("gemini" | "anthropic" | "ollama")."""
     if provider == PROVIDER_GEMINI:
         return LLMClient(meter=meter, stub=stub, **kw)
     if provider == PROVIDER_ANTHROPIC:
         return AnthropicLLMClient(meter=meter, stub=stub, **kw)
-    raise ValueError(f"Unknown provider {provider!r}. Use 'gemini' or 'anthropic'.")
+    if provider == PROVIDER_OLLAMA:
+        return OllamaLLMClient(meter=meter, stub=stub, **kw)
+    raise ValueError(
+        f"Unknown provider {provider!r}. Use 'gemini', 'anthropic' or 'ollama'."
+    )
 
 
 # ---------- Stub mode ----------

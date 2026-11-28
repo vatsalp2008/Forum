@@ -29,7 +29,7 @@ from typing import Iterable
 
 from backtest.measure_loader import LoadedMeasure, load_measure, list_measures
 from forum.budget import DEFAULT_DELIBERATION_BUDGET_USD, CostMeter
-from forum.llm import LLMClient, generate_json, json_bool
+from forum.llm import PROVIDER_GEMINI, LLMClient, generate_json, json_bool, make_llm_client
 from forum.prompts import CONTAMINATION_PROBE_PROMPT, PROMPT_VERSION
 
 RUNS_DIR = Path("backtest/runs")
@@ -116,6 +116,7 @@ def run_contamination_probe(
     stub: bool = False,
     model: str | None = None,
     budget_usd: float = DEFAULT_DELIBERATION_BUDGET_USD,
+    provider: str = PROVIDER_GEMINI,
 ) -> list[ContaminationResult]:
     """Probe each (measure, seed) and write a contamination report."""
     if measure_ids is None:
@@ -124,7 +125,7 @@ def run_contamination_probe(
     seeds = list(seeds)
 
     meter = CostMeter(cap_usd=budget_usd)
-    llm = LLMClient(meter=meter, stub=stub)
+    llm = make_llm_client(provider, meter=meter, stub=stub)
     model = model or llm.citizen_model
 
     results: list[ContaminationResult] = []

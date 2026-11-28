@@ -73,6 +73,30 @@ which is below a single full deliberation (65 calls for 12 personas).
   FORUM refuses to mix rooms from different setups.
 - **Pacing:** tune with `FORUM_LLM_MIN_INTERVAL_S` and `FORUM_LLM_MAX_RETRIES`.
 
+**Local models (free, no quota).** `--provider ollama` runs FORUM on
+open-weight models served on your own machine by [Ollama](https://ollama.com):
+no API key, no daily cap, no "high demand" errors. On a 36 GB Apple-silicon Mac:
+
+```bash
+brew install ollama && brew services start ollama
+ollama pull gemma4:26b-a4b-it-qat     # the default local model (16 GB)
+forum backtest --provider ollama --measures wa_i1631 --n 4
+FORUM_OLLAMA_MODEL=qwen3.6:35b-a3b forum sensitivity --provider ollama   # a second family
+```
+
+FORUM sets the context window itself (`FORUM_OLLAMA_NUM_CTX`, default 16384)
+and refuses a prompt that would not fit, because Ollama would otherwise silently
+drop the prompt's beginning (the persona and the briefing). Every call passes
+its seed, local calls are not paced, and tokens are metered at $0.
+`FORUM_OLLAMA_URL` points at another server. Probe the model you deliberate
+with: `forum contamination-probe --provider ollama`.
+
+Each run starts from a fresh model load, and with a GGUF build served by
+llama.cpp (such as the Gemma default) the same room then repeats word for word.
+Ollama's MLX builds (such as `qwen3.6:35b-a3b` on Apple silicon) do not repeat
+exactly and cannot force JSON output, so FORUM asks them for JSON in the prompt
+and still validates every reply.
+
 **Cross-model robustness (v2).** Runs can use a second model family for the
 cross-model audit in [docs/methodology.md](docs/methodology.md) §5.6:
 
