@@ -13,9 +13,7 @@ import csv
 import re
 import sys
 
-import yaml
-
-from backtest.measure_loader import MEASURES_DIR
+from backtest.measure_loader import MEASURES_DIR, read_measure_yaml
 from backtest.select_test_set import CITIZEN_TYPES
 from backtest.split_v04 import ELIGIBLE, SPLIT_FILE
 from forum.redaction import _ID_WORDS
@@ -146,6 +144,9 @@ def check(d: dict, eligible: dict, splits: dict) -> list[str]:
     shown_open += [str(a) for side in ("arguments_for", "arguments_against") for a in (packet.get(side) or [])]
     shown_open += [str(x) for side in ("supporters", "opponents") for x in (cues.get(side) or [])]
     shown_open += [str(v.get("by_party") or "") for v in (vote or []) if isinstance(v, dict)]
+    for v in vote or []:
+        if not isinstance(v, dict) or v.get("yes") is None or v.get("no") is None:
+            problems.append(f"legislative vote entry needs yes and no counts: {v}")
     problems += _scan(shown_open, OUTCOME_OPEN, "open layer has outcome language", past_ok=True)
 
     # Sources: published or captured before election day, and never a results page.
@@ -171,7 +172,7 @@ def main(argv: list[str]) -> int:
     wanted = set(argv)
     bad = n = 0
     for path in sorted(MEASURES_DIR.rglob("*.yaml")):
-        d = yaml.safe_load(path.read_text()) or {}
+        d = read_measure_yaml(path)
         if d.get("year") != 2026 or (wanted and path.stem not in wanted):
             continue
         n += 1

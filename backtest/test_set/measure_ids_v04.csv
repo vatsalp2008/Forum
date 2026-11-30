@@ -1,0 +1,153 @@
+state,designation,measure_id,split
+AK,Ballot Measure No. 1 (23RCF2),ak_bm1,test
+AK,Ballot Measure No. 2 (24ESEG),ak_bm2,test
+AK,Ballot Measure No. 3 (25USCV),ak_bm3,test
+AL,Statewide Amendment 1,al_a1,test
+AL,Statewide Amendment 2,al_a2,test
+AL,Statewide Amendment 3,al_a3,test
+AL,Statewide Amendment 4,al_a4,test
+AR,Issue No. 1,ar_issue1,dev
+AR,Issue No. 2,ar_issue2,test
+AR,Issue No. 3,ar_issue3,test
+AR,Issue No. 4,ar_issue4,test
+AZ,Proposition 141,az_prop141,dev
+AZ,Proposition 142,az_prop142,test
+AZ,Proposition 144,az_prop144,dev
+AZ,Proposition 316,az_prop316,test
+AZ,Proposition 317,az_prop317,dev
+AZ,Proposition 318,az_prop318,test
+AZ,Proposition 319,az_prop319,test
+AZ,Proposition 320,az_prop320,test
+CA,Proposition 1,ca_prop1,test
+CA,Proposition 2,ca_prop2,dev
+CA,Proposition 3,ca_prop3,dev
+CA,Proposition 37,ca_prop37,test
+CA,Proposition 38,ca_prop38,dev
+CA,Proposition 39,ca_prop39,dev
+CA,Proposition 4,ca_prop4,dev
+CA,Proposition 40,ca_prop40,dev
+CA,Proposition 41,ca_prop41,dev
+CA,Proposition 42,ca_prop42,dev
+CA,Proposition 43,ca_prop43,dev
+CA,Proposition 44,ca_prop44,dev
+CA,Proposition 45,ca_prop45,test
+CA,Proposition 5,ca_prop5,test
+CO,Amendment 81,co_a81,dev
+CO,Amendment 82,co_a82,test
+CO,Amendment 83,co_a83,dev
+CO,Amendment 84,co_a84,test
+CO,Amendment 85,co_a85,dev
+CO,Amendment 86,co_a86,test
+CO,Amendment 87,co_a87,test
+CO,Proposition 132,co_prop132,test
+CO,Proposition 133,co_prop133,test
+CO,Proposition 134,co_prop134,test
+CO,Proposition 135,co_prop135,test
+CO,Proposition 136,co_prop136,test
+CO,Proposition 137,co_prop137,test
+CO,Proposition NN,co_prop_nn,dev
+FL,Amendment 1,fl_a1,dev
+FL,Amendment 2,fl_a2,dev
+FL,Amendment 3,fl_a3,test
+GA,Amendment 1,ga_a1,dev
+GA,Amendment 2,ga_a2,dev
+GA,Amendment 3,ga_a3,test
+HI,Question 1,hi_q1,test
+HI,Question 2,hi_q2,test
+IA,Constitutional Amendment 1,ia_ca1,test
+ID,HJR 4,id_hjr4,dev
+ID,HJR 6,id_hjr6,test
+ID,Proposition 1,id_prop1,dev
+IN,Public Question 1,in_pq1,dev
+IN,Public Question 2,in_pq2,test
+KS,Constitutional Amendment (HCR 5004),ks_hcr5004,test
+KS,Constitutional Amendment (SCR 1611),ks_scr1611,test
+KY,Constitutional Amendment 1,ky_ca1,test
+LA,Amendment No. 1,la_a1,test
+LA,Amendment No. 10,la_a10,test
+LA,Amendment No. 2,la_a2,dev
+LA,Amendment No. 3,la_a3,dev
+LA,Amendment No. 4,la_a4,test
+LA,Amendment No. 5,la_a5,test
+LA,Amendment No. 6,la_a6,dev
+LA,Amendment No. 7,la_a7,test
+LA,Amendment No. 8,la_a8,test
+LA,Amendment No. 9,la_a9,test
+MA,Question 1,ma_q1,test
+MA,Question 2,ma_q2,dev
+MA,Question 3,ma_q3,dev
+MA,Question 4,ma_q4,test
+MA,Question 5,ma_q5,test
+MA,Question 6,ma_q6,test
+MA,Question 7,ma_q7,test
+MA,Question 8,ma_q8,test
+MA,Question 9,ma_q9,test
+MD,Question 1,md_q1,test
+MD,Question 2,md_q2,test
+MD,Question 3,md_q3,test
+MI,Proposal 2026-1,mi_proposal1,test
+MI,Proposal 2026-2,mi_proposal2,test
+MN,Constitutional Amendment (Permanent School Fund),mn_ca_school_fund,test
+MO,Amendment 1,mo_a1,test
+MO,Amendment 2,mo_a2,test
+MO,Amendment 3,mo_a3,test
+MO,Amendment 4,mo_a4,test
+MO,Amendment 5,mo_a5,test
+MO,Amendment 6,mo_a6,test
+MO,Amendment 7,mo_a7,test
+MO,Amendment 8,mo_a8,test
+MO,Proposition A,mo_prop_a,test
+MT,CI-132,mt_ci132,test
+MT,CI-133,mt_ci133,dev
+MT,I-194,mt_i194,test
+NC,Constitutional Amendment - Maximum Income Tax Rate of 3.5% (S.L. 2026-4),nc_ca_income_tax_cap,test
+NC,Constitutional Amendment - Property Tax Levy Limit (S.L. 2026-5),nc_ca_property_tax_limit,dev
+NC,Constitutional Amendment - Require Photo ID for Voting (S.L. 2024-58),nc_ca_photo_id,test
+ND,Constitutional Measure No. 1 (HCR 3003),nd_cm1,test
+ND,Initiated Constitutional Measure No. 2,nd_icm2,test
+NE,Constitutional Amendment 1 (LR19CA),ne_ca1,test
+NE,Initiative Measure 440,ne_im440,test
+NE,Initiative Measure 441,ne_im441,dev
+NE,Initiative Measure 442,ne_im442,dev
+NH,Question 1 (CACR 13),nh_q1,test
+NM,Bond Question 1,nm_bq1,test
+NM,Bond Question 2,nm_bq2,test
+NM,Bond Question 3,nm_bq3,test
+NM,Constitutional Amendment 1,nm_ca1,test
+NM,Constitutional Amendment 2,nm_ca2,test
+NM,Constitutional Amendment 3,nm_ca3,dev
+NM,Constitutional Amendment 4,nm_ca4,test
+NV,Question 6,nv_q6,dev
+NV,Question 7,nv_q7,test
+OH,State Issue 3,oh_issue3,test
+OK,State Question 844 (Legislative Referendum 378),ok_sq844,dev
+OK,State Question 845 (Legislative Referendum 379),ok_sq845,test
+OK,State Question 846 (Legislative Referendum 380),ok_sq846,test
+OK,State Question 847 (Legislative Referendum 381),ok_sq847,test
+RI,Question 1,ri_q1,test
+RI,Question 2,ri_q2,test
+RI,Question 3,ri_q3,dev
+RI,Question 4,ri_q4,dev
+RI,Question 5,ri_q5,test
+SD,Constitutional Amendment I,sd_ca_i,dev
+SD,Constitutional Amendment J,sd_ca_j,test
+SD,Constitutional Amendment K,sd_ca_k,test
+SD,Constitutional Amendment L,sd_ca_l,dev
+TN,Constitutional Amendment 1,tn_ca1,test
+TN,Constitutional Amendment 2,tn_ca2,dev
+TN,Constitutional Amendment 3,tn_ca3,test
+UT,Constitutional Amendment A,ut_ca_a,test
+UT,Constitutional Amendment B,ut_ca_b,test
+VA,Question 1,va_q1,test
+VA,Question 2,va_q2,test
+VA,Question 3,va_q3,dev
+VT,Proposal 3,vt_proposal3,test
+VT,Proposal 4,vt_proposal4,test
+WA,Initiative Measure IL26-001,wa_il26_001,test
+WA,Initiative Measure IL26-638,wa_il26_638,dev
+WA,Initiative Measure IP26-645,wa_ip26_645,test
+WI,Question 1,wi_q1,test
+WI,Question 2,wi_q2,test
+WI,Question 3,wi_q3,test
+WV,Amendment No. 1,wv_a1,test
+WY,Initiative Proposition No. 1,wy_ip1,test

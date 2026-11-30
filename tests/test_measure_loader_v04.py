@@ -62,3 +62,22 @@ def test_a_citizen_measure_groups_as_citizen(measures):
     measures(type="initiative to legislature", cues={"legislative_vote": None, "supporters": [],
                                                      "opponents": []})
     assert ml.load_measure("zz_q1").type_group == "citizen"
+
+
+def test_bare_yes_and_no_keys_in_a_vote_are_read_as_counts_not_booleans(measures, tmp_path):
+    """YAML 1.1 reads `yes:`/`no:` keys as True/False; votes must still render
+    and the measure must still hash (a pilot file had exactly this)."""
+    measures()
+    path = tmp_path / "zz" / "zz_q1.yaml"
+    text = path.read_text().replace("legislative_vote:\n  - chamber: House\n    'no': 8\n    'yes': 90",
+                                    "legislative_vote:\n  - chamber: House\n    yes: 90\n    no: 8")
+    if "yes: 90" not in text:   # the dump order differs; write the vote block by hand
+        import yaml
+        d = yaml.safe_load(path.read_text())
+        d["cues"]["legislative_vote"] = "VOTE"
+        text = yaml.safe_dump(d, sort_keys=False).replace("legislative_vote: VOTE",
+                                                         "legislative_vote:\n  - chamber: House\n    yes: 90\n    no: 8")
+    path.write_text(text)
+    m = ml.load_measure("zz_q1")
+    assert m.spec.cues["legislative_vote"][0] == {"chamber": "House", "yes": 90, "no": 8}
+    assert len(ml.measure_hash("zz_q1")) == 64

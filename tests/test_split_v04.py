@@ -41,3 +41,15 @@ def test_the_real_list_gives_44_development_and_108_test_measures():
     assert len(parts["spent"]) == 12 and {_key(r) for r in parts["seen"]} == set(SEEN)
     assert len(parts["dev_fresh"]) == 30 and len(parts["test"]) == 108
     assert sum(map(is_citizen, parts["test"])) == 33
+
+
+def test_measure_ids_are_unique_short_and_keep_the_existing_file_names():
+    from backtest.split_v04 import measure_id_for
+    rows = list(csv.DictReader(open(ELIGIBLE, newline="")))
+    ids = [measure_id_for(r["state"], r["designation"]) for r in rows]
+    assert len(set(ids)) == len(ids) == 152
+    for st, des, want in [("CA", "Proposition 38", "ca_prop38"), ("WA", "Initiative Measure IL26-638", "wa_il26_638"),
+                          ("MT", "CI-133", "mt_ci133"), ("SD", "Constitutional Amendment I", "sd_ca_i"),
+                          ("OK", "State Question 844 (Legislative Referendum 378)", "ok_sq844"),
+                          ("LA", "Amendment No. 3", "la_a3"), ("AK", "Ballot Measure No. 1 (23RCF2)", "ak_bm1")]:
+        assert measure_id_for(st, des) == want

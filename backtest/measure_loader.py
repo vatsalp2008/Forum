@@ -57,6 +57,20 @@ class LoadedMeasure:
     pass_threshold: dict = field(default_factory=dict)
 
 
+def read_measure_yaml(path: Path) -> dict:
+    """A measure file as a dict. YAML 1.1 reads the bare keys `yes:` and `no:`
+    (legislative votes) as the booleans True and False; they are turned back
+    into "yes" and "no" so votes render and the file's hash can sort its keys."""
+    def fix(obj):
+        if isinstance(obj, dict):
+            return {({True: "yes", False: "no"}.get(k, k) if isinstance(k, bool) else k): fix(v)
+                    for k, v in obj.items()}
+        if isinstance(obj, list):
+            return [fix(v) for v in obj]
+        return obj
+    return fix(yaml.safe_load(path.read_text()) or {})
+
+
 # Keys that hold a recorded result. They are left out of a measure's hash, so
 # recording a result never makes a finished room look stale (ADR-005 E2).
 RESULT_KEYS = ("ground_truth", "result_source", "segment_results")
@@ -71,7 +85,7 @@ def measure_hash(measure_id: str, missing_ok: bool = False) -> str | None:
         if missing_ok:
             return None
         raise
-    data = yaml.safe_load(path.read_text()) or {}
+    data = read_measure_yaml(path)
     content = {k: v for k, v in data.items() if k not in RESULT_KEYS}
     return hashlib.sha256(json.dumps(content, sort_keys=True, default=str).encode()).hexdigest()
 
@@ -100,8 +114,7 @@ def _ground_truth(measure_id: str, block: dict | None, require_passed: bool = Fa
 
 
 def load_measure(measure_id: str) -> LoadedMeasure:
-    with _measure_path(measure_id).open("r") as f:
-        data = yaml.safe_load(f)
+    data = read_measure_yaml(_measure_path(measure_id))
 
     spec = MeasureSpec(
         measure_id=data["measure_id"],

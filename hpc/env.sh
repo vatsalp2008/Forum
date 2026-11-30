@@ -6,7 +6,7 @@ export OLLAMA_DIR="${OLLAMA_DIR:-/scratch/$USER/ollama}"
 export OLLAMA_VERSION="${OLLAMA_VERSION:-0.40.19}"          # same as the Mac (ADR-005 B5)
 export OLLAMA_SIF="${OLLAMA_SIF:-$OLLAMA_DIR/ollama_${OLLAMA_VERSION}.sif}"
 export OLLAMA_MODELS_DIR="${OLLAMA_MODELS_DIR:-$OLLAMA_DIR/models}"
-export PY_MODULE="${PY_MODULE:-}"                             # e.g. python/3.13.1
+export PY_MODULE="${PY_MODULE:-python/3.13.5}"                # Explorer module (checked 2026-11-30)
 
 # Model tags and the digests the Mac uses (`ollama list`); a job refuses a mismatch.
 export QWEN_MODEL="qwen3.6:35b-a3b-q4_K_M"

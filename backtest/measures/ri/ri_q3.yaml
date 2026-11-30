@@ -2,7 +2,7 @@ measure_id: ri_q3
 title: "Rhode Island Question 3 — $100 Million in Bonds for Economic Development"
 year: 2026
 state: RI
-topic: economy
+topic: other
 split: test
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).

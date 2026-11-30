@@ -1,0 +1,199 @@
+measure_id: co_a85
+title: "Colorado Amendment 85 — Plain-language ballot questions"
+year: 2026
+state: CO
+designation: "Amendment 85"
+topic: elections-voting
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "55% of votes on the measure (initiated constitutional amendment that adds language)"
+  share: 55
+  source: "Colo. Const. art. V, sec. 1(4)(b); Blue Book: \"Passes with 55 percent of the vote\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would amend the state constitution to
+  require that all state and local ballot questions be written in plain
+  language at no more than an eighth-grade reading level, and to bar state laws
+  from requiring wording before, after or in the titles of citizen initiatives
+  that would interfere with that standard. Should the policy be enacted?
+briefing: >-
+  Under current state law, the board that writes titles for citizen
+  initiatives must keep titles brief, use plain language understandable by the widest possible audience and
+  avoid legal or technical terms where possible. Measures the legislature
+  refers to the ballot must also use plain, nontechnical language. No
+  grade-level standard exists. The proposal would add to the constitution a
+  requirement that all state and local ballot questions be in plain language at
+  no more than an eighth-grade reading level, which typically means short
+  sentences and familiar words. It would also bar statutes from interfering with
+  that standard by mandating language before, after or within the title of a
+  citizen initiative. Several current laws require additional title language,
+  for example set wording when an initiative changes taxes and, for initiatives
+  that cut tax collections, estimates of the resulting spending reductions. Titles of measures the legislature refers would
+  not be covered by that bar. The proposal does not define plain language or say
+  who decides whether a title meets the standard. Legislative staff estimate only
+  a minimal increase in the title board's workload. It would take effect when
+  the governor proclaims the vote, within 30 days of the official count.
+  Supporters say a clear standard would help voters understand ballot questions
+  and stop lawmakers from requiring confusing initiative titles. Opponents say
+  current law already requires plain language and that the vague standard could
+  invite legal challenges and block information voters need.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed constitutional change and its ballot title
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  An eighth-grade reading standard gives concrete guidance on what plain
+  language means, helping officials write simple titles that voters can
+  understand when deciding how to vote.
+- >-
+  Simpler titles would help voters work through complicated and technical
+  information when trying to understand what a measure would actually do.
+- >-
+  A constitutional rule protects citizen initiatives, ensuring no future
+  legislature can add or change laws to make their ballot titles complicated or
+  confusing.
+con_arguments:
+- >-
+  State law already provides ample guidance for writing ballot titles in plain
+  language, and titles must convey important information about complex
+  policies.
+- >-
+  The constitutional standard is vague and gives no guidance on how it differs
+  from current law, which could lead to more legal challenges to initiative
+  titles.
+- >-
+  Barring required title language could block laws that tell voters how a
+  measure affects state and local programs and funding, even when that
+  information is critical.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only "Amendment 85 (CONSTITUTIONAL)" and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be an amendment to the Colorado Constitution concerning ballot
+    question language, and, in connection therewith, requiring all state and
+    local ballot questions to be written in plain language and at no more than
+    an 8th grade reading level and prohibiting a state statute from requiring
+    language that conflicts with these requirements in ballot questions for
+    citizen-initiated measures?
+  summary: >-
+    A “yes” vote on Amendment 85 requires that ballot titles be written in plain
+    language, defined as an eighth-grade reading level, and prohibits any law
+    from interfering with this requirement. A “no” vote on Amendment 85
+    maintains current law, which requires plain language for ballot titles, but
+    does not specify a particular grade-level reading standard.
+    Amendment 85 requires that all ballot titles be in plain language, written
+    at no more than an eighth-grade reading level. The measure does not define
+    plain language or designate who will determine if ballot titles meet the
+    standard. An eighth-grade reading level is described as one that is easily
+    and fully understood by a majority of people. This typically includes short
+    sentences, familiar words, and a conversational tone.
+    Amendment 85 also prohibits laws requiring citizen initiatives to include
+    language in the ballot title that may interfere with the plain language
+    requirement. The ballot titles for measures referred by the state
+    legislature are not subject to this prohibition. There are several current
+    laws that require additional language in ballot titles. For example, if a
+    citizen initiative raises or lowers state taxes, the initiative’s title must
+    include specific language describing the changes and the impact on
+    taxpayers. For citizen initiatives that reduce tax collections, the title
+    must include an estimate of potential state spending reductions and how
+    reduced revenue might impact the three largest areas of government spending.
+  fiscal_note: >-
+    The Title Board includes representatives from the Department of State, the
+    Attorney General’s Office, and the General Assembly. The measure may
+    minimally increase workload for the Title Board to update its standards for
+    plain language and what constitutes an eighth-grade reading level and to
+    apply these standards when setting titles for citizen-initiated ballot
+    measures.
+  arguments_for:
+  - >-
+    While ballot titles are supposed to be written as plainly as possible, this
+    measure provides additional guidance as to what that means by requiring an
+    eighth-grade reading level as the standard. Providing a constitutional
+    standard will help in crafting simple titles that voters may better
+    understand when considering their vote, and may help them to navigate
+    complicated and technical information when trying to understand a measure’s
+    impact.
+  - >-
+    The measure creates a constitutional protection against the state
+    legislature interfering with plain language in initiative ballot titles.
+    Citizen initiatives are a way for the public to pass laws without
+    restrictions created by the legislature. This measure ensures that no future
+    legislature may add laws or change existing laws to create complicated or
+    confusing initiative ballot titles.
+  arguments_against:
+  - >-
+    This measure is unnecessary as state law already provides ample guidance for
+    the preparation of ballot titles in plain language. Ballot titles must
+    convey important information to voters about complex policies. This measure
+    creates a constitutional standard with no guidance about how its
+    requirements are different from current law. This could lead to more
+    challenges of initiative ballot titles, impacting the initiative process.
+  - >-
+    This measure puts vague and undefined language in the constitution, which
+    could prevent the creation of laws to help voters better understand the
+    effects of ballot measures. Laws that add language to ballot titles could be
+    prohibited, even if that language provides critical information for voters.
+    The measure may lead to challenges of existing laws that help voters
+    understand how their vote affects state and local programs and funding.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Advance Colorado (its staff are the initiative's designated representatives)"
+  - "Brighter Colorado (registered issue committee in favor)"
+  opponents:
+  - "Colorado Democratic Party"
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+  - "Watchdog for the People (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title)
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Quick Ballot Reference Guide and Title and Text of Amendment 85"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: summary ("What Your Vote Means" and "What does Amendment 85 do?", trimmed), official arguments for and against, and fiscal note ("Fiscal Impact of Amendment 85")
+  source: "Blue Book, Amendment 85: Plain Language Ballot Titles (Legislative Council Staff measure page file)"
+  url: "https://web.archive.org/web/20261020064503/https://leg.colorado.gov/ballots/plain-language-ballot-titles-2/files/blue-book"
+  date: "2026-10-20"
+- what: fiscal note cross-check and effective date (Legislative Council Staff fiscal impact statement for Amendment 85, dated 2026-09-10)
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: ballot question cross-check, pass threshold ("Requires 55% approval because it adds language to the state constitution"), supporters and opponents (designated representatives from Advance Colorado; registered issue committees in favor and opposed)
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists Amendment 85 under "opposes")
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: supporter (Brighter Colorado 2026 voter guide, "Yes on 81, 82, 85, 86, 132 and 136")
+  source: "Brighter Colorado, 2026 Conservative Voter Guide"
+  url: "https://web.archive.org/web/20261029203111/https://brightercolorado.org/voterguide/"
+  date: "2026-10-29"
+- what: governor and Colorado Republican Party - no published position on Amendment 85 found in pre-election captures (state party site checked, including its September-October 2026 captures)
+  source: "Colorado Republican Party website (colorado.gop), homepage capture"
+  url: "https://web.archive.org/web/20261015103355/https://colorado.gop/?guid=1d5d0c90-cfb8-48eb-b7b2-b24ee79bfc13"
+  date: "2026-10-15"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis; the two arguments a side split into three points from its own text)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Amendment 85: Plain Language Ballot Titles"
+  url: "https://web.archive.org/web/20261020064503/https://leg.colorado.gov/ballots/plain-language-ballot-titles-2/files/blue-book"
+  date: "2026-10-20"
+- what: current-law background (Title Board duties) and the text of the measure (new art. V, sec. 1(5.6))
+  source: "Colorado Legislative Council Staff, 2026 Blue Book (full booklet)"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: workload estimate and effective date
+  source: "Legislative Council Staff fiscal impact statement, Amendment 85, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"

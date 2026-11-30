@@ -33,10 +33,16 @@ def test_no_agent_prompt_identifies_the_measure(measure_id):
 
 
 def _provenance(measure_id: str) -> list[str]:
-    import yaml
-
+    """The redacted layer's exact citations: strings (ADR-004 files) or, in v0.4
+    files, entries with a source title (ADR-005); none may reach a prompt."""
     import backtest.measure_loader as loader
-    return list(yaml.safe_load(loader._measure_path(measure_id).read_text()).get("provenance") or [])
+    out = []
+    for entry in loader.read_measure_yaml(loader._measure_path(measure_id)).get("provenance") or []:
+        if isinstance(entry, dict):
+            out += [str(entry[k]) for k in ("source", "what") if entry.get(k) and len(str(entry[k])) > 20]
+        else:
+            out.append(str(entry))
+    return out
 
 
 def _designation(title: str, state: str) -> str:

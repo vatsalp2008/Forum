@@ -79,3 +79,15 @@ One block per measure:
 - the pass threshold and its citation;
 - exposure (yes/no);
 - anything you weren't sure of.
+
+## Tips from the pilot (4 measures)
+
+- **Archive lookups:** an exact-URL lookup (`https://web.archive.org/web/20261102000000/<exact url>`) works even when wildcard queries time out.
+- **One guide per batch:** a state's official voter guide usually covers all its measures. Fetch it once per batch and work from that copy.
+- **Long official arguments:** if one exceeds 120 words, cut it at a sentence boundary and note the cut in that source's `packet_provenance` entry. Never reword it.
+- **Positions:**
+  - A governor or official counts as a supporter or opponent only with a published statement. Signing a referral is not a position.
+  - Committees registered with the secretary of state for or against the measure, and the signers of official arguments, count as major groups.
+- **Legislative votes:** use `yes` and `no` count keys, plus `by_party` (null when the record gives no party breakdown).
+- **`provenance`** (the redacted layer's citations) may be plain strings or entries with source, url and date.
+- **Pace:** aim for about 10–15 minutes per measure. Verify official text against the source once, carefully. Don't open more pages than the fields need.

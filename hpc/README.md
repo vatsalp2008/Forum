@@ -70,13 +70,13 @@ Paste all of it to me. It tells me which GPU partitions and Python versions your
 ## 3. Copy FORUM to the cluster (from the Mac)
 
 ```bash
-rsync -av --exclude .venv --exclude .claude --exclude backtest/runs \
+rsync -av --exclude .venv --exclude .claude --exclude '.env*' --exclude backtest/runs \
   --exclude personas/data/raw --exclude 'personas/data/*.v0*.duckdb' \
   --exclude __pycache__ --exclude .pytest_cache --exclude .ruff_cache \
   ~/Documents/Forum/ explorer-xfer:/home/<you>/forum/
 ```
 
-`.claude` is excluded on purpose: it holds local settings, including an API key, that must never leave the Mac. Re-run this command whenever the code changes; it only copies what changed.
+`.claude` and `.env` are excluded on purpose: they hold local settings and API keys that must never leave the Mac. The cluster needs no API key, because the models run on its own GPUs. Re-run this command whenever the code changes; it only copies what changed.
 
 ## 4. Python environment (on a compute node)
 

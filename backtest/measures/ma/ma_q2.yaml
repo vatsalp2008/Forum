@@ -1,0 +1,153 @@
+measure_id: ma_q2
+title: "Massachusetts Question 2 — Collective bargaining for public defender agency employees"
+year: 2026
+state: MA
+designation: "Question 2"
+topic: labor-wages
+split: dev
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "majority of votes on the question, with yes votes equal to at least 30% of all ballots cast in the election"
+  share: 50
+  source: "Mass. Const. amend. art. LXXXI, sec. 2 (superseding amend. art. XLVIII, The Initiative, pt. V, sec. 1)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would give employees of the
+  state's public defender agency, which provides lawyers to people who cannot
+  afford one, the right to form a union and bargain collectively with the
+  agency, and would require the agency, after signing a contract, to ask the
+  governor for the money needed to fund it. Should the policy be enacted?
+briefing: >-
+  State law gives most public employees the right to organize and bargain
+  collectively over wages, benefits and working conditions, but the state's
+  public defender agency is not covered as an employer under that law, so its
+  attorneys and staff have no such right. The agency, an independent part of
+  the judicial branch, provides lawyers for people who cannot afford one in
+  criminal and certain family cases and is funded partly by state
+  appropriations. The proposal would add the agency to the collective
+  bargaining law, letting its employees form a union if they choose, and would
+  require the agency, after signing a contract, to request the necessary
+  appropriation from the governor. The state's finance office says the change
+  may affect state finances but that the cost is difficult to project because
+  it depends on what any bargaining produces. If enacted, the law would take
+  effect 30 days after the election. Supporters say these workers, unlike other
+  state employees, lack the choice to organize, and that bargaining would
+  improve fairness, recruitment and retention to the benefit of clients.
+  Opponents say bargaining could disrupt the agency's management and lines of
+  authority and limit its flexibility to respond to caseloads and court
+  demands.
+briefing_sources:
+- The official voter guide's summary, statement of fiscal consequences and arguments for and against
+- The legislative committee report on the proposal printed in the official voter guide
+- The text of the proposed law and the state collective bargaining statute it amends
+pro_arguments:
+- >-
+  Unlike other state employees, these workers have no right to choose whether
+  to organize; the change simply lets them make that choice for themselves.
+- >-
+  The agency's staff protect the constitutional right to counsel, and a voice on
+  pay, benefits and working conditions would help it recruit and keep qualified
+  people.
+- >-
+  Bargaining would bring more consistency and fairness to workplace policies and
+  help address heavy workloads, ultimately benefiting the clients the agency
+  serves.
+con_arguments:
+- >-
+  Collective bargaining could disrupt the existing management and supervisory
+  structure of an independent judicial branch agency and blur its lines of
+  authority.
+- >-
+  Union contracts could limit the agency's flexibility to respond to fluctuating
+  caseloads, staffing needs and court demands, with unintended effects on
+  clients' legal services.
+- >-
+  The change creates fiscal risks for the judiciary, since the cost of future
+  contracts is uncertain and would depend on state appropriations.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints only the header and question below; the guide's heading is not printed
+  ballot_question: |-
+    QUESTION 2 - LAW PROPOSED BY INITIATIVE PETITION
+    Do you approve of a law summarized below, on which no vote was taken by the Senate or the House of Representatives before May 6, 2026?
+    SUMMARY
+    This proposed law would specify that employees of the Committee for Public Counsel Services ('CPCS') are permitted to engage in collective bargaining with their employer. It would also require CPCS, after executing a collective bargaining agreement, to request the appropriation necessary to fund such agreement from the Governor.
+    A YES VOTE would specify that Committee for Public Counsel Services employees may form a union to collectively bargain with their employer.
+    A NO VOTE would make no change to the law governing labor relations for Committee for Public Counsel Service employees.
+  summary: >-
+    This proposed law would specify that employees of the Committee for Public
+    Counsel Services (“CPCS”) are permitted to engage in collective bargaining
+    with their employer. It would also require CPCS, after executing a
+    collective bargaining agreement, to request the appropriation necessary to
+    fund such agreement from the Governor.
+  fiscal_note: >-
+    The proposed law may have an impact on state finances. CPCS receives its
+    funding, in part, from state government appropriations. The fiscal impact of
+    the proposed law is difficult to project due to the uncertainty regarding the
+    outcomes of any such collective bargaining by CPCS employees.
+  arguments_for:
+  - >-
+    A YES vote will give employees of the Massachusetts Committee for Public
+    Counsel Services (CPCS) the right to organize a union and collectively
+    bargain with their employer if they choose to do so. CPCS employees provide
+    critical support for the constitutional right to counsel and help ensure
+    that Massachusetts residents who cannot afford an attorney have access to
+    legal representation. Yet, unlike other state employees, CPCS employees do
+    not currently have the right to choose whether to organize and collectively
+    bargain over wages, benefits and working conditions. This ballot question
+    would allow CPCS employees to form a union if they so choose. It simply
+    gives CPCS employees the right to make that choice for themselves.
+  arguments_against:
+  - >-
+    Allowing employees of the Committee for Public Counsel Services (CPCS) to
+    collectively bargain creates serious operational and fiscal risks for the
+    judiciary. CPCS operates as an independent judicial branch agency tasked
+    with providing constitutional defense to indigent clients. Introducing
+    collective bargaining into this framework could disrupt existing management
+    and supervisory frameworks, introduce ambiguity into lines of authority, and
+    create operational inefficiencies. Changes to labor relations policies of
+    this scale could have unintended consequences for the delivery of legal
+    services, particularly if they limit the agency’s ability to respond flexibly
+    to fluctuating caseloads, staffing needs, and court demands.
+
+cues:
+  legislative_vote: null   # initiative petition; the guide states no vote was taken by either chamber before May 6, 2026
+  supporters:
+  - "Labor Unions for Public Counsel Workers Rights (committee that wrote the official argument in favor)"
+  opponents: []
+
+packet_provenance:
+- what: ballot question as printed (header, question, summary, and yes/no statements); no separate title is printed
+  source: "Massachusetts Secretary of the Commonwealth, State Election ballot sample (Where Do I Vote / View My Ballot)"
+  url: "https://web.archive.org/web/20261005045028/https://www.sec.state.ma.us/WhereDoIVoteMa/ShowBallot/ViewMyBallot/BallotOut/ST/207/8/3"
+  date: "2026-10-05"
+- what: summary (Attorney General), statement of fiscal consequences (Executive Office for Administration and Finance), argument in favor (last line "Vote YES to give CPCS employees the right to choose." omitted for length), and argument against (compiled by the Secretary's office, in part from the legislative majority report, because "As of the printing of this book, there was no organized group urging a 'No' vote on Question 2")
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: summary cross-check (Attorney General's final summary of Initiative Petition 25-22)
+  source: "Massachusetts Attorney General, Final summary for 25-22"
+  url: "https://web.archive.org/web/20261025013840/https://www.mass.gov/doc/final-summary-for-25-22-initiative-petition-for-a-law-relative-to-labor-relations-policies-for-committee-for-public-counsel-services-employees/download"
+  date: "2026-10-25"
+- what: supporters and opponents (the guide names Labor Unions for Public Counsel Workers Rights as author of the argument in favor and reports no organized No campaign); no published position found from the state Democratic or Republican parties, the governor, or the Massachusetts AFL-CIO in pre-election captures
+  source: "2026 Information for Voters; Massachusetts AFL-CIO Political Issues & Endorsements page"
+  url: "https://web.archive.org/web/20261023050406/https://massaflcio.org/political-issues-endorsements"
+  date: "2026-10-23"
+- what: pass threshold and effective date (thirty days after the election, as the law sets no other date)
+  source: "Massachusetts Legislature, Constitution of the Commonwealth, amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Attorney General summary, fiscal statement, arguments for and against, legislative majority report's account of proponents' and experts' testimony, and full text of the proposed law)
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: effective date rule
+  source: "Mass. Const. amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"

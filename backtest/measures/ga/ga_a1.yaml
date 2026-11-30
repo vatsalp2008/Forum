@@ -1,0 +1,166 @@
+measure_id: ga_a1
+title: "Georgia Amendment 1 — Conservation use acreage cap"
+year: 2026
+state: GA
+designation: "Amendment 1"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (ratified by a majority of the electors voting thereon)"
+  share: 50
+  source: "Ga. Const. art. X, sec. I, para. II"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Georgia is considering a policy that would amend the state constitution to
+  double, from 2,000 to 4,000 acres, the amount of land a single owner may
+  enroll in the program that taxes qualifying farm, timber and conservation
+  land on its current use and productivity rather than its market value.
+  Should the policy be enacted?
+briefing: >-
+  Georgia's conservation use program lets eligible non-industrial private owners
+  of agricultural, timber and environmentally sensitive land have it assessed
+  for property tax on its current use and productivity instead of its fair
+  market value, which can be much higher. In exchange, the owner signs a
+  ten-year covenant to keep the land in that use; breaking it means repaying the
+  tax savings and possibly other penalties. The constitution caps the land a
+  single owner may enroll at 2,000 acres. The proposal would raise the cap to
+  4,000 acres, and a companion law making the same change would take effect on
+  the January 1 after ratification. No official fiscal estimate was published.
+  In a recent year nearly 200,000 parcels were enrolled in the program, reducing
+  taxable property value by about $13.8 billion and shifting roughly $330 million
+  in taxes to other property owners; the association representing county
+  governments said the expansion's effect on local revenue is unclear.
+  Supporters say the cap has not changed since the program began, even as family
+  farms have had to grow to stay profitable, and that a higher cap will help keep
+  land in farming and forestry rather than development. Opponents question
+  extending the tax break to larger operations and worry that schools and local
+  governments could see less revenue.
+briefing_sources:
+- The legislative resolution placing the amendment on the ballot, with its ballot question
+- The official summary of the amendment and the state constitution's provision on conservation use assessment
+- A nonpartisan news explainer presenting supporters' and opponents' arguments
+- A statewide farm organization's explanation of the program
+pro_arguments:
+- >-
+  The acreage cap has stayed the same since the program began, while family
+  farms have had to grow larger and cover more acres to stay profitable as
+  profits thin.
+- >-
+  Enrolled land must stay in farming, timber or conservation for ten years, with
+  steep penalties for breaking the covenant, which helps keep it from being sold
+  for development.
+- >-
+  Farmland needs few county services, and many owners of larger tracts already
+  split them among family entities to qualify, so the effect on local revenue
+  should be small.
+con_arguments:
+- >-
+  The tax break was designed for family farms facing development pressure, and
+  extending it to operations twice the current limit goes beyond that purpose.
+- >-
+  Taxing more acreage at reduced values could cut revenue for schools and local
+  governments, shifting more of the property tax burden onto homeowners and
+  businesses.
+- >-
+  Much of the enrolled land in rural areas faces little threat of development,
+  so a larger cap may cost other taxpayers without protecting land that is at
+  risk.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Increases the maximum qualifying acreage for assessment and taxation as bona fide conservation use property."
+  ballot_question: >-
+    Shall the Constitution of Georgia, for the purpose of protecting family
+    farmland, be amended so as to increase the maximum acreage to qualify for
+    assessment and taxation as a bona fide conservation use property from 2,000
+    acres to 4,000 acres?
+  summary: >-
+    This proposal increases the maximum acreage to qualify for assessment and
+    taxation as a bona fide conservation use property from 2,000 acres to 4,000
+    acres. It amends Article VII, Section I, Paragraph III of the Georgia
+    Constitution, relating to uniformity, classification of property, assessment
+    of agricultural land, and utilities, by revising subparagraph (e)(1). A copy
+    of this entire proposed constitutional amendment is on file in the office of
+    the judge of the probate court and is available for public inspection.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 168
+    no: 5
+    by_party: null
+  - chamber: Senate
+    yes: 50
+    no: 1
+    by_party: null
+  supporters:
+  - "Georgia Farm Bureau"
+  - "Georgia Forestry Association"
+  opponents: []
+
+packet_provenance:
+- what: ballot title (the short caption adopted by the Constitutional Amendments Publication Board), ballot question, and official summary prepared by the Attorney General, Secretary of State and Legislative Counsel
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments, General Election, November 3, 2026 (booklet)"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: ballot question cross-check (House Resolution 32, as passed House and Senate, Section 2)
+  source: "Office of the Governor, 2025 signed legislation, HR 32"
+  url: "https://web.archive.org/web/20251213185700/https://gov.georgia.gov/document/2025-signed-legislation/hr-32/download"
+  date: "2025-12-13"
+- what: legislative vote on HR 32 (House 168-5, Senate 50-1); the record gives no party breakdown
+  source: "Georgia Senate Research Office, Summary of Legislation Passed, 2025 Legislative Session"
+  url: "https://web.archive.org/web/20260610185535/https://www.legis.ga.gov/api/document/docs/default-source/senate-research-office-document-library/july-1-opla-final-passage-doc-pdf.pdf?sfvrsn=2aeb0368_0"
+  date: "2026-06-10"
+- what: companion statute (HB 90, effective January 1, 2027 only if the amendment is ratified)
+  source: "Georgia House Budget and Research Office, 2025 end of session report"
+  url: "https://web.archive.org/web/20251002230233/https://www.legis.ga.gov/api/document/docs/default-source/house-budget-and-research-office-document-library/session-reports/2025_end_of_session_report_with_vetoes.pdf?sfvrsn=a88c96b4_2"
+  date: "2025-10-02"
+- what: fiscal note - none published; the OPB and Department of Audits fiscal-note list for the 2025-2026 session has no note for HR 32 or HB 90
+  source: "Governor's Office of Planning and Budget, Fiscal Notes, 2025-2026 Regular Session"
+  url: "https://web.archive.org/web/20260813003332/https://opb.georgia.gov/budget-information/fiscal-notes/2025-2026-regular-session"
+  date: "2026-08-13"
+- what: official arguments - none; Georgia's official booklet prints only the amendment texts and summaries
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments booklet"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: supporter (Georgia Farm Bureau, "Georgia Farm Bureau Encourages You to Vote Yes on Amendment 1")
+  source: "Georgia Farm Bureau, 2026 Ballot Questions page"
+  url: "https://web.archive.org/web/20261101205514/https://www.gfb.org/2026-ballot-questions"
+  date: "2026-11-01"
+- what: supporter (Georgia Forestry Association, statement by its head quoted in a pre-election explainer dated 2026-10-22, updated 2026-10-23)
+  source: "Georgia Recorder, Voters will decide whether to expand a tax relief program for Georgia farmers"
+  url: "https://web.archive.org/web/20261024032433/https://georgiarecorder.com/2026/10/22/voters-will-decide-whether-to-expand-a-tax-relief-program-for-georgia-farmers/"
+  date: "2026-10-24"
+- what: pass threshold and effective date (art. X, sec. I, paras. II and VI)
+  source: "Georgia Secretary of State, Constitution of the State of Georgia"
+  url: "https://web.archive.org/web/20260831145433/https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf"
+  date: "2026-08-31"
+
+provenance:
+- what: framing and briefing (amendment text, ballot question and official summary)
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments booklet; HR 32 as passed"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: companion statute's effective date
+  source: "Georgia House Budget and Research Office, 2025 end of session report (HB 90)"
+  url: "https://web.archive.org/web/20251002230233/https://www.legis.ga.gov/api/document/docs/default-source/house-budget-and-research-office-document-library/session-reports/2025_end_of_session_report_with_vetoes.pdf?sfvrsn=a88c96b4_2"
+  date: "2025-10-02"
+- what: program statistics (Department of Revenue figures), county association comment, and supporters' and opponents' arguments
+  source: "Georgia Recorder explainer, 2026-10-22"
+  url: "https://web.archive.org/web/20261024032433/https://georgiarecorder.com/2026/10/22/voters-will-decide-whether-to-expand-a-tax-relief-program-for-georgia-farmers/"
+  date: "2026-10-24"
+- what: supporters' arguments (covenant and penalty, county services, cap unchanged since the program began)
+  source: "Georgia Farm Bureau, 2026 Ballot Questions page"
+  url: "https://web.archive.org/web/20261101205514/https://www.gfb.org/2026-ballot-questions"
+  date: "2026-11-01"
+- what: program description (covenant, eligible uses, current-use valuation)
+  source: "Georgia Conservancy, Conservation Is On The November Ballot"
+  url: "https://web.archive.org/web/20261031170916/https://georgiaconservancy.org/cuva-amendment-1/"
+  date: "2026-10-31"
