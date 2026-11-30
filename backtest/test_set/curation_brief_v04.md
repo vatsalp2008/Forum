@@ -91,3 +91,5 @@ One block per measure:
 - **Legislative votes:** use `yes` and `no` count keys, plus `by_party` (null when the record gives no party breakdown).
 - **`provenance`** (the redacted layer's citations) may be plain strings or entries with source, url and date.
 - **Pace:** aim for about 10–15 minutes per measure. Verify official text against the source once, carefully. Don't open more pages than the fields need.
+- **Election date:** copy `election_date` from the eligible list. Eight measures were on August 2026 ballots. Their sources must be dated before that August election day, not November 2.
+- **`checker_allow`:** if an official name contains words the outcome check flags (Arizona's "Fast and Accurate Election Results Act"), keep the text verbatim and list the exact name under `checker_allow`. Never trim official text to satisfy the checker.

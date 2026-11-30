@@ -1,0 +1,224 @@
+measure_id: id_prop1
+title: "Idaho Proposition 1 — Reproductive Freedom and Privacy Act"
+year: 2026
+state: ID
+designation: "Proposition 1"
+election_date: "2026-11-03"
+topic: abortion
+split: dev
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the votes cast on the measure"
+  share: 50
+  source: "Idaho Code sec. 34-1813(1)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Idaho is considering a policy that would create a statutory right to
+  reproductive freedom and privacy, including a right to abortion until fetal
+  viability and afterward when needed to protect the pregnant patient's life or
+  health. It would also protect decisions about contraception, fertility
+  treatment and pregnancy care, and shield patients and health care providers
+  from penalties for exercising the right. Should the policy be enacted?
+briefing: >-
+  Idaho law prohibits abortion except to prevent the pregnant woman's death and,
+  in the first trimester, in documented cases of rape or incest reported to
+  police; doctors who perform other abortions face felony and licensing
+  penalties and civil suits. The proposal would create a statutory right to make
+  decisions about abortion, contraception, fertility treatment, miscarriage
+  care, childbirth and prenatal and postpartum care, including a right of
+  privacy. Abortion would be allowed until fetal viability, defined as a
+  significant likelihood of sustained survival outside the uterus without
+  extraordinary medical measures, and afterward only in a medical emergency,
+  which would cover serious threats to the patient's health as well as life.
+  Restrictions on reproductive decisions, including abortion before viability,
+  would have to be narrowly tailored to improve or maintain the patient's
+  health, and providers could not be disciplined or held liable for care
+  consistent with the law. It would not require public funding or override
+  providers' conscience protections. The state's financial management division
+  estimates added Medicaid costs of $3,100 to $7,800 a year. It would take effect
+  on the first of January after the election. Supporters say it restores the
+  health and life exceptions Idaho had for decades, protects doctors from
+  prosecution as the state loses obstetricians, and safeguards birth control and
+  IVF. Opponents say its definition of viability would allow abortions late in
+  pregnancy, and that it would let non-physicians perform abortions and minors
+  obtain them without parental consent.
+briefing_sources:
+- The official voter pamphlet's ballot titles, vote explanation, fiscal impact statement and arguments for and against
+- The text of the proposed law
+- Nonpartisan news reporting on current law and on the campaigns for and against
+pro_arguments:
+- >-
+  It restores the health and life exceptions Idaho followed for nearly fifty
+  years, including for fatal fetal diagnoses, so doctors need not wait until a
+  crisis becomes critical.
+- >-
+  It protects doctors and nurses from prosecution for standard medical care at a
+  time when the state is already losing OB-GYNs, family doctors and emergency
+  physicians.
+- >-
+  It protects care families rely on, such as birth control and fertility
+  treatments like IVF, without creating public funding for abortion or
+  overriding providers' conscience.
+con_arguments:
+- >-
+  By redefining viability, it would permit elective abortions at seven or even
+  eight months of pregnancy, far beyond what was allowed under Roe v. Wade.
+- >-
+  It would end the requirement that only physicians perform abortions, letting
+  other licensed workers such as clinic employees perform them and endangering
+  women.
+- >-
+  It creates a right to abortion for every person regardless of age, which
+  opponents say would let minors obtain abortions without their parents'
+  involvement.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Measure creating right to abortion before fetus viability, and post-viability to protect health; right to privacy; healthcare provider liability protections."
+  ballot_question: >-
+    The measure seeks to change Idaho’s laws by introducing a right to
+    reproductive freedom and privacy including a right to abortion up to the
+    point of the fetus’s ability to survive outside the womb. After fetal
+    viability, there would be no general right to abortion except in cases of
+    “medical emergency.” The “medical emergency” exception would expand Idaho’s
+    current life exception and allow abortions when pregnant women face
+    complicating physical conditions that threaten their life or health,
+    “including serious impairment to a bodily function” or “serious dysfunction
+    of any bodily organ or part.” The proposed measure codifies a right to make
+    reproductive decisions, including contraception, fertility treatment, and
+    prenatal and postpartum care. This includes a “right of privacy” in making
+    these decisions. The measure seeks to prevent the state from enforcing
+    certain abortion laws protecting the life of the unborn child. It would also
+    impose a requirement that any restrictions on reproductive decisions,
+    including abortion prior to fetus viability, must be “narrowly tailored to
+    improve or maintain the health of the person seeking reproductive health
+    care.” The measure would also prevent the state from penalizing patients,
+    healthcare providers, or anyone who assists in exercising the proposed right.
+  summary: >-
+    A YES vote would support creating a right to abortion before fetal
+    viability—defined as a fetus’ ability to survive without extraordinary
+    medical measures—and after fetal viability in cases of medical emergency;
+    providing protections against professional discipline and civil and criminal
+    liability for healthcare providers; and codifying a statutory reproductive
+    right to freedom and privacy. A NO vote would support making no change to
+    Idaho’s current law, which preserves the life of preborn children by
+    prohibiting abortion, except when necessary to prevent the death of the
+    pregnant woman, and during the first trimester in documented cases of rape
+    or incest reported to law enforcement.
+  fiscal_note: >-
+    The State estimates the initiative would increase state expenditures between
+    $3,100 and $7,800 annually, less than 0.001% of the state share of Idaho’s
+    Medicaid budget. This impact is derived from the costs of treating chemical
+    abortion complications for women enrolled in Idaho’s Medicaid program.
+    Medicaid covers medically necessary services to treat complications from all
+    abortions. It is anticipated that as legal abortions increase, the
+    complications will also increase. This will likely result in an increase in
+    Medicaid covered services and expenditures to treat complications from
+    chemical abortions, which the State has reliable and readily available data
+    to support.
+  arguments_for:
+  - >-
+    This Proposition creates needed exceptions to Idaho’s extreme abortion ban,
+    ensuring that sensitive, urgent decisions in medical emergencies are made by
+    patients and their doctors — not by the government. When a pregnancy becomes
+    dangerous, when a diagnosis is fatal, or when a mother’s health is at risk,
+    decisions about the best course of care and action should be made at her
+    bedside, by her, her doctor, and her family. Her care should not be dictated
+    by politicians who will never know her name.
+  - >-
+    Voting YES would restore the standard Idaho operated under for nearly 50
+    years, with health and life exceptions to the abortion ban, including cases
+    of fatal fetal diagnosis. Voting YES would protect doctors and nurses from
+    criminal prosecution for providing standard medical care, at a time when
+    Idaho is already losing OB-GYNs, family doctors, and emergency physicians.
+    Voting YES also protects the care Idaho families count on every day: birth
+    control, contraception, and fertility treatments like IVF. Voting YES does
+    NOT create public funding for abortion, nor does it force any provider to
+    violate their conscience. Voting YES does NOT change Idaho’s current parental
+    consent laws: all healthcare for minors would still require the permission
+    of a parent or guardian.
+  arguments_against:
+  - >-
+    Proposition 1 is a backdoor attempt to legalize late-term abortions, long
+    past the point in pregnancy at which babies can feel pain. Most people don’t
+    support elective abortion at seven or even eight months of pregnancy. Most
+    people want parents involved when their teenage daughter is seeking an
+    abortion. And most people believe that abortions should only be performed by
+    doctors. Prop 1 erases all of these protections and goes too far for most
+    Idahoans.
+  - >-
+    But perhaps the most shocking of all? Prop 1 authorizes “health care
+    providers” to perform abortions on teenage girls behind the backs of their
+    parents, overturning parental consent requirements. That’s because Prop 1
+    creates a right to abortion for “every person” regardless of age, making
+    abortion the only procedure that could be performed on a child without
+    parental involvement.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Idahoans United for Women and Families"
+  opponents:
+  - "Idaho Republican Party"
+  - "Governor Brad Little"
+  - "Too Extreme for Idaho"
+  - "Idaho Family Policy Center"
+  - "Idaho Chooses Life"
+  - "Right to Life Idaho"
+  - "Roman Catholic Diocese of Boise"
+  - "The Church of Jesus Christ of Latter-day Saints"
+
+packet_provenance:
+- what: ballot title (the Attorney General's short ballot title, as revised after Idahoans United for Women and Families v. Labrador) and ballot question (the long ballot title; Idaho Code 34-1809(2)(d)(iii) prints the ballot title, short and general, with the measure number on the official ballot, and there is no separate question sentence), summary ("What Your Vote Will Do", both statements in full), fiscal note (the Division of Financial Management's summary of fiscal impact, in full; the detailed statement is omitted), and official arguments - pro by Idahoans United for Women & Families, con by the Idaho Family Policy Center, Idaho Chooses Life, Right to Life Idaho, Too Extreme for Idaho and the Roman Catholic Diocese of Boise; each side is excerpted at sentence boundaries because the full statements run well over 120 words (pro - the opening paragraph and the five bulleted points with bullet markers removed; con - the opening paragraph and the parental-consent paragraph); the rebuttals are omitted
+  source: "Idaho Secretary of State, Idaho Voter Pamphlet, 2026 General Election (America 250 edition), Proposition One: Reproductive Freedom & Privacy Act"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: link to the 2026 voter pamphlet from the Secretary of State's general election page, which repeats the short and long ballot titles
+  source: "Idaho Secretary of State, Idaho General Election page"
+  url: "https://web.archive.org/web/20261029151727/https://voteidaho.gov/idaho-general-election/"
+  date: "2026-10-29"
+- what: ballot title and fiscal impact cross-check (Secretary of State notice of the revised short ballot title and fiscal impact statement, with the initiative text)
+  source: "Idaho Secretary of State, Reproductive Freedom and Privacy Act initiative file (RFPA.pdf)"
+  url: "https://web.archive.org/web/20261029010122/https://archive.sos.idaho.gov/elections/initiatives/2026/RFPA.pdf"
+  date: "2026-10-29"
+- what: legislative vote - not applicable (citizen-initiated statute)
+  source: "Idaho Secretary of State, Initiatives & Amendments page (2026 qualified initiative)"
+  url: "https://web.archive.org/web/20261101194422/https://voteidaho.gov/initiatives-amendments/"
+  date: "2026-11-01"
+- what: opponents (Idaho Republican Party, statement by its chairwoman urging a no vote; Governor Brad Little, quoted "I am voting no on Proposition 1")
+  source: "Idaho Republican Party, press release, Idaho's Republican Congressional Delegation and Statewide Officials Oppose Proposition 1 (2026-10-09)"
+  url: "https://web.archive.org/web/20261016172725/https://idgop.org/2026/10/09/press-release-idahos-republican-congressional-delegation-and-statewide-officials-oppose-proposition-1/"
+  date: "2026-10-16"
+- what: supporter and opponent campaign committees (Idahoans United for Women and Families PAC; Too Extreme for Idaho PAC) and the Idaho GOP's July statement opposing the measure
+  source: "Idaho Capital Sun, Supporters and opponents of Idaho's abortion rights initiative, Prop 1, have raised millions (2026-10-05)"
+  url: "https://web.archive.org/web/20261008225748/https://idahocapitalsun.com/2026/10/05/supporters-and-opponents-of-idahos-abortion-rights-initiative-prop-1-have-raised-millions/"
+  date: "2026-10-08"
+- what: opponents (The Church of Jesus Christ of Latter-day Saints, statement that it joined a coalition to dedicate resources toward defeating the measure, with a $1 million donation to Too Extreme for Idaho; the Roman Catholic Diocese of Boise's bishop's statement urging a no vote); no Idaho Democratic Party position was found in archived pre-election sources
+  source: "Idaho Capital Sun, LDS Church makes $1 million donation to anti-Prop 1 PAC ahead of Idaho's general election (2026-10-09)"
+  url: "https://web.archive.org/web/20261010013315/https://idahocapitalsun.com/2026/10/09/lds-church-makes-1-million-donation-to-anti-prop-1-pac-ahead-of-idahos-general-election/"
+  date: "2026-10-10"
+- what: pass threshold (measures approved by a majority of those voting thereon; an initiative's effective date) and ballot-title printing rule
+  source: "Idaho Legislature, Idaho Code 34-1813 and 34-1809"
+  url: "https://web.archive.org/web/20251231091309/https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH18/SECT34-1813/"
+  date: "2025-12-31"
+- what: ballot title rule cross-check (Idaho Code 34-1809, ballot title printed on the official ballot)
+  source: "Idaho Legislature, Idaho Code 34-1809"
+  url: "https://web.archive.org/web/20261008111515/https://legislature.idaho.gov/statutesrules/idstat/title34/t34ch18/sect34-1809/"
+  date: "2026-10-08"
+
+provenance:
+- what: framing and briefing (current law as stated in the pamphlet's no-vote explanation, the proposed law's rights, viability and medical emergency definitions, liability, funding and conscience provisions, effective date, fiscal impact)
+  source: "Idaho Voter Pamphlet 2026, Proposition One ballot titles, vote explanation, fiscal impact statement and full text"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: penalties under current law
+  source: "Idaho Capital Sun, 2026-10-05"
+  url: "https://web.archive.org/web/20261008225748/https://idahocapitalsun.com/2026/10/05/supporters-and-opponents-of-idahos-abortion-rights-initiative-prop-1-have-raised-millions/"
+  date: "2026-10-08"
+- what: supporters' and opponents' arguments
+  source: "Idaho Voter Pamphlet 2026, pro and con arguments and rebuttals for Proposition One"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"

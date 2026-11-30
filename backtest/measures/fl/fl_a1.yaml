@@ -1,0 +1,205 @@
+measure_id: fl_a1
+title: "Florida Amendment 1 — Budget Stabilization Fund cap and annual transfers"
+year: 2026
+state: FL
+designation: "Amendment 1"
+election_date: "2026-11-03"
+topic: government-admin
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "at least sixty percent of the electors voting on the measure"
+  share: 60
+  source: "Fla. Const. art. XI, sec. 5(e)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Florida is considering a policy that would amend the state constitution to
+  raise the cap on the state's rainy-day reserve, the Budget Stabilization
+  Fund, from 10% to 25% of the prior year's general revenue collections,
+  require the legislature to deposit the lesser of $750 million or the amount
+  needed to reach the cap each year unless certain conditions are met, and
+  allow withdrawals for critical state needs once the fund is large enough.
+  Should the policy be enacted?
+briefing: >-
+  Florida's constitution requires the state to keep at least 5% of the last
+  completed fiscal year's net general revenue collections in its Budget
+  Stabilization Fund and caps the fund at 10%. Money may be withdrawn only to
+  cover general revenue shortfalls or to fund emergencies, and withdrawals
+  must be repaid over five years. The fund holds about $5 billion, near the
+  cap. The proposal would raise the cap to 25% and require the legislature to
+  transfer the lesser of $750 million or the amount needed to reach the cap by
+  June 30 of each fiscal year. It could skip a transfer in a year when it draws
+  on the fund, or, by a two-thirds vote no more than once every five years, to
+  meet a critical state need. Once the fund exceeds 15% of collections, a
+  two-thirds vote could withdraw money for one-time critical needs, as long as
+  the balance stays at or above 10%. The change would take effect in January
+  after the election. Legislative staff called the state fiscal impact
+  indeterminate but likely insignificant; an independent analysis projected
+  that, at $750 million a year, reaching the new cap would take more than two
+  decades. Supporters say bigger savings would let the state weather
+  hurricanes and recessions without raising taxes or cutting services.
+  Opponents say mandatory deposits would tie future budgets when the state
+  already holds large reserves and has unmet needs in health care and
+  education.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot title and summary
+- The official amendment booklet and the state constitution's provisions on the reserve fund and on ratification
+- Legislative staff analyses and summaries of the joint resolution, including the fund's history and balance
+- An independent taxpayer research group's voter guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Saving more in good years means hurricanes, other emergencies or a recession
+  would not force tax increases or deep cuts to services in bad years.
+- >-
+  A larger reserve shows fiscal discipline, and credit rating agencies favor
+  strong reserves, which can lower the state's borrowing costs.
+- >-
+  The legislature keeps flexibility: it can still use the fund for shortfalls
+  and emergencies, skip deposits in hard years, and tap money above 15% for
+  critical needs.
+con_arguments:
+- >-
+  Requiring up to $750 million in deposits every year ties the hands of future
+  legislatures and limits their ability to respond to needs no one can foresee.
+- >-
+  Florida already holds reserves well above common standards, so the money
+  would do more good funding health care, schools and teacher pay, or returned
+  to taxpayers.
+- >-
+  How much to save is a budget choice for ordinary law, not the constitution,
+  and at $750 million a year the mandate could run for decades.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "BUDGET STABILIZATION FUND"
+  ballot_question: >-
+    Proposing an amendment to the State Constitution to increase the amount of
+    funds that may be retained in the budget stabilization fund from 10% to 25%
+    of general revenue collections, require the legislature to transfer the
+    lesser of $750 million or the amount required to reach 25% of the general
+    revenue collections each year unless certain conditions are met, and allow
+    the legislature to withdraw funds for critical state needs.
+  summary: >-
+    This joint resolution proposes an amendment to the Florida Constitution to
+    raise the cap on the Budget Stabilization Fund (BSF) from 10 percent of
+    general revenue collections to a maximum of 25 percent of collections.
+
+    The constitutional amendment, if approved by the voters, will require the
+    Legislature to transfer $750 million each year until the BSF hits that
+    maximum cap. The Legislature
+    may suspend the annual transfer when funds are withdrawn from the BSF or
+    when the Legislature determines that there is a critical state need. The
+    Legislature may suspend the transfer once in every five years for a
+    critical state need by passage of a separate bill for that purpose only by
+    a two-thirds vote of the membership of each chamber.
+
+    The constitutional amendment provides a new method to withdraw funds to
+    provide nonrecurring funding for a critical state need in a separate bill
+    passed by a two-thirds vote. This option is not available to the
+    Legislature until the principal balance of the BSF is 15 percent of revenue
+    collections. Once that balance is met, the Legislature must pass a separate
+    bill for that purpose only by a two-thirds vote to withdraw from the
+    balance of the fund for the critical state need. The only limitation on
+    Legislative withdrawals for a critical state need is that they cannot take
+    the balance of the fund below 10 percent of revenue collections.
+
+    If approved by at least 60 percent of the electors, the proposed amendment
+    would take effect January 5, 2027.
+  fiscal_note: >-
+    The fiscal impact on the state is indeterminate but likely insignificant.
+    The State Constitution requires publication of a proposed amendment in a
+    newspaper of general circulation in each county. The Division of Elections
+    within the Department of State must advertise the full text of the
+    amendment twice in a newspaper of general circulation in each county where
+    the amendment will appear on the ballot. The division must also provide
+    each supervisor of elections with either booklets or posters displaying
+    the full text of each proposed amendment.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 100
+    no: 1
+    by_party: null
+  - chamber: Senate
+    yes: 29
+    no: 4
+    by_party: null
+  supporters:
+  - "Republican Party of Florida"
+  - "Florida TaxWatch"
+  opponents:
+  - "Florida Education Association"
+  - "League of Women Voters of Florida"
+
+checker_allow:                    # conditional clause in the official Senate summary, kept verbatim
+- "if approved by the voters"
+
+packet_provenance:
+- what: "ballot title and ballot summary as printed (No. 1 Constitutional Amendment, Article III, Section 19); the booklet prints the title as 'BUDGET STABILIZATION FUND.—'"
+  source: "Florida Department of State, Division of Elections, Proposed Constitutional Amendments for the General Election (November 3, 2026), booklet updated 2026-09-03"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: "ballot statement cross-check (HJR 5019, Engrossed 1, as enrolled, ballot statement on page 11)"
+  source: "Florida Senate, HJR 5019 (2025) enrolled text"
+  url: "https://web.archive.org/web/20250621002548/https://www.flsenate.gov/Session/Bill/2025/5019/BillText/er/PDF"
+  date: "2025-06-21"
+- what: "official summary (Florida prints no separate voter-guide explanation for legislative referrals; this is the Senate's summary of HJR 5019). Trimmed at sentence boundaries to fit 250 words: the 'Vote' line and the sentence on submission at the November general election are omitted. The pre-election conditional clause 'if approved by the voters' is kept verbatim and listed under checker_allow"
+  source: "The Florida Senate, 2025 Summary of Legislation Passed, Committee on Appropriations, HJR 5019"
+  url: "https://web.archive.org/web/20250907181300/https://www.flsenate.gov/PublishedContent/Session/2025/BillSummary/CombinedPDF/AP.pdf"
+  date: "2025-09-07"
+- what: "fiscal note (Fiscal or Economic Impact summary and State Government paragraph of the final House bill analysis, dated 8/15/2025). Florida's ballot carries a financial impact statement only for citizen initiatives (Fla. Const. art. XI, sec. 5(c)), so none appears on the ballot for this referral"
+  source: "Florida House of Representatives, Final Bill Analysis, HJR 5019 (h5019z1)"
+  url: "https://web.archive.org/web/20251009061257/https://www.flsenate.gov/Session/Bill/2025/5019/Analyses/h5019z1.BUC.PDF"
+  date: "2025-10-09"
+- what: "official arguments - none; the official booklet prints only ballot titles, ballot summaries and full texts"
+  source: "Florida Department of State, Proposed Constitutional Amendments booklet"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: "legislative vote, House third reading and passage, 06/16/2025: yeas 100, nays 1; the roll call lists members by name with no party breakdown"
+  source: "Florida House of Representatives vote record, HJR 5019, sequence 431"
+  url: "https://web.archive.org/web/20250621005302/https://www.flsenate.gov/Session/Bill/2025/5019/Vote/HouseVote_h05019__431.PDF"
+  date: "2025-06-21"
+- what: "legislative vote, Senate third reading, 06/16/2025: yeas 29, nays 4; no party breakdown in the record"
+  source: "Florida Senate vote record, HJR 5019 (SJR 1908), sequence 13"
+  url: "https://web.archive.org/web/20250621101309/https://www.flsenate.gov/Session/Bill/2025/5019/Vote/SenateVote_h05019e1013.PDF"
+  date: "2025-06-21"
+- what: "supporter (Republican Party of Florida: 'Florida GOP recommends Vote YES on all 3 amendments', with Amendment 1 explained)"
+  source: "Republican Party of Florida, Amendments: As Easy As 1, 2, 3"
+  url: "https://web.archive.org/web/20261102220351/https://florida.gop/1-2-3/"
+  date: "2026-11-02"
+- what: "supporter (Florida TaxWatch voting recommendation 'Amendment 1 ... YES', press release of September 18, 2026)"
+  source: "Florida TaxWatch, Florida TaxWatch Releases 2026 Voter Guide to Florida's Three Constitutional Amendments"
+  url: "https://web.archive.org/web/20261021031339/https://floridataxwatch.org/florida-taxwatch-releases-2026-voter-guide-to-floridas-three-constitutional-amendments-appearing-on-the-november-general-election-ballot/"
+  date: "2026-10-21"
+- what: "opponent (Florida Education Association voter toolkit: 'Amendment 1 OPPOSED BY FEA Budget Stabilization Fund', in its list of 2026 amendments)"
+  source: "Florida Education Association, Voter Toolkit"
+  url: "https://web.archive.org/web/20261022020928/https://feaweb.org/action-center/voter-toolkit/"
+  date: "2026-10-22"
+- what: "opponents (League of Women Voters of Florida voter guide, dated 2026-10-07, listing 'Opponents: Florida Education Association, LWV of Florida' for Amendment 1)"
+  source: "League of Women Voters of Florida, Vote411 Voter Guide - Florida Proposed Amendments, General Election November 3rd, 2026"
+  url: "https://web.archive.org/web/20261029001627/https://www.lwvfl.org/wp-content/uploads/2026-State-Amendments-English.pdf"
+  date: "2026-10-29"
+- what: "pass threshold and effective date (art. XI, sec. 5(e): effective if approved by at least sixty percent of the electors voting on the measure)"
+  source: "The Florida Senate, Constitution of the State of Florida"
+  url: "https://web.archive.org/web/20261031073357/https://www.flsenate.gov/Laws/Constitution"
+  date: "2026-10-31"
+
+provenance:
+- what: framing and briefing (amendment text, ballot summary, effective date)
+  source: "Florida Department of State amendment booklet; HJR 5019 as enrolled; Florida Senate 2025 Summary of Legislation Passed"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: current law on the fund (5% floor, 10% cap, permitted withdrawals, five-year restoration) and the staff fiscal estimate
+  source: "Florida House of Representatives, Final Bill Analysis, HJR 5019 (h5019z1)"
+  url: "https://web.archive.org/web/20251009061257/https://www.flsenate.gov/Session/Bill/2025/5019/Analyses/h5019z1.BUC.PDF"
+  date: "2025-10-09"
+- what: fund balance (about $5.06 billion), total reserves, projected time to reach 25% at $750 million a year, and supporters' and opponents' arguments
+  source: "Florida TaxWatch, The Florida Taxpayer's Guide for the 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261025225006/https://floridataxwatch.org/the-florida-taxpayers-guide-for-the-2026-constitutional-amendments/"
+  date: "2026-10-25"

@@ -1,0 +1,234 @@
+measure_id: ok_sq844
+title: "Oklahoma State Question 844 (Legislative Referendum 378) — Reimbursement for the manufacturing property tax exemption"
+year: 2026
+state: OK
+designation: "State Question 844 (Legislative Referendum 378)"
+election_date: "2026-08-25"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of all the electors voting on the proposed amendment)"
+  share: 50
+  source: "Okla. Const. art. XXIV, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Oklahoma is considering a policy that would amend the state constitution so
+  that the legislature sets by law the levels and methods by which the state
+  reimburses schools, counties, cities and other local entities for property
+  taxes they forgo under the five-year property tax exemption for new or expanded
+  manufacturing facilities, replacing the current statutory framework, with the
+  stated aim that no county's reimbursement works to the detriment of other
+  counties. Should the policy be enacted?
+briefing: >-
+  The state constitution exempts new, expanded or acquired manufacturing
+  facilities from local property taxes for five years to attract industry, and
+  requires the legislature to reimburse the affected schools, counties, cities
+  and towns, emergency medical services districts, vocational-technical schools,
+  junior colleges, county health departments and libraries for the forgone
+  revenue. Reimbursements come from a fund supplied by a share of state income tax
+  collections that has fallen short for years, so lawmakers have added large
+  supplemental appropriations. In a recent year reimbursements cost roughly $89
+  million to $93 million, against about $52 million in the fund, and about 40
+  percent went to entities in one county with a large industrial park. The proposal would require the legislature to set the levels
+  and methods of reimbursement by law, replacing the current statutory framework,
+  to ensure that no county receives reimbursement in amounts detrimental to other
+  counties. For computing local debt limits, exempt property would count at the
+  amount of its reimbursement rather than its full assessed value. The state tax
+  agency said the fiscal effect would depend on the formula lawmakers later adopt
+  and could indirectly affect state school funding. Supporters say the current
+  system is an open-ended obligation, driven by local assessments, that sends
+  much of the money to a few wealthy districts. Opponents say schools and other
+  local entities could receive less than they are owed, lose borrowing capacity
+  and lean more on state school aid.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot and the attorney general's rewritten ballot title
+- The state tax agency's revenue impact statement on the joint resolution
+- Nonpartisan policy-group explainers presenting supporters' and opponents' arguments
+- A nonpartisan news report quoting legislative leaders and school superintendents
+pro_arguments:
+- >-
+  About 40 percent of the reimbursement money goes to entities in a single
+  county, and one county assessor's valuation effectively sets what taxpayers
+  statewide must pay; lawmakers need a say to keep reimbursements fair to every
+  county.
+- >-
+  The dedicated fund has not covered full reimbursements for years, forcing large
+  supplemental appropriations; setting the formula in statute would let the
+  legislature manage the long-term cost as revenues and the economy change.
+- >-
+  Money now sent to a few wealthy districts that receive little or no state
+  formula aid could be shared with schools across the state, and legislative
+  leaders say they do not intend to change reimbursements already established.
+con_arguments:
+- >-
+  The state created the exemption and promised to make local entities whole;
+  schools, career technology centers and counties rely on that revenue and could
+  receive less than they are owed.
+- >-
+  The amendment sets no guidelines, so a future legislature could sharply reduce
+  reimbursements or pick which counties to pay, and counting exempt property at
+  its reimbursed value could shrink local borrowing capacity.
+- >-
+  Districts that lose reimbursement revenue would fall back on the state aid
+  formula, spreading the same pool of formula money across more schools and
+  reducing funding for districts statewide.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    This measure amends article 10, section 6B of the Oklahoma Constitution.
+    Section 6B incentivizes manufacturers to locate, expand, or acquire
+    manufacturing facilities in Oklahoma through an ad valorem taxation exemption
+    for five (5) years. Currently, the State must reimburse common schools, county
+    governments, cities and towns, emergency medical services districts, vocational
+    technical schools, junior colleges, county health departments and libraries for
+    revenues lost as a result of each exemption provided. This measure authorizes
+    the Legislature to enact laws establishing the levels and methodologies of
+    reimbursement for the previously mentioned local governmental entities
+    resulting from the manufacturing exemption. The laws are meant to ensure that
+    no individual county receives reimbursement in an amount detrimental to other
+    Oklahoma counties. The levels and methodologies will replace the current
+    statutory framework for reimbursement. For the purpose of calculating the limit
+    on indebtedness for political subdivisions, the measure requires such amount be
+    equal to the amount of reimbursement applicable to such property under laws
+    enacted by the Legislature. This measure will have a fiscal impact on the state
+    that will depend on the application of the levels and methodologies adopted by
+    the Legislature.
+
+    Shall the proposal be approved?
+
+    For the proposal – YES
+
+    Against the proposal – NO
+  summary: >-
+    This measure amends article 10, section 6B of the Oklahoma Constitution.
+    Section 6B incentivizes manufacturers to locate, expand, or acquire
+    manufacturing facilities in Oklahoma through an ad valorem taxation exemption
+    for five (5) years. Currently, the State must reimburse common schools, county
+    governments, cities and towns, emergency medical services districts, vocational
+    technical schools, junior colleges, county health departments and libraries for
+    revenues lost as a result of each exemption provided. This measure authorizes
+    the Legislature to enact laws establishing the levels and methodologies of
+    reimbursement for the previously mentioned local governmental entities
+    resulting from the manufacturing exemption. The laws are meant to ensure that
+    no individual county receives reimbursement in an amount detrimental to other
+    Oklahoma counties. The levels and methodologies will replace the current
+    statutory framework for reimbursement. For the purpose of calculating the limit
+    on indebtedness for political subdivisions, the measure requires such amount be
+    equal to the amount of reimbursement applicable to such property under laws
+    enacted by the Legislature. This measure will have a fiscal impact on the state
+    that will depend on the application of the levels and methodologies adopted by
+    the Legislature.
+  fiscal_note: >-
+    ESTIMATED REVENUE IMPACT: The proposal may directly impact local taxing
+    jurisdictions and may indirectly affect state funding through the school
+    funding formula. ESTIMATED APPORTIONMENT IMPACT: Ad Valorem Reimbursement Fund:
+    Unknown. [...] Currently, the Constitution requires the Legislature to provide
+    reimbursement to local tax jurisdictions for ad valorem revenue lost as a
+    result of the manufacturing exemption. The proposal would instead require the
+    Legislature to establish in statute the levels and methodologies used to
+    determine reimbursement amounts. The proposal also specifies that the assessed
+    valuation of property exempt pursuant to this section shall be added to the
+    assessed valuation of taxable property for purposes of computing the limit on
+    indebtedness of political subdivisions in an amount equal to the level of
+    reimbursement applicable to the property. The fiscal impact of the proposal
+    would depend on reimbursement levels and methodologies established in future
+    legislation.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 76
+    no: 16
+    by_party: null
+  - chamber: Senate
+    yes: 38
+    no: 7
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: >-
+    election date and source cutoff - HJR 1087, sec. 3, ordered a special election on August 25, 2026 (not
+    November 3), so every source here was published, or captured by the Internet Archive, on or before 2026-08-24
+  source: "Oklahoma Secretary of State, State Question 844 file (enrolled HJR 1087 and ballot title documents)"
+  url: "https://web.archive.org/web/20260617015156/https://www.sos.ok.gov/documents/questions/844.pdf"
+  date: "2026-06-17"
+- what: >-
+    ballot question and official summary - the Attorney General's Final Ballot Title (filed 2026-05-28, certified
+    to the State Election Board 2026-06-01), which Oklahoma prints on the ballot; it is the only official
+    explanation (no voter pamphlet is published), so the summary repeats its explanatory text without the question
+  source: "Oklahoma Secretary of State, State Question 844 file (Attorney General's Final Ballot Title and certification letters)"
+  url: "https://web.archive.org/web/20260617015156/https://www.sos.ok.gov/documents/questions/844.pdf"
+  date: "2026-06-17"
+- what: ballot title cross-check - the State Election Board's posted Final Ballot Title is identical
+  source: "Oklahoma State Election Board, SQ 844, LR 378 Final Ballot Title"
+  url: "https://web.archive.org/web/20260823095625/https://oklahoma.gov/content/dam/ok/en/elections/state-questions/sq2026/sq844-final-ballot-title.pdf"
+  date: "2026-08-23"
+- what: >-
+    fiscal note - the Oklahoma Tax Commission's revenue impact statement on engrossed HJR 1087 (dated 2026-03-26),
+    posted as the Senate's fiscal impact statement; the estimate lines and the last three paragraphs of its
+    analysis are given verbatim, and the first analysis paragraph, which restates the proposal, is omitted at [...]
+  source: "Oklahoma Tax Commission, Revenue Impact Statement, HJR 1087 / Engrossed (2026 regular session)"
+  url: "https://web.archive.org/web/20260412153752/https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/impact%20statements/fiscal/Senate/HJR1087%20ENGR%20FI.PDF"
+  date: "2026-04-12"
+- what: official arguments - none; Oklahoma publishes no official voter pamphlet or arguments for state questions, and the Secretary of State's file holds only the resolution, ballot titles and correspondence
+  source: "Oklahoma Secretary of State, State Question 844 file"
+  url: "https://web.archive.org/web/20260617015156/https://www.sos.ok.gov/documents/questions/844.pdf"
+  date: "2026-06-17"
+- what: >-
+    legislative vote on HJR 1087 - House third reading 76-16 on 2026-03-25 (special election provision adopted
+    69-22); Senate 38-7 on 2026-04-09 (special election 38-7); the record gives no party breakdown
+  source: "Oklahoma Legislature, HJR 1087 bill information and history (2026 regular session)"
+  url: "https://web.archive.org/web/20260515024047/http://www.oklegislature.gov/BillInfo.aspx?Bill=HJR1087&session=2600"
+  date: "2026-05-15"
+- what: Senate roll call on HJR 1087 (third reading RCS# 393 and special election RCS# 394, each 38 ayes, 7 nays, 3 excused; members listed by name only)
+  source: "Oklahoma State Senate, Senate Votes, HJR 1087"
+  url: "https://web.archive.org/web/20260429064613/https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/HJR1087_VOTES.HTM"
+  date: "2026-04-29"
+- what: >-
+    supporters and opponents - none found: no published position by the Oklahoma Democratic or Republican party,
+    the governor, or a statewide group or registered campaign committee was found before the election. The
+    principal author, House Speaker Kyle Hilbert, argued for it and some local school superintendents argued
+    against it in pre-election news coverage; individual legislators and local officials are not listed
+  source: "Oklahoma Voice, Oklahoma school leaders, state lawmakers at odds over State Question 844 (2026-08-05)"
+  url: "https://web.archive.org/web/20260806040546/https://oklahomavoice.com/2026/08/05/oklahoma-school-leaders-state-lawmakers-at-odds-over-state-question-844/"
+  date: "2026-08-06"
+- what: pass threshold (art. XXIV, sec. 1 - an amendment becomes part of the constitution if a majority of all the electors voting on it at the election vote in favor; a special election needs a two-thirds vote of each house, hence the separate special-election votes)
+  source: "Oklahoma State Senate, Oklahoma Constitution, Article XXIV"
+  url: "https://web.archive.org/web/20250701233733/https://oksenate.gov/sites/default/files/2022-05/oc24.pdf"
+  date: "2025-07-01"
+
+provenance:
+- what: framing and briefing (amendment text, exempt entities, debt-limit change, ballot title); opponents' borrowing-capacity concern (the Attorney General's preliminary ballot title said political subdivisions may lack the same capacity for bond indebtedness)
+  source: "Oklahoma Secretary of State, State Question 844 file (enrolled HJR 1087, Attorney General's preliminary and final ballot titles)"
+  url: "https://web.archive.org/web/20260617015156/https://www.sos.ok.gov/documents/questions/844.pdf"
+  date: "2026-06-17"
+- what: fiscal effect depends on future legislation; possible indirect effect on state school funding
+  source: "Oklahoma Tax Commission, Revenue Impact Statement, HJR 1087 / Engrossed"
+  url: "https://web.archive.org/web/20260412153752/https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/impact%20statements/fiscal/Senate/HJR1087%20ENGR%20FI.PDF"
+  date: "2026-04-12"
+- what: reimbursement fund background (income-tax share, shortfalls, about 40 percent to one county) and supporters' and opponents' arguments
+  source: "Oklahoma Policy Institute, Fact Sheet for SQ 844"
+  url: "https://web.archive.org/web/20260821091624/https://okpolicy.org/sq844/"
+  date: "2026-08-21"
+- what: reimbursement cost (about $93 million) against the fund (about $52 million) and the supplemental appropriation
+  source: "Oklahoma Council of Public Affairs, What Oklahoma voters should know about SQ 844 and SQ 846 (2026-07-28)"
+  url: "https://web.archive.org/web/20260813054919/https://ocpathink.org/post/analysis/what-oklahoma-voters-should-know-about-sq-844-and-sq-846"
+  date: "2026-08-13"
+- what: reimbursement cost ($88.6 million), share to one county with the state's largest industrial park, supporters' (assessments as a blank check, redistribution, no intent to change existing deals) and opponents' (district revenue, state aid formula) arguments
+  source: "Oklahoma Voice, Oklahoma school leaders, state lawmakers at odds over State Question 844 (2026-08-05)"
+  url: "https://web.archive.org/web/20260806040546/https://oklahomavoice.com/2026/08/05/oklahoma-school-leaders-state-lawmakers-at-odds-over-state-question-844/"
+  date: "2026-08-06"
+- what: debt-limit effect as described by legislative staff
+  source: "Oklahoma House of Representatives, Bill Summary, HJR 1087, Floor Amendment 1 (2026-03-25)"
+  url: "https://web.archive.org/web/20260327100609/https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/BILLSUM/House/HJR1087%20FA1%20BILLSUM.PDF"
+  date: "2026-03-27"

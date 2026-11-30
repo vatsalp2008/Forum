@@ -2,8 +2,17 @@ measure_id: ga_a2
 title: "Georgia Amendment 2 — Nonpartisan Elections for Probate Judges"
 year: 2026
 state: GA
+designation: "Amendment 2"
+election_date: "2026-11-03"
 topic: government-admin
-split: test
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (ratified by a majority of the electors voting thereon)"
+  share: 50
+  source: "Ga. Const. art. X, sec. I, para. II"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -73,3 +82,70 @@ con_arguments:
   - "Counties that want nonpartisan probate races can already adopt them through local legislation, as most have, so the choice should stay with the remaining 53 counties rather than be imposed statewide in the constitution."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Provides for the nonpartisan election of all probate court judges."
+  ballot_question: |-
+    Shall the Constitution of Georgia be amended so as to require that all probate court judges be elected in nonpartisan elections?
+  summary: |-
+    This proposal provides that all probate judges shall be elected in nonpartisan elections. It amends Article VI, Section VII, Paragraph I of the Georgia Constitution, relating to selection and term of office of judges, by revising subparagraph (a).
+    A copy of this entire proposed constitutional amendment is on file in the office of the judge of the probate court and is available for public inspection.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 147
+    no: 20
+    by_party: null
+  - chamber: Senate
+    yes: 46
+    no: 0
+    by_party: null
+  supporters:
+  - "More than 60 Georgia leaders, including former Governors Roy Barnes (D) and Nathan Deal (R), in an open letter urging voters to support the amendment"
+  - "Georgia Budget & Policy Institute (signer of the open letter)"
+  - "Frontline Policy Action (signer of the open letter)"
+  - "Chief Justice Nels Peterson, Supreme Court of Georgia (State of the Judiciary address urging nonpartisan election of all judges)"
+  opponents: []
+
+packet_provenance:
+- what: "ballot title (the short caption adopted by the Constitutional Amendments Publication Board), ballot question, and official summary prepared by the Attorney General, Secretary of State and Legislative Counsel; ballot question cross-checked against House Resolution 251, Section 2, printed in the same booklet"
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments, General Election, November 3, 2026 (booklet)"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: "legislative vote on HR 251 (final passage: House Vote #504, 2026-02-11, 147-20; Senate Vote #877, 2026-03-31, 46-0, after Senate Vote #749 on 2026-03-19, 31-18, fell short of the two-thirds required and was reconsidered by Vote #758); the archived record gives totals only, no party breakdown"
+  source: "Georgia General Assembly, legislation detail for HR 251 (2025-2026 Regular Session), archived API record"
+  url: "https://web.archive.org/web/20260402172806/https://www.legis.ga.gov/api/legislation/detail/70279"
+  date: "2026-04-02"
+- what: "supporters (open letter to Georgia voters urging support, signed by more than 60 leaders including former Governors Roy Barnes and Nathan Deal, and by the Georgia Budget & Policy Institute and Frontline Policy Action; quotes Chief Justice Nels Peterson's State of the Judiciary address); also cross-checks the votes (House 147-20, Senate 46-0)"
+  source: "Open Letter to the Voters of Georgia, with signatories (PDF published with the Georgia Recorder article)"
+  url: "https://web.archive.org/web/20261029012117/https://georgiarecorder.com/wp-content/uploads/2026/09/Constitutional-Amendment-Georgia-Leaders-Letter-with-Signatories.pdf"
+  date: "2026-10-29"
+- what: "supporters (bipartisan group of more than 60 leaders; Chief Justice Peterson expressed support for making probate judge races nonpartisan); vote cross-check (Senate unanimous, House 147-20, dissenters from both parties); the county government association is neutral; no position by Governor Kemp, either state party or a statewide group in opposition is reported here, in the open letter, or in a WTOC explainer captured 2026-10-21"
+  source: "Georgia Recorder, Ballot question in November would make Georgia's probate judges nonpartisan (Sept. 23, 2026)"
+  url: "https://web.archive.org/web/20260923231558/https://georgiarecorder.com/2026/09/23/ballot-question-in-november-would-make-georgias-probate-judges-nonpartisan/"
+  date: "2026-09-23"
+- what: "Georgia Republican Party - no published position on Amendment 2 found (homepage capture)"
+  source: "Georgia Republican Party, homepage capture"
+  url: "https://web.archive.org/web/20261025054120/https://www.gagop.org/"
+  date: "2026-10-25"
+- what: "Democratic Party of Georgia - no published position on Amendment 2 found (homepage capture)"
+  source: "Democratic Party of Georgia, homepage capture"
+  url: "https://web.archive.org/web/20261021094205/https://georgiademocrat.org/"
+  date: "2026-10-21"
+- what: "fiscal note - none published; the OPB and Department of Audits fiscal-note list for the 2025-2026 session has no note for HR 251"
+  source: "Governor's Office of Planning and Budget, Fiscal Notes, 2025-2026 Regular Session"
+  url: "https://web.archive.org/web/20260813003332/https://opb.georgia.gov/budget-information/fiscal-notes/2025-2026-regular-session"
+  date: "2026-08-13"
+- what: "official arguments - none; Georgia's official booklet prints only the amendment texts and summaries"
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments booklet"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: "pass threshold (art. X, sec. I, para. II: ratified by a majority of the electors qualified to vote for members of the General Assembly voting thereon)"
+  source: "Georgia Secretary of State, Constitution of the State of Georgia"
+  url: "https://web.archive.org/web/20260831145433/https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf"
+  date: "2026-08-31"

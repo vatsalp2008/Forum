@@ -1,0 +1,334 @@
+measure_id: az_prop144
+title: "Arizona Proposition 144 — Government-issued ID for all voters, citizen-only voting and election rules"
+year: 2026
+state: AZ
+designation: "Proposition 144"
+election_date: "2026-11-03"
+topic: elections-voting
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the qualified electors voting thereon); the 60% rule in the same section applies only to amendments that approve a tax"
+  share: 50
+  source: "Ariz. Const. art. XXI, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arizona is considering a policy that would amend the state constitution to
+  require every voter, including those who vote by mail, to show valid
+  government-issued identification in each election; state that only citizens
+  may register and vote; bar foreign nationals from spending money to influence
+  state elections; give all voters the option of having their ballots tabulated
+  at their voting location on election day; and uphold election laws that are
+  rationally connected to a legitimate state interest. Should the policy be
+  enacted?
+briefing: >-
+  The constitution and state law already limit voting to citizens. In-person
+  voters must show one photo ID or two documents, such as a utility bill or bank
+  statement, bearing their name and address; mail ballots are checked by
+  signature, not ID. Federal law bars foreign nationals from contributing to
+  candidates. The proposal would require every voter to show valid
+  government-issued proof of identity before casting a ballot in each election,
+  however they vote, as prescribed by law, ending the use of non-government
+  documents. It would bar foreign nationals from contributing or spending to
+  influence state elections and anyone from knowingly accepting such money, and
+  require that all voters be offered the option of having their ballot tabulated
+  at their voting location on election day. Election laws, including those on
+  early and mail voting, would be valid if rationally connected to a legitimate
+  state interest, a standard that may make them harder to challenge in court. The
+  legislature must fund implementation, and the requirements would apply to
+  elections held from about fourteen months after the vote. The amendment leaves
+  to future law how mail voters would show ID. No official cost estimate was
+  published. Supporters say it secures elections, closes a loophole for foreign
+  money in ballot-measure campaigns and speeds up counting. Opponents say it
+  would burden mail voters, risk exposing their personal information and make
+  future limits on mail voting easier to defend.
+briefing_sources:
+- The legislative resolution placing the amendment on the ballot, with the ballot's descriptive title and yes and no statements
+- The nonpartisan legislative staff analysis printed in the state's official election guide
+- Arguments for and against printed in the official election guide
+- A nonpartisan ballot-measure reference describing current voter identification rules
+pro_arguments:
+- >-
+  Requiring government-issued ID for every ballot, including mail ballots,
+  closes gaps that now let some voters use a utility bill or other non-government
+  document, and assures everyone that each ballot comes from an eligible voter.
+- >-
+  Barring foreign nationals from spending on state elections, including
+  ballot-measure campaigns that current law leaves open to them, ensures the
+  state's laws are decided by its own citizens.
+- >-
+  Letting voters tabulate their ballots at their voting location on election day
+  would shrink the backlog of mail ballots dropped off late and deliver faster
+  counts, ending the long waits that erode public trust.
+con_arguments:
+- >-
+  Most voters cast mail ballots, and requiring government ID with every one, with
+  no method spelled out, would burden voters, put copies of personal documents in
+  the mail and lead to valid ballots being thrown out.
+- >-
+  Citizen-only voting is already the law and foreign contributions to candidates
+  are already banned, so the real effect is new hurdles for eligible voters,
+  especially older, disabled, rural and tribal voters.
+- >-
+  The loose rational-connection standard would make future limits on early and
+  mail voting easier to defend in court, and locking election procedures into the
+  constitution invites litigation and new costs for local election offices.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    PROPOSITION 144
+
+    PROPOSED AMENDMENT TO THE CONSTITUTION BY THE LEGISLATURE RELATING TO ELECTION
+    REQUIREMENTS
+
+    OFFICIAL TITLE
+
+    AMENDING ARTICLE VII, CONSTITUTION OF ARIZONA, BY ADDING SECTION 19.
+  ballot_question: >-
+    DESCRIPTIVE TITLE
+
+    REQUIRES ALL VOTERS, INCLUDING VOTERS WHO VOTE BY MAIL, TO SHOW
+    GOVERNMENT-ISSUED ID TO VOTE IN EACH ELECTION; MAKES OTHER CHANGES TO ELECTION
+    ADMINISTRATION AND CAMPAIGN FINANCE PROHIBITIONS.
+
+    A “yes” vote shall have the effect of amending the Arizona Constitution to: (1)
+    require voters to show proof of identity when voting in each election,
+    including when voting by mail; (2) changing existing proof of identity
+    requirements to limit acceptable documentation to government-issued ID; (3)
+    require election officials to provide all voters the option to have their
+    ballot tabulated at their voting location on election day; (4) prohibit foreign
+    nationals from contributing or spending to influence elections in Arizona and
+    prohibit anyone from knowingly accepting such contributions, similar to
+    prohibitions that already exist in federal law; (5) create a new standard for
+    judicial review of election laws under the Arizona Constitution, which may make
+    it harder to challenge election laws; and (6) require the legislature to
+    appropriate money necessary to implement these provisions.
+
+    A “no” vote shall have the effect of maintaining current constitutional
+    provisions governing elections.
+  summary: >-
+    Proposition 144 would amend the Arizona Constitution to:
+
+    1. Reaffirm that only United States citizens may register to vote and vote in
+    Arizona elections.
+
+    2. Require voters to present valid government-issued proof of identity before
+    casting a ballot in each election, as prescribed by law.
+
+    3. Require that voters be provided the option to have their ballots tabulated
+    at their voting location on election day.
+
+    4. Provide that Arizona elections will be decided solely by the votes of
+    eligible citizen voters.
+
+    5. Prohibit foreign nationals from contributing or expending money or anything
+    of value to influence an Arizona election and any person from accepting such a
+    contribution.
+
+    6. Allow the people and the legislature to enact laws governing elections,
+    including early voting and mail voting, if the laws are rationally connected to
+    a legitimate state interest, including timely and accurate election results,
+    efficient election administration, election security and preservation of
+    public confidence in election integrity.
+
+    7. Require the legislature to appropriate any money necessary to implement this
+    proposition.
+
+    8. Apply this proposition to all elections that take place on or after January
+    1, 2028.
+
+    9. Designate this proposition as the "Fast Accurate Secure Transparent Election
+    Results Act" or the "Fast Election Results Act."
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Arizonans of every party agree on something simple: our elections should be
+    secure, transparent, honest, and follow the law — and every eligible citizen's
+    vote should count. I sponsored the FAST Act to write that common-sense standard
+    directly into our Constitution, where politicians and bureaucrats can't water
+    it down. A YES vote guarantees four things. Only United States citizens may
+    vote in Arizona elections — period. Every voter provides a government-issued
+    ID, so we know each ballot is cast by the person casting it. Foreign
+    individuals and corporations are banned from spending to influence our
+    elections and our ballot measures, because our elections belong to us.
+  - >-
+    Vote YES on Prop 144 for more secure, accurate, and timely elections! Voting in
+    a free and fair election is one of our most cherished rights as Americans.
+    Every legal voter should have confidence that their vote counts and isn’t
+    diluted by ineligible ballots or foreign influence. The Arizona Secure
+    Elections Act contains sensible reforms, supported by the vast majority of
+    Arizonans, that would make meaningful improvements to secure elections and
+    speed up results. Prop 144 strengthens voter ID provisions, ensures only
+    American citizens vote in Arizona, and accelerates election results reporting
+    by giving voters the option to have their ballot tabulated when cast at their
+    voting location.
+  - >-
+    Vote YES on Proposition 144 for Fast, Accurate, Secure, Transparent (FAST)
+    Election Results! Proposition 144 locks four common-sense election integrity
+    reforms into our state constitution that would give voters more options, give
+    voters faster election results, and ensure those results are more accurate.
+    Proposition 144 boils down to: Only citizens registering and voting in our
+    elections, all voters providing government issued identification prior to
+    voting in each election, no foreign money in our elections, and ensuring every
+    voter in every county has the option of tabulating their own ballot on election
+    day at the voting location. Our current voter ID laws have three weaknesses.
+    First, they are only statutory, not constitutional.
+  arguments_against:
+  - >-
+    HCR 2001 should be known as the “Vote by Mail Ban.” Voting by mail is safe and
+    secure, and about 80 percent of all Arizona voters choose to vote by mail.
+    Arizonans of all backgrounds choose to vote by mail: Republicans, Democrats,
+    and independents; those in small towns and big cities; young and old. But HCR
+    2001 would restrict our freedom to vote by mail. It would require you to put a
+    copy of your driver’s license inside your early ballot envelope every election.
+    If you don’t comply with this new requirement, your ballot would be thrown
+    away. We must protect the right of eligible, law-abiding citizens to vote by
+    mail. Vote NO on HCR 2001.
+  - >-
+    A vast majority of Arizona citizens vote by mail and have been doing so for
+    over 30 years. It’s a convenient, reliable system with reasonable guardrails
+    and verification in place to prevent fraud. Prop 144 upends that. Under this
+    proposal, the only way to vote by mail would be to include a photocopy of your
+    driver's license or government-issued ID sealed inside your ballot envelope
+    every single time you vote. Or before you can even get your ballot, the
+    politicians who wrote this proposal left that purposefully unclear.
+    Regardless, this means tracking down a scanner or printer, making a copy, and
+    mailing your personally identifiable information to your local election office
+    every time you vote. And if you forget?
+  - >-
+    The League of Women Voters of Arizona urges you to Vote NO on HCR 2001. The
+    League of Women Voters of Arizona supports an accessible system of voter
+    registration and election participation and believes that every eligible voter
+    should be able to cast a ballot and have that vote counted. HCR 2001 amends the
+    Arizona Constitution to impose new election requirements and place detailed
+    election procedures beyond the reach of ordinary legislative review and
+    improvement. Constitutional amendments should protect fundamental rights, not
+    lock election administration policies into place.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 31
+    no: 23
+    by_party: "Republicans 31-0, Democrats 0-23 (2 Republicans and 4 Democrats not voting)"
+  - chamber: Senate
+    yes: 16
+    no: 12
+    by_party: "Republicans 16-0, Democrats 0-12 (1 Republican and 1 Democrat not voting)"
+  supporters:
+  - "AZ Free Enterprise Club"
+  - "Heritage Action for America"
+  - "Arizona Women of Action"
+  opponents:
+  - "Protect the Vote Arizona (No on Prop 144)"
+  - "Will of the People"
+  - "League of Women Voters of Arizona"
+  - "ACLU of Arizona"
+  - "Common Cause Arizona"
+  - "All Voting is Local Action"
+  - "Mi Familia Vota"
+  - "Arizona Public Health Association"
+  - "Vitalyst Health Foundation"
+  - "Lutheran Advocacy Ministry in Arizona"
+  - "Our Voice, Our Vote"
+  - "Chispa AZ"
+  - "Rural Arizona Action"
+  - "Healthcare Rising Arizona"
+  - "Arizona Independent Voter's Network"
+  - "Civic Engagement Beyond Voting"
+  - "Arizonans for Freedom"
+
+checker_allow:
+- 'Fast Accurate Secure Transparent Election Results Act" or the "Fast Election Results Act'
+- "Fast, Accurate, Secure, Transparent (FAST) Election Results"
+- "timely and accurate election results"
+- "accelerates election results reporting"
+- "give voters faster election results"
+
+packet_provenance:
+- what: >-
+    ballot title (heading and official title) and ballot question (descriptive title and the yes and no
+    statements) from the pamphlet's Ballot Format page (p. 95); official summary = Analysis by Legislative Council
+    (p. 71), complete and verbatim. Item 9 gives the measure's two official names ("Fast Accurate Secure
+    Transparent Election Results Act" or "Fast Election Results Act") and item 6 quotes the measure's own text
+    ("timely and accurate election results"); both phrases are listed under checker_allow because the outcome
+    filter flags "election results", and neither describes a result. The two names appear together in one
+    checker_allow entry, exactly as item 9 prints them, to stay within the five-entry limit
+  source: "Arizona Secretary of State, Arizona's General Election Guide: 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: ballot language cross-check (official title, descriptive title and yes/no statements match the pamphlet)
+  source: "Arizona Secretary of State, 2026 ballot language (official titles, descriptive titles and yes/no statements)"
+  url: "https://web.archive.org/web/20261028160156/https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf"
+  date: "2026-10-28"
+- what: >-
+    official arguments (pp. 72-94). The pamphlet prints dozens of arguments on each side; three per side are
+    excerpted, chosen from the sponsor and organization signers - for: Rep. Alexander Kolodin (the sponsor),
+    Nathan Duell (Heritage Action for America), Scot Mussi (AZ Free Enterprise Club, which organized the yes
+    campaign); against: Rep. Oscar De Los Santos (House Democratic Leader), Joel Edman (Will of the People, a
+    committee registered against the measure), Pinny Sheoran (League of Women Voters of Arizona). Where an argument
+    exceeds 120 words it is cut at the last sentence boundary within 120 words: Kolodin 106 of 209 words, Duell 108
+    of 192, Mussi 111 of 266, Edman 119 of 276, Sheoran 88 of 293; De Los Santos complete (116 words). Duell's and
+    Mussi's excerpts use the phrase "election results" (Mussi's opening sentence gives the campaign's rendering of
+    the measure's name); those exact phrases are listed under checker_allow so the text stays verbatim. Spelling
+    and punctuation as printed
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: fiscal note - none; the pamphlet prints no fiscal impact statement for this referral, and no Joint Legislative Budget Committee fiscal note for HCR 2001 was found
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    legislative vote on HCR 2001 with party breakdown - final votes on 2026-06-12: Senate 16-12 on the amended
+    resolution, then House final passage 31-23 on concurring in the Senate amendments (the House first passed it
+    32-27 on 2026-02-09, Republicans 32-0, Democrats 0-27, 1 Republican not voting). The totals match the Arizona
+    Legislature's bill status record for HCR 2001
+  source: "Ballotpedia, Arizona Proposition 144 (2026), Path to the ballot (pre-election capture)"
+  url: "https://web.archive.org/web/20261022034349/https://ballotpedia.org/Arizona_Proposition_144,_Voter_Identification_and_Citizenship_Voting_Requirements_Amendment_(2026)"
+  date: "2026-10-22"
+- what: passage and filing dates (HCR 2001 as transmitted - passed the House 2026-02-09 and the Senate 2026-06-12, filed with the Secretary of State 2026-06-15; applies to elections on or after January 1, 2028)
+  source: "Arizona Legislature, HCR 2001 (57th Legislature, 2nd Regular Session), transmitted version"
+  url: "https://web.archive.org/web/20261020034250/https://www.azleg.gov/legtext/57leg/2R/laws/hcr2001.pdf"
+  date: "2026-10-20"
+- what: >-
+    supporters and opponents - organizations that signed or sponsored official pamphlet arguments (for: AZ Free
+    Enterprise Club, Heritage Action for America, Arizona Women of Action; against: Will of the People, League of
+    Women Voters of Arizona, ACLU of Arizona, Common Cause Arizona, All Voting is Local Action, Mi Familia Vota,
+    Arizona Public Health Association, Vitalyst Health Foundation, Lutheran Advocacy Ministry in Arizona, Our
+    Voice, Our Vote, Chispa AZ, Rural Arizona Action, Healthcare Rising Arizona, Arizona Independent Voter's
+    Network, Civic Engagement Beyond Voting, Arizonans for Freedom). Not listed: the Yavapai County Republican
+    Committee and AZ LD7 Democrats (local party units), a candidate committee, a consulting firm and a bookstore
+    that also signed, and legislators who signed individually
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    committees registered against the measure (Protect the Vote Arizona, also called No on Prop 144, and Will of
+    the People); no committee had registered in support as of October 2026. No position by the state Democratic or
+    Republican party or the governor was found
+  source: "Ballotpedia, Arizona Proposition 144 (2026), Opposition and Campaign finance (pre-election capture)"
+  url: "https://web.archive.org/web/20261022034349/https://ballotpedia.org/Arizona_Proposition_144,_Voter_Identification_and_Citizenship_Voting_Requirements_Amendment_(2026)"
+  date: "2026-10-22"
+- what: pass threshold (art. XXI, sec. 1 - a majority of the qualified electors voting thereon; sixty percent only for amendments to approve a tax)
+  source: "Arizona Legislature, Constitution of Arizona, art. XXI, sec. 1"
+  url: "https://web.archive.org/web/20261020191059/https://www.azleg.gov/viewdocument/?docName=https://www.azleg.gov/const/21/1.htm"
+  date: "2026-10-20"
+
+provenance:
+- what: framing and briefing (amendment text, effective date, funding requirement, ballot language, absence of an official cost estimate)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet (HCR 2001 text, Legislative Council analysis, Ballot Format)"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: current voter identification rules (in-person photo ID or two non-photo documents; no ID requirement for mail ballots) and signature verification of mail ballots
+  source: "Ballotpedia, Arizona Proposition 144 (2026), Overview and Opposition"
+  url: "https://web.archive.org/web/20261022034349/https://ballotpedia.org/Arizona_Proposition_144,_Voter_Identification_and_Citizenship_Voting_Requirements_Amendment_(2026)"
+  date: "2026-10-22"
+- what: supporters' and opponents' arguments (ID loophole, foreign money in ballot-measure campaigns, on-site tabulation and faster counts; burden and privacy for mail voters, existing law, older, disabled, rural and tribal voters, rational-connection standard, litigation and costs)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, arguments for and against; Ballotpedia, Arizona Proposition 144 (2026), Support and Opposition"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"

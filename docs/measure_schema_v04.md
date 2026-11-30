@@ -14,6 +14,7 @@ title: "Georgia Amendment 1 — <short subject>"
 year: 2026
 state: GA
 designation: "Amendment 1"        # exactly as in backtest/test_set/eligible_2026.csv
+election_date: "2026-11-03"       # the eligible list's election_date (8 measures were on August ballots)
 topic: taxes                      # the topic column of backtest/test_set/eligible_2026.csv, unchanged
 split: dev                        # dev or test (backtest/test_set/split_v04.txt)
 type: legislatively referred constitutional amendment   # the type column of the eligible list
@@ -64,11 +65,14 @@ cues:                             # candidate C only
   opponents:
   - "..."
 
+checker_allow:                    # optional, at most 5: official names that contain words the
+- "Fast and Accurate Election Results Act"   # outcome check would flag, so official text stays verbatim
+
 packet_provenance:                # one entry per source used in packet, cues or pass_threshold
 - what: ballot question
   source: "Georgia Secretary of State, 2026 constitutional amendments booklet"
   url: "https://web.archive.org/web/20261028120000/https://sos.ga.gov/..."
-  date: "2026-10-28"              # publication date, or the archive capture date; <= 2026-11-02
+  date: "2026-10-28"              # publication or archive capture date; before election day
 
 provenance: [...]                 # the redacted layer's exact citations, as in ADR-004
 ```
@@ -87,6 +91,6 @@ provenance: [...]                 # the redacted layer's exact citations, as in 
    - The summary is at most 250 words, the fiscal note at most 150, and each argument at most 120.
    - Referrals have a legislative vote or an explicit `null` with a note in `packet_provenance` saying why.
 5. **Sources:**
-   - Every `packet_provenance` entry has a URL and a date on or before 2026-11-02.
-   - An Internet Archive URL's capture timestamp must be on or before 20261102.
+   - Every `packet_provenance` entry has a URL and a date before the measure's `election_date`: on or before 2026-11-02 for November 3, on or before the day before for the August ballots.
+   - An Internet Archive URL's capture timestamp must be on or before that same day.
    - Results pages (URLs containing "results", "returns", "canvass" or "electionresults") are refused.

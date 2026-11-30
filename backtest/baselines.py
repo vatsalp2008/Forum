@@ -29,7 +29,7 @@ DIRECT_SYSTEM = ("You are a careful, nonpartisan election analyst. You give your
 DIRECT_PROMPT = """\
 {packet}
 
-This question is on the November 3, 2026 general election ballot in {state}. Estimate the percentage of votes cast on this question that will be "yes".
+This question is on the {election} ballot in {state}. Estimate the percentage of votes cast on this question that will be "yes".
 
 Output a JSON object with exactly these keys:
 - "yes_pct": number from 0 to 100
@@ -66,6 +66,14 @@ def _parse_side(obj: dict) -> str:
     return side
 
 
+def _election_words(date: str | None) -> str:
+    """"November 3, 2026 general election", or e.g. "August 25, 2026 statewide election"."""
+    import datetime
+    d = datetime.date.fromisoformat(date or "2026-11-03")
+    kind = "general" if d == datetime.date(2026, 11, 3) else "statewide"
+    return f"{d.strftime('%B')} {d.day}, {d.year} {kind} election"
+
+
 def direct_forecast(llm, measure, seeds: list[int]) -> dict:
     """One model's direct yes-share estimates for a measure, one per seed."""
     from forum.prompts import _STATE_NAMES
@@ -74,7 +82,8 @@ def direct_forecast(llm, measure, seeds: list[int]) -> dict:
     for seed in seeds:
         values.append(generate_json(
             llm, model=llm.citizen_model, system=DIRECT_SYSTEM,
-            user=DIRECT_PROMPT.format(packet=render_packet(measure, seed, with_cues=True), state=state),
+            user=DIRECT_PROMPT.format(packet=render_packet(measure, seed, with_cues=True), state=state,
+                                      election=_election_words(measure.election_date)),
             temperature=0.6, seed=seed, parse=_parse_yes))
     return {"values": values, "mean": sum(values) / len(values)}
 

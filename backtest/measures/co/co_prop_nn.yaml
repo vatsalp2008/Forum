@@ -1,0 +1,222 @@
+measure_id: co_prop_nn
+title: "Colorado Proposition NN — Keep and spend revenue above the TABOR limit for K-12 education"
+year: 2026
+state: CO
+designation: "Proposition NN"
+election_date: "2026-11-03"
+topic: education
+split: dev
+type: legislatively referred statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the votes cast on the measure (statute referred by the legislature)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(a)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would let the state keep and spend
+  revenue it must now refund to taxpayers when collections exceed its
+  constitutional revenue limit, raising that limit by the most the state has
+  spent on K-12 education in prior years. The money would go first to teacher
+  pay and retention, smaller classes and career and technical courses, then to
+  other school needs and to children's programs such as preschool and child
+  care. Should the policy be enacted?
+briefing: >-
+  The state constitution caps how much revenue the state may keep each year,
+  adjusting the prior year's cap for inflation and population growth; money
+  collected above the cap must be refunded to taxpayers unless voters let the
+  state keep it. The proposal would raise the cap by the highest amount the
+  state has spent on K-12 education in past years, about $4.6 billion in the
+  first year, and any revenue above the new cap would still be refunded. Analysts expect it to cut
+  refunds by about $330 million in the current budget year and $521 million in
+  the next, eliminating refunds in both years; a single filer earning $100,000 would
+  forgo about $28 and then $68. Retained money would first reimburse local
+  governments for existing property tax exemptions for seniors, disabled
+  veterans and Gold Star spouses. The rest would go to a new children's account:
+  school funding would grow 2 percent a year for ten years for teacher pay,
+  retention, smaller classes and career and technical courses, at least half of
+  the account would go to K-12 schools, and the remainder would fund programs
+  such as full-day preschool and child care. After ten years, leftover money
+  could fund any purpose. The state auditor and districts would report spending.
+  Supporters say schools need the money and it
+  comes from revenue the state already collects, with accountability. Opponents
+  call it a permanent tax increase that takes refunds from stretched households.
+briefing_sources:
+- The official state ballot information booklet's analysis, arguments and fiscal impact statement for the measure
+- The referring bill's text, ballot title and legislative summary
+- A nonpartisan news explainer on the measure's backers, opponents and likely effects
+pro_arguments:
+- >-
+  The money would raise teacher pay, reduce class sizes and improve career and
+  technical education in every district, easing a shortfall a state study put at
+  $3.5 billion, about $4,000 per pupil.
+- >-
+  It redirects revenue the state already collects instead of raising tax rates,
+  and pairs the new investment with an annual independent audit and public
+  reporting of how districts spend it.
+- >-
+  The cost of educating and caring for children rises faster than the revenue
+  limit allows, so relief is overdue to meet the rising costs of child care,
+  preschool and other early childhood needs.
+con_arguments:
+- >-
+  It is essentially a tax increase, permanently eliminating or reducing refunds
+  that are a taxpayer right, a significant hit for households already stretched
+  thin.
+- >-
+  Over time it could hand the state more than $5 billion a year at families'
+  expense, weakening a constitutional protection against unchecked government
+  growth.
+- >-
+  School funding has risen 25 percent in five years while enrollment declines,
+  so the state should cut wasteful spending and redundant programs before
+  keeping more money.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall state investment in K-12 public education increase two percent each
+    year for the next ten years, with investments used to increase teacher pay,
+    improve teacher retention, lower class sizes, and increase access to career
+    and technical courses, without raising taxes but instead funded by raising
+    the annual limit on state fiscal year spending only by the amount spent on
+    public K-12 education as a voter-approved revenue change, and requiring an
+    annual publicly released, independent audit to show how the new investments
+    are spent?
+  summary: >-
+    Proposition NN proposes amending the Colorado statutes to allow the state to
+    keep some or all of the revenue that the state's constitutional revenue
+    limit, also known as the Taxpayer's Bill of Rights (TABOR), would otherwise
+    require to be refunded to taxpayers, up to the amount the state spends on
+    public education; and spend the retained revenue to increase funding for
+    K-12 education and programs that support children, and, after ten years,
+    K-12 education and any other purposes to be determined by the state
+    legislature. A “yes” vote on Proposition NN allows the state to keep some or
+    all of the revenue that otherwise would be refunded to taxpayers under
+    TABOR. The retained revenue must be spent on K-12 education, programs that
+    support children, and any other purposes. A “no” vote on Proposition NN
+    maintains current TABOR refunds and funding levels for K-12 education,
+    programs that support children, and other state purposes. The actual amount
+    the state will keep depends on how much revenue it collects. For example, in
+    the first year, the measure allows the state to keep up to $4.6 billion above
+    the current TABOR limit. However, the state is estimated to actually keep
+    about $500 million, which is the amount of revenue the state is expected to
+    collect above the TABOR limit.
+  fiscal_note: >-
+    Proposition NN is expected to reduce the amount refunded to taxpayers by
+    $329.9 million in the current 2026-27 budget year, $521.0 million in the
+    2027-28 budget year, and by varying amounts in future years. This eliminates
+    TABOR refunds for budget years 2026-27 and 2027-28. The impact of Proposition
+    NN on TABOR refunds will vary significantly across different years, such that
+    it could have no impact on TABOR refunds in some years and reduce them by
+    over $1,000 per taxpayer in other years. The measure increases state spending
+    by an estimated $329.9 million in budget year 2026-27 and $521.0 million in
+    budget year 2027-28 on net, and by varying amounts in future years.
+    Proposition NN increases state funding for school districts by an estimated
+    $241.5 million in budget year 2026-27 and $234.0 million in budget year
+    2027-28.
+  arguments_for:
+  - >-
+    Proposition NN raises teacher pay, reduces class sizes, and improves career
+    and technical education, benefitting every school district in the state. A
+    state study found that Colorado’s schools face a funding shortfall of $3.5
+    billion, or about $4,000 per pupil. Proposition NN redirects money the state
+    already collects to Colorado’s kids and classrooms, keeping experienced
+    teachers in the classroom and expanding course options and support. The
+    measure pairs the investment schools need with the accountability taxpayers
+    deserve.
+  - >-
+    Proposition NN frees up funds that should already be supporting Colorado’s
+    children. The price of educating and caring for a child grows year after
+    year, and the current revenue limit does not keep pace. As a result, the
+    state is falling behind on the services that families depend on most.
+    Permanent relief from this limit is long overdue. Proposition NN uses
+    existing revenue to address the real and rising costs of child care,
+    universal preschool, and other early childhood needs.
+  arguments_against:
+  - >-
+    Proposition NN is essentially a tax increase, permanently eliminating or
+    reducing TABOR refunds. TABOR refunds are a taxpayer right. Eliminating or
+    sharply reducing those refunds means that government will keep more of the
+    money that families earn. For households already stretched thin, losing
+    TABOR refunds is a significant financial hit. TABOR was enshrined in the state
+    constitution to protect taxpayers against unchecked government growth.
+  - >-
+    Proposition NN eventually hands the state over $5 billion per year at the
+    expense of Colorado families. Funding for Colorado schools has increased 25
+    percent over the last five years, while enrollment continues to decline.
+    Before reaching deeper into taxpayers' pockets, the government should
+    demonstrate it has exhausted every avenue to reduce wasteful spending,
+    eliminate redundant programs, and deliver existing services more efficiently.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 23
+    no: 12
+    by_party: null
+  - chamber: House
+    yes: 42
+    no: 21
+    by_party: null
+  supporters:
+  - "Yes for Colorado Kids"
+  - "Colorado Education Association"
+  - "People for a Fair Colorado"
+  - "Make Good Change"
+  - "Watchdog for the People"
+  opponents:
+  - "Brighter Colorado"
+  - "Affordable Colorado"
+  - "Let’s Go Colorado"
+  - "Keep Colorado Affordable"
+  - "Don’t Price Us Out"
+  - "Colorado Union of Taxpayers"
+  - "Your Family’s Future Alliance"
+
+packet_provenance:
+- what: ballot question (Colorado's ballot title is itself the question printed on the ballot; no separate title is printed), summary (the measure overview, "What Your Vote Means" and one paragraph of "Summary and Analysis", trimmed, not reworded), fiscal impact (sentences from the taxpayer, state spending and school district sections, trimmed; tables omitted), and both official arguments for and both against (each printed in full)
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Proposition NN: Keep and Spend Money for Education and Other Purposes"
+  url: "https://web.archive.org/web/20261028221759/https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf"
+  date: "2026-10-28"
+- what: Blue Book publication page (published September 21, 2026 by Legislative Council Staff)
+  source: "Colorado General Assembly, 2026 Blue Book publication page"
+  url: "https://web.archive.org/web/20261022213337/https://content.leg.colorado.gov/publications/2026-blue-book"
+  date: "2026-10-22"
+- what: legislative vote on SB26-135, the referring bill (Senate third reading 23-12 on 2026-04-27; House third reading 42-21 with 2 other on 2026-05-09; Senate concurred in House amendments 35-0 and repassed the bill 23-12 on 2026-05-12, the final Senate vote used here); the legislature's vote records list members by name without party, so no party breakdown is given
+  source: "Colorado General Assembly, SB26-135 State Public K-12 Education Funding, bill page (votes and bill history)"
+  url: "https://web.archive.org/web/20261101000939/https://leg.colorado.gov/bills/SB26-135"
+  date: "2026-11-01"
+- what: legislative vote cross-check (Senate third reading roll call, 23 yes, 12 no, members listed by name only)
+  source: "Colorado General Assembly, floor vote record, SB26-135 Senate third reading, 2026-04-27"
+  url: "https://web.archive.org/web/20260508162950/https://leg.colorado.gov/bill_votes/29395"
+  date: "2026-05-08"
+- what: ballot question cross-check, statement that the measure passes with a majority vote and was referred by the legislature (Senate Bill 26-135), and registered issue committees in favor (Yes for Colorado Kids, People for a Fair Colorado, Make Good Change, Watchdog for the People) and opposed (Brighter Colorado, Affordable Colorado, Let’s Go Colorado, Keep Colorado Affordable, Don’t Price Us Out, Colorado Union of Taxpayers)
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot (information and contacts)"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: supporter (Colorado Education Association, described as leading the Yes for Colorado Kids campaign) and opponent (Your Family’s Future Alliance, with a statement by its chair against the measure); no state party or governor position was found in archived pre-election sources
+  source: "The Colorado Sun, Proposition NN: Colorado TABOR refunds would be diverted to K-12 education (2026-10-03)"
+  url: "https://web.archive.org/web/20261003105740/https://coloradosun.com/2026/10/03/proposition-nn-colorado-tabor-refunds-would-be-diverted-to-k-12-education/"
+  date: "2026-10-03"
+- what: pass threshold, text of Colo. Const. art. V, sec. 1(4)(a) (measures referred to the people become law when approved by a majority of the votes cast thereon); the referring bill's own referral clause and the Blue Book header give the same majority rule
+  source: "Colorado Legislative Council Staff, 2016 State Ballot Information Booklet, text of art. V, sec. 1(4)(a) as amended"
+  url: "https://web.archive.org/web/20260930174243/https://content.leg.colorado.gov/sites/default/files/images/2016_english_bluebook_for_the_internet.pdf"
+  date: "2026-09-30"
+
+provenance:
+- what: framing and briefing (revenue limit and refunds, the new limit, amounts retained, refund effects by income, spending order, ten-year rules, reporting)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Proposition NN analysis, fiscal impact, and title and text"
+  url: "https://web.archive.org/web/20261028221759/https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf"
+  date: "2026-10-28"
+- what: legislative summary of the measure as enacted (positive factor of 2 percent a year for ten years, children's account, audit and district reporting)
+  source: "Colorado General Assembly, SB26-135 bill page"
+  url: "https://web.archive.org/web/20261101000939/https://leg.colorado.gov/bills/SB26-135"
+  date: "2026-11-01"
+- what: supporters' and opponents' arguments
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, arguments for and against Proposition NN; The Colorado Sun explainer, 2026-10-03"
+  url: "https://web.archive.org/web/20261003105740/https://coloradosun.com/2026/10/03/proposition-nn-colorado-tabor-refunds-would-be-diverted-to-k-12-education/"
+  date: "2026-10-03"

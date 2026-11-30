@@ -1,0 +1,277 @@
+measure_id: az_prop141
+title: "Arizona Proposition 141 — Ban on vehicle-miles-traveled taxes and mileage tracking"
+year: 2026
+state: AZ
+designation: "Proposition 141"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the qualified electors voting thereon); the 60% rule in the same section applies only to amendments that approve a tax"
+  share: 50
+  source: "Ariz. Const. art. XXI, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arizona is considering a policy that would amend the state constitution to
+  bar the state and all local governments from imposing any tax or fee based on
+  the number of miles a person drives, and from adopting any rule or law to
+  monitor or limit how many miles a person drives unless the person voluntarily
+  consents. Should the policy be enacted?
+briefing: >-
+  Arizona pays for its roads mainly through an 18-cent-per-gallon fuel tax,
+  vehicle registration and license fees, and federal money; it has no per-mile
+  charge. About two dozen other states have run pilot or active per-mile
+  programs, most of them voluntary, largely to collect road money from electric
+  and fuel-efficient vehicles that pay little or no fuel tax. The proposal would
+  add a section to the state constitution barring the state, counties, cities,
+  towns and other political subdivisions from imposing any tax or fee based on
+  vehicle miles traveled, and from adopting any rule or law that monitors or
+  limits a person's mileage unless the person voluntarily consents. The ban would
+  not cover interstate agreements for reporting fuel taxes or registration fees
+  of commercial vehicles that operate in more than one state, or vehicles owned
+  and operated by the state or a local government. No official cost estimate was
+  published. The change would take effect once ratified and proclaimed by the
+  governor, and because it would sit in the constitution, only another statewide
+  vote could undo it. Supporters say per-mile charges require tracking how much
+  and where people drive, would fall hardest on rural residents and commuters,
+  and would pile a new tax on top of existing ones. Opponents say fuel-tax
+  revenue is eroding as vehicles grow more efficient, and that permanently ruling
+  out a mileage fee would narrow the state's options for closing a large
+  road-funding gap.
+briefing_sources:
+- The legislative resolution placing the amendment on the ballot, with the ballot's descriptive title and yes and no statements
+- The nonpartisan legislative staff analysis printed in the state's official election guide
+- Arguments for and against printed in the official election guide
+- A nonpartisan ballot-measure reference explaining mileage-based road charges and the state's road funding
+pro_arguments:
+- >-
+  Charging drivers by the mile requires the government to record how far, and
+  potentially where, people drive, creating a tracking system that could be
+  misused or breached; paying for roads should not cost drivers their privacy.
+- >-
+  A per-mile charge would hit hardest the rural residents, long-distance
+  commuters and tradespeople who must drive the most, and it would raise the
+  cost of every product delivered by truck, making the state less affordable.
+- >-
+  Drivers already pay fuel taxes, registration fees and sales taxes that fund
+  roads; a mileage charge would likely become one more layer on top of them, and
+  roads can be paid for without a new tax or new surveillance.
+con_arguments:
+- >-
+  Fuel-tax revenue is shrinking as cars become more efficient and electric
+  vehicles pay no fuel tax at all, while road needs keep growing; a mileage-based
+  fee is one of the few ways to have every vehicle pay for its wear on the roads.
+- >-
+  A permanent constitutional ban would rule out even voluntary pilot programs and
+  studies, closing off a funding option before its costs, benefits and
+  safeguards can be evaluated.
+- >-
+  The state has no per-mile tax and the idea remains largely theoretical, so the
+  amendment targets a hypothetical threat while removing a tool that could help
+  close a transportation funding gap estimated in the tens of billions of dollars.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    PROPOSITION 141
+
+    PROPOSED AMENDMENT TO THE CONSTITUTION BY THE LEGISLATURE RELATING TO TAXATION
+
+    OFFICIAL TITLE
+
+    AMENDING ARTICLE IX, CONSTITUTION OF ARIZONA, BY ADDING SECTION 26.
+  ballot_question: >-
+    DESCRIPTIVE TITLE
+
+    PROHIBITS TAXES OR FEES BASED ON VEHICLE MILES TRAVELED AND LAWS MONITORING
+    OR LIMITING VEHICLE MILES TRAVELED WITHOUT CONSENT.
+
+    A “yes” vote shall have the effect of amending the Arizona Constitution to
+    prohibit: (1) taxes or fees based on motor vehicle miles traveled; and (2)
+    laws or rules that monitor or limit motor vehicle miles traveled without
+    consent. These prohibitions do not apply in certain instances to interstate
+    commercial vehicles or to vehicles owned by the state or local governments.
+
+    A “no” vote shall have the effect of maintaining the current constitutional
+    language related to taxation.
+  summary: >-
+    Proposition 141 would amend the Arizona Constitution to prohibit this state
+    and any county, city, town, municipal corporation or other political
+    subdivision of this state from:
+
+    1. Imposing a tax or fee based on the number of miles a person travels in a
+    motor vehicle.
+
+    2. Monitoring or limiting the number of miles a person travels in a motor
+    vehicle, unless the person voluntarily consents.
+
+    Proposition 141 would not apply to the following:
+
+    1. The miles traveled by a person in a motor vehicle if the motor vehicle is a
+    commercial vehicle that operates in more than one state and an interstate
+    agreement is established for reporting fuel taxes or registration fees.
+
+    2. The miles traveled by a person in a motor vehicle if the motor vehicle is
+    owned and operated by this state or a county, city, town, municipal
+    corporation or other political subdivision of this state.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Vote YES on Proposition 141. From wide-open highways cutting through desert
+    landscapes, lanes carving through mountains, bridges traversing valleys and
+    open water, the Freedom to Move is engrained in the American spirit. We often
+    don't notice it, but we all value the freedom our vehicles and roads give us:
+    to live where we want, work where we want, and drive to the doctor, school,
+    restaurant, grocery store of our choice without having to live next door. Our
+    choices are untethered from our street address. Beyond work, education, and
+    healthcare, our freedom to move gives us simpler joys too.
+  - >-
+    Arizona's roads and highways are essential to our economy and quality of
+    life. They require reliable transportation funding. Arizona's transportation
+    system faces significant funding challenges, and additional investment will be
+    needed to maintain and expand our roads and highways. However, a Vehicle Miles
+    Traveled (VMT) tax is not the solution. The trucking industry has decades of
+    firsthand experience with a mileage-based tax through Arizona's Weight
+    Distance Tax. That experience has taught us an important lesson: taxing miles
+    traveled is far more complicated and costly than it may appear. Supporters of
+    mileage-based taxes often point to new technology as a solution. Arizona's
+    experience suggests otherwise.
+  - >-
+    Vote YES on Proposition 141 to protect your freedom to drive. Arizonans drive.
+    To work, school, the doctor, church, jobsites, and family across the state. In
+    Arizona, driving is not a luxury or lifestyle choice. It is how people get
+    through daily life, earn a living, care for family, and stay connected across a
+    large, spread-out state. That freedom is worth protecting, and it is under
+    threat. Across the country, states are already testing and using vehicle miles
+    traveled taxes, or VMT taxes, as a new way to charge people for driving their
+    own cars. Proponents claim it will replace the gas tax.
+  arguments_against:
+  - >-
+    As Chair of the Arizona State Transportation Board and President/CEO of the
+    Southern Arizona Leadership Council, I urge voters to reject Proposition 141.
+    Arizona’s infrastructure is the backbone of a strong economy. Every day,
+    businesses, workers, and families depend on a safe and reliable transportation
+    system to move goods, access jobs, and keep our economy growing. At first
+    glance, this proposal may sound like it protects privacy and prevents new
+    taxes. In reality, it would limit Arizona’s ability to plan, modernize, and
+    responsibly fund the transportation system we all rely on. Today, Arizona’s
+    roads and highways are funded mainly through gas taxes, vehicle registration
+    fees, and federal dollars.
+  - >-
+    Communities across Arizona are struggling to afford the cost of building and
+    maintaining roads. With the proliferation of electric vehicles and cars
+    becoming generally more efficient, returns from the fuel tax that funds the
+    bulk of Arizona’s highway system have been diminishing even as our needs as a
+    growing state are expanding. Proposition 141 effectively shuts down a potential
+    solution to the problem. As a transportation planner in rural Arizona and a
+    member of the House Transportation Committee, I was involved in discussion
+    about this issue years ago. A tax on vehicle miles travelled (VMT), which would
+    actually reflect how people use the roads, was seen as a potential solution, if
+    it could be made to work.
+  - >-
+    Prop 141 is a ludicrous, conspiracy-fueled waste of our time — but it would
+    have real-world consequences. Based on an absurd myth from fringe extremists,
+    this legislative referral would prevent Arizona’s ever-increasing number of
+    electric vehicle owners from paying their fair share of the actual costs of
+    road construction and repair. Anyone who drives a gas-fueled vehicle pays 18
+    cents in tax on every gallon of gas. Meanwhile, plug-in EVs are getting a free
+    pass, because they don't pay gas taxes. One strategy for leveling the playing
+    field would ask them to contribute based on miles traveled. Prop 141 would
+    change our state Constitution to keep that from ever happening.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 17
+    no: 12
+    by_party: "Republicans 17-0, Democrats 0-12 (1 Democrat not voting)"
+  - chamber: House
+    yes: 31
+    no: 0
+    by_party: "Republicans 31-0, Democrats 0-0 (2 Republicans and all 27 Democrats not voting)"
+  supporters:
+  - "AZ Free Enterprise Club"
+  - "Arizona Trucking Association"
+  - "Home Builders Association of Central AZ"
+  - "National Motorists Association"
+  - "AMIGOS"
+  opponents:
+  - "Southern Arizona Leadership Council"
+  - "Rural Arizona Action"
+  - "Civic Engagement Beyond Voting"
+  - "Arizonans for Freedom"
+
+packet_provenance:
+- what: ballot title (heading and official title) and ballot question (descriptive title and the yes and no statements) from the pamphlet's Ballot Format page (p. 55); official summary = Analysis by Legislative Council (p. 38), complete
+  source: "Arizona Secretary of State, Arizona's General Election Guide: 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: ballot language cross-check (official and descriptive titles match; the July ballot-language file's yes statement reads "taxes or fees on based on", the pamphlet's Ballot Format page used here reads "taxes or fees based on")
+  source: "Arizona Secretary of State, 2026 ballot language (official titles, descriptive titles and yes/no statements)"
+  url: "https://web.archive.org/web/20261028160156/https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf"
+  date: "2026-10-28"
+- what: >-
+    official arguments (pp. 39-54). The pamphlet prints about 40 arguments for and 5 against; three per side are
+    excerpted, chosen from signers that are organizations - for: Scot Mussi (AZ Free Enterprise Club), Tony Bradley
+    (Arizona Trucking Association), Jay Beeber (National Motorists Association); against: Ted Maxwell (Southern
+    Arizona Leadership Council), Tom Prezelski (Rural Arizona Action), Civic Engagement Beyond Voting. Each was cut
+    at a sentence boundary to stay within 120 words (Mussi 98 of 253 words, Bradley 104 of 291, Beeber 103 of 300,
+    Maxwell 108 of 300, Prezelski 117 of 244, Civic Engagement Beyond Voting 110 of 272); spelling and punctuation
+    as printed
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: fiscal note - none; the pamphlet prints no fiscal impact statement for this referral, and no Joint Legislative Budget Committee fiscal note for SCR 1004 was found
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    legislative vote on SCR 1004 with party breakdown (Senate 2025-02-20, 17-12, 1 Democrat not voting; House
+    2025-06-13, 31-0, 29 not voting); the totals match the Arizona Legislature's bill status record for SCR 1004
+  source: "Ballotpedia, Arizona Proposition 141 (2026), Path to the ballot (pre-election capture)"
+  url: "https://web.archive.org/web/20261024154044/https://ballotpedia.org/Arizona_Proposition_141,_Prohibit_Taxes_or_Fees_on_Miles_Traveled_in_Motor_Vehicle_Amendment_(2026)"
+  date: "2026-10-24"
+- what: passage and filing dates (SCR 1004 as transmitted - passed the House 2025-06-13 and the Senate 2025-02-20, filed with the Secretary of State 2025-06-16)
+  source: "Arizona Legislature, SCR 1004 (57th Legislature, 1st Regular Session), transmitted version"
+  url: "https://web.archive.org/web/20261015010019/https://www.azleg.gov/legtext/57leg/1R/laws/scr1004.pdf"
+  date: "2026-10-15"
+- what: >-
+    supporters and opponents - organizations that signed or sponsored official pamphlet arguments (for: AZ Free
+    Enterprise Club, Arizona Trucking Association, Home Builders Association of Central AZ, National Motorists
+    Association, AMIGOS; against: Southern Arizona Leadership Council, Rural Arizona Action, Civic Engagement Beyond
+    Voting, Arizonans for Freedom). The Maricopa County Libertarian Party, a county party, also signed an argument
+    for and is not listed. No position by the state Democratic or Republican party or the governor was found, and
+    no committee registered for or against the measure was found
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: pass threshold (art. XXI, sec. 1 - a majority of the qualified electors voting thereon; sixty percent only for amendments to approve a tax)
+  source: "Arizona Legislature, Constitution of Arizona, art. XXI, sec. 1"
+  url: "https://web.archive.org/web/20261020191059/https://www.azleg.gov/viewdocument/?docName=https://www.azleg.gov/const/21/1.htm"
+  date: "2026-10-20"
+
+provenance:
+- what: framing and briefing (amendment text, exceptions, ballot language, absence of an official cost estimate)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet (SCR 1004 text, Legislative Council analysis, Ballot Format)"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: fuel-tax rate, road-fund sources, other states' per-mile programs
+  source: "Ballotpedia, Arizona Proposition 141 (2026), Overview and Background"
+  url: "https://web.archive.org/web/20261024154044/https://ballotpedia.org/Arizona_Proposition_141,_Prohibit_Taxes_or_Fees_on_Miles_Traveled_in_Motor_Vehicle_Amendment_(2026)"
+  date: "2026-10-24"
+- what: supporters' and opponents' arguments (privacy and tracking, rural drivers and trucked goods, existing taxes; fuel-tax erosion, pilot programs, funding-gap estimates of $68 billion and $162.3 billion)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, arguments for and against"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: opponents' argument on evaluating costs, benefits and safeguards (Southern Arizona Leadership Council statement quoted in the measure's pre-election page)
+  source: "Ballotpedia, Arizona Proposition 141 (2026), Opposition"
+  url: "https://web.archive.org/web/20261024154044/https://ballotpedia.org/Arizona_Proposition_141,_Prohibit_Taxes_or_Fees_on_Miles_Traveled_in_Motor_Vehicle_Amendment_(2026)"
+  date: "2026-10-24"
+- what: effective on ratification and proclamation of the governor
+  source: "Arizona Legislature, SCR 1004 transmitted version"
+  url: "https://web.archive.org/web/20261015010019/https://www.azleg.gov/legtext/57leg/1R/laws/scr1004.pdf"
+  date: "2026-10-15"

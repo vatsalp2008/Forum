@@ -54,6 +54,7 @@ class MeasureSpec(BaseModel):
     identity: str = "redacted"
     state: str | None = None
     designation: str | None = None
+    election_date: str | None = None   # ISO date of the ballot (ADR-005); None = 2026-11-03
     # What a voter reads: ballot_title, ballot_question, summary, fiscal_note,
     # arguments_for, arguments_against (docs/measure_schema_v04.md).
     packet: dict | None = None

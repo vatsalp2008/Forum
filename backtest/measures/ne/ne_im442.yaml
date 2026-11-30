@@ -1,0 +1,163 @@
+measure_id: ne_im442
+title: "Nebraska Initiative Measure 442 — Sex-designated school athletic teams"
+year: 2026
+state: NE
+designation: "Initiative Measure 442"
+election_date: "2026-11-03"
+topic: LGBT
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "majority of the votes cast on the measure, and the yes votes must also equal at least 35% of the total votes cast in the election"
+  share: 50
+  source: "Neb. Const. art. III, sec. 4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Nebraska is considering a policy that would amend the state constitution to
+  require schools and colleges to designate each athletic team or sport as
+  male, female or coed based on biological sex, and to bar students of the male
+  sex from teams designated for females. It would cover public schools and
+  colleges and private schools whose teams compete against them. Should the
+  policy be enacted?
+briefing: >-
+  A state law enacted last year already requires public K-12 schools, public
+  colleges and universities, and private schools that compete against them to
+  designate teams as male, female or coed, and bars male students from female
+  teams; that law defines sex by reproductive biology. Because it is a statute,
+  lawmakers could change it. The proposal would write the core of these rules
+  into the state constitution. Schools would have to designate every
+  interscholastic, intercollegiate and intramural team or sport as for males,
+  females, or coed or mixed, based on biological sex, and teams for females
+  could not be open to students of the male sex. The provision would take
+  effect without new legislation, though lawmakers could pass laws to carry it
+  out; if parts conflict with federal law, it would be applied to the maximum
+  extent federal law allows, and invalid parts would be severed. It would not
+  itself define sex. No official fiscal estimate was published. Supporters say
+  it protects fairness, safety and opportunity for girls, citing physical
+  differences in strength and size and the risk of losing scholarships, medals
+  or rankings. Opponents say it is unnecessary, would in effect require sex
+  verification of girls but not boys, raising privacy and fairness concerns,
+  and would invite bullying of girls who do not fit traditional expectations.
+briefing_sources:
+- The official informational pamphlet's ballot language, full text of the proposed amendment and arguments for and against
+- Nonpartisan news reporting on the existing state law and the campaign
+pro_arguments:
+- >-
+  Girls deserve fair competition, and physical differences in strength, bone
+  density and size give biological males an unfair advantage in girls' sports.
+- >-
+  Those same physical differences raise the risk of injury when biological
+  males compete against girls, making sex-separated teams a matter of safety.
+- >-
+  Placing the rule in the constitution would protect girls from losing
+  scholarships, medals and tournament spots, and keep future lawmakers from
+  weakening it.
+con_arguments:
+- >-
+  The constitution should not carry unnecessary limits on who may play girls'
+  sports, especially when state law already addresses the issue.
+- >-
+  It would in effect make sex verification a requirement for girls and young
+  women who want to play school sports, but not for boys, raising fairness and
+  privacy concerns.
+- >-
+  It would empower bad actors to cast doubt on any girl who does not fit
+  traditional expectations, exposing all girls to scrutiny, bullying and
+  greater barriers to playing.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall the Nebraska Constitution be amended to provide: (1) Schools must
+    expressly designate each athletic team or sport as one of the following
+    based on biological sex: (a) Males, men, or boys; (b) females, women, or
+    girls; or (c) coed or mixed; and (2) Athletic teams or sports designated for
+    females, women, or girls shall not be open to students of the male sex? The
+    amendment would apply to all athletic teams or sports sponsored by public
+    schools or postsecondary educational institutions, and private schools or
+    educational institutions whose athletic teams or sports compete against
+    public schools or institutions.
+  summary: >-
+    A vote “FOR” will amend the Nebraska Constitution to provide: (1) Schools
+    must expressly designate each athletic team or sport as one of the following
+    based on biological sex: (a) Males, men, or boys; (b) females, women, or
+    girls; or (c) coed or mixed; and (2) Athletic teams or sports designated for
+    females, women, or girls shall not be open to students of the male sex. The
+    amendment would apply to all athletic teams or sports sponsored by public
+    schools or postsecondary educational institutions, and private schools or
+    educational institutions whose athletic teams or sports compete against
+    public schools or institutions. A vote “AGAINST” means the Nebraska
+    Constitution will not be amended in this manner. OBJECT STATEMENT: The object
+    of this petition is to amend the Nebraska Constitution to establish
+    constitutional protections for sex-separate athletics to ensure equal access
+    to athletic opportunities for females.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Initiative 442, Fairness for Girls, protects fairness, opportunities, and
+    safety for Nebraska girls in sports. It establishes constitutional
+    protections for sex-separated athletics in Nebraska grade schools, high
+    schools, and colleges. Fairness for Girls ensures female athletes are not
+    forced to compete against biological males. Allowing biological males to
+    compete against girls poses safety risks because of physical differences in
+    strength, bone density, and size, increasing the likelihood of injury. The
+    initiative protects female athletes from losing scholarships, medals, or
+    tournament advancement after being displaced in rankings by biological
+    males. Fairness for Girls protects every girl’s opportunity to succeed on a
+    fair playing field.
+  arguments_against:
+  - >-
+    Initiative 442 adds unnecessary limits on participation in girls’ sports
+    into the Nebraska State Constitution. Initiative 442 raises significant
+    concerns about fairness and privacy by making gender verification
+    constitutionally required for girls and young women who want to play sports
+    at their public school, college or university, but would not place a similar
+    requirement on boys and young men. It would also empower bad actors to
+    unfairly cast doubt on young athletes who don’t fit within traditional
+    gender expectations.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Fairness for Girls"
+  opponents: []
+
+packet_provenance:
+- what: ballot question and the explanatory statements printed above it ("A vote FOR will ..." and "A vote AGAINST means ...", used as the summary together with the petition's object statement), and the arguments for (in full) and against; the opponents' statement runs 124 words, so it is cut after its third sentence, omitting a final sentence (saying the measure would subject all girls to greater barriers and risk of harm and create a constitutional right to bully kids about their appearance) and the closing line urging a vote against; the pamphlet prints no fiscal statement, and no official fiscal note for the initiative was found
+  source: "Nebraska Secretary of State, Informational Pamphlet on Initiative Measures Appearing on the 2026 General Election Ballot, Initiative Measure 442"
+  url: "https://web.archive.org/web/20261101185607/https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026%20Ballot%20Measures%20Pamphlet.pdf"
+  date: "2026-11-01"
+- what: pamphlet listing and initiative name (Fairness for Girls (442)) and the Secretary of State's public hearing schedule
+  source: "Nebraska Secretary of State, 2026 Elections page"
+  url: "https://web.archive.org/web/20261101185733/https://sos.nebraska.gov/elections"
+  date: "2026-11-01"
+- what: supporter (the Fairness for Girls campaign, whose sponsors include former state senator Julie Slama) and the ballot language cross-check; no state party, governor or organized opposition statement on the measure was found in archived pre-election sources (a court challenge to the petition was brought by an individual voter)
+  source: "Nebraska Examiner, Nebraska Supreme Court upholds validity of Fairness for Girls ballot measure (2026-10-16)"
+  url: "https://web.archive.org/web/20261017001124/https://nebraskaexaminer.com/2026/10/16/nebraska-supreme-court-upholds-validity-of-fairness-for-girls-ballot-measure/"
+  date: "2026-10-17"
+- what: sponsors of the measure (former state senator Julie Slama and University of Nebraska Regent Rob Schafer named among three sponsors of Fairness for Girls)
+  source: "Nebraska Examiner, Lancaster County judge hears challenge to Nebraska K-12, collegiate sports ballot measure (2026-09-04)"
+  url: "https://web.archive.org/web/20260905033026/https://nebraskaexaminer.com/2026/09/04/lancaster-county-judge-hears-challenge-to-nebraska-k-12-collegiate-sports-ballot-measure/"
+  date: "2026-09-05"
+- what: pass threshold (an initiated measure becomes part of the constitution when a majority of the votes cast thereon, and not less than thirty-five per cent of the total vote cast at the election, are cast in favor; it takes effect on the governor's proclamation)
+  source: "Nebraska Legislature, Nebraska State Constitution, Article III-4"
+  url: "https://web.archive.org/web/20260720013512/https://nebraskalegislature.gov/laws/articles.php?article=III-4"
+  date: "2026-07-20"
+
+provenance:
+- what: framing and briefing (amendment text, self-executing and federal-law clauses, severability)
+  source: "Nebraska Secretary of State, 2026 informational pamphlet, full text of Initiative Measure 442"
+  url: "https://web.archive.org/web/20261101185607/https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026%20Ballot%20Measures%20Pamphlet.pdf"
+  date: "2026-11-01"
+- what: existing state law with similar requirements and its definition of sex; the measure does not itself define sex
+  source: "Nebraska Examiner, 2026-10-16"
+  url: "https://web.archive.org/web/20261017001124/https://nebraskaexaminer.com/2026/10/16/nebraska-supreme-court-upholds-validity-of-fairness-for-girls-ballot-measure/"
+  date: "2026-10-17"
+- what: supporters' and opponents' arguments
+  source: "Nebraska Secretary of State, 2026 informational pamphlet, arguments for and against Initiative Measure 442"
+  url: "https://web.archive.org/web/20261101185607/https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026%20Ballot%20Measures%20Pamphlet.pdf"
+  date: "2026-11-01"

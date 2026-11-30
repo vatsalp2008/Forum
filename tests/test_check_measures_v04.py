@@ -17,7 +17,7 @@ BRIEFING = " ".join(["Probate courts handle wills, estates and guardianships in 
 
 GOOD = {
     "measure_id": "ga_a1", "title": "Georgia Amendment 1 — Test", "year": 2026, "state": "GA",
-    "designation": "Amendment 1", "topic": "taxes", "split": "dev",
+    "designation": "Amendment 1", "election_date": "2026-11-03", "topic": "taxes", "split": "dev",
     "type": "legislatively referred constitutional amendment", "identity": "open",
     "pass_threshold": {"rule": "simple majority", "share": 50, "source": "Ga. Const. art. X"},
     "framing": "Georgia is considering a policy that would change how a tax works. "
@@ -88,3 +88,28 @@ def test_an_earlier_measures_history_in_official_text_is_allowed(ref):
     d = _with(packet__summary="The fund, approved by voters in 2014, holds reserves.")
     assert check(d, *ref) == []
     assert any("outcome" in p for p in check(_with(packet__summary="It was approved by voters."), *ref))
+
+
+def test_an_official_name_with_outcome_words_can_be_allowed_verbatim(ref):
+    """An official name that contains outcome words stays verbatim when listed."""
+    d = _with(packet__summary="It is titled the Voters Approved Accountability Act.")
+    assert any("outcome" in p for p in check(d, *ref))
+    d["checker_allow"] = ["Voters Approved Accountability Act"]
+    assert check(d, *ref) == []
+    # Election administration may speak of faster election results: not an outcome.
+    assert check(_with(packet__summary="It would give voters faster election results."), *ref) == []
+
+
+def test_a_measure_decided_in_august_cuts_its_sources_off_the_day_before(ref):
+    eligible, splits = ref
+    key = next(k for k, r in eligible.items() if r["election_date"] == "2026-08-25" and splits.get(k) == "dev")
+    row = eligible[key]
+    d = _with(state=key[0], designation=key[1], election_date="2026-08-25", type=row["type"], topic=row["topic"])
+    d["packet_provenance"] = [{"what": "guide", "url": "https://x.gov/g.pdf", "date": "2026-09-01"}]
+    assert any("after 2026-08-24" in p for p in check(d, *ref))
+
+
+def test_a_conditional_in_official_text_is_not_an_outcome(ref):
+    """Florida's official text: "if approved by the voters, ... shall take effect"."""
+    assert check(_with(packet__summary="If approved by the voters, the amendment takes effect in January."), *ref) == []
+    assert any("outcome" in p for p in check(_with(packet__summary="It was approved by the voters."), *ref))

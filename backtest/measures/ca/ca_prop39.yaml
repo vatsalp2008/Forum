@@ -1,0 +1,204 @@
+measure_id: ca_prop39
+title: "California Proposition 39 — Voter ID and citizenship verification"
+year: 2026
+state: CA
+designation: "Proposition 39"
+election_date: "2026-11-03"
+topic: elections-voting
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (an initiative constitutional amendment takes effect if approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. XVIII, secs. 3 and 4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would amend the state constitution to require voters
+  to show government-issued identification to vote in person, require mail voters to write the
+  last four digits of a designated government ID number on their ballot envelopes, and require
+  election officials to verify voters' citizenship using government data. Should the policy be
+  enacted?
+briefing: >-
+  Every registered California voter receives a mail ballot. A voter's identity is established at
+  registration with a driver's license, state ID or partial Social Security number. In-person
+  voters typically sign a roster, and mail voters sign their envelopes, which officials check
+  against registration records before counting. Only U.S. citizens may vote in state elections,
+  and falsely claiming citizenship when registering is perjury. The proposal would require
+  voters to show government-issued identification each time they vote in person. To vote by
+  mail, voters would have to designate an ID in their registration and write its last four
+  digits on each ballot envelope; a ballot without a matching number would not count. The state
+  would provide a free voter ID card on request. Election officials would have to make best
+  efforts to verify citizenship using government data and report each county's verified share
+  every year, and the state auditor would review compliance every two years. Lawmakers would
+  need to fill in details, such as which IDs qualify. The state's nonpartisan fiscal analyst
+  estimates added state and local costs of tens of millions to low hundreds of millions of
+  dollars a year. It would take effect shortly after the election. Supporters say voter ID is a
+  common-sense, bipartisan safeguard that would build trust in elections while keeping mail
+  voting. Opponents say it would add needless hurdles that could block eligible citizens'
+  ballots, expose personal information to identity theft and waste public money.
+briefing_sources:
+- The official voter guide's summary of the proposal and the nonpartisan fiscal analyst's analysis
+- The text of the proposed constitutional amendment
+- The official arguments for and against printed in the voter guide
+pro_arguments:
+- >-
+  Requiring identification is a common-sense, bipartisan safeguard that would increase trust and
+  confidence in elections and encourage participation.
+- >-
+  Mail ballots and other conveniences stay in place, and any voter who lacks an acceptable ID
+  can get one free from the state.
+- >-
+  Checking ID numbers instead of signatures would stop ballots from being thrown out over
+  signature mismatches, while citizenship checks and audits keep voter rolls accurate.
+con_arguments:
+- >-
+  Officials already verify voters, and the new rules could throw out valid ballots over a single
+  wrong digit, an outdated address or a misspelled name.
+- >-
+  Writing ID numbers on return envelopes exposes voters' personal information to identity theft
+  and forces a choice between privacy and voting.
+- >-
+  Free IDs still cost time, travel and documents, burdening seniors, students, low-income
+  workers and people who changed names, at a large public cost.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "PROHIBITS CITIZENS FROM VOTING UNLESS THEY PRESENT GOVERNMENT-ISSUED IDENTIFICATION. INITIATIVE CONSTITUTIONAL AMENDMENT."
+  ballot_question: >-
+    Invalidates mail ballots that do not have last four digits of designated government-issued
+    identification number written on envelope. Prohibits in-person voting without presenting
+    government-issued identification. Fiscal Impact: Costs of between tens of millions of
+    dollars and low hundreds of millions of dollars each year to implement new voting
+    requirements. Supporters: The Transparency Foundation; Latino American Political Assn;
+    Howard Jarvis Taxpayers Assn; CA Women’s Leadership Assn Opponents: ACLU California Action;
+    Common Cause; League of Women Voters of California
+  summary: >-
+    • Prohibits voting by mail unless voter designates a government-issued identification number
+    for their voter registration. • Invalidates mail ballots if envelope does not include last
+    four digits of a government-issued identification number matching the number designated in
+    the voter’s registration (e.g., if voter designates Social Security number for registration,
+    but provides driver’s license number on envelope, their ballot would not count). • Prohibits
+    voting in person without presenting government-issued identification. • Requires elections
+    officials to annually report percentage of each county’s voters whose citizenship status
+    they have verified.
+  fiscal_note: >-
+    State and local government costs of between tens of millions of dollars and low hundreds of
+    millions of dollars each year to implement new voting requirements. Costs depend on future
+    decisions by the Legislature, state departments, local governments, and voters.
+  arguments_for:
+  - >-
+    VOTER ID: A BIPARTISAN WAY TO INCREASE TRUST IN OUR ELECTIONS Democratic, Independent, and
+    Republican voters all agree on one thing: Voter ID is a common-sense reform to increase
+    trust and participation in our elections. That’s why almost half the signatures to put Prop.
+    39 on the ballot came from Democratic and Independent voters and polls show widespread
+    super-majority support across all political parties for Voter ID. PROP. 39 KEEPS VOTING
+    ACCESSIBLE AND GUARANTEES A FREE VOTER ID Prop. 39 keeps mail ballots, extended polling
+    hours and all other conveniences in place for voting accessibility. Voters can use a variety
+    of easily-obtained government IDs to vote—and this measure even guarantees every voter a
+    FREE Voter ID if they want one.
+  - >-
+    PROP. 39 IS BIPARTISAN—NOT ABOUT DONALD TRUMP OR GAVIN NEWSOM Prop. 39 gives California a
+    bipartisan solution for election security. While politicians in D.C. fight over partisan
+    control of elections, Californians can adopt our own solution: Voter ID. Opponents will
+    claim this measure is about Donald Trump or Gavin Newsom. It isn’t. Prop. 39 is a California
+    solution to growing mistrust in our elections. Democrats, Republicans, and Nonpartisans
+    encourage you to reject the big-money partisan allegations and vote yes on Prop. 39 to
+    encourage voter participation and protect our elections. PROP. 39 IMPROVES ELECTION
+    MANAGEMENT Prop. 39 improves the accuracy of our voter lists and requires independent audits
+    to strengthen election management.
+  arguments_against:
+  - >-
+    VOTE NO. Donald Trump lies about elections and uses those lies to grab power. STOP TRUMP’S
+    POWER GRAB. Trump wants revenge on California—he has delayed LA wildfire relief, undone laws
+    to keep our air and water clean, and constantly attacked our immigrant friends and
+    neighbors. Now he wants to undo our freedoms and democracy with Prop. 39. Trump’s cronies
+    want to rig California elections so they can seize and keep control of Congress and the
+    White House. Trump will do whatever it takes to tear apart our right to vote, dodge
+    accountability, and hold onto authoritarian power. CALIFORNIANS WON’T FALL FOR IT. We have a
+    chance to fight back and stop Trump by voting NO on Prop. 39.
+  - >-
+    NO on PROP. 39—Stop Trump from rigging our elections. Don’t believe the lies. Prop. 39 MAKES
+    VOTING HARDER, MORE EXPENSIVE, AND LESS SAFE for Californians. PROP. 39 IS FUNDED BY MAGA
+    RIGHTWING BILLIONAIRES. Follow the money. MAGA billionaires have spent millions spreading
+    election lies. Republican operatives have pushed this voter suppression agenda for years.
+    They want Trump to have unlimited power so they get more tax breaks for the rich while
+    cutting funding to healthcare and schools for the rest of us. California election officials
+    already verify voters. Prop. 39 just ADDS EXTRA HURDLES for citizens. THE FACTS DON’T LIE.
+    When Texas tried this, they threw out 12 times more mail ballots than California.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "California Republican Party"
+  - "Californians for Voter ID, Yes on 39"
+  - "The Transparency Foundation"
+  - "Latino American Political Association"
+  - "California Women’s Leadership Association"
+  - "Howard Jarvis Taxpayers Association"
+  opponents:
+  - "California Democratic Party"
+  - "Governor Gavin Newsom"
+  - "ACLU California Action"
+  - "Common Cause"
+  - "League of Women Voters of California"
+  - "U.S. Senator Alex Padilla"
+  - "California Nurses Association"
+  - "California School Employees Association"
+  - "No on Prop 39 - Californians for Voting Rights, sponsored by California Donor Table & ACLU of Northern California"
+  - "No on 39 - Block Election Rigging, sponsored by nurses, teachers, and nonprofit labor and community health clinic organizations"
+  - "United Against Prop. 39 - Stop the Rig, sponsored by nonprofit labor and civil rights organizations"
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 8: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists that Elections Code 9051(c) puts on the ballot); the PDF text layer drops fi/fl/ff ligatures there, restored as printed in 'identification' (twice)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "ballot label contents (condensed title and summary followed by 'Supporters:' and 'Opponents:' lists)"
+  source: "California Elections Code section 9051 (ballot label contents)"
+  url: "https://web.archive.org/web/20260320214530/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051."
+  date: "2026-03-20"
+- what: "official summary prepared by the Attorney General (summary) and summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 48"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 52-53), excerpted verbatim from the start: argument in favor: opening 120 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument against (listed under arguments_for): opening 112 words, cut at the sentence boundary before the 120-word limit; argument against: opening 118 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument in favor (listed under arguments_against): opening 114 words, cut at the sentence boundary before the 120-word limit; headings kept as printed"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: signers of the official arguments and rebuttals (coalition chairs of Californians for Voter ID, The Transparency Foundation, California Women’s Leadership Association, Latino American Political Association; ACLU California Action, Common Cause, League of Women Voters of California, U.S. Senator Alex Padilla, California Nurses Association, California School Employees Association) and the ballot label lists (adds Howard Jarvis Taxpayers Association), pp. 8 and 52-53"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "opponent (California Democratic Party: Proposition 39, Oppose)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (PDF linked from its August 2, 2026 announcement)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "opponent, cross-check (California Democratic Party: 39 NO)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "supporter (California Republican Party: Prop 39 – Yes)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "opponent (Governor Gavin Newsom: announced October 9, 2026 that he opposes Proposition 39, as reported)"
+  source: "CalMatters, \"Gavin Newsom backs measure to kill the billionaire tax and ban future wealth taxes\" (October 9, 2026, updated October 13, 2026)"
+  url: "https://web.archive.org/web/20261029032157/https://calmatters.org/politics/2026/10/newsom-tax-propositions-november-election/"
+  date: "2026-10-29"
+- what: "registered committees: Californians for Voter ID, Yes on 39 (support); No on Prop 39 - Californians for Voting Rights; No on 39 - Block Election Rigging; United Against Prop. 39 - Stop the Rig (oppose); multi-measure slate committees and a committee reporting no contributions not listed"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: committees formed for this measure (data through October 6, 2026)"
+  url: "https://web.archive.org/web/20261016033723/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-39-establishes-additional-voter-identification-and-citizenship-verification-requirements-initiative-constitutional-a"
+  date: "2026-10-16"
+- what: "pass threshold (art. XVIII, sec. 3: electors may amend the Constitution by initiative; sec. 4: majority of votes cast)"
+  source: "California Constitution, article XVIII (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20250826165324/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XVIII"
+  date: "2025-08-26"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (current identification and registration rules, proposal, costs), text of the proposed amendment, and the official arguments (pp. 48-53, 133)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

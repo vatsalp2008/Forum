@@ -1,0 +1,204 @@
+measure_id: ma_q3
+title: "Massachusetts Question 3 — All-party state primaries"
+year: 2026
+state: MA
+designation: "Question 3"
+election_date: "2026-11-03"
+topic: elections-voting
+split: dev
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "majority of the votes on the question, with yes votes equal to at least 30% of all ballots cast at the state election"
+  share: 50
+  source: "Mass. Const. amend. art. 48, The Initiative, pt. V, sec. 1, as amended by amend. art. 81, sec. 2"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would replace separate party
+  primaries for state elections with a single all-party primary, in which every
+  candidate appears on one ballot regardless of party, any voter may vote for
+  any candidate, and the two candidates with the most votes advance to the
+  general election. Should the policy be enacted?
+briefing: >-
+  Massachusetts now holds separate party primaries to choose each party's
+  nominee for the offices on the state election ballot, including governor, the
+  Legislature, Congress and county offices such as sheriff and district
+  attorney. Voters enrolled in a party vote in its primary, and unenrolled
+  voters may choose one party's ballot. The proposal would replace these with a
+  single all-party primary. Every candidate would be listed on one ballot with
+  the party or designation from their voter registration, a party could ask to
+  have its backing of a candidate noted on the ballot, any voter could vote for
+  any candidate, and only the top two vote-getters would appear on the general
+  election ballot, even if both belong to the same party. Candidates for
+  governor and lieutenant governor would run jointly in the primary, and any
+  group whose statewide candidates drew at least 3% of primary ballots would
+  gain party status. The state's budget office found no discernible material
+  fiscal consequences. The law would take effect on January 1, about fourteen
+  months after the election. Supporters say many legislative races go
+  uncontested or are settled in low-turnout primaries, and that an all-party
+  primary would make elections more competitive and officials more
+  accountable. Opponents say similar systems elsewhere have favored wealthy,
+  self-funded candidates and would shut third-party and independent candidates
+  out of the general election.
+briefing_sources:
+- The official state voter guide, with the attorney general's summary, the fiscal statement and the proponents' and opponents' arguments
+- The full text of the proposed law
+- A legislative committee report on the petition
+- Nonpartisan news coverage of the campaigns for and against the proposal
+pro_arguments:
+- >-
+  Two-thirds of legislators face no opponent and many races are settled in
+  low-turnout party primaries, so most voters have little say; one open primary
+  would make more races competitive.
+- >-
+  Officials who know any voter can help replace them would have to listen to
+  the whole electorate, improving accountability on issues like housing,
+  energy costs and schools.
+- >-
+  Party insiders and conventions would have less control over who reaches the
+  ballot, opening the door to fresh candidates, and each finalist would need a
+  majority in November.
+con_arguments:
+- >-
+  Similar top-two systems in California and Washington have favored wealthy,
+  self-funded candidates and corporate money over grassroots candidates, women
+  and candidates of color.
+- >-
+  Third-party and independent candidates would rarely reach the general
+  election, and November ballots could offer voters only two candidates from
+  the same party.
+- >-
+  A study of California's switch found primary turnout rose but general
+  election turnout fell, and parties would lose the ability to choose their
+  own nominees.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "State Primary Elections"
+  ballot_question: >-
+    Do you approve of a law summarized below, on which no vote was taken by the
+    Senate or the House of Representatives before May 6, 2026? ... A YES VOTE
+    would eliminate separate party primaries for state elections and require a
+    single primary in which all candidates appear on one ballot, voters could
+    vote for any candidate, and the top two candidates would advance to the
+    general election. A NO VOTE would make no change to the laws governing
+    primary elections.
+  summary: >-
+    This proposed law would eliminate political party primaries for state
+    elections and instead establish a system where there would be a single,
+    all-party primary in which all candidates, regardless of their party
+    affiliation, would be listed on one ballot, and voters could vote for any
+    candidate on the ballot. The two candidates receiving the most votes in the
+    primary would advance to the general election ballot. This proposed law
+    would require candidates for governor and lieutenant governor to run and be
+    listed jointly on the ballot in the primary. This proposed law would provide
+    political party status to any group whose candidates for any statewide
+    office received at least 3% of the ballots cast in the state primary.
+  fiscal_note: >-
+    The proposed law has no discernible material fiscal consequences for state
+    and municipal government finances
+  arguments_for:
+  - >-
+    Massachusetts elected officials should work for us, not insiders. But for
+    years insiders have held the advantage. Many elections are over before most
+    of us ever cast a ballot. Candidates can be blocked at party conventions.
+    Today, two-thirds of the legislature is running unopposed. They can take
+    voters for granted and ignore important issues like affordable housing,
+    energy costs, better schools, and the audit 72% of us demanded. All-Party
+    Primaries will bring accountability and transparency to Massachusetts
+    politics by making elections more competitive, forcing politicians to
+    listen. All candidates appear on your primary ballot, and the top two
+    advance to November where they need a majority of votes to win.
+  arguments_against:
+  - >-
+    Similar top-two systems in California and Washington have favored wealthy,
+    self-funded candidates who can out-advertise crowded fields and the
+    corporate PACs seeking to purchase offices, while sidelining grassroots
+    candidates and historically marginalized and underrepresented groups such
+    as candidates of color and women. Third-party and independent candidates
+    would be shut out of the general election, and working-class candidates
+    would lose out on institutional support and access to party resources. This
+    proposal would limit voter choice by allowing only two candidates to advance
+    to November — even if they belong to the same party — reducing competition,
+    lowering voter participation, worsening inequities, and narrowing debate.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Coalition for Healthy Democracy (Yes on 3 campaign)"
+  opponents:
+  - "Massachusetts Republican Party"
+  - "Massachusetts Democratic Party"
+  - "Voter Rights MA"
+  - "AFL-CIO (No on 3 campaign)"
+  - "American Federation of Teachers (No on 3 campaign)"
+
+checker_allow:
+- "3% of the ballots cast in the state primary"
+
+packet_provenance:
+- what: >-
+    ballot title, ballot question with the "yes"/"no" vote statements written by the Attorney General and
+    Secretary ('...' marks where the ballot prints the summary), the Attorney General's summary, the Executive
+    Office of Administration and Finance's statement of fiscal consequences (verbatim, including its missing final
+    period), and the official arguments. The argument in favor (150 words) is cut after its eighth sentence,
+    dropping its last four sentences; the argument against (127 words) omits its heading line "VOTE NO ON
+    QUESTION 3" and is cut after its third sentence, dropping "Massachusetts voters deserve real choices, not a
+    system that rewards money and name recognition over community support. Vote No."
+  source: "Secretary of the Commonwealth of Massachusetts, Information for Voters: 2026 Ballot Questions (English), Question 3, pp. 10-11 (PDF dated 2026-08-06)"
+  url: "https://web.archive.org/web/20261019051145/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-10-19"
+- what: full text of the proposed law (Section 2A top-two nomination, joint governor/lieutenant governor papers, ballot party labels and noted party backing; Section 18 effective date January 1, 2028)
+  source: "Secretary of the Commonwealth, Information for Voters 2026, Question 3 full text, pp. 36-38"
+  url: "https://web.archive.org/web/20261019051145/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-10-19"
+- what: >-
+    legislative vote - none; a law proposed by initiative petition on which the Legislature took no vote before
+    May 6, 2026 (as the ballot question states). The guide prints a majority report of the Special Joint Committee
+    on Initiative Petitions recommending, on May 4, 2026, that the General Court take no action on the petition
+  source: "Secretary of the Commonwealth, Information for Voters 2026, Question 3 and Legislative Reports, pp. 10, 27-28"
+  url: "https://web.archive.org/web/20261019051145/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-10-19"
+- what: supporter (Coalition for Healthy Democracy, whose representative authored the official argument in favor) and opponent (Voter Rights MA, whose representative authored the official argument against)
+  source: "Secretary of the Commonwealth, Information for Voters 2026, Question 3 arguments"
+  url: "https://web.archive.org/web/20261019051145/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-10-19"
+- what: opponent (Massachusetts Republican Party; statement by its chair - "firmly opposes the All Party State Primary ballot question" and urges a "NO" vote)
+  source: "Massachusetts Republican Party, Mass GOP Opposes an All Party State Primary"
+  url: "https://web.archive.org/web/20260715191014/https://massgop.com/mass-gop-opposes-an-all-party-state-primary/"
+  date: "2026-07-15"
+- what: >-
+    opponents (the "No on 3" campaign, which the report says includes the AFL-CIO, several local SEIU chapters, the
+    American Federation of Teachers, the Massachusetts Democratic Party and local progressive groups); the report
+    also describes the Yes on 3 campaign. No statement of the Democratic Party's own was found in the archive
+  source: "WBUR, Mass. Democrats and unions launch campaign against all-party primary ballot question (2026-08-07)"
+  url: "https://web.archive.org/web/20260807114253/https://www.wbur.org/news/2026/08/07/all-party-primary-question-3-democrats-campaign"
+  date: "2026-08-07"
+- what: pass threshold (Art. 48, The Initiative, Part V, sec. 1 as rewritten by Art. 81, sec. 2 - "approved by voters equal in number to at least thirty per cent of the total number of ballots cast at such state election and also by a majority of the voters voting on such law")
+  source: "Massachusetts Legislature, Constitution of the Commonwealth of Massachusetts"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+- what: pass threshold cross-check ("a simple majority of voters must vote in the affirmative (yes). Further, at least 30% of voters who cast ballots in the election must have voted in favor of the question")
+  source: "Secretary of the Commonwealth, Guide to Statewide Ballot Questions 2025-26"
+  url: "https://web.archive.org/web/20261028121111/https://www.sec.state.ma.us/divisions/elections/download/getting-on-the-ballot/Guide-to-Statewide-Ballot-Questions-2025-26.pdf"
+  date: "2026-10-28"
+
+provenance:
+- what: framing and briefing (summary, effect of the law, fiscal statement, effective date) and the two sides' arguments
+  source: "Secretary of the Commonwealth, Information for Voters 2026, Question 3 and full text"
+  url: "https://web.archive.org/web/20261019051145/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-10-19"
+- what: opponents' points on California turnout and party nomination (legislative committee majority report)
+  source: "Secretary of the Commonwealth, Information for Voters 2026, Question 3 Majority Report"
+  url: "https://web.archive.org/web/20261019051145/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-10-19"
+- what: offices covered, current primary rules for unenrolled voters, and the campaigns' arguments
+  source: "WBUR, 2026-08-07"
+  url: "https://web.archive.org/web/20260807114253/https://www.wbur.org/news/2026/08/07/all-party-primary-question-3-democrats-campaign"
+  date: "2026-08-07"
+- what: opponents' view that parties lose the ability to select their own nominees
+  source: "Massachusetts Republican Party statement"
+  url: "https://web.archive.org/web/20260715191014/https://massgop.com/mass-gop-opposes-an-all-party-state-primary/"
+  date: "2026-07-15"

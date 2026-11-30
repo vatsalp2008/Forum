@@ -2,8 +2,17 @@ measure_id: co_a81
 title: "Colorado Amendment 81 — Law Enforcement Communication with Federal Immigration Authorities"
 year: 2026
 state: CO
+designation: "Amendment 81"
+election_date: "2026-11-03"
 topic: immigration
-split: test
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "55% of votes on the measure (initiated constitutional amendment that adds language)"
+  share: 55
+  source: "Colo. Const. art. V, sec. 1(4)(b); Blue Book: \"Passes with 55 percent of the vote\""
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -71,3 +80,101 @@ con_arguments:
   - "Fear of immigration consequences would erode trust between law enforcement and the communities they serve, discouraging people from reporting crimes, cooperating with investigations or seeking help."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints no separate title; the ballot title is the question below
+  ballot_question: |-
+    Shall there be an amendment to the Colorado Constitution requiring law enforcement to notify the department of homeland security when a person is charged with either a violent crime or any crime if the person has a prior felony conviction if law enforcement cannot determine that the person is lawfully present in the United States?
+  summary: |-
+    A “yes” vote on Amendment 81 requires law enforcement to notify federal immigration authorities after filing certain criminal charges against individuals who are not confirmed to be lawfully present.
+    A “no” vote on Amendment 81 maintains current law, which allows cooperation with federal immigration authorities in some criminal matters, but limits state and local law enforcement involvement in civil immigration enforcement.
+    Amendment 81 requires certified peace officers employed by a law enforcement agency, correctional officers, and district attorney personnel to notify the federal Department of Homeland Security (DHS) within 72 hours of charging someone with a crime if the charge is a crime of violence or if the individual has a prior felony conviction. The notification requirement applies if the charged individual is not lawfully present in the United States, or if their lawful status cannot be determined.
+    The measure applies to an individual charged with, but not yet convicted of, a crime of violence, which are crimes causing serious bodily harm or death to another person, or involving the use of a deadly weapon.
+    The measure also applies to individuals with any prior felony conviction, regardless of when it occurred, who are charged with any type of crime—including traffic violations, petty offenses, misdemeanors, and felonies.
+    In all cases, the measure applies once the individual is formally charged with a crime, not at the time of arrest, and before any legal process has determined whether they are guilty or innocent.
+  fiscal_note: |-
+    In state budget year 2026-27, state spending and workload will increase for agencies that employ law enforcement officers. Two departments require system updates: the Department of Revenue requires $50,000 to access federal databases and make programming changes, and the Department of Natural Resources requires $10,000 to update computer systems. The measure does not specify a funding source to pay for these costs and it is assumed that they will be paid from the General Fund.
+    Local law enforcement agencies, including police, district attorney offices, and Regional Transportation District officers, will have increased workload and potential spending. As with the state, the added workload involves determining a charged individual's immigration status and communicating with the federal government on affected cases. Because this determination happens after charges are filed, most of the workload will fall on district attorney offices.
+  arguments_for:
+  - >-
+    Violent individuals and repeat offenders residing in the United States
+    unlawfully should be reported to federal immigration authorities for further
+    enforcement action, which could include removal from the country. The measure
+    increases communication and coordination between Colorado law enforcement and
+    federal immigration authorities to identify individuals who may pose a threat to
+    public safety, without targeting those who are otherwise law-abiding and
+    contribute positively to society.
+  - >-
+    The measure creates a new uniform statewide standard for cooperation with
+    federal immigration authorities. Consistent requirements across jurisdictions
+    improve enforcement and reduce variation among local policies, thus improving
+    public safety and allowing the criminal justice system to work efficiently and
+    effectively in removing potential criminals from the country.
+  arguments_against:
+  - >-
+    The measure undermines the constitutional right to due process and the
+    presumption of innocence by requiring local law enforcement to report
+    individuals to DHS and Immigration and Customs Enforcement (ICE) before a court
+    determines whether the individual committed a crime. Criminal charges are
+    allegations, not findings of guilt, and individuals should not face potentially
+    life-altering immigration consequences, including deportation, before receiving
+    a fair trial. People who are legally present or who are found to not have
+    committed any crime could be swept up in immigration enforcement actions if they
+    are unable to prove their status in the measure’s strict 72-hour timeframe.
+  - >-
+    The measure is too broad to be enforced equitably and consistently, which erodes
+    trust between law enforcement and their communities. By failing to define key
+    terms such as “reasonable effort” or “lawful presence,” enforcement is left up
+    to the discretion of individual officers, who may rely on subjective
+    characteristics such as language spoken or personal appearance when deciding to
+    review a person’s legal status. This breakdown in trust may deter some
+    individuals from reporting crimes, cooperating with investigations, or seeking
+    assistance for fear of subjecting themselves or members of their community to
+    immigration enforcement.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Advance Colorado (leading the campaign in support)"
+  - "Brighter Colorado (registered issue committee in favor)"
+  - "Eagle County Republican Women Club (registered issue committee in favor)"
+  - "Independence Institute"
+  opponents:
+  - "Governor Jared Polis"
+  - "Colorado Democratic Party"
+  - "Colorado Communities First (registered issue committee opposed)"
+  - "The People’s No (registered issue committee opposed)"
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+  - "Watchdog for the People (registered issue committee opposed)"
+  - "ACLU of Colorado"
+  - "League of Women Voters of Colorado"
+  - "The Bell Policy Center"
+
+packet_provenance:
+- what: "ballot question (the ballot title; Colorado prints no separate title)"
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Quick Ballot Reference Guide and Title and Text of Amendment 81"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: "summary ('What Your Vote Means', 'What does the measure do?' and 'Which individuals are subject to notification?'; that section's sentence listing example crimes of violence omitted for length), official arguments for and against (all four, in full), and fiscal note ('Fiscal Impact of Amendment 81': first three sentences of 'State Spending' and of 'Local Government Spending'); the full booklet captured 2026-10-29 prints the same text"
+  source: "Blue Book, Amendment 81: Law Enforcement Communication with Federal Immigration Authorities (Legislative Council Staff measure page file)"
+  url: "https://web.archive.org/web/20261031231226/https://www.leg.colorado.gov/ballots/law-enforcement-communication-with-federal-immigration-authorities-2/files/blue-book"
+  date: "2026-10-31"
+- what: "ballot question cross-check, pass threshold (\"Requires 55% approval because it adds language to the state constitution\"), designated representatives, and registered issue committees in favor and opposed (Initiative #95)"
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: "opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists Amendment 81 under \"opposes\")"
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: "governor (Gov. Jared Polis: \"We already share information with the federal government and ICE for criminal investigations, this adds more duties to local law enforcement without more funding ...\", quoted from his PolisForColorado Facebook post on this year's ballot measures); Advance Colorado leading the campaign in support; Independence Institute (in favor) and ACLU of Colorado, League of Women Voters of Colorado and The Bell Policy Center (opposed), each with its published statement"
+  source: "Ballotpedia, Colorado Amendment 81 (2026), Support and Opposition, pre-election capture"
+  url: "https://web.archive.org/web/20261020183523/https://ballotpedia.org/Colorado_Amendment_81,_Notification_of_U.S._Department_of_Homeland_Security_for_Certain_Criminal_Charges_and_Immigration_Status_Initiative_(2026)"
+  date: "2026-10-20"
+- what: "Colorado Republican Party - no published position on Amendment 81 found in pre-election captures (homepage 2026-10-26; issue petitions page 2026-07-25)"
+  source: "Colorado Republican Party website (colorado.gop), homepage capture"
+  url: "https://web.archive.org/web/20261026054135/https://colorado.gop/"
+  date: "2026-10-26"

@@ -1,0 +1,225 @@
+measure_id: az_prop317
+title: "Arizona Proposition 317 — Drug cartels declared terrorist organizations"
+year: 2026
+state: AZ
+designation: "Proposition 317"
+election_date: "2026-11-03"
+topic: criminal-justice
+split: dev
+type: legislatively referred statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast thereon); the 60% rule in the same paragraph applies only to measures that approve a tax"
+  share: 50
+  source: "Ariz. Const. art. IV, pt. 1, sec. 1(5)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arizona is considering a policy that would declare in state law that drug
+  cartels, defined as ongoing groups whose members engage in human smuggling,
+  drug trafficking for profit or acts of terrorism under state law, are terrorist
+  organizations, and would require the state's homeland security department to
+  do everything within its authority to address the threat they pose. Should the
+  policy be enacted?
+briefing: >-
+  State law already defines acts of terrorism and separately punishes drug
+  trafficking and human smuggling. The state's homeland security department
+  mainly administers federal homeland security grants and is not a law
+  enforcement agency. The proposal would add a statute declaring that drug
+  cartels are terrorist organizations, defining a drug cartel as any ongoing
+  formal or informal association of people whose members engage in human
+  smuggling, drug trafficking for profit or any act of terrorism defined in state
+  law. It would direct the department to do everything within its authority to
+  address the threat cartels pose, with a threat defined as anything designed to
+  disturb, violate or harm constitutional rights or the public's safety, health
+  or welfare. It states that nothing in it supports a claim for asylum under
+  federal law. Its findings cite a public-safety crisis at the southern border
+  driven by cartels' human trafficking and fentanyl smuggling. It creates no new
+  crime or penalty and provides no money, and no official cost estimate was
+  published. Because voters would enact it, lawmakers could later change it only
+  by a three-fourths vote of each chamber and only to further its purpose.
+  Supporters say cartels act as terrorists and that the department should be
+  required to fight them whoever is in charge. Opponents say the declaration is
+  symbolic, that designating terrorist organizations is a federal matter, and
+  that the department has no law enforcement role.
+briefing_sources:
+- The legislative resolution placing the statute on the ballot, with its findings and the ballot's descriptive title and yes and no statements
+- The nonpartisan legislative staff analysis and the voter-protection notice printed in the state's official election guide
+- Arguments for and against printed in the official election guide
+- An official description of the state homeland security agency's functions, written about a nearly identical earlier bill
+- A legislative news release introducing the referral
+pro_arguments:
+- >-
+  Cartels smuggle people and fentanyl across the border, terrorize communities
+  and use the state's highways as a primary corridor; they act as terrorist
+  organizations, and state law should call them that.
+- >-
+  The law would require, not merely allow, the homeland security department to
+  do everything within its authority against cartels, so the state's response
+  would not depend on partisan politics or on who leads the department.
+- >-
+  Voters have already found that a public-safety crisis exists at the border,
+  and this declaration builds on that finding, putting the full weight of state
+  government behind protecting families from cartel violence and drugs.
+con_arguments:
+- >-
+  The declaration is symbolic: it creates no new crime, penalty or funding, so it
+  does nothing practical except add another item to a crowded ballot.
+- >-
+  Designating terrorist organizations is a federal function, and labeling cartels
+  as terrorists in order to deploy state resources is not a real solution to the
+  problems at the border.
+- >-
+  The state homeland security department is a grant-management office, not a law
+  enforcement agency, so ordering it to fight cartels misunderstands its role and
+  adds no real capability.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    PROPOSITION 317
+
+    REFERRED TO THE PEOPLE BY THE LEGISLATURE RELATING TO THE ARIZONA DEPARTMENT
+    OF HOMELAND SECURITY
+
+    OFFICIAL TITLE
+
+    AMENDING TITLE 41, CHAPTER 41, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING
+    SECTION 41-4256.
+  ballot_question: >-
+    DESCRIPTIVE TITLE
+
+    DECLARES THAT DRUG CARTELS ARE TERRORIST ORGANIZATIONS; DIRECTS THE ARIZONA
+    DEPARTMENT OF HOMELAND SECURITY TO DO EVERYTHING IN ITS AUTHORITY TO ADDRESS
+    DRUG CARTELS.
+
+    A “yes” vote shall have the effect of: (1) declaring drug cartels as terrorist
+    organizations and directing the Arizona Department of Homeland Security to do
+    everything in its authority to address threats posed by drug cartels; (2)
+    defining “drug cartel” to mean an ongoing formal or informal association of
+    persons engaged in human smuggling, drug trafficking, or any act defined as
+    terrorism under Arizona law; and (3) clarifying that this measure does not
+    support an alien’s asylum claim.
+
+    A “no” vote shall have the effect of maintaining the current laws relating to
+    terrorism and the Arizona Department of Homeland Security.
+  summary: >-
+    Proposition 317 would declare that drug cartels (associations of persons
+    engaging in human smuggling, drug trafficking for profit or any act of
+    terrorism) are terrorist organizations.
+
+    The proposition would:
+
+    1. Require the Arizona Department of Homeland Security to use all lawful means
+    available within its authority to address threats posed by drug cartels.
+
+    2. Declare that this proposition does not support an alien's claim for asylum
+    under federal law.
+
+    Notice: Pursuant to proposition 105 (1998), these measures cannot be changed in
+    the future if approved on the ballot except by a three-fourths vote of the
+    members of each house of the legislature and if the change furthers the purpose
+    of the original ballot measure, by an initiative petition or by referring the
+    change to the ballot.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    As a father of three, safety is one of my top issues of concern – and I know it
+    is for most Arizonans I speak to. Securing Arizona’s border and holding
+    criminals accountable is critical to public safety. There is no question that
+    the violent drug cartels operating along Arizona’s border constitute a grave
+    threat to the safety of Arizonans, law enforcement, the individuals they
+    smuggle, and the kids, teens, and communities harmed by the flow of fentanyl
+    and other drugs. These criminal cartels utilize our highway systems and some
+    have even made our state the primary corridor for their predatory acts of
+    terror against innocent people. In reality, these cartels are acting as
+    terrorist organizations.
+  arguments_against:
+  - >-
+    HCR 2055 – Label drug cartels as terrorist organizations. Needless to say, this
+    is a waste of our time and that of our legislators. It’s symbolic legislation
+    that does nothing other than to make the MAGA legislature feel warm and fuzzy.
+    The Governor vetoed a similar measure from the legislature, but our MAGA
+    wackadoodles would rather see it in black and white on a two-page, four-sided
+    ballot. Vote No on Proposition HCR 2055.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 32
+    no: 27
+    by_party: null
+  - chamber: Senate
+    yes: 16
+    no: 13
+    by_party: null
+  supporters: []
+  opponents:
+  - "Arizonans for Freedom"
+
+packet_provenance:
+- what: >-
+    ballot title (heading and official title) and ballot question (descriptive title and the yes and no
+    statements) from the pamphlet's Ballot Format page (p. 105); official summary = Analysis by Legislative Council
+    with the Proposition 105 notice printed beneath it (p. 102), complete
+  source: "Arizona Secretary of State, Arizona's General Election Guide: 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: ballot language cross-check (official title, descriptive title and yes/no statements match the pamphlet)
+  source: "Arizona Secretary of State, 2026 ballot language (official titles, descriptive titles and yes/no statements)"
+  url: "https://web.archive.org/web/20261028160156/https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf"
+  date: "2026-10-28"
+- what: >-
+    official arguments (pp. 103-104) - the pamphlet prints one argument on each side, both given: George Khalaf
+    (for), cut at a sentence boundary to 116 of 207 words; Timothy Everhard, Director, Arizonans for Freedom
+    (against), complete (73 words). Spelling and punctuation as printed
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: fiscal note - none; the pamphlet prints no fiscal impact statement for this referral, and no Joint Legislative Budget Committee fiscal note for HCR 2055 was found
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    legislative vote on HCR 2055 - House third reading 2025-02-26, 32-27 (1 not voting); Senate third reading
+    2025-06-27, 16-13 (1 not voting), on a second vote the same day after a 14-14 vote fell short. Totals from the
+    Legislature's bill status record (a live page; no archived copy shows the vote tallies); no pre-election source
+    giving a party breakdown was found, so by_party is null
+  source: "Arizona Legislature, Bill Status Inquiry, HCR 2055 (57th Legislature, 1st Regular Session)"
+  url: "https://apps.azleg.gov/BillStatus/BillOverview/83327"
+  date: "2025-06-27"
+- what: passage and filing dates (HCR 2055 as transmitted - passed the House 2025-02-26 and the Senate 2025-06-27, filed with the Secretary of State 2025-06-27)
+  source: "Arizona Legislature, HCR 2055 (57th Legislature, 1st Regular Session), transmitted version"
+  url: "https://web.archive.org/web/20260820001320/https://www.azleg.gov/legtext/57leg/1R/laws/hcr2055.pdf"
+  date: "2026-08-20"
+- what: >-
+    supporters and opponents - the only organization signing an official argument is Arizonans for Freedom
+    (against); the argument for was signed by an individual. No position by the state Democratic or Republican
+    party or the governor on this referral, and no committee registered for or against it, was found (the governor
+    vetoed a similar bill in 2023, which is not counted as a position on this measure)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: pass threshold (art. IV, pt. 1, sec. 1(5) - referendums become law when approved by a majority of the votes cast thereon; sixty percent only for a referendum to approve a tax)
+  source: "Arizona Legislature, Constitution of Arizona, art. IV, pt. 1, sec. 1"
+  url: "https://web.archive.org/web/20250206170135/https://www.azleg.gov/viewDocument/?docName=https://www.azleg.gov/const/4/1.p1.htm"
+  date: "2025-02-06"
+
+provenance:
+- what: framing and briefing (statute text, definitions, asylum clause, findings, legislative staff analysis, Proposition 105 notice, absence of an official cost estimate)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet (HCR 2055 text, Legislative Council analysis, Ballot Format)"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: the homeland security department's role (grant-management office, not a law enforcement agency) and opponents' arguments that a terrorist label is not a real solution or a state function
+  source: "Office of the Governor, veto letter on HB 2675 (a nearly identical 2023 bill), April 12, 2023"
+  url: "https://web.archive.org/web/20260820001320/https://azgovernor.gov/sites/default/files/veto_letter_hb2675_0.pdf"
+  date: "2026-08-20"
+- what: supporters' arguments (cartels as terrorists, smuggling corridor, required action regardless of politics, earlier voter findings on the border)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, argument for; Arizona House of Representatives news release, February 19, 2025"
+  url: "https://web.archive.org/web/20250622113636/https://www.azleg.gov/press/house/57LEG/1R/250219MONTENEGROHB2855HCR2055.pdf"
+  date: "2025-06-22"
+- what: opponents' argument that the declaration is symbolic and clutters the ballot
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, argument against"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"

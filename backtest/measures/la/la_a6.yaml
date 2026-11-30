@@ -1,0 +1,182 @@
+measure_id: la_a6
+title: "Louisiana Amendment No. 6 — Optional senior homestead exemption rising with age"
+year: 2026
+state: LA
+designation: "Amendment No. 6"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  let parishes and municipalities, if their own voters agree in a local
+  election, give homeowners aged 65 and older who qualify for the senior
+  assessment freeze an extra property tax exemption that grows with age, from
+  $6,000 to $30,000 of assessed value, on top of the existing homestead
+  exemption. Should the policy be enacted?
+briefing: >-
+  Louisiana's homestead exemption removes the first $7,500 of a home's
+  assessed value, about $75,000 of market value, from most parish property
+  taxes. Homeowners 65 and older whose adjusted gross income is at or below a
+  limit of about $100,000, adjusted for inflation, can also freeze their home's
+  assessed value; about 184,000 did so in a recent year. The proposal would let
+  each parish and municipality give these homeowners an extra exemption that
+  rises with age: $6,000 of assessed value from age 65, $12,000 from 69,
+  $18,000 from 73, $24,000 from 77 and $30,000 from 81, worth up to $300,000 of
+  market value. It would apply only where local voters agree in a separate
+  election, and no earlier than the start of the second calendar year after
+  the statewide vote. Surviving spouses no more than five years younger, and
+  homes held in trust, could qualify. Taxing bodies would have to absorb the
+  revenue reduction. A separate
+  proposal on the same ballot would raise the income limit to $150,000. The
+  legislature's fiscal office expects a significant but indeterminable drop in
+  local revenue where it is adopted, plus costs for assessors. Supporters say
+  the larger break would help older homeowners on shrinking incomes stay in
+  their homes, and places that cannot afford it need not offer it. Opponents
+  say special breaks drain money from local services and schools and shift
+  the tax burden onto fewer, often younger, homeowners.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The legislative fiscal office's fiscal note on the resolution, with state tax commission figures
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Many older homeowners live on fixed or shrinking incomes and struggle with
+  their bills, and a larger exemption would help them stay in homes they have
+  paid for.
+- >-
+  The exemption is entirely optional: each parish or municipality decides
+  whether to offer it, and local voters must agree before it takes effect.
+- >-
+  It reaches only seniors who already meet the income limit for the
+  assessment freeze, so the relief is limited to homeowners under an income
+  cap.
+con_arguments:
+- >-
+  Special property tax breaks erode the money available to local agencies and
+  school systems, and the fiscal office expects a significant drop where it is
+  adopted.
+- >-
+  Expanding senior exemptions worsens an uneven system in which neighbors with
+  similar homes can pay very different tax bills.
+- >-
+  The cost would shift onto fewer taxpayers, including younger homeowners who
+  may also struggle to pay their bills, while assessors face new costs.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to authorize parishes and municipalities to
+    extend an additional property tax exemption for property subject to the
+    homestead exemption that is owned and occupied by a person who is at least
+    sixty-five years of age and who qualifies for the special assessment level?
+    (Effective January 1, 2028) (Adds Article VII, Section 21(P))
+  summary: >-
+    Present Constitution exempts from certain property taxes the first $7,500
+    of the assessed valuation ($75,000 of fair market value) of a homestead.
+
+    Proposed Constitutional Amendment retains the present constitution and
+    authorizes parishes and municipalities to extend an additional property tax
+    exemption to property receiving the homestead exemption that is owned and
+    occupied by a person sixty-five (65) years of age or older who qualifies
+    for the special assessment level, in the following amounts (in addition to
+    the first $7,500 of the assessed valuation): (1) for a person aged
+    sixty-five (65) years of age but not yet sixty-nine (69) years of age, the
+    next $6,000 of the assessed valuation of the property ($60,000 of fair
+    market value); (2) for a person sixty-nine (69) years of age but not yet
+    seventy-three (73) years of age, the next $12,000 of the assessed valuation
+    of the property ($120,000 of fair market value); (3) for a person
+    seventy-three (73) years of age but not yet seventy-seven (77) years of
+    age, the next $18,000 of the assessed valuation of the property ($180,000
+    of fair market value); (4) for a person seventy-seven (77) years of age but
+    not yet eighty-one (81) years of age, the next $24,000 of the assessed
+    valuation of the property ($240,000 of fair market value); and (5) for a
+    person eighty-one (81) years of age and older, the next $30,000 of the
+    assessed valuation of the property ($300,000 of fair market value).
+  fiscal_note: >-
+    There may be indeterminable costs to parish assessors to implement a
+    multi-tier tax exemption where qualifying taxpayers transfer to new tiers
+    as they age, as this will require updated systems and possible data entry.
+    ... Proposed constitutional amendment will result in an indeterminable but
+    significant decrease in ad valorem tax revenues to local taxing authorities
+    to the extent that the exemptions are approved through local elections.
+    ... According to the 2025 Louisiana Tax Commission Annual Report, 184,329
+    taxpayers received the special assessment level on the basis of being aged
+    65 or older in 2025. As an illustrative example, if each of these
+    taxpayers’ homestead properties received only $1,000 in additional tax
+    exemptions above the homestead exemption (i.e., their homesteads are worth
+    $85,000), then at the statewide average millage of 105 mills, the total
+    statewide local revenue loss would equal approximately $19.4 M.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 93
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 34
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 6, Act 274 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 6). Trimmed at sentence boundaries to fit 250 words: the abstract and the last four paragraphs (surviving spouse eligibility; local implementation only if approved by a majority of the parish or municipal electors voting at an election called for that purpose; absorption of the revenue decrease with no reappraisal or millage adjustment; eligibility of trusts) are omitted. The proposition and act line are in ballot_question"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 274, House Bill No. 514, enrolled, Section 4; Section 2 sets the January 1, 2028 effective date; Section 3 sets the November 3, 2026 election)"
+  source: "Louisiana Legislature, Act No. 274 (HB 514), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193650/https://legis.la.gov/legis/ViewDocument.aspx?d=1476071"
+  date: "2026-11-01"
+- what: "fiscal note (Legislative Fiscal Office, HB 514 enrolled, May 21, 2026). Trimmed at sentence boundaries, omissions marked '...': the rest of the expenditure explanation, the sentence on how the decrease depends on owners' ages and home values, and the exemption table and per-home example are omitted"
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 514 (Enrolled)"
+  url: "https://web.archive.org/web/20261030040452/https://legis.la.gov/Legis/ViewDocument.aspx?d=1475571"
+  date: "2026-10-30"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: House final passage 04/20/2026, yeas 93, nays 0; Senate final passage 05/20/2026, 34 yeas and 0 nays; returned to the House without amendments. The roll calls (House sequence 583, Senate sequence 1088) list members by name with no party breakdown"
+  source: "Louisiana Legislature, HB514 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261005230637/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB514&sbi=y"
+  date: "2026-10-05"
+- what: "supporters and opponents - none found: archived pre-election pages of the state Republican and Democratic parties and the governor showed no position, and the nonpartisan guide used for the arguments makes no recommendation"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: current homestead exemption and senior assessment freeze, income limit, the separate income-limit proposal, local-election requirement, earliest start, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: exemption amounts by age, surviving spouses, trusts, absorption of the revenue reduction, effective date
+  source: "Louisiana Legislature, Act No. 274 (HB 514), 2026 Regular Session; Secretary of State statement for No. 6"
+  url: "https://web.archive.org/web/20261101193650/https://legis.la.gov/legis/ViewDocument.aspx?d=1476071"
+  date: "2026-11-01"
+- what: fiscal effects (significant, indeterminable local revenue decrease; assessor costs; number of seniors using the freeze)
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 514 (Enrolled)"
+  url: "https://web.archive.org/web/20261030040452/https://legis.la.gov/Legis/ViewDocument.aspx?d=1475571"
+  date: "2026-10-30"

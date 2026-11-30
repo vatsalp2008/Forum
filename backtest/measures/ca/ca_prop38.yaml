@@ -2,8 +2,17 @@ measure_id: ca_prop38
 title: "California Proposition 38 — Bonds for Immunology and Immunotherapy Medical Research"
 year: 2026
 state: CA
+designation: "Proposition 38"
+election_date: "2026-11-03"
 topic: healthcare
-split: test
+split: dev
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. II, sec. 10(a)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -75,3 +84,144 @@ con_arguments:
   - "The promise that it will pay for itself is speculative, because universities rarely bring therapies to market on their own, and the financial rewards of publicly funded research generally go to private companies rather than back to the state treasury."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "AUTHORIZES BONDS FOR IMMUNOLOGY MEDICAL RESEARCH. INITIATIVE STATUTE."
+  ballot_question: |-
+    Authorizes $8.4 billion in general obligation bonds for immunology and immunotherapy research, half to a single University of California-affiliated nonprofit medical research institute, half to research grants. Fiscal Impact: Increased state cost of $500 million to $600 million annually for about 20 years to repay the research bond, with some or all of the cost offset if the funded research generates revenue.
+    Supporters: Michael J. Fox Foundation; Alzheimer’s Los Angeles; Kidney Cancer Assoc; American Nurses Assoc\CA
+    Opponents: Robert M Kaplan Ph.D.
+  summary: |-
+    OFFICIAL TITLE AND SUMMARY PREPARED BY THE ATTORNEY GENERAL
+    Authorizes $8.4 billion in state general obligation bonds for immunology and immunotherapy research (technologies that use body’s immune system to treat disease), with half dedicated to cancer, heart disease, and Alzheimer’s disease.
+    Allocates funds equally between (1) a single University of California-affiliated nonprofit medical research institute, and (2) research grants for public or nonprofit universities and institutions.
+    Requires funding recipients to sell technology and drugs derived from research in California for 20% below national average price.
+    Appropriates money from General Fund to repay bonds; General Fund receives 10% of licensing royalties until bonds are repaid.
+    ANALYSIS BY THE LEGISLATIVE ANALYST
+    PROPOSAL
+    New Bond for Specified Medical Research. Proposition 38 allows the state to issue an $8.4 billion general obligation bond for research in immunology and immunotherapy. Immunology is the study of the body’s immune system and how it protects the body from abnormal cells and other causes of disease. Immunotherapy develops treatments that help the immune system fight diseases more effectively. The measure requires that at least $4.2 billion of the bond funds be used for immunology research on cancer, heart disease, and Alzheimer’s disease. No more than 2 percent of total bond funds may be used for state administrative costs. Payments on the bond would come from the state General Fund.
+  fiscal_note: |-
+    SUMMARY OF LEGISLATIVE ANALYST'S ESTIMATE OF NET STATE AND LOCAL GOVERNMENT FISCAL IMPACT: Increased state cost of $500 million to $600 million annually for about 20 years to repay the medical research bond. The state could recover part or all of this cost in subsequent decades if the funded research leads to discoveries that generate revenue.
+    Increased State Cost of $500 Million to $600 Million Annually for About 20 Years to Repay the Bond. The state General Fund cost to repay the bond would be $500 million to $600 million annually for about 20 years. The annual cost would be about one-quarter of 1 percent (0.25 percent) of the state’s total General Fund budget.
+    Potential State Revenue From Research Discoveries. The state could receive revenue from research funded by Proposition 38. The amount of revenue is uncertain but could be significant.
+  arguments_for:
+  - >-
+    YES ON PROP. 38—TO CURE AND PREVENT DISEASES THROUGH LIFE-SAVING IMMUNOLOGY
+    RESEARCH PROP. 38 accelerates development of breakthrough treatments and cures
+    for the diseases that impact nearly every family. At least half of all funds are
+    specifically dedicated to cancer, heart disease and Alzheimer’s research.
+    “Immunology harnesses the body’s immune system to detect and stop diseases.
+    Today, breakthrough immunotherapies are already curing cancers like melanoma,
+    lung cancer and leukemia. Promising research is underway to prevent diseases
+    including Parkinson’s, heart disease, diabetes and more.” —Mark Davis, Ph.D.,
+    Member of the National Academy of Sciences and the National Academy of Medicine
+  - >-
+    HELPS OFFSET FEDERAL FUNDING CUTS TO MEDICAL RESEARCH Massive federal funding
+    cuts and uncertainty are disrupting vitally needed medical research at nonprofit
+    research institutes and universities, delaying progress toward life-saving
+    cures. PROP. 38 creates a stable source of funding for breakthrough immunology
+    research. All funds are dedicated exclusively to California-based nonprofit
+    universities and research institutes— helping California lead the nation in
+    medical innovation, fostering collaboration among top scientists and
+    universities, and creating tens of thousands of good-paying jobs.
+  - >-
+    LOWERS HEALTHCARE COSTS FOR CALIFORNIANS Any cure or immunotherapy developed
+    through PROP. 38 must be provided to California patients at a 20% DISCOUNT.
+    Preventing and curing the most pressing diseases will also reduce long-term
+    healthcare expenses and save the state and families tens of billions of dollars
+    in avoided medical expenses. STRONG ACCOUNTABILITY & TAXPAYER PROTECTIONS PROP.
+    38 is designed to pay for itself WITH NO NET COST TO THE STATE OR TAXPAYERS. Ten
+    percent of revenue from the licensing of successful immunotherapies must be
+    returned to California to offset the costs of the bond, including interest.
+  arguments_against:
+  - >-
+    First, the proposition continues the use of ballot initiatives to direct
+    research funding toward selected topics. California has already created separate
+    funding programs for stem cell research and precision medicine. This measure
+    would add another highly focused program. Research priorities should be
+    established through scientific review and public health planning—not by election
+    campaigns. Cancer, Alzheimer’s disease, and heart disease deserve attention, but
+    so do mental illness, kidney disease, eye diseases, and many other conditions.
+    Ballot-box science inevitably favors the most visible topics rather than the
+    greatest scientific opportunities or public health needs.
+  - >-
+    Second, borrowing is an inappropriate way to finance scientific research.
+    According to the Legislative Analyst’s Office, the bonds authorized by this
+    measure would obligate taxpayers to $500 million in annual debt payments for
+    about 25 years. Bonds are commonly used for highways, schools, and other
+    long-lived infrastructure with predictable benefits. Scientific research is
+    different. Discoveries often require decades before they improve patient care,
+    and many promising lines of investigation never produce marketable treatments.
+  - >-
+    Third, the proposition assumes that successful discoveries will generate
+    revenues to offset state costs. In reality, universities rarely commercialize
+    new therapies on their own. Publicly funded research lays the scientific
+    foundation, but private companies typically invest the far greater resources
+    required for product development, clinical testing, manufacturing, and
+    regulatory approval. The public benefits are real, but they generally do not
+    flow back to the state treasury.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Governor Gavin Newsom"
+  - "California Democratic Party"
+  - "California Republican Party"
+  - "YES on 38: Californians for Life-Saving Immunology Research and Cures (registered campaign committee)"
+  - "Alzheimer’s Los Angeles (signer of the official argument in favor; on the ballot label)"
+  - "ALS Association (signer of the official argument in favor)"
+  - "Kidney Cancer Association (signer of the official argument in favor; on the ballot label)"
+  - "The Michael J. Fox Foundation for Parkinson’s Research (signer of the rebuttal; on the ballot label)"
+  - "American Nurses Association\\California (signer of the rebuttal; on the ballot label)"
+  opponents:
+  - "Robert M Kaplan, Ph.D. (signer of the official argument against; on the ballot label)"
+  - "No on Proposition 38 (registered campaign committee)"
+  - "League of Women Voters of California"
+  - "Howard Jarvis Taxpayers Association"
+
+packet_provenance:
+- what: "ballot title and ballot label (condensed title and summary with fiscal impact, then the Supporters and Opponents lists), as reproduced in the guide's Quick Reference Guide; the page prints the label as one paragraph, split here only before the two list labels; identical text in the 2026-09-16 capture"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Quick Reference Guide, Proposition 38"
+  url: "https://web.archive.org/web/20261015235159/https://voterguide.sos.ca.gov/quick-reference-guide/38.htm"
+  date: "2026-10-15"
+- what: "ballot label rule (condensed title and summary, then 'Supporters:' and 'Opponents:' lists taken from the ballot-argument signers, or 'None submitted')"
+  source: "California Elections Code sec. 9051(c)"
+  url: "https://web.archive.org/web/20251206073441/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051"
+  date: "2025-12-06"
+- what: "summary part 1 (Official Title and Summary prepared by the Attorney General) and the fiscal note's first line (summary of the Legislative Analyst's estimate)"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 38, Official Title and Summary"
+  url: "https://web.archive.org/web/20261101205442/https://voterguide.sos.ca.gov/propositions/38/title-summary.htm"
+  date: "2026-11-01"
+- what: "summary part 2 (Legislative Analyst's Proposal section, first paragraph only) and fiscal note (Fiscal Effects: first paragraph without its last sentence, and the first two sentences of 'Potential State Revenue From Research Discoveries')"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 38, Analysis by the Legislative Analyst"
+  url: "https://web.archive.org/web/20261101205441/https://voterguide.sos.ca.gov/propositions/38/analysis.htm"
+  date: "2026-11-01"
+- what: "official arguments for and against, excerpted at sentence boundaries (each excerpt at most 120 words; rebuttals not used), and their signers; the argument in favor's first excerpt keeps its quotation's attribution"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 38, Arguments and Rebuttals"
+  url: "https://web.archive.org/web/20261101205442/https://voterguide.sos.ca.gov/propositions/38/arguments-rebuttals.htm"
+  date: "2026-11-01"
+- what: "supporter quote (Gov. Gavin Newsom: \"Prop 38 will support life-saving medical research ... Vote YES on Prop 38!\")"
+  source: "Ballotpedia, California Proposition 38 (2026), Arguments in support"
+  url: "https://web.archive.org/web/20261029054907/https://ballotpedia.org/California_Proposition_38,_Immunology_and_Immunotherapy_Research_Funding_Initiative_(2026)"
+  date: "2026-10-29"
+- what: "registered campaign committees for and against (Campaign finance section, from Cal-Access filings), and the statewide groups listed with their own published statements or voter-guide text; League of Women Voters of California and Howard Jarvis Taxpayers Association (opposed)"
+  source: "Ballotpedia, California Proposition 38 (2026), pre-election capture"
+  url: "https://web.archive.org/web/20261029054907/https://ballotpedia.org/California_Proposition_38,_Immunology_and_Immunotherapy_Research_Funding_Initiative_(2026)"
+  date: "2026-10-29"
+- what: "supporter (California Democratic Party 2026 Propositions: \"38 YES\")"
+  source: "California Democratic Party, 2026 Proposition Endorsements (PDF)"
+  url: "https://web.archive.org/web/20261030214330/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-.pdf"
+  date: "2026-10-30"
+- what: "supporter (California Republican Party, 2026 CRP Endorsements: \"Prop 38: Support\")"
+  source: "California Republican Party, Endorsements page"
+  url: "https://web.archive.org/web/20261031233904/https://cagop.org/endorsements/"
+  date: "2026-10-31"
+- what: "governor (Newsom's campaign released his positions; he plans to vote for Proposition 38)"
+  source: "San Francisco Chronicle, Here's how Newsom is voting on California's propositions (Oct. 9, 2026)"
+  url: "https://web.archive.org/web/20261027160303/https://www.sfchronicle.com/politics/article/gavin-newsom-ballot-propositions-22470170.php"
+  date: "2026-10-27"
+- what: "pass threshold (approved by a majority of votes cast thereon; takes effect the fifth day after the statement of vote is filed)"
+  source: "California Constitution, art. II, sec. 10"
+  url: "https://web.archive.org/web/20260713015159/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&division=&title=&part=&chapter=&article=II"
+  date: "2026-07-13"

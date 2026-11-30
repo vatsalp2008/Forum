@@ -2,8 +2,17 @@ measure_id: mt_ci133
 title: "Montana CI-133 — Fundamental Right to Initiative and Referendum"
 year: 2026
 state: MT
+designation: "CI-133"
+election_date: "2026-11-03"
 topic: elections-voting
-split: test
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority voting thereon)"
+  share: 50
+  source: "Mont. Const. art. XIV, sec. 9(3)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -74,3 +83,60 @@ con_arguments:
   - "It would make it easier for well-funded and out-of-state interests using paid signature gatherers to buy the laws they want, while making it harder for elected lawmakers to fix problems or improve the initiative process."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: |-
+    CONSTITUTIONAL INITIATIVE NO. 133
+    A CONSTITUTIONAL AMENDMENT PROPOSED BY INITIATIVE PETITION
+  ballot_question: |-
+    The Montana constitution reserves to the people the powers of initiative and referendum. CI-133 amends the constitution to secure this fundamental right from interference by the government. Specifically, CI-133 requires impartial, predictable, open, and timely processes for ballot issues. Petitions and ballot statements must be approved within 90 days of the initial submission, and legal challenges to ballot qualification must be resolved before the deadline for finalizing ballots. CI-133 requires the state to allow ample time for signature gathering, prohibits disqualification of petitions because of minor or technical issues, allows voters to withdraw their signatures if they so choose, and prohibits the use of government resources to support or oppose a ballot measure.
+    [] YES on Constitutional Amendment CI-133
+    [] NO on Constitutional Amendment CI-133
+  summary: >-
+    The Montana constitution reserves to the people the powers of initiative and
+    referendum. CI-133 amends the constitution to secure this fundamental right
+    from interference by the government. Specifically, CI-133 requires
+    impartial, predictable, open, and timely processes for ballot issues.
+    Petitions and ballot statements must be approved within 90 days of the
+    initial submission, and legal challenges to ballot qualification must be
+    resolved before the deadline for finalizing ballots. CI-133 requires the
+    state to allow ample time for signature gathering, prohibits
+    disqualification of petitions because of minor or technical issues, allows
+    voters to withdraw their signatures if they so choose, and prohibits the use
+    of government resources to support or oppose a ballot measure.
+  fiscal_note: null
+  arguments_for: null       # in the 2026 Voter Information Pamphlet, which could not be retrieved (see packet_provenance)
+  arguments_against: null
+
+cues:
+  legislative_vote: null    # citizen initiative
+  supporters:
+  - "Montanans Decide"
+  opponents: []
+
+packet_provenance:
+- what: 'ballot title and ballot question (the ballot statement with the two vote lines, as set out for the ballot), and summary (Montana prints no separate summary; the ballot statement is the official explanation, repeated without the vote lines); PDF dated Mar. 5, 2026, with the complete text'
+  source: "Montana Secretary of State, Ballot Language for Constitutional Initiative No. 133 (CI-133)"
+  url: "https://web.archive.org/web/20260402213615/https://sosmt.gov/wp-content/uploads/wpfd/preview_files/CI-133(ba9d97da675a9f26f24b5f9e333b35b7).pdf"
+  date: "2026-04-02"
+- what: 'qualification (CI-133, Ballot Issue #8, qualified for the 2026 general election ballot on 8/17/2026; submitters Claudia Clifford and Theresa Kendrick)'
+  source: "Montana Secretary of State, Proposed 2026 Ballot Issues page"
+  url: "https://web.archive.org/web/20261010191005/https://sosmt.gov/elections/ballot_issues/proposed-2026-ballot-issues/?ref=missoula-commons.com"
+  date: "2026-10-10"
+- what: 'fiscal note - none; the official ballot language carries no fiscal statement, and no separate fiscal note was retrieved'
+  source: "Montana Secretary of State, Ballot Language for Constitutional Initiative No. 133 (CI-133)"
+  url: "https://web.archive.org/web/20260402213615/https://sosmt.gov/wp-content/uploads/wpfd/preview_files/CI-133(ba9d97da675a9f26f24b5f9e333b35b7).pdf"
+  date: "2026-04-02"
+- what: 'official arguments - not retrieved, so both argument fields are null; the arguments and rebuttals are in the 2026 Voter Information Pamphlet, which this page links, but the pamphlet PDF has no Internet Archive capture and sosmt.gov blocks automated requests'
+  source: "Montana Secretary of State, Voter Information Pamphlet page"
+  url: "https://web.archive.org/web/20261102121626/https://sosmt.gov/elections/vip/?_hsenc=p2ANqtz-8qdFsnaxOCQiJ0fF4K2NkMj8e2Dca2VR1N2N10cKZvCkJIGUIYmQcvm_0-YYlKfInLJRvSsBJUwzcNepc_-zj2MtmEO5LdmpHJtsyl1EHKBiUewHA&_hsmi=40026275&utm_content=40026275&utm_source=hs_email&utm_medium=email"
+  date: "2026-11-02"
+- what: 'supporter (Montanans Decide, "the group supporting the initiative"); the article names no opposing group, and no published position on CI-133 was found for the Montana Democratic Party, the Montana Republican Party or Governor Gianforte'
+  source: "Montana Free Press, Understanding Montana's 2026 ballot measures (Oct. 13, 2026)"
+  url: "https://web.archive.org/web/20261015040247/https://montanafreepress.org/2026/10/13/ballot-initiatives-montana-election/"
+  date: "2026-10-15"
+- what: 'pass threshold (art. XIV, sec. 9(3): "If approved by a majority voting thereon, it shall become a part of the constitution")'
+  source: "Montana Legislature, Montana Code Annotated 2023, Constitution of the State of Montana, Article XIV, Section 9"
+  url: "https://web.archive.org/web/20260112170118/https://archive.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html"
+  date: "2026-01-12"

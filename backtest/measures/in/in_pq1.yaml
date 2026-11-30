@@ -1,0 +1,188 @@
+measure_id: in_pq1
+title: "Indiana Public Question 1 — Denial of bail for dangerous defendants"
+year: 2026
+state: IN
+designation: "Public Question 1"
+election_date: "2026-11-03"
+topic: criminal-justice
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (ratified by a majority of the electors voting on the amendment)"
+  share: 50
+  source: "Ind. Const. art. 16, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Indiana is considering a policy that would amend the state constitution to
+  let courts deny bail to a person charged with any crime, not only murder or
+  treason, when the proof is evident or the presumption strong and the state
+  proves by clear and convincing evidence that no release conditions will
+  reasonably protect the safety of any other person or the community.
+  Should the policy be enacted?
+briefing: >-
+  Indiana's constitution now says that every offense other than murder or
+  treason is bailable by sufficient sureties; murder and treason are not
+  bailable when the proof is evident or the presumption strong. Judges can set
+  conditions of release, but they cannot hold a person charged with any other
+  crime without bail, even when they think the person is dangerous. The
+  proposal would add that offenses are bailable unless the accused poses a
+  substantial risk to any other person or the community, and that bail may be
+  denied for any offense if the proof is evident or the presumption strong and
+  the state proves by clear and convincing evidence that no release conditions
+  would reasonably protect others. A companion law would add due-process
+  protections in statute if the change is ratified. No official cost estimate
+  was published, and the change would take effect once a majority of those
+  voting on it ratify it. Supporters say judges should be able to hold
+  defendants who pose a serious threat, and that a hearing with evidence and
+  written findings is fairer than setting bail too high for poor defendants to
+  pay. Opponents say the change is not limited to violent charges and would let
+  people who have not been convicted be jailed for weeks or months based on
+  predictions about future risk.
+briefing_sources:
+- The joint resolution proposing the amendment and the statute setting its ballot wording
+- The state election division's summary of election legislation, including the amendment and its ballot question
+- Nonpartisan news coverage of the legislative debate
+- A civil liberties group's explainer and a legislative sponsor's statement presenting the two sides
+pro_arguments:
+- >-
+  Under the current constitution, judges must allow bail for nearly every charge
+  even when they believe the defendant poses a serious danger to victims or the
+  community.
+- >-
+  Setting very high money bail to keep a dangerous defendant in jail hits poor
+  defendants hardest; a hearing with evidence and written findings is more
+  consistent and accountable.
+- >-
+  Detention would be limited to cases where the proof is strong and the state
+  shows by clear and convincing evidence that no release conditions can protect
+  others, as many states allow.
+con_arguments:
+- >-
+  The change is not limited to violent crimes, so people accused of lesser
+  offenses could be held before trial based on a court's view of who they are.
+- >-
+  Jailing people who have not been convicted for weeks or months can cost them
+  jobs, housing and time with family, undermining the presumption of innocence.
+- >-
+  Predictions about who is dangerous are uncertain and can reflect bias, so
+  expanded detention could fall hardest on marginalized communities.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Currently, under the Constitution of the State of Indiana, a person charged
+    with murder or treason is not entitled to be released on bail if the proof is
+    evident or the presumption strong. Shall the Constitution of the State of
+    Indiana be amended to provide that a person charged with an offense other
+    than murder or treason is not entitled to bail if: (1) the proof is evident or
+    the presumption strong; and (2) the state proves by clear and convincing
+    evidence that no release conditions will reasonably protect the safety of any
+    other person or the community. (This question concerns Article 1, Section 17
+    of the Constitution of the State of Indiana.)
+  summary: >-
+    In 2023 and 2025 the General Assembly adopted a joint resolution proposing to
+    amend Article 1, Section 17 of the Constitution of the State of Indiana to
+    change the standard for who is eligible for bail after being charged with a
+    crime. The amendment would allow the court to restrict bail to a person
+    charged with a crime when the accused poses a substantial risk to any other
+    person or the community. An offense other than murder or treason shall not be
+    bailable if: (1) the proof is evident or the presumption strong; and (2) the
+    state proves by clear and convincing evidence that no release conditions will
+    reasonably protect the safety of any other person or the community. This
+    proposed amendment has been agreed to by the 123rd and 124th General
+    Assembly. Therefore, the next step to amend the state constitution is to
+    submit the proposed amendment to the state's voters for ratification. The
+    amendment will take effect if ratified by a majority of the state's voters
+    voting on the amendment as a public question on the ballot at the November 3,
+    2026, general election.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 43
+    no: 2
+    by_party: null
+  - chamber: House
+    yes: 75
+    no: 11
+    by_party: null
+  supporters:
+  - "Governor Mike Braun"
+  - "Indiana Prosecuting Attorneys Council"
+  opponents:
+  - "ACLU of Indiana"
+  - "Indiana Public Defender Council"
+
+packet_provenance:
+- what: ballot question (printed under the heading "Public Question #1"; Indiana prints no separate ballot title), summary (the Election Division's explanation, "Limitations on the Right to Bail", first two paragraphs, verbatim) and pass threshold
+  source: "Indiana Election Division (Secretary of State), 2026 Indiana Election Legislative Summary, Indiana Constitutional Amendments section (PDF dated 2026-05-06)"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: ballot question cross-check (the form of Public Question #1 prescribed by Senate Enrolled Act 3, P.L. 4-2026, Section 1(b))
+  source: "Indiana General Assembly, Senate Enrolled Act No. 3 (2026)"
+  url: "https://web.archive.org/web/20260327000712/https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0003/SB0003.04.ENRH.pdf"
+  date: "2026-03-27"
+- what: amendment text (Senate Enrolled Joint Resolution 1, agreeing to the amendment of Article 1, sec. 17 first agreed to in 2023; additions read from the bold type)
+  source: "Indiana General Assembly, Senate Enrolled Joint Resolution No. 1 (2026)"
+  url: "https://web.archive.org/web/20260219112358/https://iga.in.gov/pdf-documents/124/2026/senate/resolutions/SJ0001/SJ0001.04.ENRH.pdf"
+  date: "2026-02-19"
+- what: legislative vote, Senate (Roll Call 43, 2026-01-22, SJR 1 third reading - 43 yea, 2 nay, 2 excused, 2 not voting); the roll call gives no party breakdown
+  source: "Indiana Senate, Roll Call 43, SJR 1"
+  url: "https://web.archive.org/web/20260205071723/https://iga.in.gov/pdf-documents/124/2026/senate/resolutions/SJ0001/rollcalls/SJ0001.43_S.pdf"
+  date: "2026-02-05"
+- what: >-
+    legislative vote, House (final passage 75-11 on 2026-02-16, as reported the next day; the House roll call
+    PDF, Roll Call 244, has no usable archive capture, so the count is taken from this report). by_party is null
+    because no roll call record with parties was available; the report says all 11 no votes came from Democrats
+  source: "Indiana Capital Chronicle, Indiana bail amendment clears General Assembly, sending detention question to November ballot (2026-02-17)"
+  url: "https://web.archive.org/web/20260217123914/https://indianacapitalchronicle.com/2026/02/17/indiana-bail-amendment-clears-general-assembly-sending-detention-question-to-november-ballot/"
+  date: "2026-02-17"
+- what: fiscal note - none found; the archived documents for SJR 1 (2026) include no fiscal note, and the Election Division's summary has no fiscal statement
+  source: "Indiana Election Division, 2026 Indiana Election Legislative Summary"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: official arguments - none; Indiana publishes no official arguments for or against constitutional amendments
+  source: "Indiana Election Division, 2026 Indiana Election Legislative Summary"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: supporter (Governor Braun; "Governor Braun supports amending the constitution to allow for preventative detention along with meaningful safeguards focused on violent offenders")
+  source: "Office of the Governor of Indiana, Freedom & Opportunity Agenda 2.0 (PDF dated 2026-01-14)"
+  url: "https://web.archive.org/web/20260115205938/https://www.in.gov/gov/files/Freedom-and-Opportunity-Agenda-2_0-7.pdf"
+  date: "2026-01-15"
+- what: supporter and opponent testimony on SJR 1 in the House Judiciary Committee (Indiana Prosecuting Attorneys Council in support; Indiana Public Defender Council, Strength Over Struggle, Inc. and the ACLU in opposition)
+  source: "Indiana Office of Court Services, Legislative Update, Constitutional amendment concerning bail (2026-02-13)"
+  url: "https://web.archive.org/web/20260511202045/https://legislativeupdate.courts.in.gov/2026/02/13/constitutional-amendment-concerning-bail-2/"
+  date: "2026-05-11"
+- what: opponent (ACLU of Indiana campaign page on Public Question 1, last updated 2026-10-20; its legislative tracker lists SEJR 1 with "Position - Oppose")
+  source: "ACLU of Indiana, Welcome to the Era of Presumed Guilt: Public Question 1"
+  url: "https://web.archive.org/web/20261024014720/https://www.aclu-in.org/campaigns-initiatives/presumption-of-innocence-is-on-the-ballot-this-november-public-question-1/"
+  date: "2026-10-24"
+
+provenance:
+- what: framing and briefing (current and amended text of Article 1, sec. 17)
+  source: "Senate Enrolled Joint Resolution No. 1 (2026), archived 2026-02-19"
+  url: "https://web.archive.org/web/20260219112358/https://iga.in.gov/pdf-documents/124/2026/senate/resolutions/SJ0001/SJ0001.04.ENRH.pdf"
+  date: "2026-02-19"
+- what: ratification rule and ballot wording
+  source: "Indiana Election Division, 2026 Indiana Election Legislative Summary"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: companion due-process statute, supporters' arguments (sponsor's floor remarks on high money bail, findings, other states) and opponents' concerns about marginalized communities
+  source: "Indiana Capital Chronicle, 2026-02-17"
+  url: "https://web.archive.org/web/20260217123914/https://indianacapitalchronicle.com/2026/02/17/indiana-bail-amendment-clears-general-assembly-sending-detention-question-to-november-ballot/"
+  date: "2026-02-17"
+- what: supporters' argument that judges cannot now deny bail to dangerous defendants
+  source: "Indiana House Republicans, Rep. Jeter: Ballot question aims to improve public safety (2026-10-21)"
+  url: "https://web.archive.org/web/20261022055201/https://www.indianahouserepublicans.com/news/press-releases/rep.-jeter-ballot-question-aims-to-improve-public-safety/"
+  date: "2026-10-22"
+- what: opponents' arguments (not limited to violent crimes, detention based on predicted risk, weeks or months in jail before conviction, bias)
+  source: "ACLU of Indiana, Public Question 1 page"
+  url: "https://web.archive.org/web/20261024014720/https://www.aclu-in.org/campaigns-initiatives/presumption-of-innocence-is-on-the-ballot-this-november-public-question-1/"
+  date: "2026-10-24"

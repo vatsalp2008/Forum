@@ -2,8 +2,17 @@ measure_id: ri_q3
 title: "Rhode Island Question 3 — $100 Million in Bonds for Economic Development"
 year: 2026
 state: RI
+designation: "Question 3"
+election_date: "2026-11-03"
 topic: other
-split: test
+split: dev
+type: bond issue
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a project is approved if a majority of the people voting on the proposition vote to approve it)"
+  share: 50
+  source: "R.I. Const. art. VI, sec. 16; P.L. 2026, ch. 084, art. 5, sec. 3"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -77,3 +86,79 @@ con_arguments:
   - "The grants amount to handouts to selected businesses, and established sites like Quonset, which already produces about $7 billion a year in economic output, should not need more state help."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "3. ECONOMIC DEVELOPMENT - $100,000,000"
+  ballot_question: |-
+    Shall the act passed by the General Assembly at the January 2026 session, allowing the State of Rhode Island to issue bonds, refunding bonds, and temporary notes to pay for the projects listed below, be approved, and the State be allowed to issue these bonds, refunding bonds, and temporary notes as outlined in the law?
+    3. ECONOMIC DEVELOPMENT - $100,000,000
+    To fund site development and growth industry infrastructure for economic development purposes, to be allocated as follows:
+    a. Site Development - $55,000,000
+    b. Growth Industry Infrastructure - $45,000,000
+    Approve
+    Reject
+  summary: |-
+    Explanation and purpose of Question 3:
+    a) Site Development - $55,000,000
+    Approval of this bond will provide fifty-five million dollars ($55,000,000) to support land acquisition or assembly, environmental remediation, infrastructure and utility installation, site preparation or development, and project investments. Eligible uses include, but are not limited to, large-scale industrial site development, improvements within the Quonset Business Park, and land acquisition, preparation, and project investments within the I-195 District.
+    b) Growth Industry Infrastructure - $45,000,000
+    Approval of this bond will provide forty-five million dollars ($45,000,000) to support infrastructure, facilities, projects, and investments related to Rhode Island’s ocean, defense, life sciences, data analytics/cybersecurity, and related industries. Eligible uses include, but are not limited to, water-based test ranges, onshore ocean- or defense-related innovation and production facilities, and investments that advance businesses and job growth in the life sciences.
+    Your vote to “Approve” means that you support the State issuing $100,000,000 in general obligation bonds for economic development purposes.
+    Your vote to “Reject” means that you are against the State issuing $100,000,000 in general obligation bonds for economic development purposes.
+    Useful life:
+    The useful life of projects is estimated to be a minimum of 50 years.
+    Project timetable:
+    Projects funded by this bond are anticipated to begin in mid to late 2027 with many being undertaken within five years.
+  fiscal_note: |-
+    How much money will be borrowed? $100,000,000
+    Total cost: PROJECT COSTS: Principal $99,600,000; Interest** $60,241,815. COST OF ISSUANCE*: Principal $400,000; Interest** $241,935. TOTAL PROJECT AND ISSUANCE COSTS: Principal $100,000,000; Interest** $60,483,750; Total Costs $160,483,750.
+    * Cost of issuance estimated at 0.4% of principal issued.
+    ** Assumes an interest rate of 5%, with bonds amortized with level payments over 20 years.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 65
+    no: 10
+    by_party: null
+  - chamber: Senate
+    yes: 32
+    no: 6
+    by_party: null
+  supporters:
+  - "Rhode Island Life Science Hub (its CEO, Bob Cormier)"
+  opponents:
+  - "Rhode Island Center for Freedom and Prosperity (its CEO, Mike Stenhouse)"
+
+packet_provenance:
+- what: 'ballot question (the bond question printed once for Questions 1-5, "On the ballot, you will be asked", p. 8), ballot title and item text ("What it will look like on the ballot", p. 12), summary ("Explanation and purpose of Question 3", the meaning of an Approve and a Reject vote, useful life and project timetable, p. 12) and fiscal note ("How much money will be borrowed?" and the "Total cost" table with its two notes, p. 12; the table''s cells transcribed row by row)'
+  source: "Rhode Island Secretary of State, Rhode Island Voter Information Handbook 2026 (A Guide to State Referenda and Voting Procedures)"
+  url: "https://web.archive.org/web/20261101191443/https://vote.sos.ri.gov/Forms/Elections/Guides/VoterRef26.pdf"
+  date: "2026-11-01"
+- what: 'official arguments - none; the handbook prints no arguments for or against'
+  source: "Rhode Island Secretary of State, Rhode Island Voter Information Handbook 2026"
+  url: "https://web.archive.org/web/20261101191443/https://vote.sos.ri.gov/Forms/Elections/Guides/VoterRef26.pdf"
+  date: "2026-11-01"
+- what: 'legislative vote, House (2026-H 7127 Sub A, the FY 2027 appropriations act whose Article 5 puts the bond questions on the ballot; passage as amended on June 5, 2026, 65-10; Article 5 as amended passed 62-9); the summary gives no party breakdown'
+  source: "Rhode Island General Assembly, House Voting Summary, June 5, 2026"
+  url: "https://web.archive.org/web/20260811200900/https://votes.rilegislature.gov/Votes/House/Session/20260605"
+  date: "2026-08-11"
+- what: 'legislative vote, Senate (H 7127 Sub A as amended, passage on June 9, 2026, 32-6); the summary gives no party breakdown'
+  source: "Rhode Island General Assembly, Senate Voting Summary, June 9, 2026"
+  url: "https://web.archive.org/web/20260811210023/https://votes.rilegislature.gov/Votes/Senate/Session/20260609"
+  date: "2026-08-11"
+- what: 'supporter and opponent (Bob Cormier, CEO of the Rhode Island Life Science Hub, "supports the vote yes on Question 3"; Mike Stenhouse, CEO of the Rhode Island Center for Freedom and Prosperity, called the bond questions "just handouts"); no published position on Question 3 was found for Governor McKee or the state parties'
+  source: "NBC 10 (WJAR), Voters to decide on Question 3, a $100M Rhode Island economic development bond (Oct. 28, 2026)"
+  url: "https://web.archive.org/web/20261101095331/https://turnto10.com/news/local/voters-to-decide-on-question-3-a-100m-rhode-island-economic-development-bond-large-scale-site-work-industry-development-oct-28-2026"
+  date: "2026-11-01"
+- what: 'pass threshold (Article 5, sec. 3: "If a majority of the People voting on the proposition in Section 1 hereof shall vote to approve any project stated therein, said project shall be deemed to be approved by the People.")'
+  source: "Rhode Island General Assembly, 2026-H 7127 Sub A as amended, Article 5 (Relating to Capital Development Program)"
+  url: "https://web.archive.org/web/20260721225525/https://webserver.rilegislature.gov/BillText26/HouseText26/Article-005-SUB-A-as-amended.pdf"
+  date: "2026-07-21"
+- what: 'pass threshold, constitutional basis (art. VI, sec. 16: no state debt above fifty thousand dollars "without the express consent of the people")'
+  source: "Rhode Island General Assembly, Rhode Island Constitution, Article VI"
+  url: "https://web.archive.org/web/20240617111137/https://webserver.rilegislature.gov/RiConstitution/C06.html"
+  date: "2024-06-17"

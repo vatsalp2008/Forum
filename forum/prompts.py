@@ -409,8 +409,10 @@ def render_packet(measure, seed: int, with_cues: bool) -> str:
     briefing's does), and, for candidate C, who supports and opposes it."""
     packet = measure.packet or {}
     state = _STATE_NAMES.get(measure.state or "", measure.state or "your state")
-    lines = [f"You are voting in the {state} general election. This is the ballot question and the "
-             "official information voters received.", ""]
+    election = (f"the {state} general election" if measure.election_date in (None, "2026-11-03")
+                else f"a statewide election in {state}")
+    lines = [f"You are voting in {election}. This is the ballot question and the official "
+             "information voters received.", ""]
     if packet.get("ballot_title"):
         lines.append(str(packet["ballot_title"]).strip())
     lines += [f"Ballot question: {str(packet.get('ballot_question', '')).strip()}", ""]

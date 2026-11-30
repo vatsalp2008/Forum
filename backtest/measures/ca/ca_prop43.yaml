@@ -1,0 +1,204 @@
+measure_id: ca_prop43
+title: "California Proposition 43 — Two-thirds vote for citizen-initiated local special taxes"
+year: 2026
+state: CA
+designation: "Proposition 43"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a constitutional amendment proposed by the Legislature, by a two-thirds rollcall vote of each house, takes effect if approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. XVIII, secs. 1 and 4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would amend the state constitution to require
+  two-thirds voter approval for local special taxes proposed by citizen petition, the same
+  threshold that already applies to special taxes proposed by local governments, and to bar
+  local governments and citizen initiatives from imposing property taxes based on value beyond
+  those the constitution already allows. Should the policy be enacted?
+briefing: >-
+  The state constitution requires two-thirds voter approval for local special taxes, those
+  dedicated to a specific purpose, when a city council, county board or other local government
+  places them on the ballot; general taxes need a simple majority. Recent court decisions held
+  that special taxes placed on the ballot by citizen petition need only a majority. The proposal
+  would require two-thirds approval for any new, increased or extended local special tax
+  proposed by citizens, starting the January 1 after the election. It would also state that
+  neither local governments nor citizen initiatives may impose property taxes based on value
+  beyond those the constitution already allows: the general levy and taxes to repay voter-backed
+  bonds. The state's nonpartisan fiscal analyst says local tax revenues could be lower in the
+  future than they otherwise would be, with the size of the effect unknown and dependent on
+  future decisions by local governments and voters. Supporters say court rulings opened a
+  loophole in the state's landmark limits on taxes, allowing costly new taxes such as levies on
+  home sales, and that a two-thirds vote protects homeowners, renters and small businesses.
+  Opponents say it would let just over a third of voters block local funding for fire
+  protection, emergency response, roads, schools and housing that most voters support,
+  undermining majority rule.
+briefing_sources:
+- The official voter guide's summary of the proposal and the nonpartisan fiscal analyst's analysis
+- The text of the proposed constitutional amendment
+- The official arguments for and against printed in the voter guide
+pro_arguments:
+- >-
+  Court rulings created a loophole that lets earmarked local taxes take effect with a bare
+  majority, undercutting long-standing taxpayer protections.
+- >-
+  Local governments have imposed some 2,000 new or higher taxes in a decade, raising the cost of
+  food, utilities and housing in an already expensive state.
+- >-
+  It blocks costly new taxes on home and property sales and requires broad agreement before
+  earmarked taxes are imposed, protecting homeowners and renters.
+con_arguments:
+- >-
+  It lets just over one-third of voters veto local measures that nearly two-thirds support, so a
+  no vote counts about twice as much as a yes.
+- >-
+  Communities rely on local votes to fund firefighters, emergency response, roads, schools,
+  libraries and hospitals, especially as federal support shrinks.
+- >-
+  It cuts no one's current taxes, makes it harder to fund affordable housing, and mainly helps
+  corporations and developers avoid paying for local needs.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "LIMITS VOTERS’ ABILITY TO RAISE REVENUES FOR LOCAL GOVERNMENT SERVICES. LEGISLATIVE CONSTITUTIONAL AMENDMENT."
+  ballot_question: >-
+    Limits voters’ ability to pass voter-proposed local special taxes by increasing percentage
+    of votes needed to approve such ballot measures from a majority (over 50%) to two-thirds,
+    beginning January 1, 2027. Fiscal Impact: Possibility that local government tax revenues
+    will not go up as much in the future due to a higher vote threshold for certain taxes.
+    Supporters: California Taxpayers Association; Family Business Association of California;
+    California Hispanic Chambers of Commerce Opponents: California Professional Firefighters;
+    California Federation of Teachers; Nurse Alliance of SEIU CA.
+  summary: >-
+    • Currently, local governments must obtain two-thirds voter approval to impose, extend, or
+    increase special taxes (taxes dedicated to a specific purpose) that they place on the
+    ballot. However, this two-thirds vote requirement does not currently apply to special taxes
+    put on ballot by voter signature gathering. • This measure would limit voters’ ability to
+    pass voter-proposed local special taxes by raising the percentage of votes needed to approve
+    such ballot measures from a majority (over 50%) to two-thirds. • Applies to voter-proposed
+    ballot measures approved after January 1, 2027.
+  fiscal_note: >-
+    Possibility that local government tax revenues will not go up as much in the future due to a
+    higher vote threshold for certain taxes.
+  arguments_for:
+  - >-
+    VOTE YES ON PROP. 43: THE LOCAL TAXPAYER PROTECTION ACT California families are struggling
+    with the highest income, sales, and gas taxes in the nation. Yet politicians and special
+    interests keep pushing higher taxes that make our cost of living even more expensive. We
+    can’t afford to pay ANY MORE in new or higher taxes.
+  - >-
+    VOTE YES ON PROP. 43 TO RESTORE TAXPAYER PROTECTIONS Californians already pay high taxes.
+    But instead of prioritizing funding for critical services like police and fire, local
+    politicians waste your money on their pet projects—then demand tax increases, claiming the
+    need to fund the most important priorities. The state Constitution requires a two-thirds
+    vote for taxes earmarked for a specific purpose, but recent court decisions created a
+    loophole that allowed special taxes to pass with fewer votes. Now Californians are paying
+    billions in taxes they should not have had to pay.
+  arguments_against:
+  - >-
+    PROPOSITION 43 LIMITS VOTERS’ ABILITY TO FUND ESSENTIAL LOCAL SERVICES. Prop. 43 makes it
+    harder for you to fund critical services like police and fire departments, fix and repair
+    local roads, staff our local schools or backfill federal healthcare cuts. Prop. 43
+    undermines the voice of voters and the majority vote by letting just one-third of voters
+    (33.4%) block local voter decisions—and it makes it easier for corporate special interests
+    to avoid paying their fair share. PROP. 43 MAKES IT HARDER TO FUND FIRE AND POLICE SERVICES.
+    Local police and firefighters can’t rely on Sacramento or Washington politicians. These
+    services are funded at the local level.
+  - >-
+    We all want relief from California’s high cost of living. But Proposition 43 doesn’t cut
+    your taxes a penny. It attacks something far more valuable: the power of your vote. PROP. 43
+    WEAKENS YOUR VOTE. Today, when local voters decide how to fund their communities, the
+    majority rules.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 35
+    no: 1
+    by_party: null
+  - chamber: Assembly
+    yes: 68
+    no: 2
+    by_party: null
+  supporters:
+  - "California Republican Party"
+  - "California Taxpayers Association"
+  - "Family Business Association of California"
+  - "California Hispanic Chambers of Commerce"
+  - "Howard Jarvis Taxpayers Association"
+  - "California Small Business Association"
+  - "California Consumer Advocates for Affordability and Safety"
+  - "Yes on Prop 43 - The Local Taxpayer Protection Act, sponsored by homeowners, businesses, and taxpayers"
+  - "Yes on Prop. 43, a project of the Howard Jarvis Taxpayers Association"
+  opponents:
+  - "California Democratic Party"
+  - "Governor Gavin Newsom"
+  - "California Professional Firefighters"
+  - "California Federation of Teachers"
+  - "Nurse Alliance of SEIU California"
+  - "California School Employees Association"
+  - "Californians Against Waste"
+  - "Non-Profit Housing Association of Northern California"
+  - "Sierra Business Council"
+  - "No on Prop 43: Stop the Local Taxpayer Deception Act, sponsored by labor organizations"
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 10: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists that Elections Code 9051(c) puts on the ballot); the PDF text layer drops fi/fl/ff ligatures there, restored as printed in 'Firefighters'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "ballot label contents (condensed title and summary followed by 'Supporters:' and 'Opponents:' lists)"
+  source: "California Elections Code section 9051 (ballot label contents)"
+  url: "https://web.archive.org/web/20260320214530/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051."
+  date: "2026-03-20"
+- what: "official summary prepared by the Attorney General (summary) and summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 66; the amendment's text (new art. XIII A, sec. 4.5, including the ad valorem property tax bar) is on p. 153"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 68-69), excerpted verbatim from the start: argument in favor: opening 55 words, cut before the next sentence, whose closing words 'the taxpayer protections voters approved' (about the earlier property tax limits) the checker reads as outcome language; rebuttal to argument against (listed under arguments_for): opening 91 words, cut at the sentence boundary before the 120-word limit; argument against: opening 106 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument in favor (listed under arguments_against): opening 48 words, cut before the next sentence, which states the share of voters who could block a tax under the two-thirds rule as a percentage of voters, a form the checker reads as a vote share; headings kept as printed"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "legislative vote on ACA 22 (Resolution Chapter 132, Statutes of 2026): final votes cast by the Legislature, Senate 35-1, Assembly 68-2, as printed on p. 66; the record printed there gives no party breakdown"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: signers of the official arguments and rebuttals (California Taxpayers Association, Family Business Association of California, California Hispanic Chambers of Commerce, Howard Jarvis Taxpayers Association, California Small Business Association, California Consumer Advocates for Affordability and Safety; California Professional Firefighters, Nurse Alliance of SEIU California, California School Employees Association, Californians Against Waste, Non-Profit Housing Association of Northern California, Sierra Business Council) and the ballot label lists (adds California Federation of Teachers), pp. 10 and 68-69"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "opponent (California Democratic Party: Proposition 43, Oppose)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (PDF linked from its August 2, 2026 announcement)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "opponent, cross-check (California Democratic Party: 43 NO)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "supporter (California Republican Party: Prop 43 – Yes)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "opponent (Governor Gavin Newsom: announced October 9, 2026 that he opposes Proposition 43, as reported)"
+  source: "CalMatters, \"Gavin Newsom backs measure to kill the billionaire tax and ban future wealth taxes\" (October 9, 2026, updated October 13, 2026)"
+  url: "https://web.archive.org/web/20261029032157/https://calmatters.org/politics/2026/10/newsom-tax-propositions-november-election/"
+  date: "2026-10-29"
+- what: "registered committees: Yes on Prop 43 - The Local Taxpayer Protection Act; Yes on Prop. 43, a project of the Howard Jarvis Taxpayers Association (support); No on Prop 43: Stop the Local Taxpayer Deception Act (oppose); a multi-measure slate committee not listed"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: committees formed for this measure (data through October 6, 2026)"
+  url: "https://web.archive.org/web/20261016021912/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-43-aca-22-wicks-local-taxes-limitation-res-ch-132-2026"
+  date: "2026-10-16"
+- what: "pass threshold (art. XVIII, sec. 1: Legislature proposes amendments by two-thirds of each house; sec. 4: majority of votes cast)"
+  source: "California Constitution, article XVIII (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20250826165324/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XVIII"
+  date: "2025-08-26"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (current vote thresholds, court decisions, start date, revenue effect), text of ACA 22 (including the ad valorem property tax bar), and the official arguments (pp. 66-69, 153)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

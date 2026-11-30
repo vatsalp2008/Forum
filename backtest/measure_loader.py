@@ -130,6 +130,7 @@ def load_measure(measure_id: str) -> LoadedMeasure:
         identity=str(data.get("identity", "redacted")),
         state=data.get("state"),
         designation=data.get("designation"),
+        election_date=(str(data["election_date"]) if data.get("election_date") else None),
         packet=data.get("packet"),
         cues=data.get("cues"),
     )

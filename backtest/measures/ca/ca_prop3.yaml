@@ -1,0 +1,197 @@
+measure_id: ca_prop3
+title: "California Proposition 3 — Extending high-income tax rates for schools"
+year: 2026
+state: CA
+designation: "Proposition 3"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (an initiative constitutional amendment takes effect if approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. XVIII, secs. 3 and 4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would amend the state constitution to make permanent
+  the higher income tax rates paid by the state's highest earners, which began as a temporary
+  increase, were later extended, and are now scheduled to expire in a few years, and to dedicate
+  the revenue to public schools and community colleges. Should the policy be enacted?
+briefing: >-
+  California's income tax rates rise with income. More than a decade ago, voters added three
+  temporary top brackets for the highest earners and later extended them; they are now scheduled
+  to expire in a few years. Single filers pay 10.3% to 12.3% on income above about $371,000
+  (about $742,000 for joint filers and $505,000 for heads of household), with thresholds
+  adjusted for inflation; after expiration, that income would be taxed at 9.3%. Roughly the top
+  2% of taxpayers pay these rates, and they pay about half of all state income taxes. The
+  proposal would make the higher rates permanent and deposit the revenue in a dedicated account
+  split 89% to K-12 schools and 11% to community colleges, with local boards deciding how to
+  spend it, a ban on administrative costs, and annual audits. The state's nonpartisan fiscal
+  analyst estimates it would keep $5 billion to $15 billion a year that would otherwise end,
+  varying with the stock market, and expects roughly 40% of the money to reach schools and
+  colleges, with the rest supporting health care, reserves and other programs. It would take
+  effect shortly after the election. Supporters say it prevents a tax cut for the wealthiest and
+  protects school and health funding without raising anyone's taxes. Opponents say temporary
+  taxes should stay temporary and that a state with some of the nation's highest taxes should
+  fix its spending first.
+briefing_sources:
+- The official voter guide's summary of the proposal and the nonpartisan fiscal analyst's analysis
+- The text of the proposed constitutional amendment
+- The official arguments for and against printed in the voter guide
+pro_arguments:
+- >-
+  Letting the rates expire would hand the highest earners a large tax cut while schools and
+  health programs absorb billions of dollars a year in cuts.
+- >-
+  The rates have been in place for well over a decade, so making them permanent raises no one's
+  taxes and keeps a revenue source the budget already relies on.
+- >-
+  The money goes to a dedicated school account with annual audits, local control over spending,
+  and a ban on using it for administrative overhead.
+con_arguments:
+- >-
+  Voters were told the increase would be temporary, and it has already been extended once;
+  making it permanent breaks that promise.
+- >-
+  The state already has some of the nation's highest income, sales and gas taxes and living
+  costs, and making the top rates permanent would make it even more expensive.
+- >-
+  State budget problems stem from overspending and waste, so lawmakers should rein in spending
+  before locking in billions in permanent taxes.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "PROVIDES PERMANENT FUNDING FOR SCHOOLS AND HEALTH CARE BY EXTENDING EXISTING TAX ON HIGH INCOMES. INITIATIVE CONSTITUTIONAL AMENDMENT."
+  ballot_question: >-
+    Makes permanent existing voter-approved tax rates for individuals earning over $371,000
+    (adjusted annually for inflation). Allocates tax revenues to public education. Fiscal
+    Impact: Maintains $5 billion to $15 billion of annual state income tax revenue by making a
+    temporary tax increase on high-income earners permanent instead of letting it expire in
+    2031. Supporters: California Teachers Association; CA School Nurses Organization; California
+    State PTA; Planned Parenthood Affiliates of CA Opponents: California Taxpayers Association;
+    Family Business Association of California; California Hispanic Chambers of Commerce
+  summary: >-
+    • Makes permanent the existing 2012 voter-approved tax rates for high-income Californians,
+    currently set to expire in 2031. • Rates apply to income over about $371,000 for single
+    filers, $742,000 for joint filers, and $505,000 for heads of household (2025 levels;
+    adjusted annually for inflation). • Allocates tax revenues 89% to K–12 schools, 11% to
+    community colleges. • Allows local school boards to decide how revenues are spent; bars use
+    for administrative costs. • Increases General Fund revenues available for health care,
+    budget reserves, and other programs.
+  fiscal_note: >-
+    Maintains $5 billion to $15 billion of annual state income tax revenue by making a temporary
+    tax increase on high-income earners permanent instead of letting it expire in 2031.
+  arguments_for:
+  - >-
+    PROPOSITION 3 PROTECTS OUR SCHOOLS, HEALTHCARE AND OUR COMMUNITIES WITHOUT RAISING YOUR
+    TAXES. Proposition 3 is NOT a new tax and does NOT raise taxes on anyone. Prop. 3 prevents
+    millionaires and billionaires from getting a tax cut, and requires strict accountability and
+    audits to ensure school funding gets to classrooms. PROP. 3 PREVENTS BILLIONS IN CUTS TO OUR
+    SCHOOLS AND HEALTHCARE. Without Prop. 3, California’s 8 million public school and community
+    college students face billions in cuts, including teacher layoffs, overcrowded classrooms
+    and bigger class sizes. Families could lose access to preventive healthcare and affordable
+    prescription drugs, and the Medi-Cal coverage that millions of Californians rely on could be
+    put at risk.
+  - >-
+    Proposition 3 protects our schools, our healthcare and our communities—without raising your
+    taxes. PROP. 3 KEEPS THE TAX RATES THE TOP 2% HAVE PAID FOR THE PAST 15 YEARS AND DOES NOT
+    RAISE YOUR TAXES. Prop. 3 maintains the current tax rates the wealthiest 2% of Californians
+    have been paying for 15 years, ensuring couples that earn more than $740,000 continue to pay
+    their fair share. WITHOUT PROP. 3 MILLIONAIRES AND BILLIONAIRES GET A MASSIVE TAX CUT—AND
+    THE REST OF US PAY FOR IT.
+  arguments_against:
+  - >-
+    PROP. 3—TURNS “TEMPORARY” TAXES INTO PERMANENT HIGHER INCOME TAXES Sacramento politicians
+    make big promises to get our support for higher taxes. Then they spend our tax dollars with
+    no accountability—losing billions to waste, fraud and overspending. Take Prop. 3.
+    Politicians told voters higher income taxes would be temporary—only for seven years to cover
+    a budget deficit. Then those “temporary” taxes were extended for another 12 years with the
+    promise to voters that the higher taxes would solve the problems the politicians created.
+    Now the special interests and politicians want to make these higher income taxes PERMANENT.
+    California voters should say NO to PERMANENTLY higher income taxes.
+  - >-
+    NO ON PROP. 3—STOP PERMANENTLY HIGHER INCOME TAXES In 2012, politicians and special
+    interests promised Californians that their income tax increases would be TEMPORARY. Now
+    they’re claiming that making those taxes permanent somehow ISN’T a tax increase at all.
+    Don’t buy it. Prop. 3 locks in what would become the largest permanent state income tax
+    increase in California history—costing taxpayers up to $15 billion every year. NO ON PROP.
+    3—REMIND POLITICIANS WHAT “TEMPORARY” MEANS Temporary: lasting for a limited time only; not
+    permanent. California taxpayers kept their end of the bargain—paying temporary higher income
+    taxes for 16 years. Politicians should keep theirs and stop pushing for even higher taxes.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "California Democratic Party"
+  - "California Teachers Association"
+  - "California School Nurses Organization"
+  - "Planned Parenthood Affiliates of California"
+  - "California State PTA"
+  - "California Federation of Teachers"
+  - "California Professional Firefighters"
+  - "California School Employees Association"
+  - "Yes on Prop 3 to Protect Public Education, Health Care and Budget Stability, sponsored by education and labor organizations"
+  opponents:
+  - "California Republican Party"
+  - "California Taxpayers Association"
+  - "Family Business Association of California"
+  - "California Hispanic Chambers of Commerce"
+  - "Howard Jarvis Taxpayers Association"
+  - "Hispanic Chambers of Commerce of San Francisco"
+  - "Central Valley Business Federation"
+  - "No on Proposition 3, sponsored by California Taxpayers Association"
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 6: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists that Elections Code 9051(c) puts on the ballot); the PDF text layer drops fi/fl/ff ligatures there, restored as printed in 'inflation' and 'Affiliates'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "ballot label contents (condensed title and summary followed by 'Supporters:' and 'Opponents:' lists)"
+  source: "California Elections Code section 9051 (ballot label contents)"
+  url: "https://web.archive.org/web/20260320214530/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051."
+  date: "2026-03-20"
+- what: "official summary prepared by the Attorney General (summary) and summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 26"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 28-29), excerpted verbatim from the start: argument in favor: opening 113 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument against (listed under arguments_for): opening 84 words, cut at the sentence boundary before the 120-word limit; argument against: opening 106 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument in favor (listed under arguments_against): opening 109 words, cut at the sentence boundary before the 120-word limit; headings kept as printed"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: signers of the official arguments and rebuttals (California Teachers Association, California School Nurses Organization, Planned Parenthood Affiliates of California, California Federation of Teachers, California Professional Firefighters, California School Employees Association; California Taxpayers Association, Family Business Association of California, California Hispanic Chambers of Commerce, Howard Jarvis Taxpayers Association, Hispanic Chambers of Commerce of San Francisco, Central Valley Business Federation) and the ballot label lists (adds California State PTA), pp. 6 and 28-29"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporter (California Democratic Party: Proposition 3, Support)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (PDF linked from its August 2, 2026 announcement)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "supporter, cross-check (California Democratic Party: 3 YES)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "opponent (California Republican Party: Prop 3 – No)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "registered committees: Yes on Prop 3 to Protect Public Education, Health Care and Budget Stability, sponsored by education and labor organizations (support); No on Proposition 3, sponsored by California Taxpayers Association (oppose); multi-measure slate committees not listed"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: committees formed for this measure (data through October 6, 2026)"
+  url: "https://web.archive.org/web/20261023053256/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-3-provides-permanent-funding-schools-and-healthcare-extending-existing-tax-high-incomes-initiative-constitutional-am"
+  date: "2026-10-23"
+- what: "governor: no published position on Proposition 3 found; this pre-election report of his announced ballot positions names only the measures he opposed and says he endorsed most others, so he is not listed"
+  source: "CalMatters, \"Gavin Newsom backs measure to kill the billionaire tax and ban future wealth taxes\" (October 9, 2026, updated October 13, 2026)"
+  url: "https://web.archive.org/web/20261029032157/https://calmatters.org/politics/2026/10/newsom-tax-propositions-november-election/"
+  date: "2026-10-29"
+- what: "pass threshold (art. XVIII, sec. 3: electors may amend the Constitution by initiative; sec. 4: majority of votes cast)"
+  source: "California Constitution, article XVIII (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20250826165324/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XVIII"
+  date: "2025-08-26"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (current rates, who pays, revenue range, share reaching schools), text of the proposed amendment, and the official arguments (pp. 26-29, 109-114)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

@@ -2,8 +2,17 @@ measure_id: va_q3
 title: "Virginia Question 3 — Restoring Voting Rights Upon Release From Incarceration"
 year: 2026
 state: VA
+designation: "Question 3"
+election_date: "2026-11-03"
 topic: elections-voting
-split: test
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (becomes part of the Constitution if a majority of those voting vote in favor)"
+  share: 50
+  source: "Va. Const. art. XII, sec. 1"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -78,3 +87,76 @@ con_arguments:
   - "The broad new 'fundamental right to vote' language goes well beyond restoring rights and could open ordinary election rules, such as photo ID and ballot deadlines, to new court challenges."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints the question under its number, "Question 3"
+  ballot_question: >-
+    Should the Constitution of Virginia be amended (i) to provide for the
+    fundamental right to vote in the Commonwealth, (ii) to revise the
+    qualifications of voters so that a person convicted of a felony is not
+    entitled to vote during his period of incarceration but is automatically
+    invested with the right to vote upon release from incarceration, and (iii)
+    to update the existing prohibition on voting by persons found to be mentally
+    incompetent to instead apply to persons who have been found to lack the
+    capacity to understand the act of voting?
+  summary: |-
+    Present Law
+    Virginia's Constitution currently provides that a person who is convicted of any felony loses the right to vote for the rest of their life unless the Governor of Virginia takes administrative action to restore that specific person’s right to vote.
+    … A person who is determined by a court to be incapacitated, regardless of the kind of incapacity, loses the right to vote, and only a court can restore the person’s right to vote later.
+    Proposed Amendment
+    The proposed amendment enshrines in the Constitution the fundamental right of all qualified persons in the Commonwealth to vote. Two exceptions to this right are for persons who are serving a sentence of incarceration for a felony conviction and persons who are determined by a court to not understand the act of voting. Such right cannot otherwise be restricted by laws.
+    Under the proposed amendment, a person who is convicted of a felony loses the right to vote during their period of incarceration. Once released from incarceration, the person gets back the right to vote without needing to apply for restoration by the Governor.
+    The proposed amendment also requires a specific finding by a court that a person does not understand the act of voting in order for that person’s right to vote to be taken away.
+    With the right to vote, a person also has the right to be a juror, the right to be elected to an office, and the right to be a notary public.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House of Delegates
+    yes: 65
+    no: 33
+    by_party: null
+  - chamber: Senate
+    yes: 21
+    no: 18
+    by_party: null
+  supporters:
+  - "Governor Abigail Spanberger"
+  opponents: []
+
+packet_provenance:
+- what: 'ballot question and summary (the Explanation for Voters approved by the joint Privileges and Elections committee on June 22, 2026; trimmed to 250 words by omitting two sentences, marked "…": "This is the only means of getting back the right to vote after a felony conviction." and the next one, on the current provision''s broad restriction and outdated terminology for persons found to be incapacitated)'
+  source: "Virginia Department of Elections, Explanation for Proposed Constitutional Amendment to Be Voted On at the November 3, 2026, Election, Question 3"
+  url: "https://web.archive.org/web/20261101190836/https://www.elections.virginia.gov/media/electionadministration/electionlaw/11-3-26-Special-Explanation-for-Q3-Voting.pdf"
+  date: "2026-11-01"
+- what: 'ballot question and explanation cross-check (the web page heads the second part "Proposed Law"; the PDF heads it "Proposed Amendment")'
+  source: "Virginia Department of Elections, Proposed Constitutional Amendment, Question 3"
+  url: "https://web.archive.org/web/20261101190837/https://www.elections.virginia.gov/election-law/proposed-constitutional-amendment-question-3/"
+  date: "2026-11-01"
+- what: 'fiscal note - none; the official explanation, page and brochure carry no fiscal statement (a Department of Planning and Budget impact statement on the ballot bill, HB 963, is listed on LIS, but LIS pages are script-rendered and no archived copy could be read)'
+  source: "Virginia Department of Elections, November 2026 Proposed Constitutional Amendments brochure"
+  url: "https://web.archive.org/web/20261029230446/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-10-29"
+- what: 'official arguments - none; Virginia''s official explanation for voters prints no arguments for or against'
+  source: "Virginia Department of Elections, Explanation for Proposed Constitutional Amendment, Question 3"
+  url: "https://web.archive.org/web/20261101190836/https://www.elections.virginia.gov/media/electionadministration/electionlaw/11-3-26-Special-Explanation-for-Q3-Voting.pdf"
+  date: "2026-11-01"
+- what: 'legislative vote on second passage in the 2026 Session (House of Delegates 65-33 on Jan. 14, 2026; Senate 21-18 on Jan. 16, 2026), from a pre-election report because the LIS roll calls are script-rendered and not archived; by_party is null because the legislature''s own record was not read (the report says 64 Democrats and 1 Republican voted yes and 33 Republicans no in the House, and that the Senate vote was along party lines)'
+  source: "Ballotpedia News, Virginia voters will decide on automatically restoring voting rights for people convicted of a felony (Jan. 23, 2026)"
+  url: "https://web.archive.org/web/20260515074334/https://news.ballotpedia.org/2026/01/23/virginia-voters-will-decide-on-automatically-restoring-voting-rights-for-people-convicted-of-a-felony/"
+  date: "2026-05-15"
+- what: 'supporter (Governor Spanberger''s remarks released Oct. 2, 2026, "asking people to vote “yes” for our constitutional amendment to automatically restore voting rights to Virginians")'
+  source: "Office of the Governor of Virginia, Governor Abigail Spanberger Delivers Remarks at NAACP Alexandria 2026 Freedom Fund Dinner"
+  url: "https://web.archive.org/web/20261016093413/https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1124371-en.html"
+  date: "2026-10-16"
+- what: 'opponents and parties - none found; no published position on Question 3 from the Democratic Party of Virginia or the Republican Party of Virginia in pre-election captures, and no registered referendum committee confirmed; the paired Cardinal News essays were written by individuals (a New Virginia Majority organizer for, a former Kansas attorney general against)'
+  source: "Cardinal News, Two different views of Amendment 3, the restoration of rights amendment on Virginia's ballot (Oct. 1, 2026)"
+  url: "https://web.archive.org/web/20261029223611/https://cardinalnews.org/2026/10/01/two-different-views-of-amendment-3-the-restoration-of-rights-amendment-on-virginias-ballot/"
+  date: "2026-10-29"
+- what: 'pass threshold (art. XII, sec. 1: "If a majority of those voting vote in favor of any amendment, it shall become part of the Constitution on the date prescribed by the General Assembly")'
+  source: "Virginia Law (LIS), Constitution of Virginia, Article XII, Section 1"
+  url: "https://web.archive.org/web/20261030013301/https://law.lis.virginia.gov/constitution/article12/section1/"
+  date: "2026-10-30"

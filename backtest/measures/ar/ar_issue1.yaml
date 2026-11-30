@@ -1,0 +1,183 @@
+measure_id: ar_issue1
+title: "Arkansas Issue No. 1 — Citizens-only voting"
+year: 2026
+state: AR
+designation: "Issue No. 1"
+election_date: "2026-11-03"
+topic: elections-voting
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (adopted if a majority of the electors voting thereon at the election adopt the amendment)"
+  share: 50
+  source: "Ark. Const. art. 19, sec. 22"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arkansas is considering a policy that would amend the state constitution to
+  say that only a United States citizen who meets the qualifications of a voter
+  may vote in an election in the state, and that a person who does not meet
+  those qualifications may not vote in any state or local election. The
+  existing qualifications, including citizenship, would stay the same.
+  Should the policy be enacted?
+briefing: >-
+  Arkansas's constitution now says that any person may vote in an election in
+  the state who is a United States citizen, an Arkansas resident, at least 18
+  years old and lawfully registered to vote; a separate voter registration
+  provision also requires citizenship. Federal law makes it a crime for
+  noncitizens to vote in federal elections. The proposal would add two
+  sentences to the constitution's voter qualifications section: only a citizen
+  meeting those qualifications may vote in an election in the state, and a
+  person who does not meet them may not vote in any state or local election.
+  The list of qualifications would be reworded but not changed, and the
+  amendment would take effect on the January 1 after the election. No official
+  cost estimate was published. About 117,000 of the state's 3.1 million
+  residents are not citizens, according to Census Bureau survey estimates. No
+  Arkansas city or county has proposed letting noncitizens vote, though some
+  communities in other states allow it in certain local elections. Supporters
+  say the current wording sets a floor rather than a ceiling and that the change
+  would keep any local government from extending voting to noncitizens.
+  Opponents say the constitution already limits voting to citizens, so the
+  change is unnecessary, and that it could be used to justify stricter
+  proof-of-citizenship rules.
+briefing_sources:
+- The legislative resolution placing the amendment on the ballot, with its popular name and ballot title
+- The state constitution's provisions on voter qualifications and voter registration
+- A university extension service's nonpartisan voter guide summarizing supporters' and opponents' public statements
+- A nonpartisan news explainer quoting supporters and opponents
+pro_arguments:
+- >-
+  The current wording says who may vote but sets only a floor, leaving room for
+  others to be added later; saying only citizens may vote makes the rule
+  exclusive, unambiguous and absolute.
+- >-
+  Some major cities in other states now let noncitizens vote in local
+  elections, and it is easier to rule that out before any Arkansas city or town
+  considers it.
+- >-
+  The future of American government should be decided by Americans, and letting
+  noncitizens vote in any election would dilute the voting power of citizens.
+con_arguments:
+- >-
+  The constitution has limited voting to United States citizens for more than a
+  century, so the change rewords a few lines without changing who may vote.
+- >-
+  Lawmakers could use the new language as a reason to pass strict
+  proof-of-citizenship laws that many qualified voters would have trouble
+  meeting.
+- >-
+  A review by election officials found no noncitizens voting illegally in the
+  state, and the proposal wastes public money while telling immigrants they are
+  not welcome.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    A Constitutional Amendment to be Known as "The Citizens Only Voting
+    Amendment" and Providing That Only a Citizen of the United States Meeting
+    the Qualifications of an Elector Under the Arkansas Constitution May Vote in
+    an Election in this State.
+  ballot_question: >-
+    AN AMENDMENT TO THE ARKANSAS CONSTITUTION TO CREATE "THE CITIZENS ONLY
+    VOTING AMENDMENT"; TO PROVIDE THAT ONLY A CITIZEN OF THE UNITED STATES
+    MEETING THE QUALIFICATIONS OF AN ELECTOR UNDER THE ARKANSAS CONSTITUTION MAY
+    VOTE IN AN ELECTION IN THIS STATE; AND PROVIDING THAT A PERSON WHO DOES NOT
+    MEET THE QUALIFICATIONS OF AN ELECTOR UNDER THE ARKANSAS CONSTITUTION SHALL
+    NOT BE PERMITTED TO VOTE IN ANY STATE OR LOCAL ELECTION HELD IN THIS STATE.
+  summary: >-
+    Pursuant to Article 19, Section 22, of the Arkansas Constitution, the 95th
+    General Assembly refers the following constitutional amendment to a vote of
+    the people on November 3, 2026, and will appear on the ballot as Issue No. 1.
+    Each elector upon voting his/her ballot shall vote for or against this
+    amendment. ... This amendment was proposed in the Regular 2025 Session by
+    Representative Ray and filed as HJR 1018. ... SECTION 2. Arkansas
+    Constitution, Article 3, § 1, is amended to read as follows: § 1.
+    Qualifications of electors. (a)(1) Only a citizen of the United States
+    meeting the qualifications of an elector under this section may vote in an
+    election in this state. (2) A person who does not meet the qualifications of
+    an elector under this section shall not be permitted to vote in any state or
+    local election held in this state. (b) Except as otherwise provided by this
+    Constitution, to vote in an election in this state a person shall be: (1) A
+    citizen of the United States; (2) A resident of the State of Arkansas; (3) At
+    least eighteen (18) years of age; and (4) Lawfully registered to vote in the
+    election. ... SECTION 3. EFFECTIVE DATE. This amendment is effective on and
+    after January 1, 2027.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 82
+    no: 6
+    by_party: null
+  - chamber: Senate
+    yes: 27
+    no: 0
+    by_party: null
+  supporters:
+  - "Governor Sarah Huckabee Sanders"
+  opponents:
+  - "League of Women Voters of Arkansas"
+  - "ACLU of Arkansas"
+
+packet_provenance:
+- what: >-
+    popular name (given as ballot_title), ballot title (given as ballot_question; voters mark FOR or AGAINST
+    Issue No. 1), and the summary, excerpted from the Secretary of State's public notice and amendment text.
+    Arkansas publishes no separate official summary of a referred amendment. The summary keeps the notice's
+    opening and closing sentences, the amended Article 3, sec. 1(a)-(b) as it would read (stricken words
+    omitted, underlined words kept; the renumbered photo-ID subsections (c)-(g) are left out) and the
+    effective-date section; '...' marks the cuts
+  source: "Arkansas Secretary of State, Constitutional Amendment Referred to the People by the General Assembly: Issue No. 1 (HJR 1018), notice and text (PDF dated 2026-09-08)"
+  url: "https://web.archive.org/web/20261101193242/https://www.sos.arkansas.gov/uploads/elections/Issue_No._1_HJR_1018_of_2026_.pdf_.pdf"
+  date: "2026-11-01"
+- what: cross-check of the popular name and ballot title as they appear on the ballot, and of the amended text with stricken language removed
+  source: "University of Arkansas System Division of Agriculture, Public Policy Center, 2026 Arkansas Ballot Issues Voter Guide, Issue 1 section"
+  url: "https://web.archive.org/web/20261008013546/https://uaex.uada.edu/business-communities/voter-education/docs/Issue-1-2026-Arkansas-Ballot-Issue-Voter-Guide.pdf"
+  date: "2026-10-08"
+- what: legislative vote, House (HJR 1018 read and adopted 2025-04-07; 82 yeas, 6 nays, 9 not voting, 3 present); the roll call gives no party breakdown
+  source: "Arkansas State Legislature, HJR1018 House roll call (rcs 948)"
+  url: "https://web.archive.org/web/20261030040824/https://arkleg.state.ar.us/Bills/Votes?id=HJR1018&rcs=948&chamber=House&ddBienniumSession=2025%2F2025R"
+  date: "2026-10-30"
+- what: legislative vote, Senate (HJR 1018 read the third time and adopted 2025-04-14; 27 yeas, 0 nays, 6 not voting, 2 present); the roll call gives no party breakdown
+  source: "Arkansas State Legislature, HJR1018 Senate roll call (rcs 1187)"
+  url: "https://web.archive.org/web/20261030040826/https://arkleg.state.ar.us/Bills/Votes?id=HJR1018&rcs=1187&chamber=Senate&ddBienniumSession=2025%2F2025R"
+  date: "2026-10-30"
+- what: bill history (House and Senate adoption dates); fiscal note - none published, as the bill page lists no fiscal impact statement and the Secretary of State's notice carries none
+  source: "Arkansas State Legislature, HJR1018 bill detail page"
+  url: "https://web.archive.org/web/20250430062355/https://arkleg.state.ar.us/Bills/Detail?id=HJR1018"
+  date: "2025-04-30"
+- what: official arguments - none; Arkansas publishes no official arguments for or against legislatively referred amendments, and the Secretary of State's notice prints only the popular name, ballot title and text
+  source: "Arkansas Secretary of State, Issue No. 1 notice and text"
+  url: "https://web.archive.org/web/20261101193242/https://www.sos.arkansas.gov/uploads/elections/Issue_No._1_HJR_1018_of_2026_.pdf_.pdf"
+  date: "2026-11-01"
+- what: supporter (Governor Sanders; press release dated 2025-06-03 says she "is fully in support of the Citizens Only Voting Amendment, which will appear in front of voters next election")
+  source: "Office of the Governor of Arkansas, press release, Arkansas Ranks #1 for Election Integrity"
+  url: "https://web.archive.org/web/20261026140744/https://governor.arkansas.gov/news_post/arkansas-ranks-1-for-election-integrity/"
+  date: "2026-10-26"
+- what: opponents (League of Women Voters of Arkansas "said it opposes the measure", per its executive director; ACLU of Arkansas executive director's statement against Issue 1), in a pre-election explainer dated 2026-10-29
+  source: "Arkansas Advocate, Arkansas amendment aims to prohibit noncitizens from voting in local elections"
+  url: "https://web.archive.org/web/20261031120256/https://arkansasadvocate.com/2026/10/29/arkansas-amendment-aims-to-prohibit-noncitizens-from-voting-in-local-elections/"
+  date: "2026-10-31"
+- what: pass threshold (Ark. Const. art. 19, sec. 22, cited in the notice; HJR 1018's resolving clause, adopted "if a majority of the electors voting thereon at the election adopt the amendment")
+  source: "Arkansas Secretary of State, Issue No. 1 notice and text"
+  url: "https://web.archive.org/web/20261101193242/https://www.sos.arkansas.gov/uploads/elections/Issue_No._1_HJR_1018_of_2026_.pdf_.pdf"
+  date: "2026-11-01"
+
+provenance:
+- what: framing and briefing (current and amended text of Article 3, sec. 1; effective date)
+  source: "Arkansas Secretary of State, Issue No. 1 (HJR 1018) notice and text"
+  url: "https://web.archive.org/web/20261101193242/https://www.sos.arkansas.gov/uploads/elections/Issue_No._1_HJR_1018_of_2026_.pdf_.pdf"
+  date: "2026-11-01"
+- what: current constitutional text, registration provision, federal law, noncitizen population estimate, local noncitizen voting elsewhere, and supporters' and opponents' statements
+  source: "University of Arkansas System Division of Agriculture, Public Policy Center, 2026 voter guide, Issue 1 section"
+  url: "https://web.archive.org/web/20261008013546/https://uaex.uada.edu/business-communities/voter-education/docs/Issue-1-2026-Arkansas-Ballot-Issue-Voter-Guide.pdf"
+  date: "2026-10-08"
+- what: sponsor's floor-versus-ceiling argument, no Arkansas local government seeking noncitizen voting, and opponents' arguments
+  source: "Arkansas Advocate pre-election explainer, 2026-10-29"
+  url: "https://web.archive.org/web/20261031120256/https://arkansasadvocate.com/2026/10/29/arkansas-amendment-aims-to-prohibit-noncitizens-from-voting-in-local-elections/"
+  date: "2026-10-31"

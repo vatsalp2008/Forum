@@ -1,0 +1,184 @@
+measure_id: sd_ca_l
+title: "South Dakota Constitutional Amendment L — 60% vote requirement for constitutional amendments"
+year: 2026
+state: SD
+designation: "Constitutional Amendment L"
+election_date: "2026-11-03"
+topic: elections-voting
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (becomes part of the Constitution only when approved by a majority of the votes cast thereon); the 60% rule it proposes would apply only to later amendments"
+  share: 50
+  source: "S.D. Const. art. XXIII, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  South Dakota is considering a policy that would amend the state constitution
+  to require that any future constitutional amendment or revision receive at
+  least 60% of the votes cast on it, rather than a simple majority, to become
+  part of the constitution. Should the policy be enacted?
+briefing: >-
+  South Dakota's constitution can be changed by amendments that the
+  Legislature or a citizen petition places on the ballot, and an amendment now
+  becomes part of the constitution if a majority of the votes cast on it are
+  yes. The proposal would raise that requirement to 60% of the votes cast on
+  the question, for both legislative and citizen-initiated amendments. It
+  would apply to amendments voted on after it takes effect, on the July 1
+  after the official canvass. Ordinary laws, whether enacted by the Legislature
+  or by initiative, would still need only a majority. No fiscal note was
+  published. Most states amend their constitutions by simple majority;
+  Florida requires 60%, New Hampshire two-thirds and Colorado 55%. South
+  Dakota voters have considered higher vote thresholds for ballot questions
+  twice in recent years, and recent citizen-initiated amendments include the
+  one requiring Medicaid expansion. Supporters say the constitution should
+  hold the framework of government rather than policy, and that changing it
+  should take broad agreement rather than a bare majority in one election,
+  often driven by well-funded out-of-state campaigns. Opponents say the change
+  would let a minority block reforms most voters want and weaken citizens'
+  long-standing power to change the constitution when lawmakers will not act.
+briefing_sources:
+- The state's official ballot pamphlet, with the attorney general's title and explanation and the proponents' and opponents' statements
+- The legislative resolution placing the amendment on the ballot and the constitutional provision it would change
+- A nonpartisan news explainer and a reference summary comparing other states' amendment thresholds
+- A state party's published summary of the ballot questions
+pro_arguments:
+- >-
+  Activists have used simple majorities to write policy changes into the
+  state's founding document, which should hold only the framework of
+  government.
+- >-
+  The national constitution requires two-thirds of Congress and three-fourths
+  of the states to change; a 60% threshold still allows change but demands
+  broad support.
+- >-
+  A higher bar keeps the constitution from being rewritten by a bare majority
+  in a single election cycle, often one driven by well-funded out-of-state
+  campaigns.
+con_arguments:
+- >-
+  A 60% rule would let a minority of voters block changes most people support,
+  making it easier for insiders and out-of-state donors to sway state
+  government.
+- >-
+  South Dakota pioneered citizen lawmaking so ordinary people could act when
+  the Legislature will not, and a higher bar would weaken that tradition.
+- >-
+  Voters have weighed similar threshold increases twice in recent years, and
+  supporters should accept those decisions instead of asking again.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "An Amendment to the South Dakota Constitution Requiring that a Proposed Constitutional Amendment or Revision Receive an Affirmative Vote of Sixty Percent of the Votes Cast."
+  ballot_question: >-
+    Vote "Yes" to adopt the amendment. Vote "No" to leave the Constitution as it
+    is.
+  summary: >-
+    The State Constitution provides that any proposed constitutional amendment
+    or revision must be submitted to the voters for approval. Currently, a
+    proposed constitutional amendment or revision becomes part of the
+    Constitution if approved by a majority of the votes cast. This proposed
+    Constitutional Amendment increases the number of votes required for a
+    proposed constitutional amendment or revision to become part of the
+    Constitution. If passed, further constitutional amendments must receive an
+    affirmative vote of sixty percent of the votes cast to be implemented.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    We encourage you to VOTE YES on AMENDMENT L to Protect Our Constitution. In
+    recent years, political activists have tried to change South Dakota's
+    Constitution by inserting policy changes into our state's founding document.
+    Currently, South Dakota's Constitution can be changed by a simple majority
+    of votes cast. Amendment L raises that threshold to sixty percent. By
+    contrast, the U.S. Constitution is much harder to amend. Changes to the U.S.
+    Constitution require a 2/3 vote of the U.S. House and Senate, followed by
+    ratification of 3/4 of the states. Our state Constitution provides a
+    framework of governance, while laws passed by the Legislature or by voter
+    initiative outline policy within the framework.
+  arguments_against:
+  - >-
+    At its core, Amendment L seeks to establish minority rule in South Dakota.
+    It removes important checks and balances, making it easier for insiders in
+    Pierre to make backroom deals and listen to out-of-state donors instead of
+    the people who live here. Voters have already rejected this idea twice in
+    recent years. In 2018, they defeated Amendment X, which proposed a 55%
+    threshold. In 2022, they overwhelmingly rejected Amendment C, which would
+    have required 60% approval for constitutional amendments with fiscal
+    impacts. Amendment L goes even further by applying the 60% requirement to
+    every future constitutional amendment. At some point, supporters of these
+    proposals need to just listen to voters as they have spoken.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 61
+    no: 5
+    by_party: null
+  - chamber: Senate
+    yes: 29
+    no: 4
+    by_party: null
+  supporters:
+  - "South Dakota Republican Party"
+  - "South Dakota Right to Life (co-author of the official statement in favor)"
+  - "South Dakota Retailers (co-author of the official statement in favor)"
+  - "Rep. John Hughes (sponsor; co-author of the official statement in favor)"
+  opponents:
+  - "Dakota Rural Action (co-author of the official statement against)"
+  - "South Dakota Education Association (co-author of the official statement against)"
+
+packet_provenance:
+- what: >-
+    ballot title, the Attorney General's explanation (given as summary, verbatim), the "Yes"/"No" statements printed
+    on the ballot (given as ballot_question), and the official statements, read column by column from the PDF. The
+    statement in favor (196 words) is cut after its seventh sentence ("... within the framework."); the statement
+    against (230 words) is cut after its seventh sentence ("... as they have spoken."), dropping the rest, which
+    ends "Protect majority rule. Don't give away your power. Vote NO on Amendment L." Its references to earlier
+    measures' fates are verbatim official text about other measures
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet, Constitutional Amendment L (PDF created 2026-09-02, modified 2026-10-22)"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: fiscal note - none; the pamphlet, which includes a fiscal note "if applicable" (SDCL 12-13-23), prints none for Amendment L. Official arguments - the pamphlet statements, signed by Rep. John Hughes, Dale Bartscher of South Dakota Right to Life and Nathan Sanderson of South Dakota Retailers (in favor) and Chase Jensen of Dakota Rural Action and Ryan Rolfs of the South Dakota Education Association (against)
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: >-
+    legislative vote on HJR 5003 (2025): House 61-5 on 2025-01-22, Senate 29-4 on 2025-03-10. The page reports
+    House Republicans 60-0 and Democrats 1-5, and Senate Republicans 29-2 and Democrats 0-2; by_party is null
+    because the legislature's own roll call pages could not be read in the archive (script-only pages). The page
+    also gives the amended text of art. XXIII, sec. 3
+  source: "Ballotpedia, South Dakota Constitutional Amendment L, 60% Vote Requirement for Constitutional Amendments Measure (2026)"
+  url: "https://web.archive.org/web/20251013042935/https://ballotpedia.org/South_Dakota_Constitutional_Amendment_L,_60%25_Vote_Requirement_for_Constitutional_Amendments_Measure_(2026)"
+  date: "2025-10-13"
+- what: supporter (South Dakota Republican Party, "Ballot Question L ... SDGOP POSITION - VOTE YES"; its summary also says the measure "Would not apply retroactively to amendments already on this year's ballot (I, J, and K)")
+  source: "South Dakota Republican Party, 2026 Ballot Questions"
+  url: "https://web.archive.org/web/20261029044643/https://www.sdgop.com/2026-ballot-questions/"
+  date: "2026-10-29"
+- what: sponsor and opponents (Dakota Rural Action organizer's opposition; a national group's spending against, reported to the Secretary of State), sponsor's argument, and the earlier threshold proposals
+  source: "South Dakota Searchlight, Protecting the state constitution, or protecting voters' right to change it: Amendment L explained (2026-10-14)"
+  url: "https://web.archive.org/web/20261015091557/https://southdakotasearchlight.com/2026/10/14/protecting-the-state-constitution-or-protecting-voters-right-to-change-it-amendment-l-explained/"
+  date: "2026-10-15"
+- what: pass threshold (S.D. Const. art. XXIII, sec. 3, now a majority of the votes cast; the Attorney General's explanation says the 60% rule would bind "further constitutional amendments") and effective date (pamphlet, SDCL 2-1-12 - the July 1 after the official canvass)
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+
+provenance:
+- what: framing and briefing (current and proposed thresholds, application to later amendments, effective date) and both sides' arguments
+  source: "South Dakota 2026 Ballot Question Pamphlet, Constitutional Amendment L"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: other states' thresholds and the amended text of the constitutional provision
+  source: "Ballotpedia, Constitutional Amendment L page"
+  url: "https://web.archive.org/web/20251013042935/https://ballotpedia.org/South_Dakota_Constitutional_Amendment_L,_60%25_Vote_Requirement_for_Constitutional_Amendments_Measure_(2026)"
+  date: "2025-10-13"
+- what: sponsor's and opponents' views, earlier threshold proposals, citizen-initiated amendments
+  source: "South Dakota Searchlight, 2026-10-14"
+  url: "https://web.archive.org/web/20261015091557/https://southdakotasearchlight.com/2026/10/14/protecting-the-state-constitution-or-protecting-voters-right-to-change-it-amendment-l-explained/"
+  date: "2026-10-15"
+- what: supporters' argument about out-of-state campaigns
+  source: "South Dakota Republican Party, 2026 Ballot Questions"
+  url: "https://web.archive.org/web/20261029044643/https://www.sdgop.com/2026-ballot-questions/"
+  date: "2026-10-29"

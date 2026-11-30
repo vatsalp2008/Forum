@@ -2,8 +2,17 @@ measure_id: ca_prop44
 title: "California Proposition 44 — Requires Community Health Clinics to Spend 90% of Revenue on Program Services"
 year: 2026
 state: CA
+designation: "Proposition 44"
+election_date: "2026-11-03"
 topic: healthcare
-split: test
+split: dev
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. II, sec. 10(a)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -75,3 +84,140 @@ con_arguments:
   - "It is unnecessary, because community clinics are already strictly regulated nonprofits with mandatory federal and state audits, public reporting of their spending, and boards that include patients to keep care focused on community needs."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "REQUIRES COMMUNITY HEALTH CLINICS SPEND 90% OF REVENUE ON PROGRAM SERVICES. INITIATIVE STATUTE."
+  ballot_question: |-
+    Imposes penalties on nonprofit Federally Qualified Health Centers (community clinics providing primary care to medically underserved areas and populations) that spend less than 90% of revenue on “program services” advancing their charitable purpose, including but not limited to patient services. Fiscal Impact: Increased state costs in the low tens of millions of dollars per year, covered by fees.
+    Supporters: None submitted
+    Opponents: American Academy of Pediatrics CA; CA School Nurses Org; CA Academy of Family Physicians; CA Medical Assoc.
+  summary: |-
+    OFFICIAL TITLE AND SUMMARY PREPARED BY THE ATTORNEY GENERAL
+    Imposes penalties on nonprofit Federally Qualified Health Centers (community clinics providing primary care to medically underserved areas and populations) that spend less than 90% of revenue on “program services” advancing their charitable purpose, including but not limited to patient services. Department of Public Health may waive spending requirements in exceptional circumstances.
+    Authorizes Attorney General to publish guidance defining qualifying expenditures.
+    Monetary penalties may be refunded if centers become compliant within five years.
+    Authorizes criminal charges for false reports or artificially increasing spending ratio.
+    ANALYSIS BY THE LEGISLATIVE ANALYST
+    PROPOSAL
+    Sets Minimum Spending on Health Care at Private Nonprofit Safety Net Clinics. Proposition 44 requires private nonprofit safety net clinics to spend at least 90 percent of their total revenue each year on providing health care services. This means that spending on other expenses, such as administrative costs, would be limited to no more than 10 percent of revenue. The California Attorney General would define in more detail which kinds of expenses are related to providing health care services, and which are other expenses, using existing reports to the federal government as a starting point. Affected clinics could ask the state for a temporary waiver of the requirements in some cases.
+    Creates Penalty for Falling Short of Minimum. Proposition 44 requires affected clinics to pay a penalty to the state if they fall short of the new health care spending minimum.
+  fiscal_note: |-
+    SUMMARY OF LEGISLATIVE ANALYST'S ESTIMATE OF NET STATE AND LOCAL GOVERNMENT FISCAL IMPACT: Increased state costs in the low tens of millions of dollars per year to enforce the new requirements on certain private nonprofit health care clinics, covered by fees charged to the affected clinics.
+    Creates State Enforcement Costs. Under Proposition 44, the state would enforce the new requirements on private nonprofit safety net clinics. This includes reviewing financial reports and investigating affected entities. State enforcement costs would be in the low tens of millions of dollars per year. The proposition directs the state to cover the costs by charging fees on affected clinics.
+    Could Have Other Uncertain Costs. Proposition 44 could create other costs for the state and local governments. These costs are uncertain. They depend on (1) how the state Attorney General would define health care-related expenses and (2) whether affected clinics would meet the spending minimum.
+  arguments_for:
+  - >-
+    VOTE YES ON PROP. 44 TO PUT PATIENTS FIRST AND HOLD CLINICS ACCOUNTABLE.
+    California’s community health clinics receive billions of taxpayer dollars to
+    provide care for people who need it most. Yet some clinics spend less than half
+    of their funding on patient care and services, while large portions of their
+    revenue go to bloated CEO salaries and other wasteful spending. As a result,
+    patients wait months for appointments and healthcare workers struggle with
+    staffing shortages, outdated equipment, and limited resources.
+  - >-
+    PROP. 44 DIRECTS HEALTHCARE DOLLARS TO PATIENT CARE Proposition 44 is simple. It
+    requires community health clinics to spend at least 90% of their revenue on
+    their non-profit mission—patient care and the services that make care possible.
+    That could include medical visits, mental health care, dental care, medications,
+    medical equipment, transportation, language interpretation, care coordination,
+    outreach, and other services that serve the clinics’ charitable healthcare
+    mission. What doesn’t count towards the 90%: excessive CEO pay, lavish events,
+    bloated overhead, and other spending that takes resources away from the clinic’s
+    core mission of caring for patients.
+  - >-
+    This measure does not cut clinic funding or reduce services patients rely on.
+    Clinics that meet the standard keep every dollar, and even clinics that fall
+    short can recover any penalties by coming into compliance. Unrecovered
+    penalties, if any, are redirected to recruiting, training, and retaining the
+    healthcare workers our clinics desperately need. Every dollar stays in the
+    healthcare system—prioritized for patient care instead of excessive overhead.
+  arguments_against:
+  - >-
+    VOTE NO ON PROP. 44: STOP THE ATTACK ON PATIENTS & COMMUNITY HEALTH CLINICS
+    Prop. 44 is a dangerous, poorly drafted measure that would threaten care for
+    millions of California patients. Prop. 44 imposes deeply flawed and unworkable
+    restrictions that prevent community clinics from providing the care patients
+    need. Economic and health experts warn Prop. 44 will: • Cut $1.7 billion from
+    health clinics in the first year alone. • Cause 88% of all clinics in the state
+    to operate at a loss. • Force thousands of clinics throughout the state to cut
+    back patient services or shut down entirely. • Eliminate care for millions of
+    Californians. • Send more patients to hospital emergency rooms—increasing wait
+    times for all families.
+  - >-
+    PROP. 44 ARBITRARILY RESTRICTS SPENDING ON VITAL PATIENT SERVICES Prop. 44 is so
+    poorly written that it restricts clinics from spending resources on essential
+    staff and services, including nurse managers, physician leaders, translation
+    services, insurance assistance and community education. It even restricts
+    clinics from funding mammogram, X-ray and CT machines, information technology
+    and expanding or upgrading clinics.
+  - >-
+    PROP. 44 IS UNNECESSARY. COMMUNITY CLINICS ARE STRICTLY REGULATED. Community
+    clinics are already heavily regulated by the federal and state governments, with
+    strict funding rules on patient care and essential services, and regular
+    mandatory public audits. All clinics are overseen by patient board members, to
+    ensure care is focused on community needs. And clinics are non-profits legally
+    required to focus resources on patient services and community benefits.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Yes on 44, Hold Clinics Accountable, sponsored by SEIU-UHW West (registered campaign committee)"
+  - "SEIU-United Healthcare Workers West"
+  - "Shawna Brown, initiative proponent (signer of the official argument in favor)"
+  opponents:
+  - "Governor Gavin Newsom"
+  - "California Democratic Party"
+  - "California Republican Party"
+  - "No on Prop 44 - Stop the Attack on Patients and Community Health Clinics (registered campaign committee)"
+  - "American Academy of Pediatrics, California (signer of the official argument against; on the ballot label)"
+  - "California School Nurses Organization (signer of the official argument against; on the ballot label)"
+  - "California Medical Association (signer of the official argument against; on the ballot label)"
+  - "California Academy of Family Physicians (signer of the rebuttal; on the ballot label)"
+  - "American College of Obstetricians & Gynecologists District IX (signer of the rebuttal)"
+  - "American College of Emergency Physicians, California Chapter (signer of the rebuttal)"
+  - "California Primary Care Association"
+  - "Planned Parenthood Affiliates of California"
+  - "California Hospital Association"
+
+packet_provenance:
+- what: "ballot title and ballot label (condensed title and summary with fiscal impact, then the Supporters and Opponents lists), as reproduced in the guide's Quick Reference Guide; the page prints the label as one paragraph, split here only before the two list labels"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Quick Reference Guide, Proposition 44"
+  url: "https://web.archive.org/web/20260916191441/https://voterguide.sos.ca.gov/quick-reference-guide/44.htm"
+  date: "2026-09-16"
+- what: "ballot label rule (condensed title and summary, then 'Supporters:' and 'Opponents:' lists taken from the ballot-argument signers, or 'None submitted')"
+  source: "California Elections Code sec. 9051(c)"
+  url: "https://web.archive.org/web/20251206073441/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051"
+  date: "2025-12-06"
+- what: "summary part 1 (Official Title and Summary prepared by the Attorney General) and the fiscal note's first line (summary of the Legislative Analyst's estimate)"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 44, Official Title and Summary"
+  url: "https://web.archive.org/web/20261101205332/https://voterguide.sos.ca.gov/propositions/44/title-summary.htm"
+  date: "2026-11-01"
+- what: "summary part 2 (Legislative Analyst's Proposal section: first paragraph and the heading and first sentence of the second) and fiscal note (Fiscal Effects: first paragraph, and the first three sentences of 'Could Have Other Uncertain Costs')"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 44, Analysis by the Legislative Analyst"
+  url: "https://web.archive.org/web/20261101205332/https://voterguide.sos.ca.gov/propositions/44/analysis.htm"
+  date: "2026-11-01"
+- what: "official arguments for and against, excerpted at sentence boundaries (each excerpt at most 120 words; rebuttals not used), and their signers"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 44, Arguments and Rebuttals"
+  url: "https://web.archive.org/web/20261101205332/https://voterguide.sos.ca.gov/propositions/44/arguments-rebuttals.htm"
+  date: "2026-11-01"
+- what: "registered campaign committees for and against (Campaign finance section, from Cal-Access filings), and the statewide groups listed with their own published statements or voter-guide text; California Hospital Association, California Primary Care Association and Planned Parenthood Affiliates of California (opposed); SEIU-UHW West named as sponsor of the Yes campaign"
+  source: "Ballotpedia, California Proposition 44 (2026), pre-election capture"
+  url: "https://web.archive.org/web/20261028033653/https://ballotpedia.org/California_Proposition_44,_Spending_Requirements_for_Federally_Qualified_Health_Centers_Initiative_(2026)"
+  date: "2026-10-28"
+- what: "opponent (California Democratic Party 2026 Propositions: \"44 NO\")"
+  source: "California Democratic Party, 2026 Proposition Endorsements (PDF)"
+  url: "https://web.archive.org/web/20261030214330/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-.pdf"
+  date: "2026-10-30"
+- what: "opponent (California Republican Party, 2026 CRP Endorsements: \"Prop 44: oppose\")"
+  source: "California Republican Party, Endorsements page"
+  url: "https://web.archive.org/web/20261031233904/https://cagop.org/endorsements/"
+  date: "2026-10-31"
+- what: "governor (Newsom's campaign released his positions; he will vote no on Proposition 44)"
+  source: "San Francisco Chronicle, Here's how Newsom is voting on California's propositions (Oct. 9, 2026)"
+  url: "https://web.archive.org/web/20261027160303/https://www.sfchronicle.com/politics/article/gavin-newsom-ballot-propositions-22470170.php"
+  date: "2026-10-27"
+- what: "pass threshold (approved by a majority of votes cast thereon; takes effect the fifth day after the statement of vote is filed)"
+  source: "California Constitution, art. II, sec. 10"
+  url: "https://web.archive.org/web/20260713015159/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&division=&title=&part=&chapter=&article=II"
+  date: "2026-07-13"

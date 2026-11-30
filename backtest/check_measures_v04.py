@@ -29,9 +29,12 @@ OUTCOME_OPEN = re.compile(
     r"\bvoters\s+(approved|rejected|passed|defeated|adopted|turned down)\b"
     r"|\b(approved|rejected|defeated|adopted|turned down)\s+by\s+(the\s+)?(voters|electorate)\b"
     r"|\b(passed|failed)\s+(at\s+the\s+polls|by\s+voters|with\s+\d)"
-    r"|\belection\s+(night\s+)?results?\b|\b(unofficial|certified|official)\s+results\b"
+    # "election results" alone is not outcome language: election-administration measures
+    # (32 in the pool) use it routinely ("faster election results"). A leaked result still
+    # trips the vote-share, vote-count and "passed with" patterns.
     r"|\d+(\.\d+)?\s*%\s*(of\s+(the\s+)?(votes?|voters|ballots)|yes\b|no\b)"
     r"|\b(yes|no)\s+votes?\s*[:=]?\s*\d[\d,]{2,}", re.I)
+CONDITIONAL = re.compile(r"\b(if|unless|when|once|until|upon)\b[^.;]*$", re.I)
 PAST_YEAR = re.compile(r"\W*(?:\w+\W+){0,2}?(?:in|of)\s+((?:19|20)\d{2})\b", re.I)
 RESULTS_URL = re.compile(r"results|returns|canvass|\benr\.|/enr/", re.I)
 WAYBACK = re.compile(r"web\.archive\.org/web/(\d{8})")
@@ -70,6 +73,9 @@ def _scan(texts: list[str], pattern: re.Pattern, label: str, past_ok: bool = Fal
             after = PAST_YEAR.match((t or "")[m.end():m.end() + 24])
             if past_ok and after and int(after.group(1)) < 2026:
                 continue
+            # "if approved by the voters, this takes effect ...": a condition, not an outcome.
+            if past_ok and CONDITIONAL.search((t or "")[max(0, m.start() - 24):m.start()]):
+                continue
             hits.add(m.group(0))
     return [f"{label}: {sorted(hits)[:3]}"] if hits else []
 
@@ -84,6 +90,10 @@ def check(d: dict, eligible: dict, splits: dict) -> list[str]:
         problems.append("identity is not open")
     if d.get("split") != splits.get(key):
         problems.append(f"split {d.get('split')!r}, expected {splits.get(key)!r}")
+    if str(d.get("election_date", "")) != row["election_date"]:
+        problems.append(f"election_date {d.get('election_date')!r}, expected {row['election_date']!r}")
+    import datetime
+    cutoff = (datetime.date.fromisoformat(row["election_date"]) - datetime.timedelta(days=1)).isoformat()
     if d.get("type") != row["type"]:
         problems.append(f"type {d.get('type')!r}, expected {row['type']!r}")
     if d.get("topic") != row["topic"]:
@@ -147,7 +157,16 @@ def check(d: dict, eligible: dict, splits: dict) -> list[str]:
     for v in vote or []:
         if not isinstance(v, dict) or v.get("yes") is None or v.get("no") is None:
             problems.append(f"legislative vote entry needs yes and no counts: {v}")
-    problems += _scan(shown_open, OUTCOME_OPEN, "open layer has outcome language", past_ok=True)
+    allow = [str(a) for a in (d.get("checker_allow") or [])]
+    if len(allow) > 5 or any(len(a) < 12 for a in allow):
+        problems.append("checker_allow takes at most 5 phrases of 12+ characters")
+    for a in allow:
+        if not any(a in s for s in shown_open):
+            problems.append(f"checker_allow phrase not in the open layer: {a!r}")
+    scanned = [s for s in shown_open]
+    for a in allow:                     # an official name that contains outcome words
+        scanned = [s.replace(a, " ") for s in scanned]
+    problems += _scan(scanned, OUTCOME_OPEN, "open layer has outcome language", past_ok=True)
 
     # Sources: published or captured before election day, and never a results page.
     if not provenance:
@@ -157,11 +176,11 @@ def check(d: dict, eligible: dict, splits: dict) -> list[str]:
         if not url or not DATE.match(date):
             problems.append(f"source {p.get('what')!r} needs a url and a YYYY-MM-DD date")
             continue
-        if date > CUTOFF:
-            problems.append(f"source {p.get('what')!r} dated {date}, after {CUTOFF}")
+        if date > cutoff:
+            problems.append(f"source {p.get('what')!r} dated {date}, after {cutoff}")
         m = WAYBACK.search(url)
-        if m and m.group(1) > CUTOFF.replace("-", ""):
-            problems.append(f"archive capture {m.group(1)} is after {CUTOFF}")
+        if m and m.group(1) > cutoff.replace("-", ""):
+            problems.append(f"archive capture {m.group(1)} is after {cutoff}")
         if RESULTS_URL.search(url.split("web.archive.org/web/")[-1]):
             problems.append(f"source {p.get('what')!r} looks like a results page")
     return problems

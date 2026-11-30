@@ -1,0 +1,192 @@
+measure_id: co_a83
+title: "Colorado Amendment 83 — Constitutional right to hunt and fish"
+year: 2026
+state: CO
+designation: "Amendment 83"
+election_date: "2026-11-03"
+topic: other
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "at least 55% of the votes cast on the measure (initiated constitutional amendment; the 55% rule does not apply to an amendment limited to a repeal)"
+  share: 55
+  source: "Colo. Const. art. V, sec. 1(4)(b)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would amend the state constitution to
+  create a right of the people to hunt, fish and take fish and wildlife,
+  including by traditional methods, and to declare hunting and fishing the
+  state's preferred means of managing fish and wildlife populations. The state
+  could still regulate hunting, fishing and wildlife management when needed for
+  sound scientific conservation, public safety or the future of hunting and
+  fishing opportunities. Should the policy be enacted?
+briefing: >-
+  Colorado's wildlife agency manages fish and wildlife and enforces hunting and
+  fishing rules adopted by a citizen commission appointed by the governor,
+  covering seasons, licenses, permitted methods and harvest limits. State law
+  requires wildlife to be protected and managed for the use and enjoyment of
+  residents and visitors, but the constitution says nothing about hunting or
+  fishing. The proposal would add a constitutional right to hunt, fish and
+  harvest fish and wildlife, including by traditional methods, for all
+  state-managed species except nongame species, endangered species and species
+  that federal law bars from being hunted. It would make hunting and fishing the
+  state's preferred management tool, would not authorize trespass, and would let
+  the legislature and agencies keep regulating when necessary for sound
+  scientific conservation, public safety or future opportunities. It would not
+  immediately change existing rules, but courts could weigh it when reviewing
+  current or future policies. Analysts expect no significant near-term change in
+  state spending but possible higher legal costs for the wildlife agency that
+  cannot be estimated. License sales provide about one-third of that agency's
+  annual revenue, roughly $115 million. Supporters say the right would protect
+  hunting and fishing, part of the state's heritage and outdoor economy, from
+  future efforts to restrict or end them. Opponents say the constitution should
+  protect fundamental rights rather than recreation, and that vague terms could
+  spur costly lawsuits and undermine existing rules.
+briefing_sources:
+- The official state ballot information booklet's analysis, arguments and fiscal impact statement for the measure
+- The measure's ballot title and text
+- A nonpartisan news explainer on the measure's backers, opponents and arguments
+pro_arguments:
+- >-
+  A constitutional right would give lasting protection against future attempts
+  to restrict or eliminate hunting and fishing, as two dozen other states
+  already provide in their constitutions.
+- >-
+  Hunting and fishing are part of the state's heritage and cultural identity and
+  are important to its tourism and outdoor recreation economy.
+- >-
+  License sales provide about a third of the wildlife agency's revenue, roughly
+  $115 million a year, which pays for habitat and wildlife management statewide.
+con_arguments:
+- >-
+  The constitution should protect fundamental rights, not recreational
+  activities, and the state is already a leader in wildlife conservation, so the
+  change is unnecessary.
+- >-
+  Naming hunting and fishing the preferred management tool elevates one method
+  above others and may limit future guardrails on hunting, fishing and trapping.
+- >-
+  Undefined terms such as traditional methods could prompt costly legal
+  challenges and undermine reasonable rules already put in place by voters,
+  lawmakers and wildlife regulators.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall there be an amendment to the Colorado Constitution creating a
+    constitutional right to hunt, fish, and harvest fish and wildlife by
+    traditional methods, including all species of fish and wildlife managed by
+    the state except non-game species, endangered species, or any species that
+    is illegal to hunt under federal law, and, in connection therewith,
+    establishing hunting and fishing as the preferred means of managing fish and
+    wildlife populations; and preserving the right of the state to regulate
+    hunting, fishing, and wildlife management if necessary for sound scientific
+    wildlife conservation and management, public safety, or to preserve the
+    future of hunting and fishing opportunities for all species?
+  summary: >-
+    Amendment 83 proposes amending the Colorado Constitution to: establish a
+    constitutional right to fish and hunt certain wildlife; and create a policy
+    that states hunting and fishing are the preferred means of managing fish and
+    wildlife populations in Colorado. A “yes” vote on Amendment 83 establishes a
+    state constitutional right to hunt and fish. A “no” vote on Amendment 83
+    means that hunting and fishing will continue as allowed under existing state
+    and federal law. The right applies to traditional hunting and fishing
+    methods. It does not apply to species that are not typically hunted or fished
+    (nongame species), endangered species, or any species that is illegal to hunt
+    under federal law. This measure does not change existing laws related to
+    trespassing on private property. It allows the state to regulate hunting,
+    fishing, and wildlife management if necessary for sound scientific reasons,
+    public safety, or to preserve future hunting and fishing opportunities.
+    Colorado Parks and Wildlife (CPW) is the state agency responsible for fish and
+    wildlife management in Colorado and administers regulations for hunting and
+    fishing, as adopted by the CPW Commission, a citizen board appointed by the
+    Governor. The measure results in no immediate change to existing state law or
+    regulations. Creating a new constitutional right to hunt and fish may affect
+    how the legislature or CPW Commission makes policies about hunting and
+    fishing, and it could lead to changes depending on how courts interpret the
+    language of the measure when reviewing existing or future policies.
+  fiscal_note: >-
+    The measure is not expected to significantly change state spending in the
+    near term, but could result in increased legal costs for the state as the new
+    right to hunt and fish is applied. Specifically, CPW may have increased
+    workload and costs for legal advice when developing new rules and regulations
+    to ensure that they comply with the measure. In addition, if legal challenges
+    to the constitutionality of new or existing hunting and fishing regulations
+    occur, CPW spending on litigation costs will increase. The exact amount of
+    these potential costs cannot be estimated because they depend on the actions
+    of private parties and decisions by the courts.
+  arguments_for:
+  - >-
+    This measure provides lasting protection against future attempts to restrict
+    or eliminate hunting and fishing, and Colorado should join the 24 other
+    states that similarly protect the right to hunt and fish in their state
+    constitutions. Additionally, hunting and fishing are part of Colorado’s
+    heritage and cultural identity and are important to its tourism and
+    recreation economy. Revenue from hunting and fishing licenses benefits habitat
+    and wildlife management efforts in all areas of the state, with one-third of
+    CPW’s current annual revenue, about $115 million, coming from license sales.
+  arguments_against:
+  - >-
+    The state constitution should protect fundamental rights and not recreational
+    activities. Colorado is already a leader in wildlife conservation and
+    management. Enshrining a right to hunt and fish in the Colorado Constitution
+    is unnecessary, and it promotes one method of managing wildlife above others.
+    This measure may restrict the ability to place guardrails on hunting,
+    fishing, and trapping. Further, the use of undefined, vague language could
+    prompt costly legal challenges and undermine reasonable regulations that
+    voters, state lawmakers, and CPW have already put in place.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Let’s Go Colorado"
+  - "Vote Yes on 83"
+  - "Colorado’s Wildlife Deserve Better"
+  - "Hunt to Conserve Colorado"
+  opponents:
+  - "Protect Colorado’s Constitution"
+  - "Stop the Constitutional Power Grab"
+  - "Colorado Hunters and Anglers for Sensible Wildlife Conservation"
+  - "Vote No 83"
+  - "People for a Fair Colorado"
+  - "Make Good Change"
+
+packet_provenance:
+- what: ballot question (Colorado's ballot title is itself the question printed on the ballot; no separate title is printed), summary (the measure overview, "What Your Vote Means" and sentences from "Summary and Analysis", trimmed, not reworded), fiscal impact (state spending section, in full), and the official argument for and against (each printed in full)
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Amendment 83: Constitutional Right to Hunt and Fish"
+  url: "https://web.archive.org/web/20261028221759/https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf"
+  date: "2026-10-28"
+- what: Blue Book publication page (published September 21, 2026 by Legislative Council Staff)
+  source: "Colorado General Assembly, 2026 Blue Book publication page"
+  url: "https://web.archive.org/web/20261022213337/https://content.leg.colorado.gov/publications/2026-blue-book"
+  date: "2026-10-22"
+- what: ballot question cross-check (Initiative #302) and registered issue committees in favor (Let’s Go Colorado, Vote Yes on 83, Colorado’s Wildlife Deserve Better, Hunt to Conserve Colorado) and opposed (Protect Colorado’s Constitution, Stop the Constitutional Power Grab, Colorado Hunters and Anglers for Sensible Wildlife Conservation, Vote No 83, People for a Fair Colorado, Make Good Change); the page also states that the measure requires 55% approval
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot (information and contacts)"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: pass threshold, text of Colo. Const. art. V, sec. 1(4)(b) as added in 2016 (an initiated constitutional amendment needs at least fifty-five percent of the votes cast thereon, except one limited to a repeal); the 2026 Blue Book's introduction states the same 55 percent rule
+  source: "Colorado Legislative Council Staff, 2016 State Ballot Information Booklet, text of the measure adding art. V, sec. 1(4)(b)"
+  url: "https://web.archive.org/web/20260930174243/https://content.leg.colorado.gov/sites/default/files/images/2016_english_bluebook_for_the_internet.pdf"
+  date: "2026-09-30"
+- what: supporters and opponents cross-check (issue committees named on each side); no state party or governor position on this measure was found in archived pre-election sources
+  source: "The Colorado Sun, Amendment 83 explained (2026-10-01)"
+  url: "https://web.archive.org/web/20261002081711/https://coloradosun.com/2026/10/01/amendment-83-explained-colorado-right-hunt-fish/"
+  date: "2026-10-02"
+
+provenance:
+- what: framing and briefing (current regulation of hunting and fishing, what the measure changes, effect on existing rules, fiscal impact, license revenue)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Amendment 83 analysis, fiscal impact, and title and text"
+  url: "https://web.archive.org/web/20261028221759/https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf"
+  date: "2026-10-28"
+- what: supporters' and opponents' arguments
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, arguments for and against Amendment 83"
+  url: "https://web.archive.org/web/20261028221759/https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf"
+  date: "2026-10-28"
+- what: arguments as stated by backers and opponents (vagueness of traditional methods, protection from future restrictions)
+  source: "The Colorado Sun explainer, 2026-10-01"
+  url: "https://web.archive.org/web/20261002081711/https://coloradosun.com/2026/10/01/amendment-83-explained-colorado-right-hunt-fish/"
+  date: "2026-10-02"

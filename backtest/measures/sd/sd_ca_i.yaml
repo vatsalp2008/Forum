@@ -1,0 +1,185 @@
+measure_id: sd_ca_i
+title: "South Dakota Constitutional Amendment I — Medicaid expansion conditioned on 90% federal funding"
+year: 2026
+state: SD
+designation: "Constitutional Amendment I"
+election_date: "2026-11-03"
+topic: healthcare
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (becomes part of the Constitution only when approved by a majority of the votes cast thereon)"
+  share: 50
+  source: "S.D. Const. art. XXIII, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  South Dakota is considering a policy that would amend the state constitution
+  so that its requirement to provide expanded Medicaid coverage to low-income
+  adults would no longer apply if the federal government's share of the cost
+  of that coverage fell below 90%. Should the policy be enacted?
+briefing: >-
+  Medicaid, funded jointly by the state and federal governments, covers
+  low-income children, pregnant women, people with disabilities and the
+  elderly. A citizen-initiated provision of the state constitution now
+  requires the state to also cover adults aged 18 to 64 with incomes up to
+  about 138% of the federal poverty level, and federal law pays 90% of the cost
+  of that expansion. More than 31,000 people are enrolled in it. The proposal
+  would end the constitutional requirement if the federal share fell below
+  90%. The attorney general's official explanation says expanded coverage
+  would then end and Medicaid would again cover only the traditional groups;
+  the legislative sponsors say lawmakers would instead be free to keep, change
+  or end the expansion. Nothing would change while the federal share stays at
+  90%. Each 10-point drop in the federal share would cost the state about $36
+  million a year to keep coverage. No fiscal note was published. If adopted,
+  the change would take effect on the July 1 after the official canvass.
+  Supporters say the state should be able to weigh the program against
+  schools, public safety and other needs if federal funding is cut. Opponents
+  say thousands of people could lose coverage, and that hospitals would absorb
+  more unpaid care, shifting costs to people with private insurance.
+briefing_sources:
+- The state's official ballot pamphlet, with the attorney general's title and explanation and the proponents' and opponents' statements
+- The legislative resolution placing the amendment on the ballot
+- Nonpartisan news coverage of the dispute over the amendment's effect and of the campaigns on each side
+pro_arguments:
+- >-
+  As long as the federal government keeps paying 90% of the cost, nothing
+  changes; the amendment matters only if Washington changes the deal it
+  offered the state.
+- >-
+  Each 10% of costs shifted to the state would require about $36 million more a
+  year, which could mean higher taxes or cuts to schools, law enforcement and
+  nursing homes.
+- >-
+  Coverage for working-age adults should not be guaranteed ahead of other
+  priorities, and lawmakers and voters could still choose to continue the
+  expansion at the new cost.
+con_arguments:
+- >-
+  About 30,000 South Dakotans rely on expanded coverage to see a doctor and
+  fill prescriptions, and a change in federal funding could take that coverage
+  away.
+- >-
+  Hospitals must treat uninsured patients anyway, so losing the expansion
+  would shift unpaid care to hospitals and to people with private insurance,
+  hurting rural clinics most.
+- >-
+  Voters put the expansion in the constitution, and the official explanation
+  says coverage would end on its own if the federal share slips below 90%.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "An Amendment to the South Dakota Constitution that Repeals Expanded Medicaid Coverage if Federal Funding for the Program Drops below 90%."
+  ballot_question: >-
+    Vote "Yes" to adopt the amendment. Vote "No" to leave the Constitution as it
+    is.
+  summary: >-
+    Medicaid is a program, funded by the State and the federal government, to
+    provide medical coverage for low-income children, pregnant women, disabled
+    individuals, and the elderly. In the 2022 General Election the voters
+    approved Constitutional Amendment D, which expanded Medicaid eligibility in
+    South Dakota. Amendment D requires the State to also provide Medicaid
+    benefits to anyone over the age of 18 and under 65 whose income is at or
+    below 133% of the federal property level, plus 5% of the federal poverty
+    level for the applicable family size. Currently, federal law requires the
+    federal government to fund 90% of South Dakota's Medicaid expansion. This
+    proposed Constitutional Amendment ends the expanded Medicaid coverage if the
+    federal funding for expansion drops below 90%. If federal funding drops
+    below that 90% threshold, Medicaid coverage will once again only apply to
+    low-income children, pregnant women, disabled individuals, and the elderly.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Amendment I is about making sure that South Dakotans get to make their own
+    decisions about how to spend state money. It would NOT automatically end
+    Medicaid expansion. It would let South Dakotans make that decision. In 2022,
+    voters approved Medicaid expansion. The state has honored that vote, and
+    today about 30,000 South Dakotans receive coverage through the program. A
+    major reason voters supported expansion was a promise from the federal
+    government: Washington would pay 90% of the cost, while South Dakota would
+    pay 10%. Amendment I says that as long as Washington keeps that promise,
+    nothing changes.
+  arguments_against:
+  - >-
+    A vote NO would keep the South Dakota Constitution unchanged and preserve
+    Medicaid expansion as approved by South Dakota voters in 2022. Medicaid
+    expansion provides health insurance to adults with incomes up to $1,835 per
+    month (about $22,00 per year) for a single individual or $3,142 per month
+    ($37,700 per year) for a family of three. Before expansion, many low-income
+    South Dakotans had no affordable way to see a doctor or fill prescriptions.
+    A vote NO would allow approximately 30,000 South Dakotans who receive
+    insurance through Medicaid expansion to keep their insurance and access the
+    care needed to stay healthy, support their families, work, and contribute
+    to their communities.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 59
+    no: 7
+    by_party: null
+  - chamber: Senate
+    yes: 31
+    no: 3
+    by_party: null
+  supporters:
+  - "South Dakota Republican Party"
+  - "Lt. Governor Tony Venhuizen, Sen. Casey Crabtree and Rep. Will Mortenson (authors of the official statement in favor)"
+  opponents:
+  - "No on I coalition"
+  - "Deb Fischer-Clemens, South Dakota Nurses Association president (author of the official statement against)"
+
+checker_allow:
+- "the voters approved Constitutional Amendment D"
+- "In 2022, voters approved Medicaid expansion"
+
+packet_provenance:
+- what: >-
+    ballot title, the Attorney General's explanation (given as summary, verbatim, including its "federal property
+    level" typo) and the "Yes"/"No" statements printed on the ballot (given as ballot_question), and the official
+    statements. The statement in favor (297 words) is cut after its seventh sentence ("... nothing changes."); the
+    statement against (128 words) is cut after its fourth sentence, dropping "A vote NO would ensure that changes
+    in federal funding do not automatically take health coverage from South Dakotans." Its "$22,00" typo is kept.
+    The checker_allow phrases are verbatim official references to the earlier Medicaid expansion vote
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet, Constitutional Amendment I (PDF created 2026-09-02, modified 2026-10-22)"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: fiscal note - none; the pamphlet, which by SDCL 12-13-23 includes a fiscal note "if applicable", prints none for Amendment I. Official arguments - the pamphlet statements, by the proponent and opponent authors it names
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: >-
+    legislative vote on HJR 5001 (2025): House 59-7 on 2025-01-21, Senate 31-3 on 2025-03-03. The page's party
+    tables give House Republicans 59-1, Democrats 0-6, and Senate Republicans 31-0, Democrats 0-3; by_party is
+    null because the legislature's own roll call pages could not be read in the archive (script-only pages)
+  source: "Ballotpedia, South Dakota Constitutional Amendment I, Medicaid Expansion Conditioned on 90% Federal Funding Amendment (2026), Path to the ballot"
+  url: "https://web.archive.org/web/20251007083613/https://ballotpedia.org/South_Dakota_Constitutional_Amendment_I,_Medicaid_Expansion_Conditioned_on_90%25_Federal_Funding_Amendment_(2026)"
+  date: "2025-10-07"
+- what: supporter (South Dakota Republican Party, "Ballot Question I ... SDGOP POSITION - VOTE YES")
+  source: "South Dakota Republican Party, 2026 Ballot Questions"
+  url: "https://web.archive.org/web/20261029044643/https://www.sdgop.com/2026-ballot-questions/"
+  date: "2026-10-29"
+- what: opponents (the "No on I" coalition, led in part by a Republican former lawmaker, and the South Dakota Nurses Association president who wrote the pamphlet's statement against); proponents' and opponents' arguments
+  source: "South Dakota Searchlight, Passing Medicaid ballot measure would reduce services and spike insurance costs, opponents say (2026-09-29)"
+  url: "https://web.archive.org/web/20260930053121/https://southdakotasearchlight.com/2026/09/29/passing-medicaid-ballot-measure-would-reduce-services-and-spike-insurance-costs-opponents-say/"
+  date: "2026-09-30"
+- what: pass threshold (S.D. Const. art. XXIII, sec. 3 - "becomes a part of the Constitution only when approved by a majority of the votes cast thereon"; the current text appears in the archived page for Amendment L, which would change it) and effective date (the pamphlet - amendments "approved by majority vote will become effective on the first day of July after the completion of the official canvass", SDCL 2-1-12)
+  source: "Ballotpedia, South Dakota Constitutional Amendment L (2026), Text of measure; South Dakota 2026 Ballot Question Pamphlet"
+  url: "https://web.archive.org/web/20251013042935/https://ballotpedia.org/South_Dakota_Constitutional_Amendment_L,_60%25_Vote_Requirement_for_Constitutional_Amendments_Measure_(2026)"
+  date: "2025-10-13"
+
+provenance:
+- what: framing and briefing (current coverage, federal share, the attorney general's reading, effective date)
+  source: "South Dakota 2026 Ballot Question Pamphlet, Constitutional Amendment I"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: enrollment (more than 31,000), the sponsors' permissive reading, and the dispute over whether repeal is automatic
+  source: "South Dakota Searchlight, Ballot measure could auto-repeal Medicaid expansion, attorney general says in contrast to lawmakers (2026-09-18)"
+  url: "https://web.archive.org/web/20261006230912/https://southdakotasearchlight.com/2026/09/18/ballot-measure-could-auto-repeal-medicaid-expansion-attorney-general-says-in-contrast-to-lawmakers/"
+  date: "2026-10-06"
+- what: opponents' arguments on unpaid hospital care and private insurance costs, and the sponsor's budget-priorities argument
+  source: "South Dakota Searchlight, 2026-09-29"
+  url: "https://web.archive.org/web/20260930053121/https://southdakotasearchlight.com/2026/09/29/passing-medicaid-ballot-measure-would-reduce-services-and-spike-insurance-costs-opponents-say/"
+  date: "2026-09-30"

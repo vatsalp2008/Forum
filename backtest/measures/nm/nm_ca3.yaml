@@ -1,0 +1,246 @@
+measure_id: nm_ca3
+title: "New Mexico Constitutional Amendment 3 — Nominating committees for university regents"
+year: 2026
+state: NM
+designation: "Constitutional Amendment 3"
+election_date: "2026-11-03"
+topic: education
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast on the question); the three-fourths rule in the same section covers only amendments affecting the elective-franchise and certain education sections, which this amendment does not"
+  share: 50
+  source: "N.M. Const. art. XIX, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  New Mexico is considering a policy that would amend the state constitution to
+  require the governor to choose the non-student members of the boards of regents
+  of the state's public universities and special schools from lists supplied by
+  nominating committees that the legislature would create, to have student
+  regents chosen from lists supplied by elected student governments instead of
+  university presidents, and to bar appointees who changed their party
+  registration in the previous twelve months. Should the policy be enacted?
+briefing: >-
+  The governor appoints the regents who govern the state's ten constitutionally
+  established universities, colleges and special schools, subject to
+  confirmation by the state Senate. Non-student regents need only be qualified
+  state electors, and no more than three of five, or four of seven at the
+  flagship university, may belong to the same party when appointed. Student
+  regents are chosen from lists provided by institution presidents. The proposal
+  would require the legislature to create a nominating committee for each
+  institution, with no more than half its members from one party, and the
+  governor could appoint non-student regents only from the committee's list,
+  still subject to Senate confirmation. Student regents would come from lists
+  provided by elected student governing bodies. Non-student regents and committee
+  members could not have changed party registration in the twelve months before
+  appointment. The changes would apply to future appointments only; board sizes
+  and terms would not change, and the legislature would have to pass a law
+  setting up the committees. The legislature's fiscal analysts put the state's
+  cost of printing and publishing the amendment at $35,000 to $50,000 and did not
+  estimate the cost of running the committees. Supporters say committees would
+  vet candidates and curb the appointment of political allies who lack relevant
+  experience. Opponents say the change blurs the accountability of the governor
+  and Senate, who answer to voters, by handing part of the choice to unelected
+  committees.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot title
+- The nonpartisan legislative staff summary, background and arguments for and against in the official voter guide
+- The legislature's fiscal impact report on the joint resolution
+- A nonpartisan news explainer quoting the resolution's sponsor
+pro_arguments:
+- >-
+  Governing universities and special schools takes specialized knowledge, and
+  nominating committees could vet candidates thoroughly so that the governor
+  chooses from people who are qualified to serve as regents.
+- >-
+  Governors across several administrations have used regent seats to reward
+  friends and political allies, some with no higher-education experience;
+  bipartisan or nonpartisan committees would insulate appointments from politics.
+- >-
+  The Senate would still confirm every regent and current boards would stay in
+  place, so the change adds vetting without removing the existing check on the
+  governor or disrupting how the institutions are run.
+con_arguments:
+- >-
+  Appointment is an executive power checked by Senate confirmation; inserting
+  nominating committees dilutes the governor's authority and blurs which elected
+  officials are responsible for poor appointments.
+- >-
+  Committee members are not accountable to voters, and a governor could blame the
+  committee's list for weak picks, leaving no one clearly answerable for who
+  governs the universities.
+- >-
+  The amendment leaves the committees' makeup, selection and powers to a future
+  law, so voters cannot know who would control the lists or how much they would
+  narrow the governor's choices.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    PROPOSING AN AMENDMENT TO ARTICLE 12, SECTION 13 OF THE CONSTITUTION OF NEW
+    MEXICO TO ESTABLISH NOMINATING COMMITTEES TO PROVIDE LISTS OF NOMINEES TO THE
+    GOVERNOR FOR APPOINTMENT OF NONSTUDENT MEMBERS TO THE BOARDS OF REGENTS OF
+    STATE EDUCATIONAL INSTITUTIONS; PROVIDING THAT STUDENT MEMBERS OF BOARDS OF
+    REGENTS SHALL BE APPOINTED FROM A LIST PROVIDED BY AN ELECTED STUDENT GOVERNING
+    BODY OF THE INSTITUTION; PROVIDING THAT, EXCEPT FOR A STUDENT MEMBER, MEMBERS OF
+    THE BOARDS OF REGENTS SHALL NOT HAVE CHANGED THEIR POLITICAL PARTY
+    REGISTRATION IN THE TWELVE MONTHS PRECEDING APPOINTMENT.
+  summary: >-
+    Constitutional Amendment 3 proposes to amend Article 12, Section 13 of the
+    Constitution of New Mexico to limit the governor's discretion in appointing
+    members to the boards of regents of the state educational institutions.
+    Currently, regents are appointed by the governor and approved by the Senate,
+    subject to only a few qualifications. Nonstudent regents must be "qualified
+    electors of the state of New Mexico", and no more than three of five or four of
+    seven of these members on a particular board may be registered with the same
+    political party at the time they are appointed. Student regents must be
+    students of their respective institutions and are appointed from a list
+    provided by the president of their respective institutions.
+
+    The proposed amendment would require the legislature to establish a bipartisan
+    or nonpartisan regent nominating committee for each of the 10 state
+    educational institutions and would limit the governor's prospective
+    appointments to the nominees selected by the regent nominating committees.
+    Additionally, the proposed amendment would require the governor to appoint
+    student regents from lists provided by the elected student governing bodies of
+    their respective institutions instead of by the institutions' presidents.
+    Finally, excepting the student regents, the proposed amendment would
+    disqualify a person from being appointed to a board of regents if the person
+    changed political party registration in the 12 months preceding the person's
+    appointment.
+  fiscal_note: >-
+    Under Section 1-16-4 NMSA 1978 and the New Mexico Constitution, the Secretary
+    of State (SOS) is required to print samples of the text of each constitutional
+    amendment in both Spanish and English in an amount equal to 10 percent of the
+    registered voters in the state. SOS is required to publish the samples once a
+    week for four weeks preceding the election in newspapers in every county in the
+    state. The number of constitutional amendments on the ballot may impact the
+    ballot page size or cause the ballot to be more than one page, also increasing
+    costs. The estimated cost per constitutional amendment is $35 thousand to $50
+    thousand, depending on the size and number of ballots and if additional ballot
+    stations are needed.
+  arguments_for:
+  - >-
+    1. Governance of the state educational institutions is an important and
+    challenging task that requires specialized knowledge in multiple fields. The
+    state educational institutions serve the wide range of cultural, economic and
+    social configurations of New Mexico's communities and, for the specialized
+    schools, meet the unique needs of New Mexico students who are blind, visually
+    impaired or deaf. Through establishing regent nominating committees by law, the
+    legislature will ensure that a nominating committee provides to the governor a
+    list of nominees who would best serve the interests of the institution as a
+    regent. Presuming that the regent nominating committees will comprehensively
+    vet the best qualified prospective regents, there could be more accountability
+    in the governance of the state educational institutions.
+  - >-
+    2. Regent nominating committees may limit or remove the influence of politics
+    from the appointment process. Without requiring substantive qualifications for
+    regents to guide the governor's appointments to boards of regents, the current
+    appointment process allows for outsized political influence on the membership
+    of the boards of regents. By requiring the establishment of bipartisan or
+    nonpartisan regent nominating committees, the amendment could insulate the
+    appointment process from politics or other partisan considerations and ensure
+    that the people appointed to the boards of regents are qualified to serve. This
+    could enhance the governance of the state educational institutions.
+  arguments_against:
+  - >-
+    1. The amendment would alter the checks and balances between the legislature
+    and the executive regarding the appointment of state officers. Traditionally,
+    the executive has the power to appoint, and the Senate has the power to advise
+    and consent to the governor's appointees or reject the governor's appointees.
+    The existing language of Article 12, Section 13 of the Constitution of New
+    Mexico reflects this distribution of powers and clearly assigns
+    responsibilities to the governor and the members of the Senate who are
+    accountable to the voters for poor appointment decisions. Constitutional
+    Amendment 3 obscures the responsibility for appointment decisions by diluting
+    the governor's authority.
+  - >-
+    2. The amendment may dilute the governor's or the Senate's accountability in
+    appointing regents. The Constitution of New Mexico currently places the
+    responsibility of appointment and confirmation on the governor and the Senate,
+    respectively. By creating a nominating committee, the proposed amendment would
+    remove some of that responsibility from the governor and the Senate, which are
+    both accountable to the voters. A nominating committee, on the other hand, is
+    not accountable to the voters. The governor can argue that he or she can only
+    consider the nominees provided by the nominating committee, thus lessening the
+    governor's accountability for the selection. The governor, and to some extent
+    the Senate, is confined to the slate of nominees provided by the nominating
+    committee.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 67
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 34
+    no: 7
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: >-
+    ballot question (the joint resolution's title, which the guide says is the only language that appears on the
+    ballot; New Mexico prints no separate ballot title), official summary (Legislative Council Service summary,
+    complete) and official arguments for and against (written by Legislative Council Service staff). Arguments
+    for 1 (120 words) and 2, and against 2 (120 words), are complete; against 1 was cut at a sentence boundary to
+    stay within 120 words (104 of 129 words; the omitted last sentence says that in establishing the nominating
+    committees the legislature further obscures the governor's and Senate's appointment-related responsibilities)
+  source: "New Mexico Legislative Council Service, Summary of and Arguments For and Against the Constitutional Amendments Proposed by the Legislature in 2025 and 2026"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: cross-check - the Secretary of State's voter guide prints the same ballot question, the same summary (as "Purpose") and the same arguments for and against
+  source: "New Mexico Secretary of State, 2026 General Election Voter Guide"
+  url: "https://web.archive.org/web/20261029063735/https://www.sos.nm.gov/wp-content/uploads/2026/09/2026-Voter-Guide-English.pdf"
+  date: "2026-10-29"
+- what: fiscal note - the Fiscal Implications section of the Legislative Finance Committee's fiscal impact report on HJR 1/aHJC, complete (its operating-budget table shows the same Secretary of State cost, $35.0-$50.0 thousand, nonrecurring, general fund)
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, House Joint Resolution 1/aHJC (2026 regular session)"
+  url: "https://web.archive.org/web/20260618022819/https://www.nmlegis.gov/Sessions/26%20Regular/firs/HJR01.PDF"
+  date: "2026-06-18"
+- what: legislative vote on HJR 1 - House final passage 67-0 (3 excused) on 2026-02-06; the official roll call lists members by name with no party breakdown
+  source: "New Mexico House of Representatives, Official Roll Call, HJR 1/a, Final Passage, RCS# 54"
+  url: "https://web.archive.org/web/20260609051518/https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR01HVOTE.PDF"
+  date: "2026-06-09"
+- what: legislative vote on HJR 1 - Senate passage 34-7 (1 excused) on 2026-02-17; the official roll call lists members by name with no party breakdown; the Senate did not amend the resolution, so no further House vote was needed
+  source: "New Mexico State Senate, Official Roll Call, House Joint Resolution 1, as amended, RCS# 140"
+  url: "https://web.archive.org/web/20260611002215/https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR01SVOTE.PDF"
+  date: "2026-06-11"
+- what: bill history (sponsors Rep. Christine Chandler and Sen. Jeff Steinborn; passed House 67-0 and Senate 34-7; designated Constitutional Amendment 3)
+  source: "New Mexico Legislature, HJR 1, 2026 Regular Session, legislation page"
+  url: "https://web.archive.org/web/20260612111147/https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=JR&legNo=1&year=26"
+  date: "2026-06-12"
+- what: >-
+    supporters and opponents - none found: no published position by the Democratic or Republican Party of New
+    Mexico, the governor, or a statewide group or campaign committee was found (the guide's arguments are written
+    by legislative staff, not by advocates)
+  source: "New Mexico Secretary of State, 2026 General Election Voter Guide"
+  url: "https://web.archive.org/web/20261029063735/https://www.sos.nm.gov/wp-content/uploads/2026/09/2026-Voter-Guide-English.pdf"
+  date: "2026-10-29"
+- what: pass threshold (majority of votes cast on the question; the guide states that none of this year's amendments affects a section requiring a three-fourths majority)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, General Information (citing N.M. Const. art. XIX, sec. 1)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+
+provenance:
+- what: framing and briefing (amendment text, current appointment rules, ten institutions, prospective effect, board sizes and terms)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026 (HJR 1 text, summary, background)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: cost estimate and need for a law creating the committees
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, HJR 1/aHJC"
+  url: "https://web.archive.org/web/20260618022819/https://www.nmlegis.gov/Sessions/26%20Regular/firs/HJR01.PDF"
+  date: "2026-06-18"
+- what: supporters' and opponents' arguments (vetting and qualifications, insulating appointments from politics; checks and balances, accountability)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, arguments for and against"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: sponsor's account of appointments of friends and political allies without higher-education experience across several administrations
+  source: "Source NM, New Mexico Election 2026: Constitutional Amendments 1-3 (2026-09-17)"
+  url: "https://web.archive.org/web/20261028164950/https://sourcenm.com/2026/09/17/new-mexico-election-2026-constitutional-amendments-1-3/"
+  date: "2026-10-28"

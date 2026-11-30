@@ -1,0 +1,216 @@
+measure_id: ca_prop4
+title: "California Proposition 4 — Repeal of the ban on public campaign financing"
+year: 2026
+state: CA
+designation: "Proposition 4"
+election_date: "2026-11-03"
+topic: elections-voting
+split: dev
+type: legislatively referred statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a statute the Legislature submits to the electors takes effect only if approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. II, sec. 10(a) and (c)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would repeal the state's ban on using public money to
+  fund candidates' election campaigns, allowing the state and local governments to create
+  voluntary public financing programs for candidates who meet eligibility rules and agree to
+  spending limits. Should the policy be enacted?
+briefing: >-
+  State campaign finance law bars public officials and candidates from spending public funds to
+  seek elective office, except in some charter cities, several of which run public financing
+  programs for their own races. The proposal would lift the ban, allowing the state, counties,
+  cities and other local governments to create public financing programs, such as matching small
+  donations, though none would be required to. Any program would have to require candidates to
+  show broad support in their district and accept spending limits; could not favor incumbents or
+  any party; could not use money earmarked for education, transportation or public safety; and
+  could not pay legal defense costs or fines or repay a candidate's personal loans. It would
+  also triple the maximum fine for illegal campaign contributions from foreign sources. The
+  state's nonpartisan fiscal analyst estimates state costs of a few hundred thousand dollars a
+  year for the state's campaign ethics agency to advise governments; the cost of any program
+  would depend on whether and how governments design one. It would take effect shortly after the
+  election. Supporters say spending by wealthy donors and special interests drowns out ordinary
+  voters and that public financing lets qualified candidates compete without them. Opponents say
+  it would let politicians use taxpayer money for their own campaigns, with no clear limits on
+  how many candidates could receive funds or how much.
+briefing_sources:
+- The official voter guide's summary of the proposal and the nonpartisan fiscal analyst's analysis
+- The text of the proposed statute
+- The official arguments for and against printed in the voter guide
+pro_arguments:
+- >-
+  Huge sums from wealthy donors and special interests now dominate state and local races, buying
+  outsized access and drowning out ordinary voters.
+- >-
+  Running for office often requires personal wealth or rich backers; matching small donations
+  lets qualified candidates of modest means compete.
+- >-
+  Every other state lets communities choose this option, and any program must impose spending
+  limits and cannot draw on school, transportation or safety funds.
+con_arguments:
+- >-
+  It repeals a voter-enacted ban and lets politicians spend taxpayer money on their own
+  campaigns, including negative ads and junk mail.
+- >-
+  It sets no cap on how many candidates could receive public money or how much, and leaves the
+  qualifying rules to the officials who would benefit.
+- >-
+  Candidates could still take special-interest money on top of public funds, so taxpayers would
+  pay more without getting big money out of politics.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "REPEALS PROHIBITION AGAINST PUBLIC FUNDING OF ELECTION CAMPAIGNS. LEGISLATIVE STATUTE."
+  ballot_question: >-
+    Repeals prohibition on state and local governments offering public funding of candidate
+    election campaigns. Public funding programs may not use funds earmarked for education,
+    transportation, or public safety. Fiscal Impact: Ongoing costs to the state of a few hundred
+    thousand dollars each year for the Fair Political Practices Commission to answer questions
+    from state and local governments about public campaign finance programs. Supporters: League
+    of Women Voters of CA; California Nurses Association; Mental Health Advocacy; Social
+    Security Works; Consumer Watchdog Opponents: California Taxpayers Assn; Howard Jarvis
+    Taxpayers Assn; Family Business Assn of California; United Latinos Action
+  summary: >-
+    • Current law prohibits state and local governments from using public funds for election
+    campaigns except in charter cities and counties. • This measure repeals that prohibition and
+    allows state and local governments to establish public campaign financing programs for
+    candidates who agree to specified spending limits and meet eligibility criteria. • Prohibits
+    public funding programs from using funds earmarked for education, transportation, or public
+    safety. • Prohibits candidates from using public funds for legal defense costs, fines, or
+    repayment of personal loans to campaigns. • Triples maximum fine for campaign contributions
+    by foreign entities.
+  fiscal_note: >-
+    Ongoing costs to the state of a few hundred thousand dollars each year for the Fair
+    Political Practices Commission to answer questions from state and local governments about
+    public campaign finance programs.
+  arguments_for:
+  - >-
+    YES ON PROPOSITION 4, THE CALIFORNIA FAIR ELECTIONS ACT: ELECTIONS SHOULD BE WON, NOT BOUGHT
+    The amount of money in California elections is outrageous; it’s distorting our democracy.
+    Since 2020, more than $1 billion has been spent on California state candidate races alone.
+    This massive spending gives special interests greater access and influence while drowning
+    out the voices of ordinary Californians. PROP. 4 HELPS QUALIFIED CANDIDATES COMPETE Running
+    for office today often requires either personal wealth or access to wealthy donors. Deep
+    pockets have become an unofficial requirement to run for office, leaving too many qualified
+    candidates behind. PROP. 4 CHANGES THE WAY WE FINANCE ELECTION CAMPAIGNS Programs like
+    small-dollar donation matching help candidates compete without relying on wealthy donors.
+  - >-
+    DON’T BE MISLED BY SPECIAL INTERESTS WHO WANT TO KEEP BUYING ELECTIONS California is the
+    ONLY state that bans public funding of campaigns. Communities in all 49 other states have
+    the right to adopt public financing to allow qualified candidates to compete against wealthy
+    donors. California doesn’t. Prop. 4 simply removes that ban and gives local voters the same
+    choice everyone else has, while instituting strict taxpayer safeguards. PROP. 4 GIVES POWER
+    BACK TO LOCAL COMMUNITIES AND EMPOWERS VOTERS, NOT DONORS Prop. 4 doesn’t spend a single
+    taxpayer dollar or institute public financing anywhere. It simply removes the ban to give
+    every city, county, and the state the right to adopt public funding if local voters want it.
+  arguments_against:
+  - >-
+    Why did Sacramento politicians put Proposition 4 on the ballot? They want access to YOUR
+    TAXPAYER MONEY to fund THEIR OWN CAMPAIGNS. Proposition 4 repeals a voter approved law that
+    PROHIBITS these politicians from using public taxpayer funds for their own campaigns. That’s
+    right, Proposition 4 allows politicians to use your taxpayer money to fund their campaigns.
+    Proposition 4 has NO LIMIT on the number of candidates who can get taxpayer money and NO
+    LIMIT on how much money they can get! Proposition 4 is a BLANK CHECK. There isn’t even a
+    limit on how much they can spend on their campaigns! More negative ads. More junk mail. More
+    annoying text messages. More, more, more.
+  - >-
+    Here is what the politicians supporting Proposition 4 do not tell you: Proposition 4 REPEALS
+    the voter-approved law that PROHIBITS candidates from using taxpayer money to run for
+    office. Proposition 4 has NO LIMIT on the number of candidates who can get taxpayer money.
+    In the election last June, more than 60 candidates ran for Governor. Proposition 4 would
+    allow thousands of candidates to get taxpayer money! Proposition 4 has NO LIMIT on how much
+    taxpayer money a candidate can get. Proposition 4 opens the door to taxpayer-funded
+    campaigns but provides no limits on how much taxpayer money a candidate can get and NO LIMIT
+    on spending.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 29
+    no: 8
+    by_party: null
+  - chamber: Assembly
+    yes: 59
+    no: 20
+    by_party: null
+  supporters:
+  - "California Democratic Party"
+  - "League of Women Voters of California"
+  - "California Nurses Association"
+  - "State Senator Tom Umberg"
+  - "Consumer Watchdog"
+  - "California National Organization for Women"
+  - "California Common Cause"
+  - "Mental Health Advocacy"
+  - "Social Security Works"
+  - "Yes on Proposition 4, Californians for Fair Elections, sponsored by Government Reform Advocates"
+  - "Movement Voter PAC (committee supporting Prop 4)"
+  opponents:
+  - "California Republican Party"
+  - "California Taxpayers Association"
+  - "Howard Jarvis Taxpayers Association"
+  - "Family Business Association of California"
+  - "United Latinos Action"
+  - "California Hispanic Chambers of Commerce"
+  - "Dan Schnur, former chair of the Fair Political Practices Commission"
+  - "Colleen McAndrews, former member of the Fair Political Practices Commission"
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 6: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists that Elections Code 9051(c) puts on the ballot); the PDF text layer drops fi/fl/ff ligatures there, restored as printed in 'offering' and 'finance'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "ballot label contents (condensed title and summary followed by 'Supporters:' and 'Opponents:' lists)"
+  source: "California Elections Code section 9051 (ballot label contents)"
+  url: "https://web.archive.org/web/20260320214530/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051."
+  date: "2026-03-20"
+- what: "official summary prepared by the Attorney General (summary) and summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 30"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 32-33), excerpted verbatim from the start: argument in favor: opening 120 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument against (listed under arguments_for): opening 118 words, cut at the sentence boundary before the 120-word limit; argument against: opening 115 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument in favor (listed under arguments_against): opening 107 words, cut at the sentence boundary before the 120-word limit; headings kept as printed"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "legislative vote on SB 42 (Chapter 245, Statutes of 2025): final votes cast by the Legislature, Senate 29-8, Assembly 59-20, as printed on p. 30; the record printed there gives no party breakdown"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: signers of the official arguments and rebuttals (League of Women Voters of California, California Nurses Association, State Senator Tom Umberg, Consumer Watchdog, California National Organization for Women, California Common Cause; California Taxpayers Association, Howard Jarvis Taxpayers Association, Dan Schnur and Colleen McAndrews of the Fair Political Practices Commission, California Hispanic Chambers of Commerce), the ballot label lists (adds Mental Health Advocacy, Social Security Works, Family Business Association of California, United Latinos Action), and the campaign committee named under For Additional Information (Yes on Proposition 4, Californians for Fair Elections), pp. 6 and 32-33"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporter (California Democratic Party: Proposition 4, Support)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (PDF linked from its August 2, 2026 announcement)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "supporter, cross-check (California Democratic Party: 4 YES)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "opponent (California Republican Party: Prop 4 – No)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "registered committee supporting: Movement Voter PAC (FEC PAC ID C00728360) Supporting Prop 4; no opposing committee identified"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: committees formed for this measure (data through October 6, 2026)"
+  url: "https://web.archive.org/web/20261016021923/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-4-sb-42-umberg-political-reform-act-1974-public-campaign-financing-california-fair-elections-act-2026-ch-245-2025"
+  date: "2026-10-16"
+- what: "governor: no published position on Proposition 4 found (signing SB 42 is not a position); this pre-election report of his announced ballot positions names only the measures he opposed and says he endorsed most others, so he is not listed"
+  source: "CalMatters, \"Gavin Newsom backs measure to kill the billionaire tax and ban future wealth taxes\" (October 9, 2026, updated October 13, 2026)"
+  url: "https://web.archive.org/web/20261029032157/https://calmatters.org/politics/2026/10/newsom-tax-propositions-november-election/"
+  date: "2026-10-29"
+- what: "pass threshold (art. II, sec. 10(a): approval by a majority of votes cast; sec. 10(c): the Legislature may amend an initiative statute by a statute that takes effect only when approved by the electors)"
+  source: "California Constitution, article II (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20261003181217/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=II"
+  date: "2026-10-03"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (current ban and charter-city exception, program rules, state costs), text of SB 42, and the official arguments (pp. 30-33, 115-118)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

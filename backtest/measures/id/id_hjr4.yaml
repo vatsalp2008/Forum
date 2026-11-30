@@ -1,0 +1,178 @@
+measure_id: id_hjr4
+title: "Idaho HJR 4 — Only the legislature may legalize marijuana and other drugs"
+year: 2026
+state: ID
+designation: "HJR 4"
+election_date: "2026-11-03"
+topic: drug-policy
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (the amendment becomes part of the constitution 'if a majority of the electors shall ratify the same')"
+  share: 50
+  source: "Idaho Const. art. XX, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Idaho is considering a policy that would amend the state constitution so that
+  only the legislature could legalize the growing, production, sale, possession
+  or use of marijuana, narcotics or other psychoactive substances, ending
+  citizens' ability to legalize such drugs through ballot initiatives. Should
+  the policy be enacted?
+briefing: >-
+  Marijuana, including medical cannabis, is not legal in Idaho. Today it or
+  other drugs could be legalized in two ways: by a law the legislature passes,
+  or by voters through a citizen initiative, and the legislature can amend or
+  repeal laws enacted by initiative. Citizen efforts to legalize marijuana have
+  not gathered enough signatures to reach the ballot. The proposal would add a
+  provision to the constitution, effective immediately upon adoption, saying
+  that only the legislature has power to legalize the growing, producing,
+  manufacturing, transporting, selling, delivering, dispensing, administering,
+  prescribing, distributing, possessing or using of marijuana, narcotics or
+  other psychoactive substances. Citizens could no longer use initiatives for
+  that purpose, though they could still testify at legislative hearings. It
+  would not change any current drug law. The legislative fiscal note reports no
+  fiscal impact beyond the cost of placing the question on the ballot, which
+  the secretary of state puts at no more than $200,000 for any ballot measure.
+  Supporters say decisions about legalizing dangerous drugs are too important to
+  make lightly and belong in the legislative process, with public hearings and
+  accountable lawmakers. Opponents say the change strips citizens of their
+  constitutional power to make drug policy by initiative and is unnecessary,
+  because lawmakers can already amend or repeal a poorly considered initiative.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot question and statement of purpose and fiscal note
+- The official voter pamphlet's statement of meaning and the legislative council's arguments for and against
+- A nonpartisan news explainer presenting supporters' and opponents' views
+pro_arguments:
+- >-
+  Drugs destroy lives, tear apart families and threaten community safety, so
+  decisions about legalizing marijuana, narcotics and other psychoactive
+  substances are too important to make lightly.
+- >-
+  Sending every legalization proposal through the legislature guarantees public
+  hearings where law enforcement and people whose lives drugs have damaged can
+  testify.
+- >-
+  Expensive initiative campaigns funded by those who would profit from drug
+  sales can sway voters, while legislators must weigh each proposal and answer
+  publicly for their votes.
+con_arguments:
+- >-
+  The state constitution says all political power belongs to the people, and
+  this change would take away their ability to make drug laws on their own
+  through initiatives.
+- >-
+  Citizens are as capable as legislators of making good, careful decisions
+  about drug policy, including future medical uses that no one can foresee
+  today.
+- >-
+  The change is unnecessary, because if voters ever enacted a poorly considered
+  legalization law, the legislature already has the power to amend or repeal it.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall Section 26, Article III of the Constitution of the State of Idaho be
+    amended to provide that only the Idaho Legislature shall have power and
+    authority to legalize the growing, producing, manufacturing, transporting,
+    selling, delivering, dispensing, administering, prescribing, distributing,
+    possessing, or using of marijuana, narcotics, or other psychoactive
+    substances?
+  summary: >-
+    This proposed constitutional amendment would give the Legislature exclusive
+    authority to legalize marijuana, narcotics, or other psychoactive substances
+    in the State of Idaho. A YES vote would give the Legislature exclusive
+    authority to legalize marijuana, narcotics, or other psychoactive substances
+    in the State of Idaho. A NO vote would make no change to Idaho’s
+    Constitution, which currently allows changes to Idaho’s controlled
+    substances laws using the initiative process.
+  fiscal_note: >-
+    This constitutional amendment proposes no changes to existing statutes.
+    Hence, there is no fiscal impact, except the cost of placing this on the
+    ballot. According to the Secretary of State, the approximate cost of any
+    ballot measure is not more than $200,000.00. Historically, the Secretary of
+    State receives a biennial appropriation of $300,000.00 to cover the costs of
+    ballot measures.
+  arguments_for:
+  - >-
+    Drugs destroy lives, tear apart families, and threaten the safety of our
+    communities. Decisions about legalizing marijuana, narcotics, and other
+    psychoactive substances are too important to be made lightly. The proposed
+    amendment would ensure that any proposal to legalize these dangerous
+    substances would go through the legislative process. Public hearings would be
+    held on the proposal, where law enforcement and people whose lives have been
+    damaged by drugs would be able to testify. Legislators would carefully
+    consider each proposal and would be publicly accountable for their votes.
+  arguments_against:
+  - >-
+    The Idaho Constitution says that all political power belongs to the people.
+    But the proposed amendment would take power away from the people by getting
+    rid of their ability to pass drug legalization laws on their own through
+    ballot initiatives. The people are as capable of making good, careful
+    decisions about drug policy as legislators are. The amendment is also
+    unnecessary because if the people did ever pass a poorly considered law
+    legalizing drugs, the Legislature would have the power to amend or repeal it.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 58
+    no: 10
+    by_party: null
+  - chamber: Senate
+    yes: 29
+    no: 6
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question, the Legislative Council's statement of meaning, purpose and result (printed on the ballot under Idaho Code 67-453), "What Your Vote Will Do", and the Legislative Council's statement for and statement against the amendment (each printed in full); the pamphlet prints no fiscal note for this amendment
+  source: "Idaho Secretary of State, Idaho Voter Pamphlet, 2026 General Election (America 250 edition), Amendment to Idaho Constitution - House Joint Resolution 4"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: link to the 2026 voter pamphlet from the Secretary of State's general election page
+  source: "Idaho Secretary of State, Idaho General Election page"
+  url: "https://web.archive.org/web/20261029151727/https://voteidaho.gov/idaho-general-election/"
+  date: "2026-10-29"
+- what: ballot question cross-check (HJR 4, Section 2, the question to be submitted to the electors)
+  source: "Idaho Legislature, House Joint Resolution 4 (2025), text"
+  url: "https://web.archive.org/web/20261022065552/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR004.pdf"
+  date: "2026-10-22"
+- what: fiscal note (the fiscal note attached to HJR 4, printed in full; the document's disclaimer says the statement of purpose and fiscal note were prepared by a proponent of the bill)
+  source: "Idaho Legislature, Revised Statement of Purpose and Fiscal Note, RS32581 / HJR004"
+  url: "https://web.archive.org/web/20261022065529/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR004SOP.pdf"
+  date: "2026-10-22"
+- what: legislative vote on HJR 4 (House adopted 58-10 with 2 absent on 2025-03-05; Senate adopted 29-6 with none absent on 2025-03-11); the bill history lists members by name without party, so no party breakdown is given
+  source: "Idaho Legislature, House Joint Resolution 4 (2025 session), bill history"
+  url: "https://web.archive.org/web/20261022065555/https://legislature.idaho.gov/sessioninfo/2025/legislation/HJR004/"
+  date: "2026-10-22"
+- what: supporters and opponents - none found; no state party statement, governor statement or registered campaign committee for or against the amendment was found in archived pre-election sources (the 2026-28 Idaho Republican Party platform does not address it; a pre-election explainer quotes a legislative co-sponsor in support and a constitutional scholar against)
+  source: "Idaho Capital Sun, Passing HJR 4 would give Idaho Legislature sole authority to legalize marijuana, other drugs (2026-10-06)"
+  url: "https://web.archive.org/web/20261006163322/https://idahocapitalsun.com/2026/10/06/passing-hjr-4-would-give-idaho-legislature-sole-authority-to-legalize-marijuana-other-drugs/"
+  date: "2026-10-06"
+- what: pass threshold (art. XX, sec. 1, ratification by a majority of the electors)
+  source: "Idaho Legislature, Idaho Constitution, Article XX, Section 1"
+  url: "https://web.archive.org/web/20261022065546/https://legislature.idaho.gov/statutesrules/idconst/ArtXX/Sect1/"
+  date: "2026-10-22"
+
+provenance:
+- what: framing and briefing (amendment text, effective upon adoption, statement of meaning, fiscal note)
+  source: "Idaho Voter Pamphlet 2026; HJR 4 text; HJR 4 statement of purpose and fiscal note"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: current routes to legalization, past initiative attempts, supporters' and opponents' views (co-sponsor on special-interest campaigns; scholar on initiative rights and future medical uses)
+  source: "Idaho Capital Sun explainer, 2026-10-06"
+  url: "https://web.archive.org/web/20261006163322/https://idahocapitalsun.com/2026/10/06/passing-hjr-4-would-give-idaho-legislature-sole-authority-to-legalize-marijuana-other-drugs/"
+  date: "2026-10-06"
+- what: supporters' and opponents' arguments (legislative council statements for and against)
+  source: "Idaho Voter Pamphlet 2026, statements for and against HJR 4"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: supporters' rationale (constitutional mandate on temperance and morality)
+  source: "Idaho Legislature, HJR 4 statement of purpose"
+  url: "https://web.archive.org/web/20261022065529/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR004SOP.pdf"
+  date: "2026-10-22"

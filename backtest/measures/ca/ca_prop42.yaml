@@ -2,8 +2,17 @@ measure_id: ca_prop42
 title: "California Proposition 42 — Prohibits New State Personal Property Taxes and Certain Retroactive State Taxes"
 year: 2026
 state: CA
+designation: "Proposition 42"
+election_date: "2026-11-03"
 topic: taxes
-split: test
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. XVIII, sec. 4"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -77,3 +86,136 @@ con_arguments:
   - "Canceling the billionaire tax would take away money needed to keep hospitals open and health care affordable after federal cuts, so working families would pay more while billionaires keep avoiding their fair share."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "PROHIBITS NEW STATE PERSONAL PROPERTY TAXES AND CERTAIN RETROACTIVE STATE TAXES. INITIATIVE CONSTITUTIONAL AMENDMENT."
+  ballot_question: |-
+    Prohibits any new state tax (1) imposed on the ownership of personal property (all things people own other than real estate), or (2) that applies retroactively based on taxpayer’s past activities. Nullifies taxes enacted after January 1, 2026 that conflict with this measure. Fiscal Impact: Possibility that tax revenues will not go up as much in the future.
+    Supporters: CA Professional Firefighters; State Building & Construction Trades Council of CA; AMVETS Department of CA
+    Opponents: US Senator Bernie Sanders; SEIU United Healthcare Workers West
+  summary: |-
+    OFFICIAL TITLE AND SUMMARY PREPARED BY THE ATTORNEY GENERAL
+    Prohibits new state taxes on personal property, including business interests, intellectual property, and financial assets (including assets in retirement and investment accounts).
+    Prohibits new state taxes that apply retroactively based on the taxpayer’s conduct, activities, or a status that occurred before the new tax’s effective date.
+    Applies to new taxes that are enacted or take effect on or after January 1, 2026.
+    States that other voter-approved measures appearing on the same ballot are void if they conflict with this measure and this measure receives more affirmative votes.
+    ANALYSIS BY THE LEGISLATIVE ANALYST
+    PROPOSAL
+    Prohibits New Taxes on Financial Assets or Other Personal Property. Under Proposition 42, new taxes on the ownership of financial assets or other personal property would not be allowed.
+    Limits Retroactive Taxes. Proposition 42 limits the situations that a ballot measure or the Legislature can raise any tax retroactively. A retroactive tax is one that applies to things that happened in the past. An example is a tax on money someone earned two years ago.
+  fiscal_note: |-
+    SUMMARY OF LEGISLATIVE ANALYST'S ESTIMATE OF NET STATE AND LOCAL GOVERNMENT FISCAL IMPACT: Possibility that tax revenues will not go up as much in the future.
+    Possibility That Tax Revenues Will Be Lower in the Future. Proposition 42 restricts the options the state has to raise taxes in the future. This could make it somewhat harder for the state to raise taxes. This could reduce future tax revenues. When and by how much future revenues would be reduced is unclear.
+  arguments_for:
+  - >-
+    CALIFORNIA CONSTITUTION CURRENTLY ALLOWS DOUBLE TAXATION Yet, California’s
+    Constitution currently allows the Legislature to tax the value of our personal
+    property like retirement funds and savings accounts, even though residents
+    already pay income tax on that money when they earn it. This means politicians
+    can tax the same money twice: once when you earn it, and again when it is
+    sitting in your retirement funds or savings accounts. That’s double taxation!
+  - >-
+    PROP. 42 PROHIBITS TAXES ON RETIREMENT AND SAVINGS Prop. 42 amends the state
+    Constitution to protect Californians from this double taxation by special
+    interests and politicians. Specifically, the measure: • Prohibits new taxes on
+    personal property, such as retirement funds, pensions and savings accounts; •
+    Prohibits retroactive taxes; and • Prohibits all new taxes on retirement and
+    savings this year and in the future.
+  - >-
+    PROP. 42 PROHIBITS UNFAIR RETROACTIVE TAXES The state should not be able to pass
+    new taxes that apply retroactively to money that taxpayers earned in the past.
+    Prop. 42 requires any new taxes to apply only after voters have approved them.
+    “It’s a question of fairness and common sense. People plan their retirement for
+    years—they deserve stable, predictable rules that don’t change after years of
+    saving and planning. Prop. 42 provides that certainty.”—Sean Morgan, licensed
+    financial advisor
+  arguments_against:
+  - >-
+    VOTE NO ON PROP. 42. This is a billionaire-funded initiative designed
+    specifically to undo the California Billionaire Tax, Prop. 40. PROP. 42 WOULD
+    CANCEL OUT THE BILLIONAIRE TAX Prop. 42 was put on the ballot for one
+    reason—because billionaires don’t want to pay their fair share. This initiative
+    was created to trick voters like you into making a billionaire tax impossible to
+    enforce. That’s why you must vote NO.
+  - >-
+    Don’t fall for the billionaires’ lies. Prop. 42 isn’t about preventing new taxes
+    on personal property. It’s about preventing one specific tax that billionaires
+    want to avoid, because they’d rather millions of working people lose healthcare
+    than pay a modest, one-time tax on their extreme wealth.
+  - >-
+    PROP. 42 WAS FUNDED BY BILLIONAIRES WHO WANT YOU TO PAY MORE FOR HEALTHCARE One
+    of Prop. 42’s main funders is Google founder and Trump donor Sergey Brin, whose
+    wealth has DOUBLED to nearly $300 billion since Trump’s election. Now he’s spent
+    over $57 million to fund sham measures like Prop. 42 that attempt to cancel out
+    a billionaire tax. U.S. Senator Bernie Sanders called this arrogant move by Brin
+    “unacceptable.”
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Governor Gavin Newsom"
+  - "California Republican Party"
+  - "Yes on 42 - Protect Retirement & Life Savings (registered campaign committee)"
+  - "Building a Better California (registered committee in support)"
+  - "California Small Business Association (signer of the official argument in favor)"
+  - "AMVETS, Department of California (signer of the official argument in favor; on the ballot label)"
+  - "California Senior Alliance (signer of the official argument in favor)"
+  - "California Professional Firefighters (signer of the rebuttal; on the ballot label)"
+  - "State Building and Construction Trades Council of California (signer of the rebuttal; on the ballot label)"
+  - "Peace Officers Research Association of California (signer of the rebuttal)"
+  - "Howard Jarvis Taxpayers Association"
+  opponents:
+  - "California Democratic Party"
+  - "SEIU-United Healthcare Workers West (signer of the official argument against; on the ballot label)"
+  - "U.S. Senator Bernie Sanders (on the ballot label)"
+  - "Tax the Ultra-Rich Now, YES on 3 & 40, NO on 41 & 42 (registered committee in opposition)"
+  - "Yes on 40 - Billionaire Tax Now - No on 41 & 42 (registered committee in opposition)"
+  - "Working Families Say No to Propositions 41 and 42 (registered committee in opposition)"
+  - "League of Women Voters of California"
+
+packet_provenance:
+- what: "ballot title and ballot label (condensed title and summary with fiscal impact, then the Supporters and Opponents lists), as reproduced in the guide's Quick Reference Guide; the page prints the label as one paragraph, split here only before the two list labels; identical text in the 2026-09-16 capture"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Quick Reference Guide, Proposition 42"
+  url: "https://web.archive.org/web/20261012144350/https://voterguide.sos.ca.gov/quick-reference-guide/42.htm"
+  date: "2026-10-12"
+- what: "ballot label rule (condensed title and summary, then 'Supporters:' and 'Opponents:' lists taken from the ballot-argument signers, or 'None submitted')"
+  source: "California Elections Code sec. 9051(c)"
+  url: "https://web.archive.org/web/20251206073441/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051"
+  date: "2025-12-06"
+- what: "summary part 1 (Official Title and Summary prepared by the Attorney General) and the fiscal note's first line (summary of the Legislative Analyst's estimate)"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 42, Official Title and Summary"
+  url: "https://web.archive.org/web/20261101205352/https://voterguide.sos.ca.gov/propositions/42/title-summary.htm"
+  date: "2026-11-01"
+- what: "summary part 2 (Legislative Analyst's Proposal section, in full) and fiscal note (Fiscal Effects section, in full)"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 42, Analysis by the Legislative Analyst"
+  url: "https://web.archive.org/web/20261101205351/https://voterguide.sos.ca.gov/propositions/42/analysis.htm"
+  date: "2026-11-01"
+- what: "official arguments for and against, excerpted at sentence boundaries (each excerpt at most 120 words; rebuttals not used), and their signers; the first excerpt in favor starts at the argument's second heading"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 42, Arguments and Rebuttals"
+  url: "https://web.archive.org/web/20261101205352/https://voterguide.sos.ca.gov/propositions/42/arguments-rebuttals.htm"
+  date: "2026-11-01"
+- what: "opponents: the committees 'Yes on 40 - Billionaire Tax Now - No on 41 & 42' and 'Working Families Say No to Propositions 41 and 42' (registered in opposition to Proposition 41; their registered names state opposition to Proposition 42)"
+  source: "Ballotpedia, California Proposition 41 (2026), Campaign finance"
+  url: "https://web.archive.org/web/20261028033322/https://ballotpedia.org/California_Proposition_41,_Prohibit_Excluding_New_State_Taxes_from_Spending_Limit_and_Require_Special_Tax_Audits_Initiative_(2026)"
+  date: "2026-10-28"
+- what: "registered campaign committees for and against (Campaign finance section, from Cal-Access filings), and the statewide groups listed with their own published statements or voter-guide text; Howard Jarvis Taxpayers Association (in favor); League of Women Voters of California (opposed)"
+  source: "Ballotpedia, California Proposition 42 (2026), pre-election capture"
+  url: "https://web.archive.org/web/20261017015254/https://ballotpedia.org/California_Proposition_42,_Prohibit_New_Taxes_on_Retirement_Holdings,_Personal_Assets,_and_Savings_and_Limit_Retroactive_Taxes_Initiative_(2026)"
+  date: "2026-10-17"
+- what: "opponent (California Democratic Party 2026 Propositions: \"42 NO\")"
+  source: "California Democratic Party, 2026 Proposition Endorsements (PDF)"
+  url: "https://web.archive.org/web/20261030214330/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-.pdf"
+  date: "2026-10-30"
+- what: "supporter (California Republican Party, 2026 CRP Endorsements: \"Prop 42: support\")"
+  source: "California Republican Party, Endorsements page"
+  url: "https://web.archive.org/web/20261031233904/https://cagop.org/endorsements/"
+  date: "2026-10-31"
+- what: "governor (Newsom's campaign released his positions; he plans to vote for Proposition 42)"
+  source: "San Francisco Chronicle, Here's how Newsom is voting on California's propositions (Oct. 9, 2026)"
+  url: "https://web.archive.org/web/20261027160303/https://www.sfchronicle.com/politics/article/gavin-newsom-ballot-propositions-22470170.php"
+  date: "2026-10-27"
+- what: "pass threshold (approved by a majority of votes cast thereon; takes effect the fifth day after the statement of vote is filed)"
+  source: "California Constitution, art. XVIII, sec. 4"
+  url: "https://web.archive.org/web/20260611031241/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&division=&title=&part=&chapter=&article=XVIII"
+  date: "2026-06-11"

@@ -2,8 +2,17 @@ measure_id: wa_il26_638
 title: "Washington Initiative Measure IL26-638 — Biological-Sex Eligibility and Verification for Girls' School Sports"
 year: 2026
 state: WA
+designation: "Initiative Measure IL26-638"
+election_date: "2026-11-03"
 topic: LGBT
-split: test
+split: dev
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the votes cast on the measure, provided the votes cast on it equal one-third of the total votes cast at the election"
+  share: 50
+  source: "Wash. Const. art. II, sec. 1(d)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -72,3 +81,89 @@ con_arguments:
   - "A statewide blanket rule aimed at an estimated 5 to 10 transgender girls on school teams would add barriers that discourage all girls from playing sports and leave no room for case-by-case decisions."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Washington's ballot title (subject, concise description and question) is given whole below
+  ballot_question: |-
+    Initiative Measure No. IL26-638 concerns participation in athletics at K-12 schools.
+    This measure would prohibit students it defines as “biologically male” from competing in certain school athletic activities intended for female students only. It would require verification of biological sex by students’ healthcare providers.
+    Should this measure be enacted into law?
+    [ ] Yes
+    [ ] No
+  summary: |-
+    The Law as It Presently Exists
+    In Washington, school districts may offer extracurricular sports opportunities for students. Those sports must be offered to all public school students without regard to sex, but public schools may provide separate athletic teams based on sex. The Office of the Superintendent of Public Instruction also creates regulations and guidelines to eliminate discrimination in sports for students, and these regulations prohibit discrimination based on sex and gender identity. …
+    The Effect of the Proposed Measure if Approved
+    … This initiative would, in its own language, prohibit “biologically male students from competing with and against female students” on sports teams or in individual events that are designated for female students only. This would generally prevent transgender girls from participating on girls’ sports teams. This prohibition would affect public K-12 schools and also private schools that participate in the WIAA or similar nonprofit organizations.
+    Students who want to participate in interschool sports teams or individual events that are designated for female students only would have to provide a form that verifies the student’s “biological sex.” That form must be signed by the student’s personal health care provider. The verification would have to be based on the student’s reproductive anatomy, genetic makeup, or normal endogenously produced testosterone levels. Students would thus have to undergo some type of medical evaluation of their sex to participate in interschool sports designated for female students only.
+  fiscal_note: |-
+    Summary
+    If approved by voters, Initiative Measure No. IL26-638 would prohibit students it defines as “biologically male” from competing in certain school athletic activities intended for female students only. It requires verification of biological sex by students’ healthcare providers. The Office of the Superintendent of Public Instruction would incur minor costs to update current guidance. Local school districts may also incur costs to revise existing policies, procedures, rules, and other requirements, but this fiscal impact is indeterminate.
+    Revenue
+    The initiative would not impact state or local revenue.
+    Expenditures
+    The Office of the Superintendent of Public Instruction would incur a one-time cost of approximately $21,000 in SFY 2026 to update existing guidelines to align with the initiative’s requirements. Local school districts would likely also incur costs to revise existing policies, procedures, rules, and other requirements, but this fiscal impact is indeterminate.
+  arguments_for:
+  - |-
+    Vote yes to protect fairness in girls’ sports.
+    Female athletes deserve fair opportunities to build confidence, develop skills, and pursue goals. Let’s protect those opportunities and affirm the hard-fought rights established through Title IX in 1972, which expanded athletic access for women by recognizing the necessity of the female category. Washington currently allows males to compete against girls, undermining opportunities generations before them fought to secure.
+  - |-
+    Approving IL26-638 would align Washington with world sports policies.
+    Federal law, the Women’s Tennis Association, World Athletics, and the International Olympic Committee have all adopted policies to protect eligibility for the female category. In March 2026, the IOC president stated, “It is absolutely clear that it would not be fair for biological males to compete in the female category.”
+  - |-
+    Voting yes gives all students the opportunity to participate in interscholastic sports.
+    Medical clearance is already required to participate safely. Students would compete in the category that aligns with their sex, verified during routine, medically necessary primary care recommended by the American Academy of Pediatrics. During a private, consented visit, a licensed medical professional would verify sex based on the student’s birth records, medical history and/or a standard, non-invasive physical examination.
+    Washington can respect every student while recognizing that sex-based athletic categories are necessary.
+    A female athlete should not lose a starting position, medal, championship, or college recruiting opportunity because the category created for her was not protected.
+  arguments_against:
+  - |-
+    Vote No To Protect All Girls
+    We all want fairness and safety in sports, but this poorly written measure would require girls as young as 8 to undergo intrusive medical sex certification as a new part of sports physicals. It bans parents from using birth certificates. Section 2 says doctors must subject girls to invasive examinations of their “reproductive organs,” or expensive genetic or hormone tests. These requirements apply to girls only, boys are exempt.
+  - |-
+    Vote No Because It’s the Most Extreme Proposal of Its Kind In The U.S
+    This initiative is bankrolled by an ultra-conservative mega-donor to distract from rising costs, foster hate, and divide our communities. It’s playing politics with kids, and putting girls at risk.
+    Vote No Because Doctors and Nurses Warn It Requires Invasive Genital Exams On Girls
+    The WA State Nurses Association, Planned Parenthood Alliance Advocates, and doctors warn this measure would subject girls to medically unnecessary, embarrassing, and potentially harmful genital exams. Today, students remain fully clothed during sports physicals. Many of Washington’s 147,500 girls without a regular family doctor would be subject to genital examinations by total strangers.
+  - |-
+    Vote No Because It Discourages Girls From Playing Sports
+    Coaches and athletes say if we truly cared about girls’ sports we would not put up more barriers for girls like invasive genital exam requirements. This statewide blanket ban to kick 5 - 10 trans girls off school teams will negatively impact all girls, leaving no room for case by case decisions.
+
+cues:
+  legislative_vote: null    # initiative to the legislature (a citizen measure)
+  supporters:
+  - "Let's Go Washington"
+  - "Democrats for an Informed Approach to Gender"
+  opponents:
+  - "NO HATE in WA State (campaign committee)"
+  - "Washington State Nurses Association"
+  - "Planned Parenthood Alliance Advocates"
+  - "League of Women Voters of Washington"
+  - "Washington State PTA"
+  - "Washington Education Association"
+
+packet_provenance:
+- what: 'ballot question (the ballot title as printed, p. 20), summary (the Attorney General''s explanatory statement, p. 21; trimmed to 250 words by omitting four sentences, each gap marked "…": the sentences on interschool competition, on school boards delegating regulation to a nonprofit such as the Washington Interscholastic Activities Association (WIAA), on such nonprofits'' nondiscrimination and written-rules duties, and "If approved, this initiative would change participation rules for interschool sports.") and fiscal note (the Office of Financial Management''s fiscal impact statement, p. 21: Summary, Revenue and Expenditures, with the General assumptions list omitted)'
+  source: "Washington Secretary of State, Voters' Pamphlet, 2026 General Election, Edition 04 (King - Seattle), pp. 20-21"
+  url: "https://web.archive.org/web/20261019013757/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2004%C2%A0-%20King%20-%20Seattle.pdf"
+  date: "2026-10-19"
+- what: 'official arguments for and against (p. 22; each argument given in full, split at its headings into excerpts of at most 120 words; rebuttals not included; the line-break hyphen in "mega-donor" is kept as printed), and their authors (for - Alesha Perkins, Dori Whitford, Carol Brown, Erica Li, Ahnaleigh Wilson and Jess Grant, member, Democrats for an Informed Approach to Gender, contact www.di-ag.org; against - Justin Gill, President, WA State Nurses Association; Courtney Normand, WA State Director, Planned Parenthood Alliance Advocates; Karen Crowley, President, League of Women Voters of WA; Grace Shih, Katie Johnson and Paul Charbonneau, contact NoHateInWAState.org)'
+  source: "Washington Secretary of State, Initiative Measure IL26-638 voters' pamphlet page (p. 22)"
+  url: "https://web.archive.org/web/20261030063504/https://www.sos.wa.gov/sites/default/files/2026-08/IL26-638%20VP%20page.pdf"
+  date: "2026-10-30"
+- what: 'supporter (Let''s Go Washington, the political committee behind the initiative: "YES ON I-638 / PROTECT FAIRNESS IN GIRLS’ SPORTS")'
+  source: "Let's Go Washington, The Initiatives 2026"
+  url: "https://web.archive.org/web/20261030034125/https://letsgowashington.com/the-initiatives-2026/"
+  date: "2026-10-30"
+- what: 'opponents (the NO HATE in WA State campaign page, "Paid for by" the campaign, lists the WA State PTA, quoting its position statement, the Washington Education Association, the League of Women Voters of WA, the Washington State Nurses Association, Planned Parenthood Alliance Advocates and others as opposed)'
+  source: "NO HATE in WA State, About IL26-638"
+  url: "https://web.archive.org/web/20261030063812/https://nohateinwastate.org/about-i-638"
+  date: "2026-10-30"
+- what: 'governor and parties - none listed; no published position found for the Washington State Democrats or the Washington State Republican Party in pre-election captures, and a campaign press release headlined "Sen. Patty Murray, Governor Ferguson…" was captured without readable text attributable to the Governor'
+  source: "NO HATE in WA State, press release headlined Sen. Patty Murray, Governor Ferguson…"
+  url: "https://web.archive.org/web/20261030010116/https://nohateinwastate.org/news/n9p3lxng7mstpplpl0rj90kyw6iks8"
+  date: "2026-10-30"
+- what: 'pass threshold (art. II, sec. 1(d): a measure "shall take effect and become the law if it is approved by a majority of the votes cast thereon", provided "the vote cast upon such question or measure shall equal one-third of the total votes cast at such election")'
+  source: "Washington State Legislature, Washington State Constitution, Article II, Section 1"
+  url: "https://web.archive.org/web/20261030005740/https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?section=13c8f0de-58d7-4cee-b367-4478b3be34fb"
+  date: "2026-10-30"

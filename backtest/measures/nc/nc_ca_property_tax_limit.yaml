@@ -1,0 +1,189 @@
+measure_id: nc_ca_property_tax_limit
+title: "North Carolina Constitutional Amendment - Property Tax Levy Limit (S.L. 2026-5) — Limits on local property tax increases"
+year: 2026
+state: NC
+designation: "Constitutional Amendment - Property Tax Levy Limit (S.L. 2026-5)"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of votes cast on the question in favor)"
+  share: 50
+  source: "N.C. Const. art. XIII, sec. 4; S.L. 2026-5, secs. 3-4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  North Carolina is considering a policy that would amend the state
+  constitution to require the legislature to pass general laws limiting how
+  much counties, cities and other local governments may increase their
+  property tax levies, with exceptions the legislature could allow.
+  Should the policy be enacted?
+briefing: >-
+  North Carolina's constitution lets the legislature authorize counties,
+  cities and other local governments to levy property taxes for purposes set
+  by general law. State statutes cap most local property tax rates at $1.50
+  per $100 of value, but no law limits how much a local government's total
+  property tax levy may grow from one year to the next. Combined county and
+  municipal property tax revenue rose from about $11.3 billion to $15.1
+  billion over five recent years, with increases of about 8% in each of the
+  last two. The proposal would add a sentence requiring the legislature to
+  enact general laws limiting the amount by which property tax levies may
+  increase, which may include exceptions. The size of any limit and how it is
+  measured would be set later by statute. The legislature's fiscal staff
+  estimated no fiscal impact from the amendment itself, since any limit would
+  come in later legislation. The change would take effect when the vote is
+  certified. Supporters say rising local property taxes are pushing residents,
+  especially those on fixed incomes, out of their homes, and that some local
+  governments have raised revenue faster than inflation and population growth.
+  Opponents say counties rely on property taxes for schools, public safety and
+  costs the state shifts to them, and that a limit could force cuts to
+  services.
+briefing_sources:
+- The legislation placing the amendment on the ballot, with its ballot question
+- The legislature's nonpartisan staff summary and fiscal note, including state revenue data on local property tax levies
+- Nonpartisan news coverage of the legislative debate, quoting lawmakers and an educators' association
+pro_arguments:
+- >-
+  Rising local property tax bills are making it harder for homeowners,
+  especially retirees and others on fixed incomes, to stay in homes they have
+  owned for decades.
+- >-
+  Some local governments collect far more than inflation and population growth
+  warrant, and a limit on yearly levy increases would restrain that spending.
+- >-
+  The amendment sets only the principle; lawmakers would design the details in
+  later legislation, and the text expressly allows exceptions.
+con_arguments:
+- >-
+  Counties and cities rely on property taxes for schools, public safety and
+  public health, and a limit could force cuts to those services.
+- >-
+  Much of the pressure on property taxes comes from costs the state shifts to
+  counties, such as school and jail funding, so a limit punishes local
+  governments for state choices.
+- >-
+  A constitutional limit mainly helps the largest landowners while families who
+  rely on public schools get less, and the legislature already has this power.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "CONSTITUTIONAL AMENDMENT - PROPERTY TAX LEVY LIMIT"
+  ballot_question: >-
+    [ ] FOR [ ] AGAINST Constitutional amendment requiring limits on property tax
+    increases by local governments.
+  summary: >-
+    OVERVIEW: House Bill 1089 is a recommendation of the House Select Committee
+    on Property Tax Reduction and Reform and would submit to the voters of North
+    Carolina the question of whether to amend the State Constitution to require
+    the General Assembly to enact legislation limiting the property tax levy
+    increase by counties and cities. CURRENT LAW: ... An amendment proposed by
+    legislative action must be approved by a vote of three-fifths of each house
+    and submitted to the voters of the State. ... The North Carolina
+    Constitution (i) vests in the General Assembly
+    the authority to grant units of local government the ability to levy
+    property taxes and (ii) requires the authorization of those levies to be for
+    purposes authorized by general law uniformly applicable throughout the
+    State. The North Carolina General Statutes currently limits the
+    authorization of property taxes generally to a maximum rate of $1.50 per
+    $100 of value. BILL ANALYSIS: House Bill 1089 would submit to the voters of
+    North Carolina, the question of whether to amend the State Constitution to
+    require the General Assembly to enact limits on the amount by which the
+    authorized property tax levy could be increased and allow for exceptions
+    applicable to the limitations enacted. ... EFFECTIVE DATE: ... If approved
+    by a majority of the voters in the November 3, 2026, election, the amendment
+    to the North Carolina Constitution would become effective upon
+    certification of the referendum results.
+  fiscal_note: >-
+    FISCAL IMPACT SUMMARY: The bill would require a referendum to be held on a
+    Constitutional Amendment that would require the General Assembly to enact
+    laws limiting how much county and municipal property tax levies can
+    increase. The bill is estimated to have no fiscal impact because: The
+    outcome of the ballot measure is unknown, and the specifics of a potential
+    levy limit the General Assembly would enact are not specified in the bill,
+    but would be addressed by a future fiscal note should the referendum pass,
+    and Additional costs associated with administering the election for the
+    referendum are anticipated to be minimal.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 73
+    no: 46
+    by_party: "Republicans 71-0, unaffiliated 2-0, Democrats 0-46"
+  - chamber: Senate
+    yes: 31
+    no: 15
+    by_party: "Republicans 30-0, Democrats 1-15"
+  supporters: []
+  opponents:
+  - "North Carolina Association of Educators"
+
+packet_provenance:
+- what: ballot question (prescribed by Section 2; voters mark FOR or AGAINST), amendment text (Article V, sec. 2(5) as rewritten), effective date on certification, and the majority rule in Sections 3-4
+  source: "North Carolina General Assembly, Session Law 2026-5 (House Bill 1089), ratified 2026-05-21"
+  url: "https://web.archive.org/web/20261012155028/https://www3.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-5.pdf"
+  date: "2026-10-12"
+- what: ballot title (the contest name in the State Board's referendum list; whether ballots print it as a heading is not shown) and ballot wording cross-check
+  source: "North Carolina State Board of Elections, Referendum Choices List Grouped by Referendum, election 11/03/2026 (report dated 2026-09-02)"
+  url: "https://web.archive.org/web/20261029031222/https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/statewide_referendums_20261103.pdf"
+  date: "2026-10-29"
+- what: >-
+    summary - the General Assembly's Legislative Analysis Division bill summary (analysis of the first edition,
+    prepared for Senate Rules, 2026-05-20), trimmed to fit 250 words: the current-law sentences on amendment by
+    convention and on the usual January effective date, the quoted ballot question, the first sentence of the
+    effective-date paragraph and the closing staff credit are omitted ('...'). No explanation by the Constitutional
+    Amendments Publication Commission was found in the archive, so the legislative staff summary is used
+  source: "North Carolina General Assembly, Legislative Analysis Division, House Bill 1089 bill summary H1089-SMBA-85(e1)-v-2"
+  url: "https://web.archive.org/web/20260808124352/https://dashboard.ncleg.gov/api/Services/BillSummary/2025/H1089-SMBA-85(e1)-v-2"
+  date: "2026-08-08"
+- what: fiscal note (Fiscal Research Division, Legislative Fiscal Note on House Bill 1089, first edition, dated 2026-05-05; the Fiscal Impact Summary section, verbatim with its two bullets run together; also the source of the levy revenue table used in the briefing)
+  source: "North Carolina General Assembly, Fiscal Research Division, Legislative Fiscal Note HFN1089v1"
+  url: "https://web.archive.org/web/20260722071408/https://www.ncleg.gov/Sessions/2025/FiscalNotes/House/PDF/HFN1089v1.pdf"
+  date: "2026-07-22"
+- what: legislative vote, House (Roll Call 662, third reading, 2026-05-20 - 73 ayes, 46 noes, 1 excused absence); party lists in the record give Republicans 71 aye, unaffiliated 2 aye, Democrats 46 no
+  source: "North Carolina General Assembly, House Roll Call Vote Transcript #662, HB 1089"
+  url: "https://web.archive.org/web/20260722072940/https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/662"
+  date: "2026-07-22"
+- what: legislative vote, Senate (Roll Call 548, third reading, 2026-05-20 - 31 ayes, 15 noes, 3 excused absences); party lists in the record give Republicans 30 aye, Democrats 1 aye and 15 no
+  source: "North Carolina General Assembly, Senate Roll Call Vote Transcript #548, HB 1089"
+  url: "https://web.archive.org/web/20260722074207/https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/548"
+  date: "2026-07-22"
+- what: bill history and document list (sponsors, editions, the one fiscal note, ratification as S.L. 2026-5 on 2026-05-21)
+  source: "North Carolina General Assembly, Bill Lookup, House Bill 1089"
+  url: "https://web.archive.org/web/20261020204025/https://www.ncleg.gov/BillLookup/2025/H1089"
+  date: "2026-10-20"
+- what: official arguments - none; North Carolina publishes no official arguments for or against constitutional amendments
+  source: "North Carolina State Board of Elections, referendum list (question wording only)"
+  url: "https://web.archive.org/web/20261029031222/https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/statewide_referendums_20261103.pdf"
+  date: "2026-10-29"
+- what: opponent (North Carolina Association of Educators; its president told the House Finance Committee the amendment "would rob local governments of one of the few tools they have to adequately fund public schools")
+  source: "NC Newsline, Constitutional property tax amendment passes key NC House panel despite concerns (2026-05-12)"
+  url: "https://web.archive.org/web/20260803061336/https://ncnewsline.com/2026/05/12/constitutional-property-tax-amendment-passes-key-nc-house-panel-despite-concerns/"
+  date: "2026-08-03"
+- what: supporters - none found; no published position of the governor, either state party or a registered referendum committee was found in archived pages (the county commissioners' association pages were blocked in the archive)
+  source: "NC Newsline, NC Senate moves constitutional amendment on local property tax increases to the November ballot (2026-05-20)"
+  url: "https://web.archive.org/web/20261030220601/https://ncnewsline.com/2026/05/20/nc-senate-moves-constitutional-amendment-on-local-property-tax-increases-to-the-november-ballot/"
+  date: "2026-10-30"
+
+provenance:
+- what: framing and briefing (amendment text, effective date)
+  source: "Session Law 2026-5"
+  url: "https://web.archive.org/web/20261012155028/https://www3.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-5.pdf"
+  date: "2026-10-12"
+- what: current law ($1.50 rate cap, no levy-growth limit) and fiscal estimate
+  source: "Legislative Analysis Division bill summary; Fiscal Research Division fiscal note (levy revenue table from Department of Revenue data)"
+  url: "https://web.archive.org/web/20260722071408/https://www.ncleg.gov/Sessions/2025/FiscalNotes/House/PDF/HFN1089v1.pdf"
+  date: "2026-07-22"
+- what: supporters' arguments (fixed-income homeowners, revenue growth beyond inflation and population) and opponents' arguments (cost shifts, services, the legislature already holding the power)
+  source: "NC Newsline, 2026-05-20"
+  url: "https://web.archive.org/web/20261030220601/https://ncnewsline.com/2026/05/20/nc-senate-moves-constitutional-amendment-on-local-property-tax-increases-to-the-november-ballot/"
+  date: "2026-10-30"
+- what: committee debate (Speaker's statement on revenue growth, county funding of state responsibilities, educators' association's argument)
+  source: "NC Newsline, 2026-05-12"
+  url: "https://web.archive.org/web/20260803061336/https://ncnewsline.com/2026/05/12/constitutional-property-tax-amendment-passes-key-nc-house-panel-despite-concerns/"
+  date: "2026-08-03"

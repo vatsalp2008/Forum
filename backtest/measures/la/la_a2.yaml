@@ -1,0 +1,197 @@
+measure_id: la_a2
+title: "Louisiana Amendment No. 2 — Keeping the option to roll millage forward after reassessment"
+year: 2026
+state: LA
+designation: "Amendment No. 2"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  let a local taxing authority keep charging a property tax rate below its
+  maximum after a property reassessment without permanently losing the power
+  to raise it later, up to the maximum rate its voters authorized, until that
+  authorization expires. Should the policy be enacted?
+briefing: >-
+  Louisiana reappraises all property at least every four years. After each
+  reassessment, the constitution requires local property tax rates, called
+  millages, to be adjusted, usually rolled back, so that a taxing body
+  collects about the same amount as the year before. A taxing body may then
+  roll its millage forward, up to the prior year's maximum rate that voters
+  authorized, by a two-thirds vote of its members after a public hearing,
+  without another election. If it does not do so before the next
+  reassessment, it permanently loses the ability to return to that maximum.
+  The proposal would let a taxing authority keep a lower rate without losing
+  that ability, so it could roll forward later, until the voter-authorized
+  millage expires. Roll-forwards would still require a two-thirds vote and a
+  public hearing, and millages that repay bonds are unaffected. The change
+  would take effect at the start of the next calendar year. The legislature's
+  fiscal office said local revenue could be lower if taxing bodies put off
+  roll-forwards, but the amount cannot be determined; the state may face
+  minor ballot costs. Supporters say the use-it-or-lose-it rule pushes local
+  bodies to raise rates they may not need, and the change would let them keep
+  taxes lower until money is needed. Opponents say taxing bodies already have
+  enough time to decide, and leaving a higher rate available for years leaves
+  homeowners and businesses uncertain about future tax bills.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The legislative fiscal office's fiscal note on the resolution
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  The use-it-or-lose-it rule pushes many taxing bodies to roll their rates
+  forward to the maximum just to keep the option, raising property tax bills
+  every year.
+- >-
+  Voters already authorized the maximum rate, so local officials should be
+  free to stay at a lower rate and raise it only if they later need the money.
+- >-
+  Any increase would still require a two-thirds vote of the taxing body after
+  a public hearing, and voters would set the maximum again when the tax
+  expires.
+con_arguments:
+- >-
+  Taxing bodies already have until the next reassessment, up to four years, to
+  decide whether they need the full rate voters authorized.
+- >-
+  Letting bodies hold an unused higher rate in reserve for years leaves
+  homeowners and businesses uncertain about what their future tax bills will
+  be.
+- >-
+  If a taxing body does not need the full rate voters authorized, it should
+  give up that authority and match its rate to what its programs and services
+  cost.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to allow a local taxing authority to continue
+    to levy a lower millage rate without losing its ability to adjust to the
+    maximum authorized millage rate from a prior year's reassessment?
+    (Effective January 1, 2027) (Amends Article VII, Section 23(C))
+  summary: >-
+    Abstract: Authorizes a local taxing authority to levy a lower millage rate
+    without losing its ability to adjust to the prior year’s maximum authorized
+    millage rate
+
+    Present Constitution requires an automatic adjustment in ad valorem
+    (property tax) millage rates in response to changes in the tax base
+    resulting from reassessment or changes in the homestead exemption, with
+    adjustments made to ensure tax revenue collected in the year after
+    reappraisal is equal to the amount of tax revenue collected in the year
+    prior to reappraisal.
+
+    Present Constitution authorizes an increase in a millage rate up to the
+    maximum authorized rate from the prior year’s reassessment by a two-thirds
+    (⅔) vote of the total membership of the taxing authority without further
+    voter approval.
+
+    Present Constitution adjusts the maximum authorized rate from the prior
+    year’s reassessment due to a statewide reassessment every four years or
+    due to a change in the homestead exemption.
+
+    Present Constitution provides that, if a taxing authority does not increase
+    its millage rate up to the maximum authorized rate from the prior year’s
+    reassessment before the next reassessment, the taxing authority permanently
+    loses the ability to increase its millage rate to the maximum authorized
+    rate from the prior year’s reassessment in the future.
+
+    Proposed Constitutional Amendment allows a taxing authority to continue to
+    levy a lower millage rate without subsequently losing its ability to adjust
+    to the maximum authorized millage rate from a prior year’s reassessment.
+  fiscal_note: >-
+    The Secretary of State may incur minimal ballot processing costs associated
+    with this measure. ... There is no other anticipated impact on governmental
+    expenditures. Proposed constitutional amendment may result in foregone ad
+    valorem tax revenues by allowing taxing authorities to continue taxing at a
+    lower millage post-reassessment without losing their ability to adjust the
+    millage to a prior maximum at a later date. However, this will depend on
+    the decision of each taxing authority on whether they defer “rolling
+    forward” their millages for longer due to the proposed constitutional
+    amendment; therefore, the extent of any decrease is indeterminable.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 95
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 36
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 2, Act 273 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 2: abstract, present constitution and proposed amendment, given in full; the proposition and act line are left out because they are in ballot_question)"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 273, House Bill No. 521, enrolled, Section 4; Section 2 sets the January 1, 2027 effective date; Section 3 sets the November 3, 2026 election)"
+  source: "Louisiana Legislature, Act No. 273 (HB 521), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193445/https://legis.la.gov/legis/ViewDocument.aspx?d=1475811"
+  date: "2026-11-01"
+- what: "fiscal note (Legislative Fiscal Office, HB 521 enrolled, May 12, 2026). Trimmed at sentence boundaries, omissions marked '...': the sentences on the Secretary of State's budgeting for up to 10 amendments and the last two paragraphs of the revenue explanation are omitted"
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 521 (Enrolled)"
+  url: "https://web.archive.org/web/20261029105102/https://legis.la.gov/legis/ViewDocument.aspx?d=1471612"
+  date: "2026-10-29"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: House final passage 04/13/2026, yeas 95, nays 0; Senate final passage 05/11/2026, 36 yeas and 0 nays; returned to the House without amendments. The records list members by name with no party breakdown"
+  source: "Louisiana Legislature, HB521 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261005211055/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB521&sbi=y"
+  date: "2026-10-05"
+- what: "legislative vote record, House final passage (sequence 429, 4/13/2026): yeas 95, nays 0, absent 10"
+  source: "Louisiana House of Representatives, roll call on HB 521"
+  url: "https://web.archive.org/web/20260618072001/https://legis.la.gov/legis/ViewDocument.aspx?d=1461507"
+  date: "2026-06-18"
+- what: "legislative vote record, Senate final passage (sequence 721, 5/11/2026): yeas 36, nays 0, absent 3"
+  source: "Louisiana Senate, roll call on HB 521"
+  url: "https://web.archive.org/web/20260812214234/https://legis.la.gov/Legis/ViewDocument.aspx?d=1471094"
+  date: "2026-08-12"
+- what: "supporters and opponents - none found: archived pre-election pages of the state Republican and Democratic parties and the governor showed no position, and the nonpartisan guide used for the arguments makes no recommendation"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: current law on reassessment, rollback and roll-forward, the proposed change, bond millages, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text and effective date
+  source: "Louisiana Legislature, Act No. 273 (HB 521), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193445/https://legis.la.gov/legis/ViewDocument.aspx?d=1475811"
+  date: "2026-11-01"
+- what: fiscal effects (indeterminable local revenue effect; minor ballot costs)
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 521 (Enrolled)"
+  url: "https://web.archive.org/web/20261029105102/https://legis.la.gov/legis/ViewDocument.aspx?d=1471612"
+  date: "2026-10-29"

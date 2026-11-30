@@ -1,0 +1,219 @@
+measure_id: tn_ca2
+title: "Tennessee Constitutional Amendment 2 — Ban on a state property tax"
+year: 2026
+state: TN
+designation: "Constitutional Amendment 2"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "if the people shall approve and ratify such amendment or amendments by a majority of all the citizens of the State voting for Governor, voting in their favor (Secretary of State: more yes than no votes, and yes votes must exceed half of all votes cast in the governor's race)"
+  share: null                     # counted against all votes cast for governor, so no fixed share of votes on the measure
+  source: "Tenn. Const. art. XI, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Tennessee is considering a policy that would amend the state constitution to
+  forbid the legislature from levying, authorizing or otherwise permitting any
+  state tax on real, personal or mixed property, while leaving county and city
+  property taxes in place. Should the policy be enacted?
+briefing: >-
+  Tennessee's constitution makes all real, personal and mixed property subject
+  to taxation, under rules that set how each class of property is assessed,
+  and it allows the state as well as counties and cities to tax property. The
+  state levied a property tax until the legislature repealed it more than
+  seventy years ago; since then only counties and cities have taxed property,
+  mainly to pay for local services such as schools, and the state relies
+  chiefly on sales taxes. A future legislature could restore a state property
+  tax by ordinary law with a simple majority. The proposal would add language
+  barring the legislature from levying, authorizing or otherwise permitting
+  any state tax on property. County and city property taxes, assessment rules
+  and existing exemptions would not change, and reversing the ban would take
+  another constitutional amendment and statewide vote. Legislative fiscal
+  staff estimated a one-time cost of about $9,400 for counties to publish
+  longer sample ballots. To take effect, the amendment needs more yes than no
+  votes, and its yes votes must exceed half of all votes cast for governor.
+  Supporters say the ban would keep homes, farms and businesses from being
+  taxed twice, by local and state governments, and would guard against tax
+  increases when budgets get tight. Opponents say the state has not taxed
+  property in decades, so the amendment changes nothing in practice, and a
+  permanent ban removes an option future legislatures might need.
+briefing_sources:
+- The joint resolutions placing the amendment on the ballot, with the ballot question
+- The secretary of state's amendment page, with the attorney general's summary and the ratification rule
+- The legislature's fiscal note on the resolution
+- Nonpartisan news reports and a civil liberties group's ballot guide describing the proposal and the debate
+- A free-market policy group's explanation of the proposal
+pro_arguments:
+- >-
+  Without a constitutional ban, a future legislature could bring back a state
+  property tax by a simple majority vote; the amendment would close that door
+  for good.
+- >-
+  Owners already pay county and city property taxes, so a state levy would tax
+  the same homes, farms and businesses twice, and renters would feel it
+  through higher rents.
+- >-
+  Property taxes should be left to the counties and cities that depend on
+  them, and a ban removes the temptation to raise taxes instead of cutting
+  spending when money is tight.
+con_arguments:
+- >-
+  The state has not taxed property in more than seventy years, so the
+  amendment would change nothing in practice and addresses a problem that
+  does not exist.
+- >-
+  Writing a permanent ban into the constitution takes an option away from
+  future legislatures facing a fiscal crisis, and undoing it would require
+  another amendment and statewide vote.
+- >-
+  Lawmakers should spend their effort lowering the cost of living for working
+  families rather than amending the constitution to ban a tax the state does
+  not levy.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall Article II, Section 28 of the Constitution of the State of Tennessee
+    be amended by deleting the following language from the first sentence: In
+    accordance with the following provisions, all property real, personal or
+    mixed shall be subject to taxation, but the Legislature and substituting
+    instead the following: In accordance with the following provisions, all
+    property real, personal, or mixed shall be subject to taxation, but the
+    Legislature shall not levy, authorize, or otherwise permit any state tax
+    upon such property, and the Legislature
+  summary: >-
+    This amendment adds text to Article II, section 28 of the Tennessee
+    Constitution that prohibits the Legislature from imposing a State property
+    tax on real, personal, or mixed property.
+  fiscal_note: >-
+    LOCAL GOVERNMENT EXPENDITURES Mandatory FY26-27 $9,400
+
+    Pursuant to Tenn. Code Ann. § 2-5-211(b), at least five days before the beginning of early
+    voting, the county election commission shall either publish a sample ballot
+    in a newspaper of general circulation or mail the sample ballot to every
+    active registered voter. The requirement to add this constitutional
+    amendment to the 2026 general election ballot will increase the size of the
+    sample ballot to be published and subsequently increase printing costs. The
+    one-time increase in local expenditures in FY26-27 for publishing costs is
+    estimated to be $9,400 based upon the cost of recent publications incurred
+    by the Secretary of State.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: "House (first adoption, 113th General Assembly)"
+    yes: 81
+    no: 11
+    by_party: null
+  - chamber: "Senate (first adoption, 113th General Assembly)"
+    yes: 26
+    no: 6
+    by_party: null
+  - chamber: "Senate (second adoption by two-thirds, 114th General Assembly)"
+    yes: 26
+    no: 5
+    by_party: null
+  - chamber: "House (second adoption by two-thirds, 114th General Assembly)"
+    yes: 89
+    no: 6
+    by_party: null
+  supporters:
+  - "Governor Bill Lee (chairman of the Yes on 2 campaign)"
+  - "Yes on 2 campaign"
+  - "Tennessee Farm Bureau"
+  - "Tennessee Chamber of Commerce"
+  - "Tennessee REALTORS"
+  - "National Federation of Independent Business"
+  - "Americans for Prosperity-Tennessee"
+  - "Beacon Center of Tennessee"
+  opponents: []
+
+packet_provenance:
+- what: "ballot question (Constitutional Amendment #2, as proposed by House Joint Resolution No. 81 (113th) and Senate Joint Resolution 1 (114th)), the Attorney General's summary, and the Secretary of State's explanation of the two conditions for adoption"
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments (2026 Amendments)"
+  url: "https://web.archive.org/web/20261022205807/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-10-22"
+- what: "ballot question cross-check (SJR 1, 114th General Assembly: the deleted and substituted language of art. II, sec. 28; submission at the November general election in which a governor is chosen)"
+  source: "Tennessee General Assembly, Senate Joint Resolution 1 (114th General Assembly)"
+  url: "https://web.archive.org/web/20261029051901/https://capitol.tn.gov/Bills/114/Bill/SJR0001.pdf"
+  date: "2026-10-29"
+- what: "fiscal note (Fiscal Review Committee, SJR 1, December 20, 2024): the fiscal impact table row and three of the five assumptions, verbatim; the table's note quoting art. II, sec. 24 and the first two assumptions (amendment procedure, first passage) are omitted. The first-passage resolution, HJR 81 (113th), carried the fiscal summary NOT SIGNIFICANT"
+  source: "Tennessee General Assembly, Fiscal Review Committee, Fiscal Note on SJR 1"
+  url: "https://web.archive.org/web/20260513080207/https://capitol.tn.gov/Bills/114/Fiscal/SJR0001.pdf"
+  date: "2026-05-13"
+- what: "official arguments - none; the Secretary of State's page prints only the Attorney General's summary and the question, and Tennessee publishes no official arguments"
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments"
+  url: "https://web.archive.org/web/20261022205807/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-10-22"
+- what: "legislative vote, first adoption by majority (HJR 81, 113th General Assembly): House adopted 4/21/2023, ayes 81, noes 11; Senate concurred 3/28/2024, ayes 26, nays 6. The record lists members by name with no party breakdown"
+  source: "Tennessee General Assembly, HJR 0081 bill history and floor votes (113th General Assembly)"
+  url: "https://web.archive.org/web/20260513135353/https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HJR0081&ga=113"
+  date: "2026-05-13"
+- what: "legislative vote, second adoption by two-thirds (SJR 1, 114th General Assembly): Senate adopted 3/26/2025, ayes 26, noes 5, present and not voting 1; House concurred 4/21/2025, ayes 89, noes 6. The record lists members by name with no party breakdown"
+  source: "Tennessee General Assembly, SJR 0001 bill history and floor votes (114th General Assembly)"
+  url: "https://web.archive.org/web/20261020152921/https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SJR0001"
+  date: "2026-10-20"
+- what: "supporters (news report of the 'Yes on 2' campaign launch, June 2, 2026: Gov. Bill Lee to serve as campaign chairman; Tennessee Farm Bureau, Tennessee REALTORS, Tennessee Chamber of Commerce, National Federation of Independent Business, Americans for Prosperity and the Beacon Center of Tennessee 'will make a push to pass the prohibition')"
+  source: "Tennessee Lookout, Tennessee lawmakers push ban on state property tax (Sam Stockard, June 2, 2026)"
+  url: "https://web.archive.org/web/20260818172753/https://tennesseelookout.com/2026/06/02/tennessee-lawmakers-push-ban-on-state-property-tax/"
+  date: "2026-08-18"
+- what: "supporters (Tennessee Chamber of Commerce and Farm Bureau representatives leading county campaigns for the ban, June 3, 2026)"
+  source: "Tennessee Lookout, Voters face three constitutional questions in November election (June 3, 2026)"
+  url: "https://web.archive.org/web/20261021095249/https://tennesseelookout.com/2026/06/03/voters-face-three-constitutional-questions-in-november-election/"
+  date: "2026-10-21"
+- what: "supporter (Tennessee Farm Bureau's director of public policy on the organization's efforts to support the amendment, March 2026)"
+  source: "Tennessee Town & City (Tennessee Municipal League), Municipal leaders gather for TML Legislative Conference in Nashville (March 12, 2026)"
+  url: "https://web.archive.org/web/20260412224012/https://ttc.tml1.org/2026/03/12/municipal-leaders-gather-tml-legislative-conference-nashville"
+  date: "2026-04-12"
+- what: "supporter (Beacon Center of Tennessee, 'Why Tennessee Doesn't Need a State Property Tax', by its president Justin Owen, March 3, 2026)"
+  source: "Beacon Center of Tennessee blog"
+  url: "https://web.archive.org/web/20261029063703/https://www.beacontn.org/why-tennessee-doesnt-need-a-state-property-tax/"
+  date: "2026-10-29"
+- what: "supporter (Americans for Prosperity-Tennessee statement on Senate adoption of SJR 1, March 27, 2025: banning statewide property taxes 'has been one of our top priorities this session')"
+  source: "Americans for Prosperity, AFP-TN Applauds Senate for Passing Statewide Property Tax Resolution"
+  url: "https://web.archive.org/web/20261022044621/https://americansforprosperity.org/press-release/afp-tn-applauds-senate-for-passing-statewide-property-tax-resolution/"
+  date: "2026-10-22"
+- what: "opponents - none found. The ACLU of Tennessee states it 'does not have a position on Amendment 2' (October 5, 2026), so it is not listed; no state party statement was found in archived pre-election pages"
+  source: "ACLU of Tennessee, What's on the ballot in Tennessee?"
+  url: "https://web.archive.org/web/20261101171825/https://www.aclu-tn.org/news/what-is-on-the-ballot-in-tennessee/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XI, sec. 3, quoted in pass_threshold.rule)"
+  source: "Tennessee Secretary of State, Constitution of the State of Tennessee (2023 compilation)"
+  url: "https://web.archive.org/web/20250416162438/https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf"
+  date: "2025-04-16"
+
+provenance:
+- what: amendment text, the Attorney General's summary, and the ratification rule
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments"
+  url: "https://web.archive.org/web/20261022205807/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-10-22"
+- what: current art. II, sec. 28 (all property subject to taxation; assessment classes)
+  source: "Tennessee Secretary of State, Constitution of the State of Tennessee (2023 compilation)"
+  url: "https://web.archive.org/web/20250416162438/https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf"
+  date: "2025-04-16"
+- what: repeal of the state property tax, local purpose of the tax, and the two-General-Assembly process (resolution preamble)
+  source: "Tennessee General Assembly, Senate Joint Resolution 1 (114th General Assembly)"
+  url: "https://web.archive.org/web/20261029051901/https://capitol.tn.gov/Bills/114/Bill/SJR0001.pdf"
+  date: "2026-10-29"
+- what: one-time county publishing cost
+  source: "Tennessee General Assembly, Fiscal Review Committee, Fiscal Note on SJR 1"
+  url: "https://web.archive.org/web/20260513080207/https://capitol.tn.gov/Bills/114/Fiscal/SJR0001.pdf"
+  date: "2026-05-13"
+- what: supporters' arguments (simple-majority risk, double taxation, renters, sales-tax-based structure)
+  source: "Beacon Center of Tennessee, Why Tennessee Doesn't Need a State Property Tax (March 3, 2026)"
+  url: "https://web.archive.org/web/20261029063703/https://www.beacontn.org/why-tennessee-doesnt-need-a-state-property-tax/"
+  date: "2026-10-29"
+- what: supporters' argument (property tax reserved for counties and cities; temptation to raise taxes when money is tight) and critics' argument (lawmakers should focus on the cost of living); no state property tax for more than 75 years
+  source: "Tennessee Lookout, Tennessee lawmakers push ban on state property tax (June 2, 2026)"
+  url: "https://web.archive.org/web/20260818172753/https://tennesseelookout.com/2026/06/02/tennessee-lawmakers-push-ban-on-state-property-tax/"
+  date: "2026-08-18"
+- what: county and city taxes unaffected; reversing the ban would require another amendment and statewide vote
+  source: "ACLU of Tennessee, What's on the ballot in Tennessee? (October 5, 2026); ACLU of Tennessee 2026 voter guide"
+  url: "https://web.archive.org/web/20261101171825/https://www.aclu-tn.org/news/what-is-on-the-ballot-in-tennessee/"
+  date: "2026-11-01"

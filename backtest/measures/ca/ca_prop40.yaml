@@ -1,0 +1,205 @@
+measure_id: ca_prop40
+title: "California Proposition 40 — One-time tax on billionaires' net worth"
+year: 2026
+state: CA
+designation: "Proposition 40"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (an initiative constitutional amendment and statute takes effect if approved by a majority of votes cast thereon; if its provisions conflict with another measure approved at the same election, the measure receiving the most affirmative votes prevails)"
+  share: 50
+  source: "Cal. Const. art. XVIII, secs. 3 and 4; art. II, sec. 10(a) and (b)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would impose a one-time tax of 5% on the net worth of
+  state residents and certain trusts with more than $1 billion in assets, with most of the money
+  going to health care and the rest to education, food assistance and administration. Should the
+  policy be enacted?
+briefing: >-
+  California taxes residents' annual income but has no tax on wealth; a few hundred residents
+  have a net worth above $1 billion. The proposal would impose a one-time tax equal to 5% of the
+  net worth of billionaires who were state residents on January 1 of this year, and of certain
+  trusts, phased in for individuals worth between $1 billion and $1.1 billion. Real estate,
+  pensions and retirement accounts would generally be excluded. The tax would be due next year,
+  with an option to pay in five annual installments plus a 7.5% yearly charge on the unpaid
+  balance. After administrative costs, 90% would go to health care, including backfilling
+  federal cuts, and 10% to education and food assistance programs. It could not replace existing
+  funding and would be exempt from the constitution's school funding, reserve and spending limit
+  rules. The state's nonpartisan fiscal analyst estimates the tax would raise tens of billions
+  of dollars spread over several years, while income tax revenue could fall by less than $1
+  billion a year if some billionaires leave. Two other proposals on the same ballot could block
+  it if either gets more yes votes and courts find they conflict. Supporters say billionaires
+  pay lower tax rates than working families and should help make up for federal health care
+  cuts. Opponents say the poorly designed tax would drive wealthy residents and companies away,
+  cost revenue over time, and could later be expanded.
+briefing_sources:
+- The official voter guide's summary of the proposal and the nonpartisan fiscal analyst's analysis
+- The text of the proposed constitutional amendment and statute
+- The official arguments for and against printed in the voter guide
+pro_arguments:
+- >-
+  Billionaires pay much lower effective tax rates than working families, and a modest one-time
+  levy on extreme wealth is a fair way to meet urgent needs.
+- >-
+  Federal cuts threaten health coverage for over a million residents, and the money would help
+  keep hospitals and emergency rooms open and premiums affordable.
+- >-
+  The tax reaches only a few hundred of the wealthiest residents, whose fortunes largely escape
+  taxation through loopholes that favor the ultra-wealthy.
+con_arguments:
+- >-
+  A wealth tax would drive billionaires and their companies out of the state; one study
+  estimates the state would lose $25 billion in future revenue.
+- >-
+  The one-time money runs out, nothing guarantees lower health costs for families, and the
+  revenue skips the usual school funding and spending limit protections.
+- >-
+  It would set a precedent for taxing assets, including some retirement savings, and its
+  drafting could let lawmakers expand it without a public vote.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "IMPOSES ONE-TIME TAX ON CERTAIN TAXPAYERS. INITIATIVE CONSTITUTIONAL AMENDMENT AND STATUTE."
+  ballot_question: >-
+    Imposes 5% tax on certain taxpayers with assets over $1 billion; revenue primarily for
+    health care. Exempts revenues from constitutional requirements for school funding and
+    spending limit. Fiscal Impact: Temporary revenue increase of tens of billions of dollars
+    spread over several years from wealth tax on billionaires. Possible ongoing decrease of less
+    than $1 billion per year in income tax revenue from billionaires. Supporters: US Senator
+    Bernie Sanders; SEIU United Healthcare Workers West Opponents: California Primary Care
+    Association; California School Boards Association; California Taxpayers Association
+  summary: >-
+    • Imposes one-time tax of up to 5% on certain taxpayers with covered assets valued over $1
+    billion; covered assets include businesses, securities, art, collectibles, and intellectual
+    property, but exclude real property and some pensions and retirement accounts. • Allocates
+    90% of these tax revenues for health care, 10% for food assistance or education-related
+    programs; prohibits using revenues to replace existing funding for these purposes. • Exempts
+    such tax revenues from constitutional requirements for school funding, budget reserves, and
+    state spending limit.
+  fiscal_note: >-
+    • Temporary state revenue increase from a new wealth tax on billionaires. These wealth tax
+    revenues probably would add up to tens of billions of dollars spread over several years. •
+    Possible ongoing decrease of less than $1 billion per year in state income tax revenue
+    collected from billionaires.
+  arguments_for:
+  - >-
+    YES ON PROP. 40 TO TAX BILLIONAIRES Trump’s “Big, Ugly Bill” slashed funding for healthcare
+    in California to pay for more billionaire tax breaks, eliminating coverage for over a
+    million Californians and doubling health insurance premiums for millions more. Vote YES on
+    Prop. 40 to make billionaires finally pay their fair share in taxes and stop sticking the
+    middle class with the bill. FUND HEALTHCARE, NOT BILLIONAIRE TAX BREAKS Prop. 40 makes
+    approximately 200 California billionaires pay a modest, one-time tax on their global wealth
+    to keep local hospitals and ERs open and healthcare affordable for millions of Californians.
+  - >-
+    LET’S CHECK THE FACTS 1. Prop. 40 is a BILLIONAIRE tax. It cannot be applied to anyone
+    else—working people already pay more than their fair share. 2. Prop. 40 will GENERATE $100
+    billion to replace the healthcare funding Trump cut to fund billionaire tax breaks. 3.
+    Billionaires pay MUCH LOWER TAX RATES compared to what working families pay out of every
+    paycheck. DON’T LISTEN TO BILLIONAIRE LIES The billionaires who helped Trump pass the “Big,
+    Beautiful Bill” have spent millions to trick you into voting against a billionaire tax.
+    Don’t be fooled. The endorsements and studies from the billionaires are hiding the
+    truth—they’re pushing a Trump agenda that protects billionaires and hurts everyday
+    taxpayers.
+  arguments_against:
+  - >-
+    No on 40—FLAWED WEALTH TAX “EXPERIMENT” HURTS ALL CALIFORNIANS Prop. 40 is a poorly designed
+    tax scheme that will damage our economy and cost our state budget billions of
+    dollars—without doing anything to lower healthcare costs for Californians. This measure is a
+    one-time tax that only provides temporary funds. When the money runs out, the politicians
+    will be back with yet another tax. PROP. 40 WILL COST CALIFORNIA $25 BILLION IN LOST REVENUE
+    FOR HEALTHCARE, EDUCATION A study by Stanford University economists found the tax will cost
+    California $25 billion as the tax drives companies and wealthy residents out-of-state. These
+    residents create new businesses, drive our economic growth and already pay nearly half the
+    income taxes that fund state programs.
+  - >-
+    CALIFORNIA’S EDUCATION, HEALTHCARE, PUBLIC SAFETY, LABOR AND BUSINESS LEADERS ALL OPPOSE
+    PROP. 40’s FLAWED TAX SCHEME Prop. 40 is a flawed tax scheme that will damage our state
+    while taxpayers pay the price. Here’s why a broad coalition of California teachers, doctors,
+    clinics, hospitals, firefighters, taxpayers, blue-collar labor unions, businesses, Democrats
+    and Republicans oppose 40: • Prop. 40 won’t fill any funding gap—IT WILL COST CALIFORNIA $25
+    BILLION in lost revenue for schools, healthcare and public safety. • Prop. 40 won’t fix
+    healthcare or lower costs for consumers—it’s a blank check that ALLOWS THE LEGISLATURE TO
+    GIVE BILLIONS TO HEALTH INSURANCE COMPANIES, with no guarantees struggling families see a
+    single cent to help them with high healthcare costs.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "California Democratic Party"
+  - "SEIU-United Healthcare Workers West"
+  - "U.S. Senator Bernie Sanders"
+  - "Yes on 40 - Billionaire Tax Now - No on 41 & 42, sponsored by Service Employees International Union - United Healthcare Workers West"
+  opponents:
+  - "California Republican Party"
+  - "Governor Gavin Newsom"
+  - "California Medical Association"
+  - "California Primary Care Association"
+  - "California School Boards Association"
+  - "California Taxpayers Association"
+  - "California Teachers Association"
+  - "State Building and Construction Trades Council of California"
+  - "No on Prop 40 - Doctors, Teachers, Small Businesses, Working Families and Public Safety Against the Reckless Wealth Tax Experiment"
+  - "Golden State Promise - No on Prop 40"
+  - "Californians Against Tax Increases, sponsored by the California Business Roundtable - No on 40"
+  - "Stop the Squeeze - No on Prop 40"
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 9: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists that Elections Code 9051(c) puts on the ballot)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "ballot label contents (condensed title and summary followed by 'Supporters:' and 'Opponents:' lists)"
+  source: "California Elections Code section 9051 (ballot label contents)"
+  url: "https://web.archive.org/web/20260320214530/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051."
+  date: "2026-03-20"
+- what: "official summary prepared by the Attorney General (summary) and summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 54; the analysis on p. 55 notes the possible conflict with two other measures on the same ballot"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 56-57), excerpted verbatim from the start: argument in favor: opening 99 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument against (listed under arguments_for): opening 114 words, cut at the sentence boundary before the 120-word limit; argument against: opening 120 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument in favor (listed under arguments_against): opening 118 words, cut at the sentence boundary before the 120-word limit; headings kept as printed"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: signers of the official arguments and rebuttals (SEIU-United Healthcare Workers West; California Medical Association, California Primary Care Association, California School Boards Association, California Teachers Association (its signer is a teacher; the argument against lists the association as opposed), California Taxpayers Association, State Building and Construction Trades Council of California) and the ballot label lists (adds U.S. Senator Bernie Sanders); two individual signers of the argument in favor are identified only by workplace or union membership, and those organizations are not listed, pp. 9 and 56-57"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporter (California Democratic Party: Proposition 40, Support)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (PDF linked from its August 2, 2026 announcement)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "supporter, cross-check (California Democratic Party: 40 YES)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "opponent (California Republican Party: Prop 40 – No)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "opponent (Governor Gavin Newsom: reported as having vocally opposed the billionaire tax, and as endorsing a separate measure written to cancel it)"
+  source: "CalMatters, \"Gavin Newsom backs measure to kill the billionaire tax and ban future wealth taxes\" (October 9, 2026, updated October 13, 2026)"
+  url: "https://web.archive.org/web/20261029032157/https://calmatters.org/politics/2026/10/newsom-tax-propositions-november-election/"
+  date: "2026-10-29"
+- what: "registered committees: Yes on 40 - Billionaire Tax Now (support); No on Prop 40 - Doctors, Teachers, Small Businesses, Working Families and Public Safety Against the Reckless Wealth Tax Experiment; Golden State Promise; Californians Against Tax Increases; Stop the Squeeze (oppose); a multi-measure slate committee not listed"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: committees formed for this measure (data through October 22, 2026)"
+  url: "https://web.archive.org/web/20261028193146/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-40-imposes-one-time-tax-certain-individuals-and-trusts-initiative-constitutional-amendment-and-statute"
+  date: "2026-10-28"
+- what: "pass threshold (art. XVIII, secs. 3-4: initiative amendments, majority of votes cast, conflicting measures)"
+  source: "California Constitution, article XVIII (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20250826165324/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XVIII"
+  date: "2025-08-26"
+- what: "pass threshold for the statutory part (art. II, sec. 10(a)-(b): majority of votes cast; conflicting measures)"
+  source: "California Constitution, article II (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20261003181217/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=II"
+  date: "2026-10-03"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (who pays, exclusions, timing, revenue estimates, interaction with other measures), text of the proposed law (rate phase-in, installment option, allocation), and the official arguments (pp. 54-57, 134-147)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

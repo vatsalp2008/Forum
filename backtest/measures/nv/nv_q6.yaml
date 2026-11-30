@@ -2,8 +2,17 @@ measure_id: nv_q6
 title: "Nevada Question 6 — Constitutional Right to Abortion"
 year: 2026
 state: NV
+designation: "Question 6"
+election_date: "2026-11-03"
 topic: abortion
-split: test
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the voters voting on the question at two successive general elections (2026 is the second vote)"
+  share: 50
+  source: "Nev. Const. art. 19, sec. 2(4)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -72,3 +81,83 @@ con_arguments:
   - "Its fiscal impact cannot be determined, and its unclear terms would invite costly lawsuits that put courts in charge of private medical decisions and could force taxpayers to pay for abortions."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the booklet heads it "State Question - No. 6, Amendment to the Nevada Constitution, Initiative Petition C-05-2023"; the condensation below is the ballot question
+  ballot_question: >-
+    Should the Nevada Constitution be amended to create an individual’s
+    fundamental right to an abortion, without interference by state or local
+    governments, whenever the abortion is performed by a qualified healthcare
+    professional until fetal viability or when necessary to protect the health
+    or life of the pregnant individual at any point during the pregnancy?
+  summary: |-
+    Explanation:
+    This initiative, if approved by the voters, amends the Nevada Constitution to create a constitutional right to abortion.
+    This right to abortion would apply from the start of a person’s pregnancy up until the start of “fetal viability,” unless the pregnant person needs medical care to protect that person’s life or health, in which case the right applies throughout the pregnancy. …
+    The initiative makes clear that the State of Nevada, including county and city governments in Nevada, generally cannot interfere with this right. But a state, county, or city government can interfere with the right if there is a “compelling state interest” in doing so. A “compelling state interest” exists only if the government uses the least restrictive means to protect or improve the pregnant person’s life or health in ways that follow clinical standards of practice.
+    …
+    A “No” vote would keep the Nevada Constitution in its current form and would not impact the availability of abortion as a statutory right under Nevada law.
+    Digest:
+    Existing law states that abortions are legal in Nevada and must occur within 24 weeks after the start of the pregnancy. An exception currently exists to allow an abortion after 24 weeks if a physician reasonably believes that an abortion is necessary to preserve the pregnant person’s life or health. Existing law also requires that abortions performed after the 24th week of pregnancy be performed in a hospital licensed by the State of Nevada. …
+  fiscal_note: |-
+    FINANCIAL IMPACT – CANNOT BE DETERMINED
+    If this Initiative is approved by the voters at the November 2024 and November 2026 General Elections, the Legislature may be required to evaluate existing laws governing abortion to determine whether they are in compliance with the provisions of this amendment. If it is determined that existing laws are not in compliance, it is possible that the amount of resources utilized by the State or local governments for the administration or enforcement of new abortion laws that would comply with these provisions may be affected.
+    However, because it is unknown what laws, if any, may not be in compliance with the provisions of the Initiative, nor is it known how the Legislature may revise existing laws if they are determined to not comply with these provisions, the financial effect upon the State or local governments cannot be determined with any reasonable degree of certainty.
+  arguments_for:
+  - |-
+    Decisions about abortion should be left to women and qualified healthcare professionals, who take a pledge to act in their patients’ best interest. When it comes to something as personal and complicated as pregnancy, politicians are never more qualified to make healthcare decisions than women and their doctors. That’s why it is so important to vote YES on this amendment.
+    People across Nevada are voting YES because:
+    • YES protects doctors so that they will never have to risk jail time just to treat the patient in front of them.
+  - |-
+    • Extreme abortion bans are already in place across the country – from Texas to Florida to right next door in Utah and Arizona – and they are having dangerous effects. A 10-year-old girl from Ohio who was raped had to travel to Indiana to get the abortion she needed, and in Texas, one woman who miscarried lost liters of blood and had to go on a breathing machine before doctors could legally help her. YES protects the right to abortion in our state for good, so these tragic stories can never happen here.
+    • YES establishes a permanent layer of protection so that no matter who holds office in our state, extreme abortion bans cannot become law in Nevada.
+  - |-
+    • YES keeps families – not politicians – in charge of their own healthcare decisions, so that women can make these personal decisions in consultation with their doctors and those they love and trust.
+    We should trust women and doctors to make the right decisions for their own situations without government getting involved. If this amendment fails, future generations could have fewer rights and freedoms than their parents and grandparents. Vote YES to keep politicians out of our personal, private decisions.
+    Question 6 has no fiscal or environmental impact.
+  arguments_against:
+  - |-
+    Vote NO to stop Question 6 from re-writing our State Constitution.
+    Vote No to stop Question 6 from writing a blank check to fund unlimited, 9-month abortions using taxpayer money.
+    Question 6 may force you the taxpayer to pay for abortions. The cost and fiscal impact of Question 6 cannot be determined: It may cost taxpayers MORE than $120-million-dollars every year.
+    Vote NO to protect our current abortion law. Abortion is legal in Nevada. Currently, doctors can do abortions—without restriction—up to 24 weeks (6 months). After that, it's also allowed to save the mom's life or health.
+  - |-
+    Our current law is more pro-choice than Roe v. Wade. Only voters can change our state’s abortion law, and it hasn’t changed in decades. Unlike Nevada, other states have recently changed their abortion laws, and “litigation has exploded.” Vote NO to keep the courts out of private, personal decisions.
+    If you like the current law, protect it: Vote NO. If you don’t like the current law, vote NO so it’s not even harder to fix.
+  - |-
+    Question 6 has no bright-line rule saying when abortion is legal. Is it always legal at 4 months? 6 months? 9 months? Our current law is clear. Question 6 is not.
+    Question 6 has no bright-line rule saying when taxpayers must pay for abortions. Do taxpayers pay for an optional abortion at 9 months? Our current law is clear. Question 6 is not.
+  - |-
+    What about doctors? Can a non-doctor perform a surgical abortion at 9 months outside a hospital? Question 6 may not stop this, but the current law protects women. Vote NO.
+    What about parents? Can a non-doctor perform a secret surgical abortion on a 13-year-old girl? Question 6 may not stop this, but the current law protects children and parents. Vote NO.
+  - |-
+    When laws are unclear, the result is expensive lawsuits. The legal, fiscal and environmental impacts of Question 6 are unknown. Lawsuits cost taxpayers money.
+    Vote NO because Question 6 is:
+    • Dangerous: It lets people who aren't doctors do abortions.
+    • Wrong: It allows abortions through all 9 months of pregnancy.
+    • Harmful: It strips out rules that keep women safe.
+    • Expensive: It may cause lawsuits and cost millions to fund abortions.
+    • Unwanted: It changes our current abortion laws which are clear.
+    Keep our laws clear. Keep tax spending transparent. Keep courts out of abortion. Keep decisions between women and doctors. Vote NO.
+
+cues:
+  legislative_vote: null    # citizen initiative
+  supporters:
+  - "Ballot question committee in favor (Lindsey Harmon, chair; Denise Lopez; Bradley Schrager), authors of the official argument for"
+  opponents:
+  - "Ballot question committee opposed (Emily Mimnaugh, chair; Jason Guinasso), authors of the official argument against"
+
+packet_provenance:
+- what: 'ballot question (the condensation), summary (Explanation and Digest, trimmed to 250 words by omitting the explanation''s definition of fetal viability, its "Lastly" paragraph and its "Yes" vote sentence, and the digest after its existing-law paragraph, each gap marked "…"), official arguments for and against (each given in full, split at paragraph or bullet breaks into excerpts of at most 120 words; footnote reference numbers omitted; rebuttals not included), the committees that wrote them, and the fiscal note (Legislative Counsel Bureau Fiscal Analysis Division, Aug. 1, 2024; the overview and effective-date paragraphs omitted, marked "…")'
+  source: "Nevada Secretary of State, Statewide Ballot Questions 2026 (the booklet as posted by the Washoe County Registrar of Voters)"
+  url: "https://web.archive.org/web/20261101183321/https://www.washoecounty.gov/voters/files/2026%20General%20Ballot%20Questions.pdf"
+  date: "2026-11-01"
+- what: 'parties, governor and campaign committees - none listed beyond the official argument committees; no published 2026 position on Question 6 found for the Nevada State Democratic Party, the Nevada Republican Party or Governor Lombardo in pre-election captures; this report names Reproductive Freedom for All, a national group, as part of the coalition that qualified the measure'
+  source: "Nevada Current, With 2nd approval of Question 6, voters can secure abortion rights in state constitution (Sept. 17, 2026)"
+  url: "https://web.archive.org/web/20261027091715/https://nevadacurrent.com/2026/09/17/with-question-6-on-ballot-for-2nd-approval-voters-can-secure-abortion-rights-in-state-constitution/"
+  date: "2026-10-27"
+- what: 'pass threshold (art. 19, sec. 2(4): an initiated amendment approved by a majority of the voters voting on the question is resubmitted at the next general election, and "If a majority of such voters votes approval of such amendment, it shall ... become a part of this Constitution")'
+  source: "Nevada Legislature, Constitution of the State of Nevada"
+  url: "https://web.archive.org/web/20250930004054/https://www.leg.state.nv.us/Const/NvConst.html"
+  date: "2025-09-30"

@@ -2,8 +2,17 @@ measure_id: ca_prop41
 title: "California Proposition 41 — Prohibits New State Taxes Excluded from the Spending Limit; Requires Special-Tax Audits"
 year: 2026
 state: CA
+designation: "Proposition 41"
+election_date: "2026-11-03"
 topic: taxes
-split: test
+split: dev
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. XVIII, sec. 4"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
 ground_truth:
@@ -75,3 +84,130 @@ con_arguments:
   - "The measure is funded by billionaires who have long avoided taxes through loopholes and tax breaks and would rather working people pay more than contribute a modest one-time share of their extreme wealth."
 
 n_rounds: 5
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "PROHIBITS NEW STATE TAXES THAT EXCLUDE REVENUES FROM STATE SPENDING LIMIT. REQUIRES AUDITS FOR NEW STATE SPECIAL TAXES. INITIATIVE CONSTITUTIONAL AMENDMENT."
+  ballot_question: |-
+    Nullifies state taxes enacted after January 1, 2026 that exempt their revenues from voter-approved state spending limit. Requires pre-election and recurring audits of programs funded by new special taxes. Fiscal Impact: The net fiscal effect is unknown as it depends on future decisions by voters, the Legislature, and other policymakers.
+    Supporters: CA Society of Certified Public Accountants (CalCPAs); CalAsian Chamber of Commerce; California Taxpayers Association (CalTax)
+    Opponents: US Senator Bernie Sanders; SEIU United Healthcare Workers West
+  summary: |-
+    OFFICIAL TITLE AND SUMMARY PREPARED BY THE ATTORNEY GENERAL
+    Prohibits any new state taxes that exclude their revenues from the state spending limit approved by voters in 1979.
+    For statewide special taxes, requires (1) a pre-election audit of programs that would receive funding from a voter-proposed special tax, and (2) recurring audits of programs funded by special taxes enacted after January 1, 2026.
+    States that other voter-approved measures appearing on the same ballot are void if they conflict with this measure and this measure receives more affirmative votes.
+    ANALYSIS BY THE LEGISLATIVE ANALYST
+    PROPOSAL
+    Requires One-Time Audits Before Special Taxes Appear on the Ballot Through the Voter Initiative Process. Proposition 41 requires the State Auditor to review each program that would receive funds from a new or increased special tax proposed through the voter initiative process.
+    Ongoing Audits of Programs Receiving Funds From New or Increased Special Taxes. Proposition 41 also requires the State Auditor to periodically review programs that receive funding from special taxes created or increased by the Legislature or by voters after January 1, 2026. These ongoing audits would happen every four years.
+    State Appropriations Limit. The State Constitution limits how much tax revenues the state can spend each year. The limit applies to both General Fund taxes and special taxes. However, certain types of spending, for example for infrastructure, are excluded from this limit. Under Proposition 41, the state might not be able to exclude new special tax spending from the limit.
+  fiscal_note: |-
+    SUMMARY OF LEGISLATIVE ANALYST'S ESTIMATE OF NET STATE AND LOCAL GOVERNMENT FISCAL IMPACT: Unknown net fiscal effect. Increased costs for the California State Auditor to implement new one-time and ongoing audit requirements of programs funded by special taxes. These costs would be mostly paid from the new revenues collected from the special taxes. Possible savings associated with implementing recommendations from the audits.
+    Increased State Auditor Costs, Mostly Paid by New Revenues. Proposition 41 would increase State Auditor costs by creating new and ongoing audit requirements. The costs would depend on (1) the number of new or increased special taxes that are proposed and approved and (2) the complexity of the programs being audited. These costs likely would be in the range of the low millions of dollars per year but would grow over time.
+  arguments_for:
+  - >-
+    CALIFORNIANS DESERVE BETTER RESULTS FOR OUR TAX DOLLARS Prop. 41 requires the
+    State Auditor to conduct independent public audits of programs funded by
+    proposed new taxes in order to increase transparency and accountability and
+    drive better outcomes. Californians pay some of the highest taxes in the
+    country—on top of our high cost of living. This year alone, California’s state
+    government will spend more than $350 billion—a 79% increase in spending since
+    2019. Billions of our tax dollars have flowed into state programs like
+    homelessness efforts, with too little to show for it.
+  - >-
+    PROP. 41: INDEPENDENT, PUBLIC INFORMATION FOR VOTERS ON PROPOSED TAXES Before we
+    vote on new taxes to fund programs, voters should have access to independent
+    information about how those programs are being managed and whether they actually
+    need more funding. Under Prop. 41, the Auditor’s findings must be posted
+    publicly and in the Voter Information Guide—so voters can make informed
+    decisions about new taxes without having to rely on information from special
+    interests or politicians.
+  - >-
+    PROP. 41: A BETTER DEAL FOR TAXPAYERS Prop. 41 doesn’t raise taxes—it protects
+    taxpayers’ interests: • Reduces the waste and fraud that have cost California
+    taxpayers billions of dollars in recent years; • Requires all taxes to comply
+    with the state’s voter-approved spending limit—including its requirement that
+    excess revenues get refunded to taxpayers. Prop. 41 ensures taxpayers get better
+    results—not just a bigger tax bill.
+  arguments_against:
+  - >-
+    VOTE NO ON PROP. 41. This is a billionaire-funded initiative designed
+    specifically to undo the California Billionaire Tax, Prop. 40. PROP. 41 WOULD
+    CANCEL OUT THE BILLIONAIRE TAX Prop. 41 was put on the ballot for one
+    reason—because billionaires don’t want to pay their fair share. This initiative
+    was created to trick voters like you into making a billionaire tax impossible to
+    enforce. That’s why you must vote NO.
+  - >-
+    Don’t fall for the billionaires’ lies. Prop. 41 isn’t about auditing new taxes.
+    It’s about defeating one specific tax that billionaires want to avoid, because
+    they’d rather millions of working people lose healthcare than pay a modest,
+    one-time tax on their extreme wealth.
+  - >-
+    PROP. 41 WAS FUNDED BY BILLIONAIRES WHO WANT YOU TO PAY MORE FOR HEALTHCARE One
+    of Prop. 41’s main funders is Google founder and Trump donor Sergey Brin, whose
+    wealth has DOUBLED to nearly $300 billion since Trump’s election. Now he’s spent
+    over $57 million to fund sham measures like Prop. 41 that attempt to cancel out
+    a billionaire tax. U.S. Senator Bernie Sanders called this arrogant move by Brin
+    “unacceptable.”
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "California Republican Party"
+  - "Yes on 41 - Californians for Transparency and Accountability (registered campaign committee)"
+  - "Building a Better California (registered committee in support)"
+  - "California Society of Certified Public Accountants (CalCPAs) (signer of the official argument in favor; on the ballot label)"
+  - "California Taxpayers Association (CalTax) (signer of the official argument in favor; on the ballot label)"
+  - "California Asian Pacific Chamber of Commerce (CalAsian Chamber) (signer of the rebuttal; on the ballot label)"
+  - "Howard Jarvis Taxpayers Association"
+  opponents:
+  - "California Democratic Party"
+  - "SEIU-United Healthcare Workers West (signer of the official argument against; on the ballot label)"
+  - "U.S. Senator Bernie Sanders (on the ballot label)"
+  - "Tax the Ultra-Rich Now, YES on 3 & 40, NO on 41 & 42 (registered committee in opposition)"
+  - "Yes on 40 - Billionaire Tax Now - No on 41 & 42 (registered committee in opposition)"
+  - "Working Families Say No to Propositions 41 and 42 (registered committee in opposition)"
+  - "League of Women Voters of California"
+
+packet_provenance:
+- what: "ballot title and ballot label (condensed title and summary with fiscal impact, then the Supporters and Opponents lists), as reproduced in the guide's Quick Reference Guide; the page prints the label as one paragraph, split here only before the two list labels; identical text in the 2026-09-16 capture"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Quick Reference Guide, Proposition 41"
+  url: "https://web.archive.org/web/20261016050118/https://voterguide.sos.ca.gov/quick-reference-guide/41.htm"
+  date: "2026-10-16"
+- what: "ballot label rule (condensed title and summary, then 'Supporters:' and 'Opponents:' lists taken from the ballot-argument signers, or 'None submitted')"
+  source: "California Elections Code sec. 9051(c)"
+  url: "https://web.archive.org/web/20251206073441/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=9051"
+  date: "2025-12-06"
+- what: "summary part 1 (Official Title and Summary prepared by the Attorney General) and the fiscal note's first line (summary of the Legislative Analyst's estimate)"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 41, Official Title and Summary"
+  url: "https://web.archive.org/web/20261101205401/https://voterguide.sos.ca.gov/propositions/41/title-summary.htm"
+  date: "2026-11-01"
+- what: "summary part 2 (Legislative Analyst's Proposal section: the one-time-audit paragraph's heading and first sentence, and the ongoing-audit and spending-limit paragraphs in full) and fiscal note (Fiscal Effects: 'Increased State Auditor Costs' paragraph without its last three sentences; later paragraphs omitted for length)"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 41, Analysis by the Legislative Analyst"
+  url: "https://web.archive.org/web/20261101205400/https://voterguide.sos.ca.gov/propositions/41/analysis.htm"
+  date: "2026-11-01"
+- what: "official arguments for and against, excerpted at sentence boundaries (each excerpt at most 120 words; rebuttals not used), and their signers"
+  source: "California Secretary of State, Official Voter Information Guide, November 3, 2026, Proposition 41, Arguments and Rebuttals"
+  url: "https://web.archive.org/web/20261101205400/https://voterguide.sos.ca.gov/propositions/41/arguments-rebuttals.htm"
+  date: "2026-11-01"
+- what: "registered campaign committees for and against (Campaign finance section, from Cal-Access filings), and the statewide groups listed with their own published statements or voter-guide text; Howard Jarvis Taxpayers Association (in favor); League of Women Voters of California (opposed)"
+  source: "Ballotpedia, California Proposition 41 (2026), pre-election capture"
+  url: "https://web.archive.org/web/20261028033322/https://ballotpedia.org/California_Proposition_41,_Prohibit_Excluding_New_State_Taxes_from_Spending_Limit_and_Require_Special_Tax_Audits_Initiative_(2026)"
+  date: "2026-10-28"
+- what: "opponent (California Democratic Party 2026 Propositions: \"41 NO\")"
+  source: "California Democratic Party, 2026 Proposition Endorsements (PDF)"
+  url: "https://web.archive.org/web/20261030214330/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-.pdf"
+  date: "2026-10-30"
+- what: "supporter (California Republican Party, 2026 CRP Endorsements: \"Prop 41: Support\")"
+  source: "California Republican Party, Endorsements page"
+  url: "https://web.archive.org/web/20261031233904/https://cagop.org/endorsements/"
+  date: "2026-10-31"
+- what: "governor - no published position: Newsom's campaign said he was still reviewing Proposition 41 and had not taken a position (same text in the 2026-11-02 capture); no later statement found"
+  source: "San Francisco Chronicle, Here's how Newsom is voting on California's propositions (Oct. 9, 2026)"
+  url: "https://web.archive.org/web/20261027160303/https://www.sfchronicle.com/politics/article/gavin-newsom-ballot-propositions-22470170.php"
+  date: "2026-10-27"
+- what: "pass threshold (approved by a majority of votes cast thereon; takes effect the fifth day after the statement of vote is filed)"
+  source: "California Constitution, art. XVIII, sec. 4"
+  url: "https://web.archive.org/web/20260611031241/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&division=&title=&part=&chapter=&article=XVIII"
+  date: "2026-06-11"

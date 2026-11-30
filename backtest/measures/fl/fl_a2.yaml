@@ -1,0 +1,198 @@
+measure_id: fl_a2
+title: "Florida Amendment 2 — Property tax exemption for agricultural equipment"
+year: 2026
+state: FL
+designation: "Amendment 2"
+election_date: "2026-11-03"
+topic: taxes
+split: dev
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "at least sixty percent of the electors voting on the measure"
+  share: 60
+  source: "Fla. Const. art. XI, sec. 5(e)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Florida is considering a policy that would amend the state constitution to
+  exempt from local property taxes the farm equipment and other tangible
+  personal property that is habitually located or typically present on land
+  classified as agricultural, used to produce agricultural products or for
+  agritourism, and owned by the landowner or leaseholder of that land.
+  Should the policy be enacted?
+briefing: >-
+  In Florida, counties, cities, school districts and special districts levy an
+  annual property tax on businesses' tangible personal property, such as
+  machinery, equipment, tools and computers. Each taxpayer receives a $25,000
+  exemption, and those above it must file a yearly return. Farmers and
+  ranchers pay this tax on their equipment; agricultural land itself is
+  already assessed on its farm use rather than its market value, and many farm
+  purchases are exempt from sales tax. The proposal would exempt from property
+  tax all tangible personal property that is habitually located or typically
+  present on land classified as agricultural, used to produce agricultural
+  products or for agritourism, and owned by the landowner or leaseholder of
+  that land. The legislature could set conditions, limitations and
+  definitions by law. The exemption would first apply to the tax year
+  beginning the January after the election. The state's revenue estimating
+  conference projected that local governments would collect about $31 million
+  less each year, with the effect felt most in small rural counties.
+  Supporters say farmers pay this tax every year on equipment that was already
+  taxed when bought, and that relief would help keep family farms in business
+  and protect the food supply. Opponents say the break has no guardrails
+  against windfalls and would mostly benefit large agribusinesses, shifting
+  taxes onto others.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot title and summary
+- The official amendment booklet and the state constitution's provisions on property tax exemptions
+- Legislative staff analyses of the joint resolution, including the state revenue estimate
+- An independent taxpayer research group's voter guide presenting supporters' and opponents' arguments
+- A statewide farm organization's explanation of the proposal
+pro_arguments:
+- >-
+  Farmers pay this tax every year on equipment that was already taxed when it
+  was bought, a double burden that several other states have eased or removed
+  for agriculture.
+- >-
+  Lowering the cost of doing business would help family farms and ranches
+  survive, keep land in production and protect a secure local food supply.
+- >-
+  The tax is costly to comply with and to administer, and the expected revenue
+  loss is small statewide, so removing it for farming is a sensible step.
+con_arguments:
+- >-
+  Local governments and schools would collect about $31 million less each
+  year, with the heaviest effect in small rural counties where farm equipment
+  makes up more of the tax roll.
+- >-
+  The break has no guardrails against windfalls and would mostly benefit a
+  handful of large agribusinesses with multiple accounts, not small farmers.
+- >-
+  Agriculture already receives favorable land assessments and many sales tax
+  breaks, and exempting one industry shifts more of the property tax burden
+  onto homeowners and other businesses.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "EXEMPTION OF TANGIBLE PERSONAL PROPERTY ON AGRICULTURAL LAND FROM TAXATION"
+  ballot_question: >-
+    Proposing an amendment to the State Constitution to exempt tangible
+    personal property habitually located or typically present on land
+    classified as agricultural, used in the production of agricultural products
+    or for agritourism activities, and owned by the landowner or leaseholder of
+    the agricultural land from ad valorem taxation. If approved this amendment
+    would first apply for tax years beginning January 1, 2027.
+  summary: >-
+    The joint resolution proposes an amendment to the Florida Constitution to
+    exempt from ad valorem taxation tangible personal property that is
+    habitually located or typically present on land classified as agricultural;
+    used in the production of agricultural products or for agritourism
+    activities; and owned by the landowner or leaseholder of the agricultural
+    land.
+
+    The proposed amendment will be submitted to Florida's electors for approval
+    or rejection at the next general election in November 2026.
+
+    If approved by at least 60 percent of the electors, the proposed amendment
+    would first apply to assessments for tax years beginning January 1, 2027.
+  fiscal_note: >-
+    The Revenue Estimating Conference estimates that, if approved by the
+    voters, the amendment proposed by the joint resolution will have a
+    negative recurring impact on local government revenues of $31.0 million,
+    beginning in Fiscal Year 2027-28.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 110
+    no: 1
+    by_party: null
+  - chamber: Senate
+    yes: 37
+    no: 0
+    by_party: null
+  supporters:
+  - "Republican Party of Florida"
+  - "Florida TaxWatch"
+  - "Florida Farm Bureau Federation"
+  opponents:
+  - "Florida Education Association"
+  - "League of Women Voters of Florida"
+
+checker_allow:                    # conditional clause in the official fiscal summary, kept verbatim
+- "if approved by the voters"
+
+packet_provenance:
+- what: "ballot title and ballot summary as printed (No. 2 Constitutional Amendment, Article VII, Section 3; Article XII); the booklet prints the title with a trailing '. —'"
+  source: "Florida Department of State, Division of Elections, Proposed Constitutional Amendments for the General Election (November 3, 2026), booklet updated 2026-09-03"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: "ballot statement cross-check (CS/HJR 1215 as enrolled, ballot statement on pages 5-6)"
+  source: "Florida Senate, CS/HJR 1215 (2025) enrolled text"
+  url: "https://web.archive.org/web/20250704233952/https://www.flsenate.gov/Session/Bill/2025/1215/BillText/er/PDF"
+  date: "2025-07-04"
+- what: "official summary (Florida prints no separate voter-guide explanation for legislative referrals; this is the Senate's summary of CS/HJR 1215, given in full except its 'Vote' line)"
+  source: "The Florida Senate, 2025 Summary of Legislation Passed, Committee on Agriculture, CS/HJR 1215"
+  url: "https://web.archive.org/web/20250907174712/https://www.flsenate.gov/PublishedContent/Session/2025/BillSummary/CombinedPDF/AG.pdf"
+  date: "2025-09-07"
+- what: "fiscal note (Fiscal or Economic Impact summary of the final House bill analysis, dated 5/22/2025, citing the Revenue Estimating Conference of 04/18/2025), verbatim; the pre-election conditional clause 'if approved by the voters' is listed under checker_allow. Florida's ballot carries a financial impact statement only for citizen initiatives (Fla. Const. art. XI, sec. 5(c))"
+  source: "Florida House of Representatives, Final Bill Analysis, CS/HJR 1215 (h1215z)"
+  url: "https://web.archive.org/web/20260427110437/https://flsenate.gov/Session/Bill/2025/1215/Analyses/h1215z.WMC.PDF"
+  date: "2026-04-27"
+- what: "official arguments - none; the official booklet prints only ballot titles, ballot summaries and full texts"
+  source: "Florida Department of State, Proposed Constitutional Amendments booklet"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: "legislative vote, House third reading and passage, 04/25/2025: yeas 110, nays 1; the roll call lists members by name with no party breakdown"
+  source: "Florida House of Representatives vote record, CS/HJR 1215, sequence 256"
+  url: "https://web.archive.org/web/20250425210744/https://www.flsenate.gov/Session/Bill/2025/1215/Vote/HouseVote_h01215c1256.PDF"
+  date: "2025-04-25"
+- what: "legislative vote, Senate third reading, 05/02/2025: yeas 37, nays 0; no party breakdown in the record"
+  source: "Florida Senate vote record, CS/HJR 1215, sequence 5"
+  url: "https://web.archive.org/web/20260427105844/https://flsenate.gov/Session/Bill/2025/1215/Vote/SenateVote_h01215c1005.PDF"
+  date: "2026-04-27"
+- what: "supporter (Republican Party of Florida: 'Florida GOP recommends Vote YES on all 3 amendments'; for Amendment 2 it adds that the RPOF State Committee endorsed it unanimously)"
+  source: "Republican Party of Florida, Amendments: As Easy As 1, 2, 3"
+  url: "https://web.archive.org/web/20261102220351/https://florida.gop/1-2-3/"
+  date: "2026-11-02"
+- what: "supporter (Florida TaxWatch voting recommendation 'Amendment 2 ... YES', press release of September 18, 2026)"
+  source: "Florida TaxWatch, Florida TaxWatch Releases 2026 Voter Guide to Florida's Three Constitutional Amendments"
+  url: "https://web.archive.org/web/20261021031339/https://floridataxwatch.org/florida-taxwatch-releases-2026-voter-guide-to-floridas-three-constitutional-amendments-appearing-on-the-november-general-election-ballot/"
+  date: "2026-10-21"
+- what: "supporter (Florida Farm Bureau Federation, 'Vote YES on Amendment 2', dated September 11, 2026)"
+  source: "Florida Farm Bureau Federation news post"
+  url: "https://web.archive.org/web/20260911185910/https://floridafarmbureau.org/news/vote-yes-on-amendment-2/"
+  date: "2026-09-11"
+- what: "opponent (Florida Education Association voter toolkit: 'Amendment 2 OPPOSED BY FEA', in its list of 2026 amendments)"
+  source: "Florida Education Association, Voter Toolkit"
+  url: "https://web.archive.org/web/20261022020928/https://feaweb.org/action-center/voter-toolkit/"
+  date: "2026-10-22"
+- what: "opponents (League of Women Voters of Florida voter guide, dated 2026-10-07, listing 'Opponents: Florida Education Association, LWV of Florida' for Amendment 2)"
+  source: "League of Women Voters of Florida, Vote411 Voter Guide - Florida Proposed Amendments, General Election November 3rd, 2026"
+  url: "https://web.archive.org/web/20261029001627/https://www.lwvfl.org/wp-content/uploads/2026-State-Amendments-English.pdf"
+  date: "2026-10-29"
+- what: "pass threshold (art. XI, sec. 5(e): effective if approved by at least sixty percent of the electors voting on the measure)"
+  source: "The Florida Senate, Constitution of the State of Florida"
+  url: "https://web.archive.org/web/20261031073357/https://www.flsenate.gov/Laws/Constitution"
+  date: "2026-10-31"
+
+provenance:
+- what: framing and briefing (amendment text, ballot summary, first tax year, legislative authority to set conditions)
+  source: "Florida Department of State amendment booklet; CS/HJR 1215 as enrolled"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: current law on tangible personal property tax and agricultural assessment, and the revenue estimate
+  source: "Florida House of Representatives, Final Bill Analysis, CS/HJR 1215 (h1215z)"
+  url: "https://web.archive.org/web/20260427110437/https://flsenate.gov/Session/Bill/2025/1215/Analyses/h1215z.WMC.PDF"
+  date: "2026-04-27"
+- what: $25,000 exemption and filing rules, rural-county effect, sales tax exemptions for agriculture, and supporters' and opponents' arguments (including the lone legislative dissent)
+  source: "Florida TaxWatch, The Florida Taxpayer's Guide for the 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261025225006/https://floridataxwatch.org/the-florida-taxpayers-guide-for-the-2026-constitutional-amendments/"
+  date: "2026-10-25"
+- what: supporters' arguments (tax on equipment already taxed when bought; family farms; food production)
+  source: "Florida Farm Bureau Federation, Vote YES on Amendment 2"
+  url: "https://web.archive.org/web/20260911185910/https://floridafarmbureau.org/news/vote-yes-on-amendment-2/"
+  date: "2026-09-11"
