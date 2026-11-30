@@ -1,0 +1,162 @@
+# v0.4 split (ADR-005 A2)
+
+## Development: spent (ADR-004 test set): 12 (8 citizen-initiated, 4 referrals)
+  CA | Proposition 38 | citizen initiated statute | healthcare
+  CA | Proposition 41 | citizen initiated constitutional amendment | taxes
+  CA | Proposition 42 | citizen initiated constitutional amendment | taxes
+  CA | Proposition 44 | citizen initiated statute | healthcare
+  CO | Amendment 81 | citizen initiated constitutional amendment | immigration
+  GA | Amendment 2 | legislatively referred constitutional amendment | government-admin
+  LA | Amendment No. 3 | legislatively referred constitutional amendment | criminal-justice
+  MT | CI-133 | citizen initiated constitutional amendment | elections-voting
+  NV | Question 6 | citizen initiated constitutional amendment | abortion
+  RI | Question 3 | bond issue | other
+  VA | Question 3 | legislatively referred constitutional amendment | elections-voting
+  WA | Initiative Measure IL26-638 | initiative to legislature | LGBT
+
+## Development: seen list (A1): 2 (1 citizen-initiated, 1 referrals)
+  CA | Proposition 40 | citizen initiated constitutional amendment | taxes
+  CO | Proposition NN | legislatively referred statute | education
+
+## Development: fresh draw: 30 (9 citizen-initiated, 21 referrals)
+  AR | Issue No. 1 | legislatively referred constitutional amendment | elections-voting
+  AZ | Proposition 141 | legislatively referred constitutional amendment | taxes
+  AZ | Proposition 144 | legislatively referred constitutional amendment | elections-voting
+  AZ | Proposition 317 | legislatively referred statute | criminal-justice
+  CA | Proposition 2 | legislatively referred constitutional amendment | government-admin
+  CA | Proposition 3 | citizen initiated constitutional amendment | taxes
+  CA | Proposition 39 | citizen initiated constitutional amendment | elections-voting
+  CA | Proposition 4 | legislatively referred statute | elections-voting
+  CA | Proposition 43 | legislatively referred constitutional amendment | taxes
+  CO | Amendment 83 | citizen initiated constitutional amendment | other
+  CO | Amendment 85 | citizen initiated constitutional amendment | elections-voting
+  FL | Amendment 1 | legislatively referred constitutional amendment | government-admin
+  FL | Amendment 2 | legislatively referred constitutional amendment | taxes
+  GA | Amendment 1 | legislatively referred constitutional amendment | taxes
+  ID | HJR 4 | legislatively referred constitutional amendment | drug-policy
+  ID | Proposition 1 | citizen initiated statute | abortion
+  IN | Public Question 1 | legislatively referred constitutional amendment | criminal-justice
+  LA | Amendment No. 2 | legislatively referred constitutional amendment | taxes
+  LA | Amendment No. 6 | legislatively referred constitutional amendment | taxes
+  MA | Question 2 | initiative to legislature | labor-wages
+  MA | Question 3 | initiative to legislature | elections-voting
+  NC | Constitutional Amendment - Property Tax Levy Limit (S.L. 2026-5) | legislatively referred constitutional amendment | taxes
+  NE | Initiative Measure 441 | citizen initiated statute | other
+  NE | Initiative Measure 442 | citizen initiated constitutional amendment | LGBT
+  NM | Constitutional Amendment 3 | legislatively referred constitutional amendment | education
+  OK | State Question 844 (Legislative Referendum 378) | legislatively referred constitutional amendment | taxes
+  RI | Question 4 | bond issue | other
+  SD | Constitutional Amendment I | legislatively referred constitutional amendment | healthcare
+  SD | Constitutional Amendment L | legislatively referred constitutional amendment | elections-voting
+  TN | Constitutional Amendment 2 | legislatively referred constitutional amendment | taxes
+
+## Test (sealed): 108 (33 citizen-initiated, 75 referrals)
+  AK | Ballot Measure No. 1 (23RCF2) | initiative to legislature | elections-voting
+  AK | Ballot Measure No. 2 (24ESEG) | initiative to legislature | elections-voting
+  AK | Ballot Measure No. 3 (25USCV) | initiative to legislature | elections-voting
+  AL | Statewide Amendment 1 | legislatively referred constitutional amendment | government-admin
+  AL | Statewide Amendment 2 | legislatively referred constitutional amendment | education
+  AL | Statewide Amendment 3 | legislatively referred constitutional amendment | education
+  AL | Statewide Amendment 4 | legislatively referred constitutional amendment | education
+  AR | Issue No. 2 | legislatively referred constitutional amendment | firearms
+  AR | Issue No. 3 | legislatively referred constitutional amendment | government-admin
+  AR | Issue No. 4 | bond issue | other
+  AZ | Proposition 142 | legislatively referred constitutional amendment | other
+  AZ | Proposition 316 | legislatively referred statute | taxes
+  AZ | Proposition 318 | legislatively referred statute | LGBT
+  AZ | Proposition 319 | legislatively referred statute | criminal-justice
+  AZ | Proposition 320 | legislatively referred statute | education
+  CA | Proposition 1 | bond issue | housing
+  CA | Proposition 37 | citizen initiated statute | housing
+  CA | Proposition 45 | citizen initiated statute | other
+  CA | Proposition 5 | legislatively referred constitutional amendment | elections-voting
+  CO | Amendment 82 | citizen initiated constitutional amendment | climate-energy
+  CO | Amendment 84 | citizen initiated constitutional amendment | elections-voting
+  CO | Amendment 86 | citizen initiated constitutional amendment | elections-voting
+  CO | Amendment 87 | citizen initiated constitutional amendment | taxes
+  CO | Proposition 132 | citizen initiated statute | drug-policy
+  CO | Proposition 133 | citizen initiated statute | criminal-justice
+  CO | Proposition 134 | citizen initiated statute | LGBT
+  CO | Proposition 135 | citizen initiated statute | LGBT
+  CO | Proposition 136 | citizen initiated statute | taxes
+  CO | Proposition 137 | citizen initiated statute | climate-energy
+  FL | Amendment 3 | legislatively referred constitutional amendment | taxes
+  GA | Amendment 3 | legislatively referred constitutional amendment | government-admin
+  HI | Question 1 | legislatively referred constitutional amendment | government-admin
+  HI | Question 2 | legislatively referred constitutional amendment | housing
+  IA | Constitutional Amendment 1 | legislatively referred constitutional amendment | taxes
+  ID | HJR 6 | legislatively referred constitutional amendment | other
+  IN | Public Question 2 | legislatively referred constitutional amendment | government-admin
+  KS | Constitutional Amendment (HCR 5004) | legislatively referred constitutional amendment | elections-voting
+  KS | Constitutional Amendment (SCR 1611) | legislatively referred constitutional amendment | government-admin
+  KY | Constitutional Amendment 1 | legislatively referred constitutional amendment | government-admin
+  LA | Amendment No. 1 | legislatively referred constitutional amendment | taxes
+  LA | Amendment No. 10 | legislatively referred constitutional amendment | taxes
+  LA | Amendment No. 4 | legislatively referred constitutional amendment | government-admin
+  LA | Amendment No. 5 | legislatively referred constitutional amendment | government-admin
+  LA | Amendment No. 7 | legislatively referred constitutional amendment | other
+  LA | Amendment No. 8 | legislatively referred constitutional amendment | other
+  LA | Amendment No. 9 | legislatively referred constitutional amendment | taxes
+  MA | Question 1 | initiative to legislature | government-admin
+  MA | Question 4 | initiative to legislature | elections-voting
+  MA | Question 5 | initiative to legislature | taxes
+  MA | Question 6 | initiative to legislature | climate-energy
+  MA | Question 7 | initiative to legislature | housing
+  MA | Question 8 | initiative to legislature | drug-policy
+  MA | Question 9 | veto referendum | firearms
+  MD | Question 1 | legislatively referred constitutional amendment | labor-wages
+  MD | Question 2 | legislatively referred constitutional amendment | government-admin
+  MD | Question 3 | legislatively referred constitutional amendment | elections-voting
+  MI | Proposal 2026-1 | other | government-admin
+  MI | Proposal 2026-2 | citizen initiated statute | elections-voting
+  MN | Constitutional Amendment (Permanent School Fund) | legislatively referred constitutional amendment | education
+  MO | Amendment 1 | other | taxes
+  MO | Amendment 2 | legislatively referred constitutional amendment | government-admin
+  MO | Amendment 3 | legislatively referred constitutional amendment | abortion
+  MO | Amendment 4 | legislatively referred constitutional amendment | elections-voting
+  MO | Amendment 5 | legislatively referred constitutional amendment | taxes
+  MO | Amendment 6 | citizen initiated constitutional amendment | elections-voting
+  MO | Amendment 7 | legislatively referred constitutional amendment | taxes
+  MO | Amendment 8 | legislatively referred constitutional amendment | government-admin
+  MO | Proposition A | veto referendum | elections-voting
+  MT | CI-132 | citizen initiated constitutional amendment | government-admin
+  MT | I-194 | citizen initiated statute | elections-voting
+  NC | Constitutional Amendment - Maximum Income Tax Rate of 3.5% (S.L. 2026-4) | legislatively referred constitutional amendment | taxes
+  NC | Constitutional Amendment - Require Photo ID for Voting (S.L. 2024-58) | legislatively referred constitutional amendment | elections-voting
+  ND | Constitutional Measure No. 1 (HCR 3003) | legislatively referred constitutional amendment | elections-voting
+  ND | Initiated Constitutional Measure No. 2 | citizen initiated constitutional amendment | education
+  NE | Constitutional Amendment 1 (LR19CA) | legislatively referred constitutional amendment | government-admin
+  NE | Initiative Measure 440 | citizen initiated constitutional amendment | other
+  NH | Question 1 (CACR 13) | legislatively referred constitutional amendment | government-admin
+  NM | Bond Question 1 | bond issue | other
+  NM | Bond Question 2 | bond issue | education
+  NM | Bond Question 3 | bond issue | education
+  NM | Constitutional Amendment 1 | legislatively referred constitutional amendment | government-admin
+  NM | Constitutional Amendment 2 | legislatively referred constitutional amendment | elections-voting
+  NM | Constitutional Amendment 4 | legislatively referred constitutional amendment | government-admin
+  NV | Question 7 | citizen initiated constitutional amendment | elections-voting
+  OH | State Issue 3 | legislatively referred constitutional amendment | elections-voting
+  OK | State Question 845 (Legislative Referendum 379) | legislatively referred constitutional amendment | government-admin
+  OK | State Question 846 (Legislative Referendum 380) | legislatively referred constitutional amendment | elections-voting
+  OK | State Question 847 (Legislative Referendum 381) | legislatively referred constitutional amendment | taxes
+  RI | Question 1 | bond issue | education
+  RI | Question 2 | bond issue | housing
+  RI | Question 5 | bond issue | climate-energy
+  SD | Constitutional Amendment J | legislatively referred constitutional amendment | elections-voting
+  SD | Constitutional Amendment K | legislatively referred constitutional amendment | government-admin
+  TN | Constitutional Amendment 1 | legislatively referred constitutional amendment | criminal-justice
+  TN | Constitutional Amendment 3 | legislatively referred constitutional amendment | criminal-justice
+  UT | Constitutional Amendment A | legislatively referred constitutional amendment | elections-voting
+  UT | Constitutional Amendment B | legislatively referred constitutional amendment | taxes
+  VA | Question 1 | legislatively referred constitutional amendment | abortion
+  VA | Question 2 | legislatively referred constitutional amendment | LGBT
+  VT | Proposal 3 | legislatively referred constitutional amendment | labor-wages
+  VT | Proposal 4 | legislatively referred constitutional amendment | other
+  WA | Initiative Measure IL26-001 | initiative to legislature | education
+  WA | Initiative Measure IP26-645 | citizen initiated statute | taxes
+  WI | Question 1 | legislatively referred constitutional amendment | government-admin
+  WI | Question 2 | legislatively referred constitutional amendment | other
+  WI | Question 3 | legislatively referred constitutional amendment | other
+  WV | Amendment No. 1 | legislatively referred constitutional amendment | elections-voting
+  WY | Initiative Proposition No. 1 | citizen initiated statute | taxes
+
