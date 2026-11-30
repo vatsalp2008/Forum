@@ -1,0 +1,77 @@
+measure_id: ca_prop44
+title: "California Proposition 44 — Requires Community Health Clinics to Spend 90% of Revenue on Program Services"
+year: 2026
+state: CA
+topic: healthcare
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 18.0
+  no_pct: 82.0
+  passed: false
+
+result_source:
+  yes_votes: 2298241
+  no_votes: 10475418
+  status: unofficial
+  as_of: "2026-11-27T12:37-08:00"
+  threshold: "simple majority (Cal. Const. art. II, sec. 10(a))"
+  url: "https://api.sos.ca.gov/returns/ballot-measures"
+  note: "California SOS statewide results feed, Proposition 44 ('Requires Community Health Clinics Spend 90% Of Revenue On Program Services. Initiative Statute.'), last updated November 27, 2026, 12:37 p.m. PT; counting continues until the SOS certifies the Statement of Vote. The SOS results page (electionresults.sos.ca.gov) is behind Incapsula bot protection, so the numbers come from the SOS JSON feed behind that page. The feed does not declare an outcome; passed is from the simple-majority rule."
+
+framing: >-
+  California is considering a policy that would require private nonprofit
+  community health clinics that are federally qualified health centers, which
+  provide primary care in medically underserved areas, to spend at least 90
+  percent of their annual revenue on program services that advance their
+  charitable mission, such as patient care. Clinics that fall short would pay
+  the state a penalty equal to the shortfall, refundable if they comply within
+  five years. Should the policy be enacted?
+
+briefing: >-
+  California's roughly 2,000 safety-net clinics mainly serve low-income and
+  uninsured people; most are private nonprofits, which on average report
+  spending about 80 percent of revenue on health care services. The proposal
+  covers nonprofit federally qualified health centers and "look-alikes," not
+  tribal or urban Indian clinics. From each clinic's first full fiscal year
+  starting at least six months after enactment, at least 90 percent of its
+  total revenue would have to go to program services, based on federal tax
+  filings and Attorney General guidance, capping administration and other
+  costs at 10 percent. Clinics falling short would pay a penalty equal to the
+  gap, refunded if they comply within five years under a spending plan agreed
+  with the Department of Public Health, otherwise spent on clinic workforce
+  training. The department could grant one-year waivers for unexpected
+  circumstances or threats to a clinic's survival; patients could sue
+  noncompliant clinics, and knowingly misreporting would be a crime. The
+  Legislative Analyst estimates state enforcement costs in the low tens of
+  millions of dollars a year, paid by clinic fees, plus uncertain costs if
+  clinics expand care or close. Supporters argue it stops clinics from
+  diverting taxpayer-funded dollars from patient care to excessive executive
+  pay and overhead; opponents argue its unworkable rules would drain billions
+  from clinics, force closures and service cuts, and duplicate existing
+  oversight.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'California Official Voter Information Guide: the Attorney General''s title and summary, and the Legislative Analyst''s analysis and fiscal estimate'
+- 'California Official Voter Information Guide: the official arguments for and against, with rebuttals'
+- The text of the proposed law
+
+provenance:
+- California Official Voter Information Guide, Proposition 44 (Attorney General's official title and summary; Legislative Analyst's analysis and fiscal effects)
+- California Official Voter Information Guide, Proposition 44 (official argument in favor, argument against, and rebuttals)
+- California Official Voter Information Guide, Proposition 44 (text of proposed law)
+
+pro_arguments:
+  - "Community clinics receive billions of taxpayer dollars to care for those who need it most, yet some spend less than half of their funding on patient care while money goes to inflated executive pay and patients wait months for appointments."
+  - "With federal health care cuts expected to hit clinics hard, every dollar matters, and the measure directs 90 percent of revenue to patient care and the services that make it possible, such as interpretation, transportation and outreach."
+  - "It does not cut clinic funding: clinics that meet the standard keep every dollar, those that fall short can recover penalties by complying, unrecovered money trains clinic health workers, and public reporting lets patients hold clinics accountable."
+
+con_arguments:
+  - "Economic and health experts warn it would cut $1.7 billion from clinics in its first year and push 88 percent of clinics into operating at a loss, forcing service cuts and closures that send patients to crowded emergency rooms."
+  - "It is so poorly written that it restricts spending on essential staff and services such as nurse managers, physician leaders, translation and insurance help, and even on mammogram, X-ray and CT machines and clinic upgrades."
+  - "It is unnecessary, because community clinics are already strictly regulated nonprofits with mandatory federal and state audits, public reporting of their spending, and boards that include patients to keep care focused on community needs."
+
+n_rounds: 5

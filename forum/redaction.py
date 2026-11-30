@@ -29,7 +29,10 @@ _ID_WORDS = re.compile(
 )
 # Short codes such as I-1631 / R-74. Only applied to curated text: in model
 # output "I-405" is far more likely to be a freeway than a ballot measure.
-_ID_CODES = re.compile(r"\b(?:I|R|EI|SJR|HJR)-\s?\d+\b")
+_ID_CODES = re.compile(
+    r"\b(?:I|R|EI|SJR|HJR|CI|CB|LR|IL\d{2}|IP\d{2})-\s?\d+\b"   # I-1631, CI-133, IL26-638
+    r"|\bLR\d+CA\b"                                              # Nebraska's LR19CA
+)
 _YEARS = re.compile(r"\b(?:19|20)\d{2}\b")
 _PLACEHOLDER = "the measure"
 

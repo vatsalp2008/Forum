@@ -41,12 +41,12 @@ from backtest.measure_loader import LoadedMeasure, load_measure
 from backtest.run import RUNS_DIR, _stub_personas
 from forum.budget import DEFAULT_DELIBERATION_BUDGET_USD, CostMeter
 from forum.determinism import stable_hash
-from forum.graph import _vote_for_persona, post_vote_context, run_deliberation
+from forum.graph import final_vote, first_votes, run_deliberation
 from forum.llm import PROVIDER_GEMINI, make_llm_client
 from forum.refusal import RefusalError, check_request
 from forum.state import Statement
 from personas.db import connect, get_source_versions
-from personas.sample import sample_personas
+from personas.sample import require_attitudes, sample_personas
 from personas.schema import PopulationSpec
 
 # Seed offset for the placebo (nothing-removed) re-vote that sets the noise floor.
@@ -74,34 +74,35 @@ def counterfactual_influence(
     personas: list,
     statements: list[Statement],
     seed: int,
+    first: dict[str, float] | None = None,
 ) -> tuple[dict[str, float], list[SpeakerInfluence]]:
-    """Return (baseline stance per persona, per-speaker counterfactual influence)."""
-    spec = measure.spec
-    post_round = spec.n_rounds + 1
-    briefing, full_transcript = post_vote_context(statements)
+    """Return (baseline stance per persona, per-speaker counterfactual influence).
 
-    def final_vote(persona, transcript: str, vote_seed: int) -> float:
-        return _vote_for_persona(
-            llm, persona, spec, round_num=post_round, seed=vote_seed,
-            briefing=briefing, transcript=transcript,
-        ).stance
+    first holds each persona's round-0 vote: the real final vote is reminded of
+    it (ADR-003 B1), so every re-vote here must be too.
+    """
+    spec = measure.spec
+    first = first or {}
+
+    def vote(persona, vote_seed: int, exclude_speaker: str | None = None) -> float:
+        return final_vote(llm, persona, spec, statements, vote_seed,
+                          first.get(persona.persona_id), exclude_speaker=exclude_speaker).stance
 
     # Baseline: each persona's final vote given the full deliberation.
-    baseline = {p.persona_id: final_vote(p, full_transcript, seed) for p in personas}
+    baseline = {p.persona_id: vote(p, seed) for p in personas}
 
     # Placebo: the identical context with a different sampling seed. Its mean
     # |shift| is the noise floor any real speaker effect must exceed.
-    placebo = [abs(baseline[p.persona_id] - final_vote(p, full_transcript, seed + PLACEBO_SEED_OFFSET))
+    placebo = [abs(baseline[p.persona_id] - vote(p, seed + PLACEBO_SEED_OFFSET))
                for p in personas]
     noise_floor = sum(placebo) / len(placebo) if placebo else 0.0
 
     speakers = sorted({s.speaker_id for s in statements if s.speaker_id != "moderator"})
     rows: list[SpeakerInfluence] = []
     for sp in speakers:
-        _, ablated = post_vote_context(statements, exclude_speaker=sp)
         # Distinct seed per speaker so the counterfactual vote is not an exact
         # replay of the baseline call.
-        shifts = [baseline[p.persona_id] - final_vote(p, ablated, seed + stable_hash(sp, 100_000))
+        shifts = [baseline[p.persona_id] - vote(p, seed + stable_hash(sp, 100_000), sp)
                   for p in personas]
         n = len(shifts)
         rows.append(SpeakerInfluence(
@@ -178,6 +179,8 @@ def run_persuasion_graph(
             n=n_personas, seed=seed, source_versions=source_versions,
             likely_voters=True,
         ))
+        if not stub:
+            require_attitudes(personas)
 
     meter = CostMeter(cap_usd=budget_usd)
     llm = make_llm_client(provider, meter=meter, stub=stub)
@@ -185,7 +188,8 @@ def run_persuasion_graph(
     statements = final.get("statements", [])
     mode = final.get("mode", "stub" if stub else "live")
 
-    _, rows = counterfactual_influence(llm, measure, personas, statements, seed=seed)
+    _, rows = counterfactual_influence(llm, measure, personas, statements, seed=seed,
+                                       first=first_votes(final.get("votes", [])))
 
     run_id = time.strftime("%Y%m%d-%H%M%S") + "-persuasion" + ("-stub" if stub else "")
     run_dir = RUNS_DIR / run_id

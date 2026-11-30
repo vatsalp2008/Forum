@@ -8,7 +8,7 @@ the 0..100 scale; all probabilities in the 0..1 scale.
 from __future__ import annotations
 
 import random
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, fields
 
 from forum.state import Vote
 
@@ -85,6 +85,27 @@ def bootstrap_ci_yes_share(
     return (shares[lo_idx], shares[hi_idx])
 
 
+def matched_prior_yes_pct(personas: list, topic: str) -> float | None:
+    """Predicted yes-share from the survey items matched to the topic, no LLM
+    (ADR-003 A5, the primary prior-only baseline).
+
+    Each persona scores its cell's answer shares on the topic's concepts as
+    P(support) + 0.5 * P(neither), averaged over concepts; the result is the
+    mean over personas. Cell probabilities, not the drawn views, so it is the
+    survey's own expectation. None when the topic has no matched item.
+    """
+    from personas.items import support_score
+
+    scores = []
+    for p in personas:
+        shares = [s for s in getattr(p.priors, "item_shares", ()) if s.topic == topic]
+        if shares:
+            scores.append(sum(support_score(s.model_dump()) for s in shares) / len(shares))
+    if not scores:
+        return None
+    return 100.0 * sum(scores) / len(scores)
+
+
 def prior_only_yes_pct(personas: list, topic: str) -> float | None:
     """Predicted yes-share straight from the personas' survey priors, no LLM.
 
@@ -103,7 +124,10 @@ class Baselines:
 
     - pre-vote: the same personas polled before any briefing or discussion
       (DP phase 1). Post-deliberation MAE below this means deliberation helped.
-    - prior-only: the survey priors alone, no LLM (only when an item matches).
+    - matched survey items: the survey answers on the concepts matched to the
+      measure's topic, no LLM (ADR-003; the primary prior-only baseline).
+    - prior-only (v0.1 item): the original single survey item, kept so v0.2
+      can be compared with v0.1.
     - coin flip: always predicting 50%.
     """
 
@@ -113,6 +137,8 @@ class Baselines:
     prior_item: str | None = None
     prior_only_pct: float | None = None
     prior_only_mae: float | None = None
+    matched_prior_pct: float | None = None
+    matched_prior_mae: float | None = None
 
 
 def compute_baselines(
@@ -120,6 +146,7 @@ def compute_baselines(
 ) -> Baselines:
     pre = predicted_yes_share_weighted(pre_votes)
     prior = prior_only_yes_pct(personas, topic)
+    matched = matched_prior_yes_pct(personas, topic)
     return Baselines(
         pre_vote_pct=pre,
         pre_vote_mae=mean_absolute_error(pre, actual_pct),
@@ -127,7 +154,34 @@ def compute_baselines(
         prior_item=TOPIC_PRIOR_FIELD.get(topic),
         prior_only_pct=prior,
         prior_only_mae=None if prior is None else mean_absolute_error(prior, actual_pct),
+        matched_prior_pct=matched,
+        matched_prior_mae=None if matched is None else mean_absolute_error(matched, actual_pct),
     )
+
+
+def rescore_report(report: dict, ground_truth) -> dict:
+    """Recompute every score that depends on the real result from a saved
+    room report's stored predictions (a dict as saved in the room JSON).
+
+    A sealed test measure is run blind before its result is recorded, so its
+    rooms hold NaN scores; unblinding rescores them here (ADR-004). For a room
+    scored against the same result this returns identical values.
+    """
+    actual = ground_truth.yes_pct
+    out = dict(report)
+    out["actual_yes_pct"] = actual
+    out["mae_threshold"] = mean_absolute_error(out["predicted_yes_pct_threshold"], actual)
+    out["mae_weighted"] = mean_absolute_error(out["predicted_yes_pct_weighted"], actual)
+    out["brier"] = brier_score(out["predicted_yes_pct_weighted"] / 100.0, ground_truth.passed)
+    base = dict(out.get("baselines") or {})
+    if base:
+        base["pre_vote_mae"] = mean_absolute_error(base["pre_vote_pct"], actual)
+        base["coin_flip_mae"] = mean_absolute_error(COIN_FLIP_PCT, actual)
+        for pct, mae in (("prior_only_pct", "prior_only_mae"),
+                         ("matched_prior_pct", "matched_prior_mae")):
+            base[mae] = None if base.get(pct) is None else mean_absolute_error(base[pct], actual)
+        out["baselines"] = base
+    return out
 
 
 def render_baselines(b: Baselines, post_pct: float, post_mae: float) -> list[str]:
@@ -140,6 +194,11 @@ def render_baselines(b: Baselines, post_pct: float, post_mae: float) -> list[str
         f"| FORUM, after deliberation | {post_pct:.1f}% | {post_mae:.1f} |",
         f"| Same personas before deliberation (pre-vote) | {b.pre_vote_pct:.1f}% | {b.pre_vote_mae:.1f} |",
     ]
+    if b.matched_prior_pct is not None:
+        lines.append(
+            f"| Matched survey items, no LLM | {b.matched_prior_pct:.1f}% "
+            f"| {b.matched_prior_mae:.1f} |"
+        )
     if b.prior_only_pct is not None:
         lines.append(
             f"| Survey prior only, no LLM ({b.prior_item}) | {b.prior_only_pct:.1f}% "
@@ -235,6 +294,45 @@ class SensitivityRow:
     mae_weighted: list[float]
     brier: list[float]
     pre_mae_weighted: list[float] = field(default_factory=list)
+    matched_prior_mae: list[float | None] = field(default_factory=list)
+    prior_mae: list[float | None] = field(default_factory=list)
+    # Per-room forecasts for the pooled headline (ADR-004): the first vote's
+    # yes share and the matched-items prediction, alongside predicted_weighted.
+    pre_predicted: list[float | None] = field(default_factory=list)
+    matched_prior_pct: list[float | None] = field(default_factory=list)
+
+    @staticmethod
+    def _mean_known(xs: list) -> float | None:
+        known = [x for x in xs if x is not None]
+        return sum(known) / len(known) if known else None
+
+    # ----- pooled forecasts (ADR-004): one forecast per measure, the mean over its rooms -----
+
+    @property
+    def pooled_first(self) -> float | None:
+        return self._mean_known(self.pre_predicted)
+
+    @property
+    def pooled_final_miss(self) -> float:
+        return mean_absolute_error(self.mean_predicted, self.actual_yes_pct)
+
+    @property
+    def pooled_first_miss(self) -> float | None:
+        first = self.pooled_first
+        return None if first is None else mean_absolute_error(first, self.actual_yes_pct)
+
+    @property
+    def pooled_matched_prior_miss(self) -> float | None:
+        matched = self._mean_known(self.matched_prior_pct)
+        return None if matched is None else mean_absolute_error(matched, self.actual_yes_pct)
+
+    @property
+    def mean_matched_prior_mae(self) -> float | None:
+        return self._mean_known(self.matched_prior_mae)
+
+    @property
+    def mean_prior_mae(self) -> float | None:
+        return self._mean_known(self.prior_mae)
 
     @property
     def coin_flip_mae(self) -> float:
@@ -279,19 +377,149 @@ class SensitivityRow:
         return (self.mean_predicted - half, self.mean_predicted + half)
 
 
-def render_sensitivity_report(rows: list[SensitivityRow], n_personas: int) -> str:
-    """Render an aggregate sensitivity report across measures and seeds."""
+def bootstrap_mean_ci(
+    values: list[float], n_boot: int = 10_000, alpha: float = 0.05, seed: int = 0
+) -> tuple[float, float]:
+    """Percentile bootstrap CI of a mean, resampling the values (here: measures).
+
+    For a paired comparison pass the per-measure differences. Fewer than two
+    values give a point interval: one measure says nothing about spread.
+    """
+    if not values:
+        return (float("nan"), float("nan"))
+    n = len(values)
+    if n == 1:
+        return (values[0], values[0])
+    rng = random.Random(seed)
+    means = sorted(sum(values[rng.randrange(n)] for _ in range(n)) / n for _ in range(n_boot))
+    return (means[int((alpha / 2) * n_boot)], means[min(n_boot - 1, int((1 - alpha / 2) * n_boot))])
+
+
+@dataclass
+class Comparison:
+    """Mean per-measure difference in miss (method minus baseline; negative =
+    the method lands closer), with its paired bootstrap CI over measures."""
+
+    label: str
+    n_measures: int
+    mean_diff: float
+    ci: tuple[float, float]
+
+    @property
+    def verdict(self) -> str:
+        """The ADR-004 reading: "better" needs a lower mean miss; "clearly"
+        needs the whole 95% interval below zero. One measure has no interval
+        (the bootstrap returns a point), so it can't be "clearly" either way."""
+        if self.n_measures < 2:
+            return ("closer" if self.mean_diff < 0 else "not closer") + ", one measure (no interval)"
+        if self.ci[1] < 0:
+            return "clearly closer"
+        if self.ci[0] > 0:
+            return "clearly further"
+        return "closer, but within noise" if self.mean_diff < 0 else "not closer"
+
+
+def _compare(label: str, method: list[float | None], base: list[float | None]) -> Comparison | None:
+    diffs = [m - b for m, b in zip(method, base, strict=True) if m is not None and b is not None]
+    if not diffs:
+        return None
+    return Comparison(label, len(diffs), sum(diffs) / len(diffs), bootstrap_mean_ci(diffs))
+
+
+def pooled_comparisons(rows: list[SensitivityRow]) -> list[Comparison]:
+    """The pre-registered ADR-004 comparisons, in order: the post-discussion
+    forecast against the coin flip, the first-vote forecast against the coin
+    flip, then the discussion's own contribution (final against first vote).
+    Matched survey items follow as a context row, over the measures that have
+    them."""
+    final = [r.pooled_final_miss for r in rows]
+    first = [r.pooled_first_miss for r in rows]
+    coin = [r.coin_flip_mae for r in rows]
+    matched = [r.pooled_matched_prior_miss for r in rows]
+    out = [
+        _compare("Post-discussion forecast vs coin flip", final, coin),
+        _compare("First-vote forecast vs coin flip", first, coin),
+        _compare("Post-discussion vs first-vote forecast", final, first),
+        _compare("Post-discussion forecast vs matched survey items", final, matched),
+        _compare("First-vote forecast vs matched survey items", first, matched),
+    ]
+    return [c for c in out if c is not None]
+
+
+def render_pooled_section(rows: list[SensitivityRow]) -> list[str]:
+    """The ADR-004 headline: each measure's forecast is the mean over its rooms,
+    compared once with the real result; misses are averaged over measures."""
+    if not rows:
+        return []
+    fmt = lambda x: "—" if x is None else f"{x:.1f}"  # noqa: E731
+    lines = [
+        "## Pooled forecasts (headline, ADR-004)",
+        "",
+        "Each measure gets one forecast: the mean yes share over its rooms, taken once after the",
+        "discussion and once at the first vote. The miss is |forecast − actual|, in points.",
+        "",
+        "| Measure | Actual | Rooms | Post-discussion | Miss | First vote | Miss | Coin-flip miss "
+        "| Matched-items miss |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+    ]
+    for r in rows:
+        lines.append(
+            f"| {r.measure_id} | {r.actual_yes_pct:.1f}% | {len(r.predicted_weighted)} "
+            f"| {r.mean_predicted:.1f}% | {r.pooled_final_miss:.1f} "
+            f"| {fmt(r.pooled_first)}{'%' if r.pooled_first is not None else ''} "
+            f"| {fmt(r.pooled_first_miss)} | {r.coin_flip_mae:.1f} "
+            f"| {fmt(r.pooled_matched_prior_miss)} |"
+        )
+    final = [r.pooled_final_miss for r in rows]
+    first = [r.pooled_first_miss for r in rows if r.pooled_first_miss is not None]
+    matched = [r.pooled_matched_prior_miss for r in rows if r.pooled_matched_prior_miss is not None]
+    mean = lambda xs: sum(xs) / len(xs)  # noqa: E731
+    lo, hi = bootstrap_mean_ci(final)
+    lines += ["", f"Mean miss over {len(rows)} measures (95% CI, bootstrap over measures):", "",
+              f"- Post-discussion forecast: {mean(final):.1f} ({lo:.1f}–{hi:.1f})"]
+    if first:
+        lo, hi = bootstrap_mean_ci(first)
+        lines.append(f"- First-vote forecast: {mean(first):.1f} ({lo:.1f}–{hi:.1f})")
+    lines.append(f"- Coin flip: {mean([r.coin_flip_mae for r in rows]):.1f}")
+    if matched:
+        n = len(matched)
+        lines.append(f"- Matched survey items, no LLM ({n} measure{'s' if n != 1 else ''} with an "
+                     f"item): {mean(matched):.1f}")
+    lines += ["", "| Comparison (method minus baseline; negative = closer) | Measures "
+              "| Mean difference | 95% CI | Reading |", "|---|---:|---:|---:|---|"]
+    for c in pooled_comparisons(rows):
+        ci = "—" if c.n_measures < 2 else f"{c.ci[0]:+.1f} to {c.ci[1]:+.1f}"
+        lines.append(f"| {c.label} | {c.n_measures} | {c.mean_diff:+.1f} | {ci} | {c.verdict} |")
+    return lines + [""]
+
+
+def render_sensitivity_report(
+    rows: list[SensitivityRow], n_personas: int, header: list[str] | None = None
+) -> str:
+    """Render an aggregate sensitivity report across measures and seeds.
+
+    header carries the run's provenance (run id, models, prompt version).
+    """
     lines = [
         "# Sensitivity report",
         "",
+        *(header or []),
         f"N personas per run: {n_personas}",
         f"Seeds per measure: {len(rows[0].seeds) if rows else 0}",
         "",
+        *render_pooled_section(rows),
+        "## Per-room view (each room scored on its own)",
+        "",
+        "A room's handful of people is a small sample, so one room's yes share is noisy",
+        "from seed to seed, and that noise is in every per-room miss below.",
+        "",
         "## Aggregate across seeds",
         "",
-        "| Measure | Actual | Mean Predicted | 95% CI | Std Dev | Min | Max | Spread | Mean MAE | Mean pre-vote MAE | Coin-flip MAE | Mean Brier |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+        "| Measure | Actual | Mean Predicted | 95% CI | Std Dev | Min | Max | Spread | Mean MAE "
+        "| Mean pre-vote MAE | Coin-flip MAE | Matched-items MAE | v0.1-item MAE | Mean Brier |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
+    fmt = lambda x: "—" if x is None else f"{x:.2f}"  # noqa: E731
     for r in rows:
         spread = r.max_predicted - r.min_predicted
         ci_lo, ci_hi = r.ci95_predicted
@@ -300,7 +528,8 @@ def render_sensitivity_report(rows: list[SensitivityRow], n_personas: int) -> st
             f"| {r.mean_predicted:.1f}% | {ci_lo:.1f}–{ci_hi:.1f} | {r.stdev_predicted:.2f} "
             f"| {r.min_predicted:.1f}% | {r.max_predicted:.1f}% "
             f"| {spread:.1f} pts | {r.mean_mae:.2f} | {r.mean_pre_mae:.2f} "
-            f"| {r.coin_flip_mae:.2f} | {r.mean_brier:.4f} |"
+            f"| {r.coin_flip_mae:.2f} | {fmt(r.mean_matched_prior_mae)} | {fmt(r.mean_prior_mae)} "
+            f"| {r.mean_brier:.4f} |"
         )
     lines += ["", "## Per-seed detail", "", "| Measure | Seed | Predicted | MAE | Brier |", "|---|---:|---:|---:|---:|"]
     for r in rows:
@@ -410,6 +639,21 @@ class MeasureReport:
                     )
             lines.append("")
         return lines
+
+
+def report_from_dict(d: dict) -> MeasureReport:
+    """Rebuild a room's MeasureReport from its saved JSON (used to unblind).
+
+    Keys a newer or older version doesn't know are ignored, and missing
+    optional fields keep their defaults.
+    """
+    known = {f.name for f in fields(MeasureReport)}
+    data = {k: v for k, v in d.items() if k in known}
+    b = data.get("baselines")
+    if isinstance(b, dict):
+        b_known = {f.name for f in fields(Baselines)}
+        data["baselines"] = Baselines(**{k: v for k, v in b.items() if k in b_known})
+    return MeasureReport(**data)
 
 
 @dataclass

@@ -23,7 +23,8 @@ import duckdb
 import numpy as np
 import pandas as pd
 
-from personas.db import record_source_version
+from personas.db import record_source_version, write_item_priors
+from personas.items import item_share_rows, sources_for
 
 ANES_RAW_PATH = Path("personas/data/raw/anes/anes_2020_timeseries.dta")
 ANES_VERSION = "2020_ts"
@@ -178,6 +179,12 @@ def load_anes(con: duckdb.DuckDBPyConnection) -> tuple[int, int]:
         con.register("priors_df", priors_df)
         con.execute("INSERT INTO anes_priors SELECT * FROM priors_df")
         con.unregister("priors_df")
+
+    # Attitude items (ADR-003), weighted with each item's wave weight. The ANES
+    # 2020 target population is U.S. citizens 18+, so no citizenship filter.
+    item_rows = [row for item, src in sources_for("anes")
+                 for row in item_share_rows(df, item, src)]
+    write_item_priors(con, "anes", item_rows)
 
     # Conditional party-ID distribution P(party_id | age_band x education x race_eth).
     # Race-conditioned where the (age x education x race) cell has enough

@@ -34,7 +34,8 @@ import duckdb
 import numpy as np  # noqa: F401  (parity with anes_loader; may be used in recodes)
 import pandas as pd
 
-from personas.db import record_source_version
+from personas.db import record_source_version, write_item_priors
+from personas.items import item_share_rows, sources_for
 
 CCES_RAW_DTA = Path("personas/data/raw/cces/CCES18_Common_OUTPUT_vv_topost.dta")
 CCES_RAW_CSV = Path("personas/data/raw/cces/CCES18_Common_OUTPUT_vv_topost.csv")
@@ -252,9 +253,12 @@ def load_cces(con: duckdb.DuckDBPyConnection) -> dict[str, int]:
 
     Returns the number of rows written to each table.
     """
+    item_sources = sources_for("cces")      # ADR-003 attitude items (personas/items.py)
     required = [PARTY_ID_VAR, EDUCATION_VAR, BIRTHYEAR_VAR, IDEOLOGY_VAR,
                 CLIMATE_VAR, GUNS_VAR, TAXES_VAR, RACE_VAR, HISPANIC_VAR,
                 CITIZEN_VAR, STATE_VAR, WEIGHT_VAR, VOTED_2018_VAR]
+    for _, src in item_sources:
+        required += [c for c in (src.var, src.weight_var) if c not in required]
     try:
         df = _read_cces(usecols=required)
     except ValueError as e:
@@ -289,6 +293,11 @@ def load_cces(con: duckdb.DuckDBPyConnection) -> dict[str, int]:
 
     turnout_df = _turnout_table(df)
     targets_df = _party_targets(df)
+    # Attitude items: weighted and citizens-only (ballot measures are decided by
+    # citizens). Each source uses the weight of its survey wave (ADR-003 A2).
+    citizens = df[df["citizen"]]
+    item_rows = [row for item, src in item_sources for row in item_share_rows(citizens, item, src)]
+    n_item_rows = write_item_priors(con, "cces", item_rows)
     df = df.dropna(subset=["party_id", "education", "age_band"])
 
     rows: list[dict] = []
@@ -313,7 +322,7 @@ def load_cces(con: duckdb.DuckDBPyConnection) -> dict[str, int]:
 
     record_source_version(con, "cces", CCES_VERSION)
     return {"priors": len(priors_df), "turnout": len(turnout_df),
-            "party_targets": len(targets_df)}
+            "party_targets": len(targets_df), "items": n_item_rows}
 
 
 def _replace_table(con: duckdb.DuckDBPyConnection, table: str, frame: pd.DataFrame) -> None:

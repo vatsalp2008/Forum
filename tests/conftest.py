@@ -15,7 +15,7 @@ can't change which models or server the tests see.
 import pytest
 
 _MODEL_OVERRIDES = ("FORUM_GEMINI_MODEL", "FORUM_OLLAMA_MODEL", "FORUM_OLLAMA_URL",
-                    "FORUM_OLLAMA_NUM_CTX")
+                    "FORUM_OLLAMA_NUM_CTX", "FORUM_OLLAMA_NUM_BATCH")
 
 
 @pytest.fixture(autouse=True)

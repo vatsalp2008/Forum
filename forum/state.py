@@ -45,6 +45,9 @@ class MeasureSpec(BaseModel):
     # Year the measure was on the ballot. Never shown to agents: it is only
     # used to redact the year from model output (forum/redaction.py).
     year: int | None = None
+    # Topic (e.g. "climate"): picks which of the persona's views its backstory
+    # shows (personas/items.py). Not itself shown to agents.
+    topic: str | None = None
 
 
 class DeliberationState(TypedDict, total=False):

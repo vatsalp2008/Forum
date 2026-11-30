@@ -1,0 +1,80 @@
+measure_id: va_q3
+title: "Virginia Question 3 — Restoring Voting Rights Upon Release From Incarceration"
+year: 2026
+state: VA
+topic: elections-voting
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 56.9
+  no_pct: 43.1
+  passed: true
+
+result_source:
+  yes_votes: 2061817
+  no_votes: 1559115
+  status: unofficial
+  as_of: "2026-11-25T15:12:19Z"
+  threshold: "simple majority (Va. Const. art. XII, sec. 1)"
+  url: "https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data"
+  note: "Virginia Department of Elections results site (https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General), item 'Proposed Constitutional Amendment Question 3', 133 of 133 localities; page header reads 'UNOFFICIAL RESULTS', last updated 2026-11-25 15:12 UTC (10:12 a.m. ET). Numbers from the page's JSON feed. The page does not declare an outcome; passed is from the simple-majority rule. Subject confirmed from the Department's 'Proposed Constitutional Amendment, Question 3' page (fundamental right to vote; automatic restoration on release from incarceration)."
+
+framing: >-
+  Virginia is considering a policy that would amend the state constitution so
+  that people convicted of a felony lose the right to vote only while
+  incarcerated and regain it automatically upon release, instead of losing it
+  for life unless the governor restores it. The amendment would also declare
+  voting a fundamental right that cannot otherwise be restricted by law, and
+  would bar voting for mental incapacity only when a court finds a person
+  cannot understand the act of voting. Should the policy be enacted?
+
+briefing: >-
+  Under current law, a person convicted of any felony loses the right to vote
+  for life unless the governor restores that specific person's rights, the
+  only way to regain it. Governors decide how to use that power: some have
+  restored rights broadly to people who completed prison terms, others only
+  through individual applications reviewed case by case. Under the amendment,
+  a person convicted of a felony would lose the right to vote only while
+  incarcerated for that felony and regain it automatically upon release,
+  without applying to the governor. It sets no other conditions, such as
+  completing probation or parole or paying fines and restitution. Regaining it
+  also restores the rights to serve on juries, hold office and be a notary
+  public. The amendment would also make voting a fundamental right that law
+  cannot restrict except in these cases, and would limit the incapacity bar,
+  now applied to people found 'mentally incompetent', to those a court finds
+  cannot understand the act of voting. It would take effect at the start of
+  next year. Supporters argue people who have served their time should return
+  as full citizens and that voting rights should not depend on who is
+  governor; opponents argue it treats violent and nonviolent crimes alike,
+  does not require restitution first, and reaches well beyond restoring
+  rights.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'Virginia Department of Elections: the ballot question, full text, and official explanation for voters'
+- The joint resolution and its implementing bill
+- The Governor's office on current rights-restoration practice
+- News explainers and paired opinion essays presenting supporters' and opponents' arguments
+
+provenance:
+- 'Virginia Department of Elections, Proposed Constitutional Amendment, Question 3: ballot question, full text, and the official Explanation for Voters (approved by the joint Privileges and Elections committee June 22, 2026)'
+- Virginia General Assembly, HJ 2 (2026 Session, chief patron Del. Bennett-Parker; text and patrons) and HB 963 (2026 Session; ballot question and effective date of January 1 following ratification)
+- 'Office of the Governor of Virginia, news release on voting rights restorations (July 31, 2026): current restoration practice'
+- 'Ballotpedia News, ''Virginia voters will decide on automatically restoring voting rights for people convicted of a felony'' (Jan. 23, 2026): restoration practice under recent governors and floor-debate statements'
+- 'WTVR CBS 6, explainer on the Nov. 3 constitutional amendments (pre-election): statements by a sponsor and by the House minority leader'
+- 'VPM via WHRO, ''Ballot question 3 is about more than rights restoration after felony convictions'' (Oct. 29, 2026): fundamental-right and capacity provisions'
+- 'Cardinal News, ''Two different views of Amendment 3, the restoration of rights amendment on Virginia''s ballot'' (Oct. 1, 2026): paired supporting and opposing essays'
+
+pro_arguments:
+  - "People who have served their prison time have paid their debt to society and should return to their communities as full citizens with a say in elections."
+  - "Voting rights should not depend on who is governor: under the current system one governor can open the door and the next can close it, so one standard should apply to everyone."
+  - "The lifetime ban traces back to a constitution written over a century ago to keep Black Virginians from voting, and a fundamental right to vote would guard against future restrictions."
+
+con_arguments:
+  - "Automatic restoration makes no distinction between violent and nonviolent crimes, so people convicted of murder and other violent felonies would regain the vote upon release without any review."
+  - "Rights would return the day a person leaves prison even if they are still on probation or parole or still owe restitution to victims, putting offenders ahead of the people they harmed."
+  - "The broad new 'fundamental right to vote' language goes well beyond restoring rights and could open ordinary election rules, such as photo ID and ballot deadlines, to new court challenges."
+
+n_rounds: 5

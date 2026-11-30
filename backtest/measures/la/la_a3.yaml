@@ -1,0 +1,80 @@
+measure_id: la_a3
+title: "Louisiana Amendment No. 3 — No Bail After Conviction for Aggravated Offenses Against Minors"
+year: 2026
+state: LA
+topic: criminal-justice
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 67.8
+  no_pct: 32.2
+  passed: true
+
+result_source:
+  yes_votes: 972731
+  no_votes: 461882
+  status: certified
+  as_of: "2026-11-20"
+  threshold: "simple majority of votes on the proposition statewide (La. Const. art. XIII, sec. 1(C))"
+  url: "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm"
+  note: "Louisiana SOS results data for the 11/03/2026 election, shown on https://voterportal.sos.la.gov/graphical as 'Official Results'. Race 'CA No. 3 (ACT No. 271, 2026-RS - HB 51) -- Prohibits release on bail for defendants who have been convicted of certain offenses against a child'; 3,722 of 3,722 precincts; the SOS marks YES 'Approved'. Identical totals in the SOS official results workbook (https://s3-us-west-2.amazonaws.com/mediaresults.sos.la.gov/HumanReadableElectionResults/20261103/Election+Results+(11-03-2026).xlsx), whose 64 parish rows sum to them. The page gives no certification date; as_of is that workbook's Last-Modified date (2026-11-20 11:02 GMT)."
+
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  prohibit bail after conviction for anyone convicted of an aggravated offense
+  against a minor, a category defined in state law that includes rape, sexual
+  battery, molestation, kidnapping of a child and child sex trafficking. Such
+  defendants would remain in custody between conviction and sentencing and
+  while any appeal is pending. Should the policy be enacted?
+
+briefing: >-
+  The state constitution guarantees bail before and during trial, with
+  limited exceptions, and allows it after conviction. Between conviction and
+  sentencing, a person has a right to bail if the maximum possible sentence is
+  five years or less, and a judge may grant or deny bail if the maximum is
+  longer. After sentencing, while an appeal is pending, the same rule applies
+  to the sentence actually imposed. The amendment would
+  remove both the right to bail and the judge's discretion after conviction
+  when the victim was under 18 and the crime is on the state's list of
+  aggravated offenses, such as rape, molestation or child sex trafficking.
+  Bail before and during trial would not change. Lawmakers have also enacted
+  a similar ban by statute, which a nonpartisan analysis says may not survive
+  a court challenge without the amendment. The Legislative Fiscal Office says
+  local jail costs may rise by an amount it cannot estimate, as convicted
+  defendants would stay in parish jails until moved to state custody. It would
+  take effect 20 days after the governor's proclamation. Supporters argue it
+  keeps people convicted of the worst crimes against children from going
+  free, as happened in a recent case; opponents argue judges need flexibility
+  to weigh each case, especially during appeals, and that discipline and
+  elections already hold judges accountable.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- The joint resolution and its official digest
+- The Legislative Fiscal Office fiscal note
+- Nonpartisan guides to the constitutional amendments (Public Affairs Research Council of Louisiana; Better Louisiana)
+- News coverage of the legislative hearings
+
+provenance:
+- 'Louisiana Legislature, HB 51 of the 2026 Regular Session (Act 271) by Rep. Debbie Villio: enrolled joint resolution adding Art. I, Sec. 18(C), and the ballot proposition for Amendment No. 3'
+- Louisiana Legislature, Résumé Digest of Act 271 (HB 51)
+- 'Louisiana Legislative Fiscal Office, fiscal note on HB 51, enrolled version (May 17, 2026): current constitutional rules on bail after conviction and the local jail cost impact'
+- 'Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026), Amendment 3: current situation, list of qualifying offenses, arguments for and against'
+- 'Better Louisiana (formerly the Council for A Better Louisiana), 2026 Constitutional Amendments guide (October 2026), Amendment 3: background and the companion statute HB 58'
+- 'Louisiana Legislature, HB 58 of the 2026 Regular Session (Act 285) by Rep. Debbie Villio: companion statute restricting post-conviction bail (status page)'
+- 'WBRZ, ''Bills advance to tighten bail restrictions for crimes against children'' (March 26, 2026): sponsor and committee statements on HB 51 and HB 58'
+- Constitution of Louisiana, Art. XIII, Sec. 1(C) (amendments take effect 20 days after the governor's proclamation unless otherwise provided)
+
+pro_arguments:
+  - "Anyone convicted of the most serious offenses against a child should not be allowed to remain free, and the ban protects children, who are among the state's most vulnerable residents."
+  - "A Baton Rouge judge released a man convicted of raping an 8-year-old girl on bail before sentencing to care for his ill mother, though he lived near his victim; that should never happen."
+  - "Writing the ban into the constitution gives the state clear authority to deny bail in these cases, rather than relying on a statute that could be struck down."
+
+con_arguments:
+  - "Judges should keep the flexibility they have now to decide bail after conviction case by case, weighing the specific circumstances of each case and of each person convicted."
+  - "That flexibility matters most while a case is on appeal and the conviction may still be overturned, and a blanket constitutional ban would take it away entirely."
+  - "Judges who make improper bail decisions can already be disciplined or removed for misconduct, and voters who disagree with a judge's decisions can choose not to reelect that judge."
+
+n_rounds: 5

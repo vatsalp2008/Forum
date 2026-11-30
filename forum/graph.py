@@ -24,7 +24,7 @@ from __future__ import annotations
 
 import math
 import random
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 from langgraph.graph import END, StateGraph
@@ -36,19 +36,38 @@ from forum.prompts import (
     CITIZEN_DELIBERATE_PROMPT,
     CITIZEN_SYSTEM_PROMPT,
     CRITIC_FACT_CHECK_PROMPT,
+    DISCUSSION_SUMMARY_PROMPT,
+    MEMORY_LINE,
     MODERATOR_BRIEFING_PROMPT,
     PROMPT_VERSION,
+    SUMMARY_CONTEXT,
     TRANSCRIPT_CONTEXT,
-    VOTE_PROMPT,
+    VOTE_PROMPT_FINAL,
+    VOTE_PROMPT_INITIAL,
+    briefing_sides,
+    leaning_words,
     render_persona_backstory,
 )
 from forum.redaction import measure_number, redact_curated, redact_generated
 from forum.state import DeliberationState, MeasureSpec, Statement, Vote
 
 MODERATOR = "moderator"
+# The moderator's end-of-discussion summary (ADR-004 E3, v0.3.1), saved in the
+# room like any statement. It is never part of the transcript speakers see.
+SUMMARY_SPEAKER = "moderator-summary"
 
 # How many recent citizen statements a speaker sees when taking a turn.
 SPEAKER_CONTEXT_STATEMENTS = 6
+
+# Whether the final vote is reminded of the voter's first-vote leaning
+# (ADR-003 B1). Pre-registered fallback: set False if the "minds still change"
+# behavior check fails, and bump PROMPT_VERSION.
+FINAL_VOTE_MEMORY = True
+
+# ADR-004 E3, pre-registered revision v0.3.1 (applied only if check 7a or 7b
+# fails): final voters read the briefing and a moderator's balanced summary of
+# the points raised, in place of the raw transcript.
+FINAL_VOTE_SUMMARY = True   # v0.3.1, applied 2026-11-29 (ADR-004 deviation log)
 
 
 # ---------- what agents see ----------
@@ -65,14 +84,17 @@ def format_transcript(
     statements: list[Statement],
     limit: int | None = None,
     exclude_speaker: str | None = None,
+    viewer_id: str | None = None,
 ) -> str:
     """Citizen statements in order (the briefing is pinned separately).
 
     limit keeps only the most recent N; exclude_speaker drops one speaker's
-    statements (used by the counterfactual persuasion graph).
+    statements (used by the counterfactual persuasion graph); the viewer's own
+    statements are marked "(you)", after the id so every line keeps its
+    "- {speaker_id} " prefix.
     """
     lines = [s for s in statements
-             if s.speaker_id != MODERATOR and s.speaker_id != exclude_speaker]
+             if s.speaker_id not in (MODERATOR, SUMMARY_SPEAKER) and s.speaker_id != exclude_speaker]
     if limit is not None:
         lines = lines[-limit:]
     if not lines:
@@ -80,23 +102,65 @@ def format_transcript(
     out = []
     for s in lines:
         flag = " [flagged by fact-checker]" if s.flagged_by_critic else ""
-        out.append(f"- {s.speaker_id} (round {s.round}){flag}: {s.text}")
+        you = " (you)" if viewer_id is not None and s.speaker_id == viewer_id else ""
+        out.append(f"- {s.speaker_id}{you} (round {s.round}){flag}: {s.text}")
     return "\n".join(out)
 
 
 def post_vote_context(
-    statements: list[Statement], exclude_speaker: str | None = None
+    statements: list[Statement],
+    exclude_speaker: str | None = None,
+    viewer_id: str | None = None,
 ) -> tuple[str, str]:
     """(briefing, transcript) a final voter sees.
 
     Shared by the post_vote node and the persuasion graph, so a counterfactual
     vote differs from the real final vote *only* by the removed speaker.
     """
-    return briefing_text(statements), format_transcript(statements, exclude_speaker=exclude_speaker)
+    return briefing_text(statements), format_transcript(
+        statements, exclude_speaker=exclude_speaker, viewer_id=viewer_id)
 
 
-def _citizen_system(persona, briefing: str = "") -> str:
-    system = CITIZEN_SYSTEM_PROMPT + "\n\n" + render_persona_backstory(persona)
+def summary_text(statements: list[Statement]) -> str:
+    """The moderator's end-of-discussion summary, or "" if there is none."""
+    for s in statements:
+        if s.speaker_id == SUMMARY_SPEAKER:
+            return s.text
+    return ""
+
+
+def summarize_discussion(
+    llm: LLMClient, measure: MeasureSpec, statements: list[Statement], seed: int,
+    exclude_speaker: str | None = None,
+) -> str:
+    """A balanced list of the points raised, each once (v0.3.1). The persuasion
+    graph asks for one without a speaker, so its counterfactual vote differs
+    from the real one only by that speaker's points."""
+    number, year = _redaction_keys(measure)
+    resp = llm.generate(
+        model=llm.moderator_model,
+        system="You are an impartial deliberation moderator.",
+        user=DISCUSSION_SUMMARY_PROMPT.format(
+            framing=redact_curated(measure.framing, number),
+            transcript=format_transcript(statements, exclude_speaker=exclude_speaker),
+        ),
+        temperature=0.4,
+        seed=seed,
+    )
+    return redact_generated(resp.text or "[empty summary]", number, year)
+
+
+def first_votes(votes: list[Vote]) -> dict[str, float]:
+    """Each persona's first (round-0) vote, for the memory line."""
+    return {v.persona_id: v.stance for v in votes if v.round == 0}
+
+
+def memory_line(first_vote: float | None) -> str:
+    return "" if first_vote is None else MEMORY_LINE.format(leaning=leaning_words(first_vote))
+
+
+def _citizen_system(persona, briefing: str = "", topic: str | None = None) -> str:
+    system = CITIZEN_SYSTEM_PROMPT + "\n\n" + render_persona_backstory(persona, topic)
     if briefing:
         system += "\n\n" + BRIEFING_CONTEXT.format(briefing=briefing)
     return system
@@ -140,16 +204,30 @@ def _vote_for_persona(
     seed: int,
     briefing: str = "",
     transcript: str = "",
+    first_vote: float | None = None,
+    summary: str = "",
 ) -> Vote:
-    system = _citizen_system(persona, briefing)
-    if transcript:
+    """One persona's vote. Round 0 is the first vote (no information yet);
+    any later round is the final, private vote, reminded of the persona's
+    first-vote leaning when first_vote is given (ADR-003 B1, B4). A final vote
+    reads either the transcript or, under v0.3.1, the moderator's summary."""
+    system = _citizen_system(persona, briefing, measure.topic)
+    if summary:
+        system += "\n" + SUMMARY_CONTEXT.format(summary=summary)
+    elif transcript:
         system += "\n" + TRANSCRIPT_CONTEXT.format(transcript=transcript)
     number, _ = _redaction_keys(measure)
+    framing = redact_curated(measure.framing, number)
+    if round_num == 0:
+        user = VOTE_PROMPT_INITIAL.format(framing=framing)
+    else:
+        memory = memory_line(first_vote) if FINAL_VOTE_MEMORY else ""
+        user = VOTE_PROMPT_FINAL.format(framing=framing, memory=f" {memory}" if memory else "")
     stance, confidence, rationale = generate_json(
         llm,
         model=llm.citizen_model,
         system=system,
-        user=VOTE_PROMPT.format(framing=redact_curated(measure.framing, number)),
+        user=user,
         temperature=0.6,
         seed=seed + stable_hash(persona.persona_id, 100_000),
         parse=_parse_vote,
@@ -184,6 +262,8 @@ def make_briefing_node(llm: LLMClient):
         seed = state.get("seed", 0)
         number, year = _redaction_keys(measure)
         bullet = lambda items: "\n".join(f"- {redact_curated(x, number)}" for x in items)  # noqa: E731
+        first_side, second_side = briefing_sides(seed)
+        arguments = {"FOR": measure.pro_arguments, "AGAINST": measure.con_arguments}
         resp = llm.generate(
             model=llm.moderator_model,
             system="You are an impartial deliberation moderator.",
@@ -191,8 +271,10 @@ def make_briefing_node(llm: LLMClient):
                 framing=redact_curated(measure.framing, number),
                 facts=redact_curated(measure.briefing, number),
                 sources=bullet(measure.briefing_sources),
-                pro=bullet(measure.pro_arguments),
-                con=bullet(measure.con_arguments),
+                first_side=first_side,
+                second_side=second_side,
+                first_args=bullet(arguments[first_side]),
+                second_args=bullet(arguments[second_side]),
             ),
             temperature=0.4,
             seed=seed,
@@ -202,7 +284,7 @@ def make_briefing_node(llm: LLMClient):
                 speaker_id=MODERATOR,
                 round=0,
                 text=redact_generated(resp.text or "[empty briefing]", number, year),
-                issued_at=datetime.now(timezone.utc),
+                issued_at=datetime.now(UTC),
             )
         )
         return {**state, "statements": statements}
@@ -220,6 +302,8 @@ def make_deliberate_node(llm: LLMClient):
         number, year = _redaction_keys(measure)
         briefing = briefing_text(statements)
         facts = redact_curated(measure.briefing, number)
+        framing = redact_curated(measure.framing, number)
+        first = first_votes(state.get("votes", []))
 
         # Speaker selection: pick K speakers per round; round-robin biased by speaking count.
         speak_counts = {p.persona_id: 0 for p in personas}
@@ -234,11 +318,14 @@ def make_deliberate_node(llm: LLMClient):
             user_prompt = CITIZEN_DELIBERATE_PROMPT.format(
                 round_num=current_round,
                 total_rounds=measure.n_rounds,
-                recent_statements=format_transcript(statements, limit=SPEAKER_CONTEXT_STATEMENTS),
+                framing=framing,
+                memory=memory_line(first.get(speaker.persona_id)),
+                recent_statements=format_transcript(
+                    statements, limit=SPEAKER_CONTEXT_STATEMENTS, viewer_id=speaker.persona_id),
             )
             resp = llm.generate(
                 model=llm.citizen_model,
-                system=_citizen_system(speaker, briefing),
+                system=_citizen_system(speaker, briefing, measure.topic),
                 user=user_prompt,
                 temperature=0.7,
                 seed=seed + current_round * 1000 + stable_hash(speaker.persona_id, 100_000),
@@ -261,7 +348,7 @@ def make_deliberate_node(llm: LLMClient):
                     speaker_id=speaker.persona_id,
                     round=current_round,
                     text=text,
-                    issued_at=datetime.now(timezone.utc),
+                    issued_at=datetime.now(UTC),
                     flagged_by_critic=flagged,
                     critic_note=note,
                 )
@@ -272,6 +359,47 @@ def make_deliberate_node(llm: LLMClient):
     return node
 
 
+def final_vote(
+    llm: LLMClient,
+    persona,
+    measure: MeasureSpec,
+    statements: list[Statement],
+    seed: int,
+    first_vote: float | None,
+    exclude_speaker: str | None = None,
+) -> Vote:
+    """A persona's final vote, with exactly the context the post_vote node
+    gives it. The persuasion graph calls this too (with exclude_speaker), so a
+    counterfactual differs from the real vote only by the removed speaker."""
+    briefing, transcript = post_vote_context(
+        statements, exclude_speaker=exclude_speaker, viewer_id=persona.persona_id)
+    summary = ""
+    if FINAL_VOTE_SUMMARY:
+        summary = (summary_text(statements) if exclude_speaker is None
+                   else _counterfactual_summary(llm, measure, statements, seed, exclude_speaker))
+        summary = summary or summarize_discussion(llm, measure, statements, seed)
+    return _vote_for_persona(
+        llm, persona, measure,
+        round_num=measure.n_rounds + 1,
+        seed=seed,
+        briefing=briefing,
+        transcript="" if summary else transcript,
+        first_vote=first_vote,
+        summary=summary,
+    )
+
+
+_SUMMARY_CACHE: dict[tuple[int, int, str], str] = {}
+
+
+def _counterfactual_summary(llm, measure, statements, seed, exclude_speaker: str) -> str:
+    """One summary per removed speaker, shared by every voter in that counterfactual."""
+    key = (id(llm), id(statements), exclude_speaker)
+    if key not in _SUMMARY_CACHE:
+        _SUMMARY_CACHE[key] = summarize_discussion(llm, measure, statements, seed, exclude_speaker)
+    return _SUMMARY_CACHE[key]
+
+
 def make_post_vote_node(llm: LLMClient):
     def node(state: DeliberationState) -> DeliberationState:
         measure = state["measure"]
@@ -279,18 +407,15 @@ def make_post_vote_node(llm: LLMClient):
         statements = state.get("statements", [])
         votes = list(state.get("votes", []))
         seed = state.get("seed", 0)
-        briefing, transcript = post_vote_context(statements)
+        first = first_votes(votes)
+        if FINAL_VOTE_SUMMARY and not summary_text(statements):
+            statements = [*statements, Statement(
+                speaker_id=SUMMARY_SPEAKER, round=measure.n_rounds + 1,
+                text=summarize_discussion(llm, measure, statements, seed),
+                issued_at=datetime.now(UTC))]
         for p in personas:
-            votes.append(
-                _vote_for_persona(
-                    llm, p, measure,
-                    round_num=measure.n_rounds + 1,
-                    seed=seed,
-                    briefing=briefing,
-                    transcript=transcript,
-                )
-            )
-        return {**state, "votes": votes}
+            votes.append(final_vote(llm, p, measure, statements, seed, first.get(p.persona_id)))
+        return {**state, "statements": statements, "votes": votes}
     return node
 
 

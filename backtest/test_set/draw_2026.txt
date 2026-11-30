@@ -1,0 +1,14 @@
+Eligible: 152 (51 citizen-initiated, 101 referrals)
+Drawn: 8 citizen-initiated + 4 referrals
+  CA | Proposition 38 | citizen initiated statute | Authorize $8.4 billion in state general obligation bonds for immunology and immunotherapy medical research.
+  CA | Proposition 41 | citizen initiated constitutional amendment | Prohibit new state taxes whose revenue is excluded from the state spending limit and require audits of tax initiatives and of programs funded by new state special taxes.
+  CA | Proposition 42 | citizen initiated constitutional amendment | Prohibit new state taxes enacted after January 1, 2026 on retirement holdings, personal assets and savings, and limit certain retroactive state taxes.
+  CA | Proposition 44 | citizen initiated statute | Require nonprofit community health clinics (federally qualified health centers) to spend at least 90% of annual revenue on mission-related program services.
+  CO | Amendment 81 | citizen initiated constitutional amendment | Require law enforcement to notify U.S. Homeland Security when a person charged with a crime of violence or with a prior felony has an immigration status that cannot be determined.
+  MT | CI-133 | citizen initiated constitutional amendment | Add the initiative and referendum powers to the constitution's Declaration of Rights and subject government limits on them to strict scrutiny.
+  NV | Question 6 | citizen initiated constitutional amendment | Establish a state constitutional right to abortion, allowing regulation after fetal viability except where needed to protect the patient's life or health (Nevada requires initiated amendments to be voted on at two consecutive general elections; this is the second).
+  WA | Initiative Measure IL26-638 | initiative to legislature | Require school and nonprofit interscholastic athletics to bar biologically male students from girls' competitions and require sex verification for girls' sports.
+  GA | Amendment 2 | legislatively referred constitutional amendment | Require probate judges to be elected in nonpartisan elections.
+  LA | Amendment No. 3 | legislatively referred constitutional amendment | Prohibit bail after conviction for a defendant convicted of an aggravated offense against a minor.
+  RI | Question 3 | bond issue | Authorize $100 million in state bonds for economic development, including site infrastructure and ocean-economy infrastructure.
+  VA | Question 3 | legislatively referred constitutional amendment | Restore voting rights to people convicted of felonies upon release from incarceration.

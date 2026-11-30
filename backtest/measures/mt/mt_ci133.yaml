@@ -1,0 +1,76 @@
+measure_id: mt_ci133
+title: "Montana CI-133 — Fundamental Right to Initiative and Referendum"
+year: 2026
+state: MT
+topic: elections-voting
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 65.4
+  no_pct: 34.6
+  passed: true
+
+result_source:
+  yes_votes: 308582
+  no_votes: 163205
+  status: unofficial
+  as_of: "2026-11-20T09:40:17-07:00"
+  threshold: "simple majority (Mont. Const. art. XIV, sec. 9(3))"
+  url: "https://electionresults.mt.gov/resultsSW.aspx?type=BQ&map=CTY"
+  note: "Montana SOS election results site, 'CI-133 CONSTITUTIONAL INITIATIVE NO. 133', results last updated 11/20/2026 9:40:17 AM MT; 726 of 728 precincts fully reported and 1 partially. The SOS official-results page (sosmt.gov returns 403; Internet Archive capture of Nov. 20, 2026) says results are unofficial until canvassed and lists no 2026 general canvass yet. The page does not declare an outcome; passed is from the simple-majority rule. Subject confirmed from the SOS 2026 ballot issues page (archived): CI-133, Ballot Issue #8, protects the people's initiative and referendum powers."
+
+framing: >-
+  Montana is considering a proposal to amend the state constitution to add the
+  people's powers of initiative and referendum to the constitution's
+  Declaration of Rights as a fundamental right, so that any government action
+  that denies or burdens it would be allowed only if it is the least
+  restrictive way to serve a compelling government interest, the demanding
+  court test known as strict scrutiny. It would also guarantee impartial,
+  predictable, transparent and timely processes for proposing and qualifying
+  ballot measures, and bar the use of government resources to support or
+  oppose them. Should the policy be enacted?
+
+briefing: >-
+  The state constitution already gives the people the power to propose laws
+  and constitutional amendments by petition and to put laws enacted by the
+  Legislature to a public vote. The proposal would make using those powers a
+  fundamental right in the Declaration of Rights. Strict scrutiny is the most
+  demanding test courts use: a law or official action limiting the right
+  would be struck down unless the government proves it serves a compelling
+  purpose and no less restrictive approach would work. It also guarantees
+  that officials may rewrite a sponsor's ballot statement only if it is not a
+  true, impartial, plain-language explanation; that legal reviews and court
+  challenges are finished, and a petition cleared for circulation, within 90
+  days of submission; reasonably ample time to gather signatures; that
+  signatures are not thrown out for minor or technical defects; that signers
+  may withdraw; and that challenges to a measure's qualification are settled
+  before ballots are finalized. It would leave signature requirements
+  unchanged and take effect immediately without new legislation; the ballot
+  language includes no fiscal statement. Supporters argue it shields
+  citizens' power to make and veto laws from government interference and
+  taxpayer-funded campaigning; opponents argue it is unnecessary, hampers
+  officials and courts that screen out flawed measures, and helps well-funded
+  interests buy their way onto the ballot.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'Montana Secretary of State voter information pamphlet: ballot statement, full text, and the arguments and rebuttals for and against'
+
+provenance:
+- Montana Secretary of State, Voter Information Pamphlet, Constitutional Initiative No. 133 (ballot language, complete text, arguments and rebuttals for and against)
+- Montana Secretary of State, ballot language and complete text of Constitutional Initiative No. 133
+- 'Retrieval note: the drafting agent read the pamphlet''s text through a third-party text proxy because sosmt.gov blocks automated requests; the ballot language and complete text matched an Internet Archive capture of the Secretary of State''s ballot-language PDF taken before polls opened. The arguments could not be re-verified independently (direct download returns 403; no archive copy of the pamphlet).'
+
+pro_arguments:
+  - "It protects Montanans' right to propose, vote on and veto laws without government interference, a check on a government that caters to lobbyists, special interests and their money."
+  - "It bars the government from taking sides on ballot measures or spending taxpayer money to sway voters, so citizens get the final say without officials putting a thumb on the scale."
+  - "It requires impartial, predictable and timely handling of petitions, ballot statements, legal challenges and signatures, so citizen proposals get a fair shake instead of costly red tape, while keeping financial and legal reviews in place."
+
+con_arguments:
+  - "Montana's initiative process already works, as the several citizen measures on this ballot show, so a wordy and unnecessary amendment would only complicate a right Montanans already have."
+  - "It would hamper the Attorney General, Secretary of State and courts in screening out flawed or deceptive measures, and vague phrases such as 'minor' deficiencies and 'ample time' would invite rushed reviews and endless lawsuits."
+  - "It would make it easier for well-funded and out-of-state interests using paid signature gatherers to buy the laws they want, while making it harder for elected lawmakers to fix problems or improve the initiative process."
+
+n_rounds: 5

@@ -13,7 +13,15 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Iterable
 
-from backtest.measure_loader import LoadedMeasure, load_measure
+from backtest.behavior import (
+    ABORT_LOG,
+    count_aborts,
+    render_room_behavior,
+    render_sweep_behavior,
+    room_behavior,
+    sweep_behavior,
+)
+from backtest.measure_loader import LoadedMeasure, ResultNotRecordedError, load_measure
 from backtest.metrics import (
     MeasureReport,
     MultiGroupReport,
@@ -26,20 +34,54 @@ from backtest.metrics import (
     predicted_yes_pct,
     predicted_yes_share_weighted,
     render_sensitivity_report,
+    report_from_dict,
+    rescore_report,
     segment_breakdown,
 )
 from forum.budget import DEFAULT_DELIBERATION_BUDGET_USD, CostMeter
 from forum.graph import run_deliberation
-from forum.llm import PROVIDER_GEMINI, make_llm_client
+from forum.llm import PROVIDER_GEMINI, LLMError, make_llm_client
+from forum.prompts import PROMPT_VERSION, render_persona_backstory
 from forum.refusal import RefusalError, check_output, check_request
 from forum.state import Vote
 from personas.db import connect, get_source_versions
-from personas.sample import sample_personas
+from personas.sample import require_attitudes, sample_personas, stub_attitudes
 from personas.schema import PopulationSpec
 
 RUNS_DIR = Path("backtest/runs")
 
+# First line of a room report written in blind mode. Unblinding (a resume
+# without --blind) re-renders every report that still carries it.
+BLIND_MARKER = "<!-- BLIND REPORT: predictions and results are hidden -->"
+
 log = logging.getLogger(__name__)
+
+
+def _render_blind_room(report: MeasureReport, behavior_lines: list[str]) -> str:
+    """A room report with no prediction, result, error or segment: only how
+    the room behaved. Used for blind development (docs/adr/0003)."""
+    lines = [
+        BLIND_MARKER,
+        f"# Backtest report (blind): {report.measure_id}",
+        "",
+        f"- Mode: {report.mode.upper()}"
+        + ("  ⚠️  STUB — pseudo-random, not a real result" if report.mode == "stub" else ""),
+        f"- Personas: {report.n_personas}",
+        f"- Rounds: {report.n_rounds}",
+        f"- Seed: {report.seed}",
+        f"- Models: {report.model_version}",
+        f"- Prompt version: {report.prompt_version}",
+        f"- Persona library versions: {report.persona_lib_versions}",
+        f"- Cost: ${report.cost_usd:.4f}",
+        "",
+        "Predictions and real results are hidden. Unblind with a resume without --blind.",
+        "",
+        *behavior_lines,
+        "## Notes",
+        "",
+    ]
+    lines += [f"- {n}" for n in report.notes]
+    return "\n".join(lines)
 
 
 def run_one(
@@ -50,6 +92,7 @@ def run_one(
     budget_usd: float = DEFAULT_DELIBERATION_BUDGET_USD,
     run_id: str | None = None,
     provider: str = PROVIDER_GEMINI,
+    blind: bool = False,
 ) -> MeasureReport:
     run_id = run_id or time.strftime("%Y%m%d-%H%M%S") + ("-stub" if stub else "")
     run_dir = RUNS_DIR / run_id
@@ -59,6 +102,10 @@ def run_one(
              "stub" if stub else "live")
 
     measure: LoadedMeasure = load_measure(measure_id)
+    if not measure.ground_truth.recorded and not blind:
+        raise ResultNotRecordedError(
+            f"{measure_id} has no recorded result yet (a sealed test measure, ADR-004). "
+            "Run it with --blind; it is unblinded once the result is added to its YAML.")
 
     # Binding refusal layer (methodology §6), input side: halt before any LLM
     # cost if the framing matches a refused category.
@@ -88,6 +135,8 @@ def run_one(
             likely_voters=True,   # ballot outcomes are decided by voters, not all adults
         )
         personas = sample_personas(con, spec)
+        if not stub:
+            require_attitudes(personas)
 
     meter = CostMeter(cap_usd=budget_usd)
     llm = make_llm_client(provider, meter=meter, stub=stub)
@@ -99,10 +148,13 @@ def run_one(
 
     pred_thresh = predicted_yes_pct(post_votes)
     pred_weighted = predicted_yes_share_weighted(post_votes)
-    actual = measure.ground_truth.yes_pct
+    # A sealed measure (blind only) is scored against NaN; unblinding rescores
+    # every room against the recorded result (rescore_report).
+    gt = measure.ground_truth
+    actual = gt.yes_pct if gt.recorded else float("nan")
     mae_thresh = mean_absolute_error(pred_thresh, actual)
     mae_weighted = mean_absolute_error(pred_weighted, actual)
-    brier = brier_score(pred_weighted / 100.0, measure.ground_truth.passed)
+    brier = brier_score(pred_weighted / 100.0, gt.passed) if gt.recorded else float("nan")
     delta = opinion_change(pre_votes, post_votes)
     ci_low, ci_high = bootstrap_ci_yes_share(post_votes, seed=seed)
     segments = segment_breakdown(personas, pre_votes, post_votes)
@@ -115,6 +167,11 @@ def run_one(
         notes.append("Persona library not loaded; personas were fabricated for pipeline test.")
     flagged = sum(1 for s in final.get("statements", []) if s.flagged_by_critic)
     notes.append(f"Critic flagged {flagged} statements.")
+    repaired = getattr(llm, "repaired_replies", 0)
+    if repaired:
+        replies = "reply was" if repaired == 1 else "replies were"
+        notes.append(f"{repaired} model {replies} read with a misspelled JSON key "
+                     "repaired, after every attempt had failed.")
 
     report = MeasureReport(
         measure_id=measure.spec.measure_id,
@@ -140,23 +197,29 @@ def run_one(
         baselines=baselines,
     )
 
+    room = _serialize_run(final, asdict(report), topic=measure.topic)
+    behavior_lines = render_room_behavior(room_behavior(room))
+
     # Binding refusal layer (methodology §6), output side: the Output
     # Synthesizer refuses to emit content that looks like messaging guidance
     # or an election forecast, regardless of how clean the input was.
-    report_text = report.render()
-    out = check_output(report_text)
+    full_text = report.render() + "\n\n" + "\n".join(behavior_lines)
+    out = check_output(full_text)
     if out.refused:
         raise RefusalError(out)
+    report_text = _render_blind_room(report, behavior_lines) if blind else full_text
 
     # Include the seed in the filename so multiple seeds of the same measure
     # (e.g. a sensitivity sweep sharing one run_id) do not clobber each other.
     stem = f"{measure_id}-seed{seed}"
     (run_dir / f"{stem}.md").write_text(report_text)
-    (run_dir / f"{stem}.json").write_text(
-        json.dumps(_serialize_run(final, asdict(report)), default=str, indent=2)
-    )
-    log.info("room %s: done in %.1f min, predicted yes %.1f%% (actual %.1f%%)", stem,
-             (time.monotonic() - started) / 60, pred_weighted, actual)
+    (run_dir / f"{stem}.json").write_text(json.dumps(room, default=str, indent=2))
+    minutes = (time.monotonic() - started) / 60
+    if blind:
+        log.info("room %s: done in %.1f min", stem, minutes)
+    else:
+        log.info("room %s: done in %.1f min, predicted yes %.1f%% (actual %.1f%%)", stem,
+                 minutes, pred_weighted, actual)
     return report
 
 
@@ -215,6 +278,8 @@ def run_multigroup(
                 likely_voters=True,
             )
             personas = sample_personas(con, spec)
+            if not stub:
+                require_attitudes(personas)
         final_state = run_deliberation(llm, measure.spec, personas, seed=gseed)
         pre = [v for v in final_state["votes"] if v.round == 0]
         post = [v for v in final_state["votes"] if v.round == measure.spec.n_rounds + 1]
@@ -271,19 +336,67 @@ def run_all(
     seed: int = 42,
     stub: bool = False,
     provider: str = PROVIDER_GEMINI,
+    blind: bool = False,
 ) -> list[MeasureReport]:
     from backtest.measure_loader import list_measures
     if measure_ids is None:
-        measure_ids = list_measures()
+        measure_ids = list_measures("dev")   # the sealed test set runs only when named (ADR-004)
+    measure_ids = list(measure_ids)
     run_id = time.strftime("%Y%m%d-%H%M%S") + ("-stub" if stub else "")
     reports = []
     for mid in measure_ids:
         reports.append(
             run_one(mid, n_personas=n_personas, seed=seed, stub=stub,
-                    run_id=run_id, provider=provider)
+                    run_id=run_id, provider=provider, blind=blind)
         )
-    _write_summary(run_id, reports)
+    _write_behavior(run_id, [(mid, seed) for mid in measure_ids], header=[
+        f"Run id: {run_id}", f"Models: {reports[0].model_version}" if reports else "",
+        f"Prompt version: {PROMPT_VERSION}", "",
+    ])
+    if not blind:
+        _write_summary(run_id, reports)
     return reports
+
+
+def _room_paths(run_id: str, rooms: Iterable[tuple[str, int]]) -> list[Path]:
+    run_dir = RUNS_DIR / run_id
+    return [run_dir / f"{mid}-seed{seed}.json" for mid, seed in rooms
+            if (run_dir / f"{mid}-seed{seed}.json").exists()]
+
+
+def _write_behavior(run_id: str, rooms: list[tuple[str, int]], header: list[str]) -> str:
+    """Write behavior.md for the given rooms of a run; return its text."""
+    run_dir = RUNS_DIR / run_id
+    saved = [json.loads(p.read_text()) for p in _room_paths(run_id, rooms)]
+    sweep = sweep_behavior(saved, n_aborted=count_aborts(run_dir), expected_rooms=len(rooms))
+    text = render_sweep_behavior(sweep, header=[ln for ln in header if ln is not None])
+    (run_dir / "behavior.md").write_text(text)
+    return text
+
+
+def _rescore_room(run_id: str, mid: str, seed: int, report: dict) -> dict:
+    """Score a saved room against its measure's recorded result, rewriting the
+    room's JSON when anything changed. A room run blind before its result was
+    recorded holds NaN scores until this runs; for any other room it changes
+    nothing."""
+    rescored = rescore_report(report, load_measure(mid).ground_truth)
+    if json.dumps(rescored, default=str) != json.dumps(report, default=str):
+        path = RUNS_DIR / run_id / f"{mid}-seed{seed}.json"
+        room = json.loads(path.read_text())
+        room["report"] = rescored
+        path.write_text(json.dumps(room, default=str, indent=2))
+    return rescored
+
+
+def _unblind_room_reports(run_id: str, rooms: list[tuple[str, int]]) -> None:
+    """Re-render, as full reports, any room report written in blind mode."""
+    for path in _room_paths(run_id, rooms):
+        md = path.with_suffix(".md")
+        if md.exists() and md.read_text().startswith(BLIND_MARKER):
+            room = json.loads(path.read_text())
+            behavior_lines = render_room_behavior(room_behavior(room))
+            md.write_text(report_from_dict(room["report"]).render() + "\n\n"
+                          + "\n".join(behavior_lines))
 
 
 class ResumeError(ValueError):
@@ -308,11 +421,38 @@ def completed_rooms(run_id: str) -> dict[tuple[str, int], dict]:
     return rooms
 
 
+SWEEP_RECORD = "sweep.json"
+
+
+def saved_sweep(run_id: str) -> dict:
+    """The rooms a sweep was started for (measure ids, seeds, room size), so that a
+    bare `--resume <run id>` continues those rooms rather than the defaults.
+
+    A run from before the record falls back to what its finished rooms show,
+    marked "inferred"; it can't show rooms that never finished. A run with
+    neither gives {}.
+    """
+    path = RUNS_DIR / run_id / SWEEP_RECORD
+    if path.exists():
+        return json.loads(path.read_text())
+    rooms = completed_rooms(run_id)
+    if not rooms:
+        return {}
+    from backtest.measure_loader import list_measures
+    order = {m: i for i, m in enumerate(list_measures())}
+    mids = sorted({m for m, _ in rooms}, key=lambda m: (order.get(m, len(order)), m))
+    return {"measure_ids": mids, "seeds": sorted({s for _, s in rooms}),
+            "n_personas": next(iter(rooms.values())).get("n_personas"), "inferred": True}
+
+
 def _expected_setup(provider: str, stub: bool, n_personas: int) -> dict:
     """What a room run now would be stamped with. Building a stub client makes
-    no API call but resolves the same models (FORUM_GEMINI_MODEL included)."""
+    no API call but resolves the same models (FORUM_GEMINI_MODEL included).
+    The prompt version is part of the setup: rooms run with other prompts are
+    a different experiment and are never mixed into the same sweep."""
     model = "stub" if stub else make_llm_client(provider, meter=CostMeter(), stub=True).model_version
-    return {"mode": "stub" if stub else "live", "model_version": model, "n_personas": n_personas}
+    return {"mode": "stub" if stub else "live", "model_version": model, "n_personas": n_personas,
+            "prompt_version": PROMPT_VERSION}
 
 
 def _check_same_setup(report: dict, expected: dict, room: str) -> None:
@@ -332,56 +472,100 @@ def run_sensitivity(
     stub: bool = False,
     provider: str = PROVIDER_GEMINI,
     run_id: str | None = None,
+    blind: bool = False,
 ) -> list[SensitivityRow]:
     """Run each (measure, seed) combination; emit per-run reports plus an
     aggregate sensitivity report.
 
     Passing the run_id of an interrupted sweep resumes it: rooms already saved
     in that run directory are reused instead of re-run, after checking that
-    they share this run's mode (stub/live), model and room size. Nothing is
-    called until every reused room has passed that check.
+    they share this run's mode (stub/live), model, room size and prompt
+    version. Nothing is called until every reused room has passed that check.
+
+    blind=True writes only behavior.md and blind room reports: no prediction,
+    real result or error is shown (docs/adr/0003). Resuming the same run
+    without blind unblinds it with no model calls.
     """
     from backtest.measure_loader import list_measures, load_measure
     if measure_ids is None:
-        measure_ids = list_measures()
+        measure_ids = list_measures("dev")   # the sealed test set runs only when named (ADR-004)
     measure_ids = list(measure_ids)
     seeds = list(seeds)
     run_id = run_id or new_sensitivity_run_id(stub)
 
     expected = _expected_setup(provider, stub, n_personas)
-    saved = {room: report for room, report in completed_rooms(run_id).items()
+    finished = completed_rooms(run_id)
+    run_dir = RUNS_DIR / run_id
+    if not finished and not (run_dir / SWEEP_RECORD).exists():   # a new sweep
+        run_dir.mkdir(parents=True, exist_ok=True)
+        (run_dir / SWEEP_RECORD).write_text(json.dumps(
+            {"measure_ids": measure_ids, "seeds": seeds, "n_personas": n_personas}, indent=2))
+    saved = {room: report for room, report in finished.items()
              if room[0] in measure_ids and room[1] in seeds}
     for (mid, seed), report in saved.items():
         _check_same_setup(report, expected, f"{mid}-seed{seed}")
+
+    if not blind:
+        missing = [m for m in measure_ids if not load_measure(m).ground_truth.recorded]
+        if missing:
+            raise ResultNotRecordedError(
+                f"No recorded result yet for {', '.join(missing)} (sealed test measures, "
+                "ADR-004). Run with --blind, and unblind after the results are added.")
 
     rows: list[SensitivityRow] = []
     for mid in measure_ids:
         preds: list[float] = []
         maes: list[float] = []
         pre_maes: list[float] = []
+        matched_maes: list[float | None] = []
+        prior_maes: list[float | None] = []
+        pre_preds: list[float | None] = []
+        matched_preds: list[float | None] = []
         briers: list[float] = []
         for seed in seeds:
             report = saved.get((mid, seed))
             if report is not None:
                 log.info("room %s-seed%d: reused from the saved run", mid, seed)
             else:
-                r = run_one(mid, n_personas=n_personas, seed=seed, stub=stub, run_id=run_id,
-                            provider=provider)
+                try:
+                    r = run_one(mid, n_personas=n_personas, seed=seed, stub=stub, run_id=run_id,
+                                provider=provider, blind=blind)
+                except LLMError as e:
+                    # Recorded for the pre-registered "no room aborts" check, which
+                    # must still see the failure after the room is resumed.
+                    with (RUNS_DIR / run_id / ABORT_LOG).open("a") as f:
+                        f.write(f"{mid}-seed{seed}: {str(e).splitlines()[0][:200]}\n")
+                    raise
                 report = asdict(r)
                 _check_same_setup(report, expected, f"{mid}-seed{seed}")
+            if not blind:
+                report = _rescore_room(run_id, mid, seed, report)
             preds.append(report["predicted_yes_pct_weighted"])
             maes.append(report["mae_weighted"])
-            pre_maes.append((report.get("baselines") or {}).get("pre_vote_mae", float("nan")))
+            base = report.get("baselines") or {}
+            pre_maes.append(base.get("pre_vote_mae", float("nan")))
+            matched_maes.append(base.get("matched_prior_mae"))
+            prior_maes.append(base.get("prior_only_mae"))
+            pre_preds.append(base.get("pre_vote_pct"))
+            matched_preds.append(base.get("matched_prior_pct"))
             briers.append(report["brier"])
-        actual = load_measure(mid).ground_truth.yes_pct
+        gt = load_measure(mid).ground_truth
+        actual = gt.yes_pct if gt.recorded else float("nan")
         rows.append(SensitivityRow(
             measure_id=mid, actual_yes_pct=actual, seeds=seeds,
             predicted_weighted=preds, mae_weighted=maes, brier=briers,
-            pre_mae_weighted=pre_maes,
+            pre_mae_weighted=pre_maes, matched_prior_mae=matched_maes, prior_mae=prior_maes,
+            pre_predicted=pre_preds, matched_prior_pct=matched_preds,
         ))
 
-    run_dir = RUNS_DIR / run_id
-    (run_dir / "sensitivity.md").write_text(render_sensitivity_report(rows, n_personas))
+    header = [f"Run id: {run_id}", f"Models: {expected['model_version']}",
+              f"Prompt version: {expected['prompt_version']}", ""]
+    rooms = [(mid, seed) for mid in measure_ids for seed in seeds]
+    _write_behavior(run_id, rooms, header)
+    if not blind:
+        (run_dir / "sensitivity.md").write_text(
+            render_sensitivity_report(rows, n_personas, header=header))
+        _unblind_room_reports(run_id, rooms)
     return rows
 
 
@@ -393,10 +577,12 @@ def _write_summary(run_id: str, reports: list[MeasureReport]) -> None:
         "# Backtest summary",
         "",
         f"Run id: {run_id}",
+        f"Models: {reports[0].model_version}",
+        f"Prompt version: {reports[0].prompt_version}",
         "",
         "| Measure | Personas | Predicted (weighted) | Actual | MAE | Pre-vote MAE "
-        "| Prior-only MAE | Coin-flip MAE | Brier | Cost |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+        "| Matched-items MAE | Prior-only MAE | Coin-flip MAE | Brier | Cost |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
     fmt = lambda x: "—" if x is None else f"{x:.1f}"  # noqa: E731
     for r in reports:
@@ -404,7 +590,8 @@ def _write_summary(run_id: str, reports: list[MeasureReport]) -> None:
         lines.append(
             f"| {r.measure_id} | {r.n_personas} | {r.predicted_yes_pct_weighted:.1f}% "
             f"| {r.actual_yes_pct:.1f}% | {r.mae_weighted:.1f} "
-            f"| {fmt(b.pre_vote_mae if b else None)} | {fmt(b.prior_only_mae if b else None)} "
+            f"| {fmt(b.pre_vote_mae if b else None)} | {fmt(b.matched_prior_mae if b else None)} "
+            f"| {fmt(b.prior_only_mae if b else None)} "
             f"| {fmt(b.coin_flip_mae if b else None)} | {r.brier:.4f} | ${r.cost_usd:.4f} |"
         )
     if reports:
@@ -425,9 +612,10 @@ def _write_summary(run_id: str, reports: list[MeasureReport]) -> None:
     (run_dir / "summary.md").write_text("\n".join(lines))
 
 
-def _serialize_run(final_state: dict, report_dict: dict) -> dict:
+def _serialize_run(final_state: dict, report_dict: dict, topic: str | None = None) -> dict:
     return {
         "report": report_dict,
+        "topic": topic,
         "statements": [
             {
                 "speaker_id": s.speaker_id,
@@ -453,6 +641,9 @@ def _serialize_run(final_state: dict, report_dict: dict) -> dict:
                 "persona_id": p.persona_id,
                 "demographics": p.demographics.model_dump(),
                 "priors": p.priors.model_dump(),
+                "attitudes": [a.model_dump() for a in p.attitudes],
+                # Exactly what this persona was told about itself (ADR-003 A4).
+                "backstory": render_persona_backstory(p, topic),
             }
             for p in final_state.get("personas", [])
         ],
@@ -479,22 +670,27 @@ def _stub_personas(n: int, state: str, seed: int) -> list:
             education=rng.choice(["lt_hs", "hs", "some_college", "bachelors", "graduate"]),  # type: ignore[arg-type]
             income_band=rng.choice(["lt_25k", "25_50k", "50_75k", "75_125k", "125k_plus"]),  # type: ignore[arg-type]
         )
+        party = rng.choice(["dem", "ind", "rep"])
+        # Seed-scoped id so pooling multiple stub groups (multigroup) does not
+        # collide persona_ids across groups.
+        persona_id = f"stub-{seed}-{i:04d}"
+        attitudes, shares = stub_attitudes(persona_id, party)
         priors = IssuePriors(
-            party_id=rng.choice(["dem", "ind", "rep"]),  # type: ignore[arg-type]
+            party_id=party,  # type: ignore[arg-type]
             p_climate_action_support=rng.uniform(0.2, 0.8),
             p_gun_restriction_support=rng.uniform(0.2, 0.8),
             p_tax_on_rich_support=rng.uniform(0.2, 0.8),
             ideology_score=rng.uniform(-1, 1),
+            item_shares=shares,
         )
         out.append(
             Persona(
-                # Seed-scoped id so pooling multiple stub groups (multigroup)
-                # does not collide persona_ids across groups.
-                persona_id=f"stub-{seed}-{i:04d}",
+                persona_id=persona_id,
                 demographics=skel,
                 priors=priors,
                 sampling_seed=seed,
                 source_versions={"acs": "stub", "anes": "stub"},
+                attitudes=attitudes,
             )
         )
     return out

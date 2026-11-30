@@ -1,0 +1,79 @@
+measure_id: ca_prop42
+title: "California Proposition 42 — Prohibits New State Personal Property Taxes and Certain Retroactive State Taxes"
+year: 2026
+state: CA
+topic: taxes
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 51.2
+  no_pct: 48.8
+  passed: true
+
+result_source:
+  yes_votes: 6657034
+  no_votes: 6357083
+  status: unofficial
+  as_of: "2026-11-27T12:37-08:00"
+  threshold: "simple majority (Cal. Const. art. XVIII, sec. 4)"
+  url: "https://api.sos.ca.gov/returns/ballot-measures"
+  note: "California SOS statewide results feed, Proposition 42 ('Prohibits New State Personal Property Taxes And Certain Retroactive State Taxes. Initiative Constitutional Amendment.'), last updated November 27, 2026, 12:37 p.m. PT; counting continues until the SOS certifies the Statement of Vote. The SOS results page (electionresults.sos.ca.gov) is behind Incapsula bot protection, so the numbers come from the SOS JSON feed behind that page. The feed does not declare an outcome; passed is from the simple-majority rule. Margin 299,951 votes. Conflicting Proposition 40 is below 50% in the same feed (48.0% yes)."
+
+framing: >-
+  California is considering a policy that would amend the state constitution
+  to prohibit any new state tax on the ownership of personal property, meaning
+  everything people own other than real estate, including financial assets,
+  retirement and investment accounts, pensions and business interests. It
+  would also bar new state taxes that apply retroactively based on a
+  taxpayer's activities or residency before the tax took effect, with a
+  limited exception for declared emergencies, and would apply to taxes enacted
+  or taking effect on or after January 1 of the year it goes before voters.
+  Should the policy be enacted?
+
+briefing: >-
+  Today some personal property, such as vehicles and business equipment, is
+  taxed on its value, but simply owning financial assets like stocks is not
+  taxed; the state taxes the income they produce. This proposal would bar any
+  new state tax, enacted or taking effect on or after January 1 of the year it
+  goes before voters, on owning pensions, retirement accounts, financial
+  assets, business interests, belongings or other personal property. Existing
+  taxes and real estate taxes are unaffected. It would also bar new taxes
+  based on a taxpayer's activities or residency before the tax took effect,
+  except taxes the Legislature enacts that reach back at most 365 days to
+  respond to a declared disaster or fiscal emergency. A separate initiative on
+  the same ballot would levy a one-time 5 percent tax on residents worth over
+  $1 billion, based on residency at the start of the year; this measure
+  declares conflicting measures void if it gets more yes votes. The
+  Legislative Analyst says it limits the state's options to raise taxes and
+  could reduce future revenue by an unclear amount. Supporters argue it
+  shields retirement accounts, pensions and savings, already taxed as income,
+  from new and retroactive taxes; opponents argue it is really a device to
+  cancel the one-time tax on billionaires and the health care money it would
+  raise.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'California Official Voter Information Guide: the Attorney General''s title and summary, and the Legislative Analyst''s analysis and fiscal estimate'
+- 'California Official Voter Information Guide: the official arguments for and against, with rebuttals'
+- The text of the proposed law
+- The voter guide's summary and analysis of the separate one-time tax measure on the same ballot
+
+provenance:
+- California Official Voter Information Guide, Proposition 42 (Attorney General's official title and summary; Legislative Analyst's analysis and fiscal effects)
+- California Official Voter Information Guide, Proposition 42 (official argument in favor, argument against, and rebuttals)
+- California Official Voter Information Guide, Proposition 42 (text of proposed law)
+- California Official Voter Information Guide, Proposition 40 (Attorney General's summary and Legislative Analyst's analysis; used only to describe the conflicting measure)
+
+pro_arguments:
+  - "Californians already pay income tax on money when they earn it, and the measure stops politicians from taxing that same money a second time while it sits in retirement funds, pensions and savings accounts."
+  - "New taxes should apply only going forward, because people plan their retirements for years and deserve stable, predictable rules that do not change after they have already saved and planned."
+  - "California is already among the most expensive states to retire in, and after six recent proposals to tax retirement and savings accounts, workers, retirees and veterans need permanent protection in the state constitution."
+
+con_arguments:
+  - "The measure is not really about protecting retirement savings, because it was written specifically to cancel the separate one-time tax on billionaires on the same ballot and to make any billionaire tax impossible to enforce."
+  - "That one-time tax applies only to billionaires' roughly $2 trillion in wealth, so claims that ordinary retirement accounts are at risk are fear-mongering, and the measure is a redundant and expensive trick."
+  - "Canceling the billionaire tax would take away money needed to keep hospitals open and health care affordable after federal cuts, so working families would pay more while billionaires keep avoiding their fair share."
+
+n_rounds: 5

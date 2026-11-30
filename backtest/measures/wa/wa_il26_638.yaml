@@ -1,0 +1,74 @@
+measure_id: wa_il26_638
+title: "Washington Initiative Measure IL26-638 — Biological-Sex Eligibility and Verification for Girls' School Sports"
+year: 2026
+state: WA
+topic: LGBT
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 55.9
+  no_pct: 44.1
+  passed: true
+
+result_source:
+  yes_votes: 1784100
+  no_votes: 1407222
+  status: certified
+  as_of: "2026-11-24"
+  threshold: "simple majority, with votes on the measure at least one-third of all votes cast (Wash. Const. art. II, sec. 1(d))"
+  url: "https://results.votewa.gov/results/public/api/elections/washington/20261103/data"
+  note: "Washington SOS results site (https://results.votewa.gov/results/public/washington/elections/20261103). The results page lists the measure as 'Initiative Measure No. IL26-638' ('concerns participation in athletics at K-12 schools'); no other initiative number appears, and the SOS measure-assignment list names IL26-638 'Fairness in Girls' Athletics'. Matched by subject. 39 of 39 counties; page header reads 'FINAL RESULTS' and the page says the election is certified on November 24, 2026 (county certification); last updated 2026-11-25 07:59 UTC. The Secretary of State's statewide certification document (due within 30 days of the election) was not yet posted. Identical totals in the SOS 'All Results' Excel report, whose 39 county rows sum to them. Over-votes (219) and under-votes (47,544) excluded."
+
+framing: >-
+  Washington State is considering a policy that would require school
+  districts and the nonprofit associations that run interschool athletics to
+  bar students the policy defines as biologically male from competing in K-12
+  team or individual competitions designated for female students only.
+  Students who want to compete in girls' sports would have to submit, as part
+  of their routine sports physical, a form signed by their own health care
+  provider verifying their biological sex based only on reproductive anatomy,
+  genetic makeup or naturally produced testosterone levels. Should the policy
+  be enacted?
+
+briefing: >-
+  Under current law, public schools must offer sports to all students without
+  regard to sex but may field separate teams for each sex, and rules from the
+  state schools superintendent's office prohibit discrimination in school
+  sports based on sex and gender identity. School boards regulate interschool
+  athletics and may delegate that role to a nonprofit such as the Washington
+  Interscholastic Activities Association. The proposal would cover public
+  K-12 schools and private schools that belong to such associations; the
+  Attorney General's explanatory statement says it would generally prevent
+  transgender girls from playing on girls' teams. Because the provider's
+  verification must rest on anatomy, genetics or testosterone levels,
+  students seeking to play girls' sports would have to undergo some type of
+  medical evaluation of their sex. The rules would not apply to boys' or coed
+  competitions. The state budget office estimates a one-time cost of about
+  $21,000 for the superintendent's office to update guidance, indeterminate
+  costs for school districts to revise policies, and no effect on revenue. It
+  would take effect 30 days after the election. Supporters argue it ensures
+  fair competition and opportunities for female athletes, consistent with
+  national and international sports rules; opponents argue it would subject
+  girls to intrusive medical sex checks that boys do not face and discourage
+  girls from playing.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'Washington State voters'' pamphlet: the Attorney General''s explanatory statement, the fiscal impact statement, the arguments for and against, and the full text'
+
+provenance:
+- Washington Secretary of State, General Election Voters' Pamphlet, initiative concerning participation in athletics at K-12 schools (Attorney General's explanatory statement, Office of Financial Management fiscal impact statement, arguments and rebuttals for and against, complete text)
+
+pro_arguments:
+  - "Female athletes deserve fair competition: Washington competition records show at least 269 placements by male athletes in girls' events, including 74 first-place finishes, and no girl should lose a starting spot, medal, championship or college recruiting chance because her category was not protected."
+  - "It builds on the opportunities Title IX opened for women and aligns Washington with federal policy and with sports bodies such as World Athletics and the International Olympic Committee, which have set sex-based eligibility rules for the female category."
+  - "Verification would happen during routine, consented checkups with a student's own provider, using birth records, medical history or a standard non-invasive exam, and no student is barred from sports, only asked to compete in the category matching their sex."
+
+con_arguments:
+  - "It would require girls as young as 8 to have their sex medically certified at sports physicals, which could mean medically unnecessary genital exams or costly genetic or hormone tests, and parents could not rely on a birth certificate."
+  - "The burden falls only on girls, since boys face no verification, and many of the estimated 147,500 Washington girls without a regular family doctor would have to be examined by strangers."
+  - "A statewide blanket rule aimed at an estimated 5 to 10 transgender girls on school teams would add barriers that discourage all girls from playing sports and leave no room for case-by-case decisions."
+
+n_rounds: 5

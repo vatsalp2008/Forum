@@ -1,0 +1,79 @@
+measure_id: ri_q3
+title: "Rhode Island Question 3 — $100 Million in Bonds for Economic Development"
+year: 2026
+state: RI
+topic: economy
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 47.7
+  no_pct: 52.3
+  passed: false
+
+result_source:
+  yes_votes: 162914
+  no_votes: 178645
+  status: certified
+  as_of: "2026-11-25"
+  threshold: "simple majority (state bond referendum; R.I. Const. art. VI, sec. 16)"
+  url: "https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data"
+  note: "Rhode Island state election results site (https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection), item '3. ECONOMIC DEVELOPMENT - $100,000,000', 39 of 39 cities and towns; page header reads 'OFFICIAL RESULTS', last updated 2026-11-25 15:49 UTC. Choices are Approve/Reject, recorded as yes/no. Numbers from the page's JSON feed. The page does not declare an outcome; Approve is below 50%, so the bond failed under the majority rule. The Board of Elections main site (elections.ri.gov) is behind a Cloudflare challenge and was not used."
+
+framing: >-
+  Rhode Island is considering a policy that would authorize the state to
+  borrow $100 million by selling bonds for economic development: $55 million
+  to acquire and prepare large industrial sites, including at the Quonset
+  Business Park and in Providence's Interstate 195 Redevelopment District, and
+  $45 million for infrastructure and facilities serving the ocean, defense,
+  life sciences and data analytics industries. Should the policy be enacted?
+
+briefing: >-
+  The state would sell up to $100 million in general obligation bonds, repaid
+  from state general revenue. The $55 million for site development would cover
+  land purchases, environmental cleanup, utilities and site preparation, such
+  as ready-to-build industrial sites at the Quonset Business Park and land in
+  Providence's Interstate 195 district; it would add to $40 million authorized
+  for similar purposes in an earlier bond. The $45 million for growth
+  industries could fund projects such as water-based test ranges and ocean,
+  defense or life sciences facilities. The law lists eligible uses but names
+  no specific projects. The state estimates the total cost at $160,483,750:
+  $100 million in principal plus about $60.5 million in interest, assuming a
+  5% rate over 20 years. Projects would begin in the second half of next year
+  and are expected to last at least 50 years. It is one of five bond questions
+  on the ballot, totaling $600 million. The state's debt advisory board finds
+  the state within its recommended debt limits, though by some measures its
+  debt burden ranks among the ten highest nationally. Supporters argue the
+  bonds prepare sites for employers, strengthen growing industries and draw
+  matching private and federal money; opponents argue growth should come from
+  competitive taxes and regulations rather than borrowing, and that the bonds
+  add debt and subsidize selected businesses.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'Rhode Island Secretary of State voter information handbook: ballot text, explanation, and total cost estimate'
+- The bond authorization act
+- Legislative fiscal staff analyses of the state budget and state debt
+- A public-policy research council's analysis of state debt
+- News coverage presenting supporters' and opponents' statements
+
+provenance:
+- 'Rhode Island Secretary of State, Voter Information Handbook 2026 (A Guide to State Referenda), Question 3: ballot text, explanation, total cost estimate ($160,483,750 at 5% over 20 years), project timetable and useful life'
+- Rhode Island Public Laws 2026, chapter 084, Article 5 (Question 3 bond authorization text)
+- 'Rhode Island House Fiscal Advisory Staff, FY 2027 Budget as Enacted, Capital Overview: debt service paid from general revenue, the earlier $40 million allocation, and the Public Finance Management Board''s debt affordability findings'
+- 'Rhode Island Senate Fiscal Office, FY2027 Budget as Enacted, Articles analysis: Executive Office of Commerce descriptions of planned uses for the economic development bond'
+- 'Rhode Island Public Expenditure Council (RIPEC), Highlights from the Governor''s Proposed Budget for FY 2027 (January 2026): state debt rankings'
+- 'NBC 10 / turnto10, ''Voters to decide on Question 3, a $100M Rhode Island economic development bond'' (Oct. 28, 2026): statements by supporters and opponents'
+
+pro_arguments:
+  - "The state has a shortage of infrastructure-ready industrial land, and preparing ready-to-build sites at Quonset, in Providence and elsewhere gives businesses places to locate, expand and add jobs."
+  - "Investing in ocean technology, defense and life sciences, such as a shared test range in Narragansett Bay, keeps the state competitive with neighbors like Massachusetts, which has invested $1 billion over ten years."
+  - "Many projects require private or federal matching funds, so the bonds can unlock larger outside investment in facilities expected to last at least 50 years, well beyond the 20-year repayment."
+
+con_arguments:
+  - "Economic growth comes from competitive tax rates and regulations, not from borrowed money, so the state should improve its business climate rather than borrow to invest in particular industries."
+  - "The borrowing adds about $60 million in interest to a state debt burden that already ranks among the ten highest in the nation, as part of a $600 million bond package on the same ballot."
+  - "The grants amount to handouts to selected businesses, and established sites like Quonset, which already produces about $7 billion a year in economic output, should not need more state help."
+
+n_rounds: 5

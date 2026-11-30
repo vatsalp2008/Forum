@@ -91,8 +91,10 @@ def test_backstory_names_no_puma_for_merged_cells(tmp_path):
         _cell(con, puma, "asian_nh", weight=100, count=2)
     persona = sample_personas(con, _spec(n=1))[0]
     text = render_persona_backstory(persona)
-    assert "area within the state not specified" in text
-    assert "PUMA statewide" not in text
+    # v0.2 backstories name only the state, in words: no area code, merged or not.
+    assert "PUMA" not in text and "statewide" not in text
+    assert not any(code in text for code in ("53001", "53002", "53003"))
+    assert "the state of Washington" in text
 
 
 def test_persona_ids_unique_when_one_cell_is_drawn_repeatedly(tmp_path):

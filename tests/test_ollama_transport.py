@@ -14,6 +14,7 @@ import pytest
 
 from forum.budget import CostMeter
 from forum.llm import (
+    UNUSABLE_RETRY_TEMPERATURE,
     LLMError,
     OllamaLLMClient,
     UnusableReplyError,
@@ -96,9 +97,11 @@ def test_request_carries_seed_context_window_and_json_mode(ollama):
     assert vote["stream"] is False
     assert vote["think"] is False                      # thinking model: switched off
     assert vote["format"] == "json"
-    assert vote["options"] == {"temperature": 0.6, "num_ctx": 16384, "num_predict": 2048,
-                               "seed": 42}
+    assert vote["options"] == {"temperature": 0.6, "num_ctx": 16384, "num_batch": 512,
+                               "presence_penalty": 0.0,   # a packaged penalty can't bend keys
+                               "num_predict": 2048, "seed": 42}   # batch pinned: exact repeats
     assert "format" not in statement and "seed" not in statement["options"]
+    assert statement["options"]["presence_penalty"] == 0.0   # free text too, not only JSON
 
 
 def test_models_without_thinking_are_sent_no_think_field(ollama):
@@ -141,6 +144,32 @@ def test_cut_off_reply_is_retried_with_new_seeds_then_fails_loudly(ollama):
         llm.generate(model=MODEL, system="s", user="u", seed=5)
     seeds = [c["options"]["seed"] for c in chats]
     assert seeds[0] == 5 and len(set(seeds)) == 3       # a seeded retry must not repeat itself
+
+
+def test_cut_off_greedy_reply_is_retried_by_sampling(ollama):
+    """At temperature 0 a new seed alone repeats the same cut-off reply (the
+    qwen3.6 fact-checker, 2026-11-29), so the retry samples as well."""
+    replies = iter([_chat('{"flagged": true, "note": "Wait, let me re-read', "length"),
+                    _chat('{"flagged": false, "note": ""}')])
+    llm, chats = ollama(lambda r: httpx.Response(200, json=next(replies)), max_retries=3)
+    resp = llm.generate(model=MODEL, system="s", user="u", json_mode=True, temperature=0.0, seed=5)
+    assert resp.text == '{"flagged": false, "note": ""}'      # the model's own retried answer
+    assert [c["options"]["temperature"] for c in chats] == [0.0, UNUSABLE_RETRY_TEMPERATURE]
+    assert chats[0]["options"]["seed"] == 5 and chats[1]["options"]["seed"] != 5
+
+
+def test_a_sampled_call_keeps_its_temperature_on_retry(ollama):
+    llm, chats = ollama(lambda r: httpx.Response(200, json=_chat("half an ans", "length")),
+                        max_retries=2)
+    with pytest.raises(LLMError, match="done_reason=length"):
+        llm.generate(model=MODEL, system="s", user="u", temperature=0.7, seed=5)
+    assert [c["options"]["temperature"] for c in chats] == [0.7, 0.7]
+
+
+def test_a_greedy_call_that_succeeds_is_sent_once_at_temperature_zero(ollama):
+    llm, chats = ollama(lambda r: httpx.Response(200, json=_chat('{"flagged": false}')))
+    llm.generate(model=MODEL, system="s", user="u", json_mode=True, temperature=0.0, seed=5)
+    assert [c["options"]["temperature"] for c in chats] == [0.0]
 
 
 def test_missing_model_at_call_time_fails_without_retrying(ollama):

@@ -1,0 +1,75 @@
+measure_id: ga_a2
+title: "Georgia Amendment 2 — Nonpartisan Elections for Probate Judges"
+year: 2026
+state: GA
+topic: government-admin
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 68.4
+  no_pct: 31.6
+  passed: true
+
+result_source:
+  yes_votes: 2752872
+  no_votes: 1274297
+  status: certified
+  as_of: "2026-11-20"
+  threshold: "simple majority (Ga. Const. art. X, sec. I, para. II)"
+  url: "https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data"
+  note: "Georgia SOS results site (https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection), item 'Proposed Constitutional Amendment 2', 159 of 159 counties; page header reads 'OFFICIAL RESULTS', last updated 2026-11-20 15:50 UTC. Numbers from the page's JSON feed; identical in the SOS 'Total Votes' Excel report. The page does not declare an outcome; passed is from the simple-majority rule. Subject confirmed from the SOS 2026 amendments booklet (Internet Archive capture, Oct. 28, 2026): Amendment 2 is HR 251, nonpartisan election of all probate court judges."
+
+framing: >-
+  Georgia is considering a policy that would amend the state constitution to
+  require that all probate court judges, the county judges who handle wills,
+  estates and guardianships, be elected in nonpartisan elections. Candidates
+  for the office would appear on the ballot without a party label in every
+  county, including the 53 counties where these races are now partisan.
+  Should the policy be enacted?
+
+briefing: >-
+  Probate courts are county courts that handle wills, estates, guardianships
+  and conservatorships, and issue marriage licenses and weapons carry
+  licenses. Each county elects its probate judge to a four-year term. The
+  state constitution already requires nonpartisan elections for superior
+  court, state court, Court of Appeals and Supreme Court judges, and nearly
+  all of the state's roughly 1,600 judges run without party labels. Probate
+  judges are the exception: under current law, a county's probate judge race
+  stays partisan unless the legislature enacts a local law making it
+  nonpartisan. Most counties have done so, but in 53 of the 159 counties
+  probate judges still run as Republicans or Democrats. The amendment would
+  make every probate judge race nonpartisan, so candidates would appear on the
+  ballot without a party label and no county could keep partisan races. It
+  would not change the judges' duties or terms. If enacted, it would take
+  effect at the start of next year. Supporters argue it keeps judges
+  answerable to the law rather than to a party, protects public confidence
+  that rulings are impartial, and treats probate judges like nearly every
+  other judge in the state; opponents argue party labels give voters useful
+  information in low-profile races and show where candidates stand, and that
+  each county can already choose nonpartisan races through local legislation.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot question
+- The state constitution and code provisions on probate judges
+- Nonpartisan news explainers presenting supporters' and opponents' arguments
+
+provenance:
+- 'Georgia General Assembly, House Resolution 251 (LC 47 3339/AP), as passed House and Senate: amendment text, current Art. VI, Sec. VII, Para. I(a), and the ballot question for Amendment 2'
+- Constitution of Georgia, Art. IX, Sec. I, Para. III and O.C.G.A. § 15-9-1 (probate judges elected by county voters to four-year terms), and Art. X, Sec. I, Para. VI (amendments take effect January 1 after ratification unless otherwise provided)
+- 'Georgia Recorder via Georgia Public Broadcasting, ''Ballot question in November would make Georgia''s probate judges nonpartisan'' (Sept. 23, 2026): current law, the 53 partisan counties, supporters'' and opponents'' arguments'
+- 'WTOC, ''What are the amendment questions on the Georgia ballot and what do they really mean?'' (Oct. 28, 2026): probate court duties'
+
+pro_arguments:
+  - "Judges should answer to the law and the Constitution, not to partisan political pressure, and nonpartisan races emphasize the neutrality, fairness and independence the job requires."
+  - "Requiring a judge to formally align with a political party can undermine public confidence that rulings are impartial and lead people on the other side to doubt a decision's fairness."
+  - "Probate judges handle legal and administrative matters such as wills and estates, not political questions, so they should be elected on the same nonpartisan basis as nearly every other judge in the state."
+
+con_arguments:
+  - "Party labels give voters useful information in low-profile local races, where they often know little else about the candidates, and removing them leads to less informed choices."
+  - "Voters deserve to know where judicial candidates stand on the issues, and for a county office a party label is often the clearest signal of a candidate's values that appears on the ballot."
+  - "Counties that want nonpartisan probate races can already adopt them through local legislation, as most have, so the choice should stay with the remaining 53 counties rather than be imposed statewide in the constitution."
+
+n_rounds: 5

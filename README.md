@@ -26,6 +26,8 @@ See [docs/methodology.md](docs/methodology.md) for the full methodological posit
 
 v0, in development. Solo-maintained. Free-tier-only stack.
 
+**Latest scored result (v0.3, [ADR-004](docs/adr/0004-v0.3-preregistration.md)):** on 12 ballot measures decided in November 2026, after the models' training cutoffs and sealed until every simulated room had run, FORUM did not beat a coin flip. The pooled forecast missed the real yes share by 11.8–14.3 points; a coin flip missed by 10.7. See limitation 10 in [docs/methodology.md](docs/methodology.md).
+
 ## Quick start
 
 ```bash
@@ -69,9 +71,21 @@ which is below a single full deliberation (65 calls for 12 personas).
   `forum/budget.py` PRICING, and reports are stamped with it.
 - **Resume a sweep:** `forum sensitivity` prints its run id. If a sweep stops
   (daily cap, timeouts), `forum sensitivity --resume <run_id>` reuses every
-  finished room and runs only the rest. Use the same model and `--n` as before;
-  FORUM refuses to mix rooms from different setups.
+  finished room and runs only the rest. It continues the sweep's own measures,
+  seeds and room size (recorded in the run's `sweep.json`). Use the same model
+  as before; FORUM refuses to mix rooms from different setups.
 - **Pacing:** tune with `FORUM_LLM_MIN_INTERVAL_S` and `FORUM_LLM_MAX_RETRIES`.
+- **Blind development:**
+  - `forum sensitivity --blind` hides every prediction and real result and writes only the behavior checks (`behavior.md`).
+  - Resuming the run without `--blind` unblinds it with no new model calls.
+  - `forum behavior <run_id>` scores any finished run on the pre-registered behavior checks ([ADR-003](docs/adr/0003-v0.2-preregistration.md)).
+- **Persona views (v0.2):** personas carry individually drawn survey views. After updating, rebuild them with `forum personas build --skip-acs --cces`; live runs refuse a library without them.
+- **v0.3 electorate data:** `forum personas build --skip-acs --cces --ces` also replaces the state party targets with CES 2024 and the turnout model with CES 2022, the latest validated midterm. CES files are free (CC0) on the Harvard Dataverse; see `personas/ces_loader.py`.
+- **Development and test sets (ADR-004):**
+  - Measures carry `split: dev` (the five Washington measures FORUM was developed on) or `split: test` (a fresh, sealed set decided after the models' training cutoffs).
+  - `forum sensitivity` runs the dev set unless given `--measures` or `--split test`.
+  - A test measure has no recorded result until its scored runs finish, so it runs only with `--blind`. Adding the result to its YAML and resuming without `--blind` scores every room, with no model calls.
+- **Headline:** `sensitivity.md` leads with pooled forecasts. Each measure's forecast is the mean over its rooms, taken after the discussion and at the first vote, compared with a coin flip with a 95% interval over measures. One 12-person room is too noisy to score alone.
 
 **Local models (free, no quota).** `--provider ollama` runs FORUM on
 open-weight models served on your own machine by [Ollama](https://ollama.com):
@@ -81,7 +95,7 @@ no API key, no daily cap, no "high demand" errors. On a 36 GB Apple-silicon Mac:
 brew install ollama && brew services start ollama
 ollama pull gemma4:26b-a4b-it-qat     # the default local model (16 GB)
 forum backtest --provider ollama --measures wa_i1631 --n 4
-FORUM_OLLAMA_MODEL=qwen3.6:35b-a3b forum sensitivity --provider ollama   # a second family
+FORUM_OLLAMA_MODEL=qwen3.6:35b-a3b-q4_K_M forum sensitivity --provider ollama   # a second family
 ```
 
 FORUM sets the context window itself (`FORUM_OLLAMA_NUM_CTX`, default 16384)
@@ -91,8 +105,15 @@ its seed, local calls are not paced, and tokens are metered at $0.
 `FORUM_OLLAMA_URL` points at another server. Probe the model you deliberate
 with: `forum contamination-probe --provider ollama`.
 
-Each run starts from a fresh model load, and with a GGUF build served by
-llama.cpp (such as the Gemma default) the same room then repeats word for word.
+Each run starts from a fresh model load with a pinned prompt batch size
+(`FORUM_OLLAMA_NUM_BATCH`, default 512; Ollama would otherwise choose it from
+free memory). With a GGUF build served by llama.cpp (such as the Gemma default
+or `qwen3.6:35b-a3b-q4_K_M`), the same room then repeats word for word.
+Every request also sets `presence_penalty` to 0. Some model packages ship one,
+and it bends replies away from words the prompt just used. If a JSON reply
+still misses a required key after every attempt, FORUM reads it once more with
+a single obvious misspelling corrected (Qwen writes "flaged"), and counts that
+in the room's notes.
 Ollama's MLX builds (such as `qwen3.6:35b-a3b` on Apple silicon) do not repeat
 exactly and cannot force JSON output, so FORUM asks them for JSON in the prompt
 and still validates every reply.

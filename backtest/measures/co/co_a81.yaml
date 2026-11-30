@@ -1,0 +1,73 @@
+measure_id: co_a81
+title: "Colorado Amendment 81 — Law Enforcement Communication with Federal Immigration Authorities"
+year: 2026
+state: CO
+topic: immigration
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 44.7
+  no_pct: 55.3
+  passed: false
+
+result_source:
+  yes_votes: 1189668
+  no_votes: 1473804
+  status: certified
+  as_of: "2026-11-27"
+  threshold: "55% of votes cast (constitutional amendment, Colo. Const. art. V, sec. 1(4)(b))"
+  url: "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+  note: "Statewide abstract of votes cast for the November 3, 2026 general election, certified by the Secretary of State on November 27, 2026 (scanned PDF; Amendment 81 is on PDF page 47, printed page 46). The abstract marks 'Amendment 81 (FAILED)', Yes 44.67%. Figures read by OCR and checked against the page image. The SOS election-night site (Clarity ENR) returns 403 to automated requests and was not used. Subject confirmed from the Legislative Council 2026 ballot analysis: 'Law Enforcement Communication with Federal Immigration Authorities'."
+
+framing: >-
+  Colorado is considering a proposal to amend the state constitution to require
+  state and local law enforcement to make a reasonable effort to determine
+  whether a person charged with a crime is lawfully present in the United
+  States, when the charge is a crime of violence or the person has a prior
+  felony conviction. If law enforcement cannot determine that the person is
+  lawfully present, it would have to notify the U.S. Department of Homeland
+  Security within 72 hours of filing charges. Should the policy be enacted?
+
+briefing: >-
+  It would apply to peace officers, correctional officers and district
+  attorney staff once a person is formally charged, not at arrest, and before
+  any finding of guilt. It covers people charged with a crime of violence
+  (one causing serious bodily harm or death or involving a deadly weapon,
+  such as murder, assault or kidnapping) and anyone with a prior felony
+  conviction, however old, charged with any offense, even a traffic
+  violation. Under current law, Colorado law enforcement may help enforce
+  federal criminal law but is limited in civil immigration enforcement, and
+  state and local employees may not share certain nonpublic personal
+  information with immigration authorities without a court order, judicial
+  warrant or federal requirement. No federal or state law requires notifying
+  immigration authorities when an unlawfully present person is charged, and
+  local governments set their own cooperation policies. Fiscal staff
+  estimate first-year state costs of $50,000 for the Department of Revenue
+  and $10,000 for the Department of Natural Resources for computer updates,
+  paid from the General Fund, plus added workload for local agencies, mostly
+  district attorney offices. Supporters argue it ensures violent and repeat
+  offenders living here unlawfully are reported to federal authorities under
+  one statewide standard; opponents argue it reports people before any
+  finding of guilt, invites profiling through vague terms, and deters
+  immigrants from cooperating with police.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'Colorado Legislative Council ballot information booklet: summary, current law, fiscal impact, and the arguments for and against'
+
+provenance:
+- 'Colorado Legislative Council, State Ballot Information Booklet (Blue Book), Amendment 81: Law Enforcement Communication with Federal Immigration Authorities (summary and analysis, current law, arguments for and against, fiscal impact)'
+
+pro_arguments:
+  - "People living in the country unlawfully who are charged with violent crimes or who are repeat offenders should be reported to federal immigration authorities, who can take further action, including removal from the country."
+  - "The requirement reaches only people charged with crimes of violence or with prior felony convictions, improving coordination on threats to public safety without targeting immigrants who are otherwise law-abiding and contribute to society."
+  - "One statewide standard would replace varying local policies, making cooperation with federal immigration authorities consistent across jurisdictions and helping the justice system work efficiently."
+
+con_arguments:
+  - "Reporting people to immigration authorities when they are only charged, before a court decides guilt, undermines due process and the presumption of innocence and can bring consequences as severe as deportation before a fair trial."
+  - "Undefined terms such as 'reasonable effort' and 'lawful presence' leave officers to decide whom to check, possibly based on language or appearance, and lawfully present people who cannot prove their status within 72 hours could be swept up."
+  - "Fear of immigration consequences would erode trust between law enforcement and the communities they serve, discouraging people from reporting crimes, cooperating with investigations or seeking help."
+
+n_rounds: 5

@@ -24,7 +24,11 @@ Population pipeline (ADR-002; methodology §3):
    state's own party balance (CCES). Uncalibrated, a Washington pool came out
    more Republican than Democratic.
 6. **Issue priors**: ANES + CCES cross-tabs for (party x education x age),
-   blended by cell size.
+   blended by cell size (the v0.1 scalars, kept for the v0.1-item baseline).
+7. **Attitudes** (v0.2, ADR-003): each persona draws its own views on the
+   personas/items.py concepts from its cell's weighted answer shares, using
+   stable_hash draws that never touch the sampling generator, so the same seed
+   still gives the same people.
 """
 
 from __future__ import annotations
@@ -36,11 +40,25 @@ from collections import defaultdict
 import duckdb
 import numpy as np
 
-from personas.db import get_source_versions
+from personas.db import get_item_priors_versions, get_source_versions
+from personas.items import (
+    ATTITUDE_ITEMS_VERSION,
+    IDEOLOGY_ITEM,
+    IDEOLOGY_LEVELS,
+    IDEOLOGY_SOURCE,
+    LEVELS,
+    MIN_CELL_RESPONDENTS,
+    TOPICS,
+    choose_level,
+    concepts_for,
+    unit_draw,
+)
 from personas.schema import (
     STATEWIDE_PUMA,
+    Attitude,
     DemographicSkeleton,
     IssuePriors,
+    ItemShare,
     Persona,
     PopulationSpec,
 )
@@ -359,6 +377,116 @@ def _lookup_priors(
     )
 
 
+# ---------- attitudes (v0.2, ADR-003) ----------
+
+ItemTable = dict[tuple[str, str, str, str, str], tuple[dict[str, float], int]]
+
+
+def load_item_table(con: duckdb.DuckDBPyConnection) -> ItemTable:
+    """item_priors keyed by (item, source, party, education, age_band).
+
+    Empty when the library holds no items, or items built with another
+    ATTITUDE_ITEMS_VERSION; personas then get no attitudes, and live runs
+    refuse them (require_attitudes).
+    """
+    versions = get_item_priors_versions(con)
+    if not versions or any(v != ATTITUDE_ITEMS_VERSION for v in versions.values()):
+        return {}
+    table: ItemTable = {}
+    for item, source, party, edu, age, level, share, n in con.execute(
+        "SELECT item, source, party_id, education, age_band, level, share, n FROM item_priors"
+    ).fetchall():
+        dist, _ = table.setdefault((item, source, party, edu, age), ({}, int(n)))
+        dist[level] = float(share)
+    return table
+
+
+def item_distribution(table: ItemTable, item: str, sources, party: str, edu: str,
+                      age: str) -> dict[str, float] | None:
+    """Answer distribution of one concept for a cell, blended across its
+    sources by respondent count; a thin or missing cell uses the source's
+    party-level row."""
+    parts = []
+    for src in sources:
+        cell = table.get((item, src.tag, party, edu, age))
+        if cell is None or cell[1] < MIN_CELL_RESPONDENTS:
+            cell = table.get((item, src.tag, party, "*", "*"))
+        if cell is not None:
+            parts.append(cell)
+    if not parts:
+        return None
+    total = sum(n for _, n in parts)
+    blended: dict[str, float] = defaultdict(float)
+    for dist, n in parts:
+        for level, share in dist.items():
+            blended[level] += share * n / total
+    return dict(blended)
+
+
+def _clamp(x: float) -> float:
+    return min(1.0, max(0.0, x))
+
+
+def draw_attitudes(table: ItemTable, persona_id: str, party: str, edu: str,
+                   age: str) -> tuple[tuple[Attitude, ...], tuple[ItemShare, ...]]:
+    """A persona's drawn views and its cell's answer shares (ADR-003 A3).
+
+    One number per topic is read through every concept of that topic, so the
+    views are coherent; ideology has its own number.
+    """
+    attitudes: list[Attitude] = []
+    shares: list[ItemShare] = []
+    for topic in TOPICS:
+        u = unit_draw(persona_id, topic)
+        for concept in concepts_for(topic):
+            dist = item_distribution(table, concept.id, concept.sources, party, edu, age)
+            if dist is None:
+                continue
+            attitudes.append(Attitude(topic=topic, item=concept.id,
+                                      level=choose_level(u, dist, LEVELS)))
+            shares.append(ItemShare(item=concept.id, topic=topic,
+                                    support=_clamp(dist.get("support", 0.0)),
+                                    neither=_clamp(dist.get("neither", 0.0)),
+                                    oppose=_clamp(dist.get("oppose", 0.0))))
+    ideology = item_distribution(table, IDEOLOGY_ITEM, (IDEOLOGY_SOURCE,), party, edu, age)
+    if ideology is not None:
+        attitudes.append(Attitude(
+            topic=IDEOLOGY_ITEM, item=IDEOLOGY_ITEM,
+            level=choose_level(unit_draw(persona_id, IDEOLOGY_ITEM), ideology, IDEOLOGY_LEVELS)))
+    return tuple(attitudes), tuple(shares)
+
+
+# Stand-in answer shares for stub personas (pipeline tests only, never live).
+_STUB_SUPPORT = {"dem": 0.75, "ind": 0.5, "rep": 0.3}
+_STUB_IDEOLOGY = {
+    "dem": {"very liberal": 0.2, "liberal": 0.4, "moderate": 0.3, "conservative": 0.1},
+    "ind": {"liberal": 0.2, "moderate": 0.6, "conservative": 0.2},
+    "rep": {"liberal": 0.1, "moderate": 0.3, "conservative": 0.4, "very conservative": 0.2},
+}
+
+
+def stub_attitudes(persona_id: str, party: str) -> tuple[tuple[Attitude, ...], tuple[ItemShare, ...]]:
+    """Attitudes for fabricated stub personas, from fixed party-level shares."""
+    table: ItemTable = {}
+    for topic in TOPICS:
+        for concept in concepts_for(topic):
+            for src in concept.sources:
+                p = _STUB_SUPPORT[party]
+                table[(concept.id, src.tag, party, "*", "*")] = ({"support": p, "oppose": 1 - p}, 100)
+    table[(IDEOLOGY_ITEM, IDEOLOGY_SOURCE.tag, party, "*", "*")] = (_STUB_IDEOLOGY[party], 100)
+    return draw_attitudes(table, persona_id, party, "stub", "stub")
+
+
+def require_attitudes(personas: list[Persona]) -> None:
+    """Live runs need v0.2 personas: refuse a library built without items."""
+    if any(not p.attitudes for p in personas):
+        raise RuntimeError(
+            "Persona library has no v0.2 attitude items (or items built with another "
+            f"version than {ATTITUDE_ITEMS_VERSION}). Rebuild them: "
+            "`forum personas build --skip-acs --cces`."
+        )
+
+
 def sample_personas(
     con: duckdb.DuckDBPyConnection, spec: PopulationSpec
 ) -> list[Persona]:
@@ -392,6 +520,7 @@ def sample_personas(
 
     dist = _load_party_distribution(con)
     factors = _state_party_factors(pool, indices, dist, _load_party_targets(con))
+    item_table = load_item_table(con)
 
     personas: list[Persona] = []
     for draw_index, i in enumerate(indices):
@@ -406,13 +535,18 @@ def sample_personas(
         )
         priors = _lookup_priors(con, party_id, skeleton.education, skeleton.age_band)
         pid = _persona_id(skeleton, spec.seed, source_versions, draw_index)
+        attitudes, shares = (
+            draw_attitudes(item_table, pid, party_id, skeleton.education, skeleton.age_band)
+            if item_table else ((), ())
+        )
         personas.append(
             Persona(
                 persona_id=pid,
                 demographics=skeleton,
-                priors=priors,
+                priors=priors.model_copy(update={"item_shares": shares}),
                 sampling_seed=spec.seed,
                 source_versions=source_versions,
+                attitudes=attitudes,
             )
         )
     return personas

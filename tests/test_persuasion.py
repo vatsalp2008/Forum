@@ -74,3 +74,23 @@ def test_identical_votes_give_zero_influence_and_zero_noise():
     _, rows = counterfactual_influence(llm, measure, personas, final["statements"], seed=2)
     assert all(r.mean_abs_shift == 0.0 and r.noise_floor == 0.0 for r in rows)
     assert not any(r.above_noise for r in rows)
+
+
+def test_persuasion_baseline_votes_see_exactly_what_the_real_final_votes_saw():
+    """The counterfactual is only clean if its baseline replays the real final
+    vote: same briefing, same transcript with "(you)" marks, same memory line."""
+    from backtest.measure_loader import load_measure
+    from backtest.run import _stub_personas
+    from forum.graph import first_votes, run_deliberation
+    from tests.fakes import ScriptedLLM
+
+    measure = load_measure("wa_i1631")
+    personas = _stub_personas(6, "WA", 1)
+    real = ScriptedLLM()
+    final = run_deliberation(real, measure.spec, personas, seed=1)
+    real_final_votes = real.prompts("vote")[6:]
+
+    replay = ScriptedLLM()
+    counterfactual_influence(replay, measure, personas, final["statements"], seed=1,
+                             first=first_votes(final["votes"]))
+    assert replay.prompts("vote")[:6] == real_final_votes

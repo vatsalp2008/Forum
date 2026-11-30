@@ -88,6 +88,31 @@ CREATE TABLE IF NOT EXISTS party_state_targets (
     n_respondents   INTEGER NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS item_priors (
+    -- Answer shares of the ADR-003 survey concepts (personas/items.py), weighted
+    -- and citizens-only, per (party x education x age band) cell. Rows with
+    -- education = age_band = '*' are party-level, the fallback for thin cells.
+    -- Cells with fewer than MIN_CELL_RESPONDENTS respondents are not stored.
+    item        VARCHAR NOT NULL,   -- concept id, or 'ideology'
+    source      VARCHAR NOT NULL,   -- e.g. 'cces:CC18_320a'
+    party_id    VARCHAR NOT NULL,
+    education   VARCHAR NOT NULL,
+    age_band    VARCHAR NOT NULL,
+    level       VARCHAR NOT NULL,
+    share       DOUBLE  NOT NULL,
+    n           INTEGER NOT NULL,   -- respondents with a valid answer in the cell
+    PRIMARY KEY (item, source, party_id, education, age_band, level)
+);
+
+CREATE TABLE IF NOT EXISTS item_priors_meta (
+    -- Which ATTITUDE_ITEMS_VERSION each survey's item rows were built with.
+    -- Kept out of source_versions on purpose: persona ids hash those, and the
+    -- v0.2 before/after comparison needs the same people as v0.1 (ADR-003).
+    survey      VARCHAR PRIMARY KEY,
+    version     VARCHAR NOT NULL,
+    built_at    TIMESTAMP NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS source_versions (
     source_name   VARCHAR PRIMARY KEY,
     version       VARCHAR NOT NULL,
@@ -136,6 +161,36 @@ def record_source_version(
         """,
         [source_name, version, now],
     )
+
+
+def write_item_priors(con: duckdb.DuckDBPyConnection, survey: str, rows: list[dict]) -> int:
+    """Replace one survey's item_priors rows and record the items version."""
+    from datetime import UTC, datetime
+
+    import pandas as pd
+
+    from personas.items import ATTITUDE_ITEMS_VERSION
+
+    con.execute("DELETE FROM item_priors WHERE source LIKE ?", [f"{survey}:%"])
+    if rows:
+        frame = pd.DataFrame(rows)
+        con.register("item_rows", frame)
+        cols = ", ".join(frame.columns)
+        con.execute(f"INSERT INTO item_priors ({cols}) SELECT {cols} FROM item_rows")
+        con.unregister("item_rows")
+    con.execute(
+        """
+        INSERT INTO item_priors_meta(survey, version, built_at) VALUES (?, ?, ?)
+        ON CONFLICT (survey) DO UPDATE SET version = excluded.version, built_at = excluded.built_at
+        """,
+        [survey, ATTITUDE_ITEMS_VERSION, datetime.now(UTC)],
+    )
+    return len(rows)
+
+
+def get_item_priors_versions(con: duckdb.DuckDBPyConnection) -> dict[str, str]:
+    rows = con.execute("SELECT survey, version FROM item_priors_meta").fetchall()
+    return {survey: version for survey, version in rows}
 
 
 def get_source_versions(con: duckdb.DuckDBPyConnection) -> dict[str, str]:

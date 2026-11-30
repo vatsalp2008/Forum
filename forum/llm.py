@@ -18,6 +18,7 @@ without any API key.
 
 from __future__ import annotations
 
+import difflib
 import json
 import logging
 import os
@@ -73,6 +74,19 @@ DEFAULT_OLLAMA_URL = "http://localhost:11434"
 # transcript, so FORUM always sets the window (FORUM_OLLAMA_NUM_CTX) and refuses
 # a prompt estimated above OLLAMA_CONTEXT_FILL of it rather than let it be cut.
 DEFAULT_OLLAMA_NUM_CTX = 16384
+# Ollama otherwise picks the prompt batch size itself from the memory free when
+# the model loads (1024 normally, 512 under memory pressure), and the batch size
+# changes the floating-point order: the same seeded room then gives different
+# text. FORUM pins it (FORUM_OLLAMA_NUM_BATCH) so a room repeats exactly.
+DEFAULT_OLLAMA_NUM_BATCH = 512
+# Some model packages ship a presence penalty (qwen3.6:35b-a3b-q4_K_M: 1.5).
+# llama.cpp applies it over the end of the prompt too, so it pushes the reply
+# away from the words the prompt just asked for: that model wrote the critic's
+# required key as "flaged" on every attempt, and the same penalty would nudge
+# a stance away from the ballot scale's own anchors (0.0, 0.5, 1.0). FORUM
+# sends 0 on every request; that is already Ollama's default for models that
+# ship no penalty (gemma4:26b-a4b-it-qat), so their replies don't change.
+OLLAMA_PRESENCE_PENALTY = 0.0
 OLLAMA_CONTEXT_FILL = 0.8
 OLLAMA_MAX_OUTPUT_TOKENS = 2048   # a runaway reply is cut here and treated as unusable
 DEFAULT_OLLAMA_TIMEOUT_S = 600.0  # the first call loads the model into memory
@@ -84,6 +98,13 @@ PROVIDER_OLLAMA = "ollama"
 # A seeded local model repeats an unusable reply exactly, so a retry after one
 # shifts the seed by this much (still deterministic).
 UNUSABLE_RETRY_SEED_STEP = 7_919
+# At temperature 0 decoding is greedy and ignores the seed, so a shifted seed
+# repeats the same unusable reply. A retry of such a call samples instead, at
+# the moderator's temperature (the other neutral role). Measured: the qwen3.6
+# fact-checker reasoned inside its JSON note past the output cap on all five
+# seeds of one statement (2026-11-29, ADR-004 deviation log). Only a call that
+# already failed is affected, so every reply that used to succeed is unchanged.
+UNUSABLE_RETRY_TEMPERATURE = 0.4
 
 log = logging.getLogger(__name__)
 
@@ -160,6 +181,45 @@ def json_bool(value: Any) -> bool:
 
 
 JSON_ATTEMPTS = 2
+# How alike a reply's key must be to a required key to count as its misspelling
+# (difflib ratio: "flaged" vs "flagged" is 0.92; "stance" vs "confidence" 0.5).
+KEY_REPAIR_MIN_RATIO = 0.8
+_UNREAD = object()
+
+
+def _rename_misspelled_key(obj: dict, missing: str) -> dict | None:
+    """A copy of `obj` with its one near-miss of `missing` renamed, else None."""
+    near = [
+        k for k in obj
+        if isinstance(k, str) and k != missing
+        and difflib.SequenceMatcher(None, k.lower(), missing.lower()).ratio()
+        >= KEY_REPAIR_MIN_RATIO
+    ]
+    if len(near) != 1:
+        return None   # no candidate, or an ambiguous one: don't guess
+    fixed = dict(obj)
+    fixed[missing] = fixed.pop(near[0])
+    return fixed
+
+
+def _parse_with_repaired_keys(obj: dict, parse: Callable[[dict], Any]) -> Any:
+    """`parse(obj)` after renaming misspelled required keys, or _UNREAD.
+
+    Only a missing key is repaired: a bad value (a stance of "high") is still
+    unusable, and so is a key with no single near-miss in the reply.
+    """
+    for _ in range(len(obj) + 1):
+        try:
+            return parse(obj)
+        except KeyError as e:
+            missing = e.args[0] if e.args else None
+            fixed = _rename_misspelled_key(obj, missing) if isinstance(missing, str) else None
+            if fixed is None:
+                return _UNREAD
+            obj = fixed
+        except (ValueError, TypeError):
+            return _UNREAD
+    return _UNREAD
 
 
 def generate_json(
@@ -181,8 +241,15 @@ def generate_json(
     Never substitutes a default: a neutral 0.5 vote or a "not flagged" fact
     check would put fabricated data into a live run, so the second unusable
     reply raises LLMError and the run aborts (like any other failed call).
+
+    One last read comes first: if the final reply misses a required key but
+    holds exactly one near-miss of it (qwen3.6:35b-a3b-q4_K_M wrote "flaged"
+    at temperature 0, so the retry repeated it), the model's own answer is read
+    under the corrected key and counted in `llm.repaired_replies`. This runs
+    only when every attempt failed, so a call that used to succeed is unchanged.
     """
     text = ""
+    obj = None
     for attempt in range(JSON_ATTEMPTS):
         resp = llm.generate(
             model=model,
@@ -200,6 +267,13 @@ def generate_json(
             return parse(obj) if parse is not None else obj
         except (KeyError, ValueError, TypeError):
             continue
+    if obj is not None and parse is not None:
+        value = _parse_with_repaired_keys(obj, parse)
+        if value is not _UNREAD:
+            llm.repaired_replies = getattr(llm, "repaired_replies", 0) + 1
+            log.warning("%s: read a reply with a misspelled JSON key repaired: %r",
+                        model, text[:200])
+            return value
     raise LLMError(
         f"unusable JSON reply from {model!r} after {JSON_ATTEMPTS} attempts: {text[:200]!r}"
     )
@@ -348,6 +422,7 @@ class _LLMBase:
         self.citizen_model = citizen_model
         self.moderator_model = moderator_model
         self.critic_model = critic_model
+        self.repaired_replies = 0   # read with a misspelled key fixed (generate_json)
         # Fail before any call on a model the cost meter can't price (e.g. a
         # typo in FORUM_GEMINI_MODEL), rather than after the first one.
         unknown = sorted({citizen_model, moderator_model, critic_model} - PRICING.keys())
@@ -411,11 +486,12 @@ class _LLMBase:
         last_err: Exception | None = None
         text, in_tok, out_tok = "", 0, 0
         call_seed = seed
+        call_temperature = temperature
         for attempt in range(self.max_retries):
             self._throttle()
             try:
                 text, in_tok, out_tok = self._raw_generate(
-                    model, system, user, json_mode, temperature, seed=call_seed
+                    model, system, user, json_mode, call_temperature, seed=call_seed
                 )
                 last_err = None
                 break
@@ -424,8 +500,11 @@ class _LLMBase:
                 # Don't burn retries on a permanent client error (400/401/403/404).
                 if not _is_retryable(e) or attempt == self.max_retries - 1:
                     break
-                if isinstance(e, UnusableReplyError) and seed is not None:
-                    call_seed = seed + UNUSABLE_RETRY_SEED_STEP * (attempt + 1)
+                if isinstance(e, UnusableReplyError):
+                    if seed is not None:
+                        call_seed = seed + UNUSABLE_RETRY_SEED_STEP * (attempt + 1)
+                    if temperature <= 0:
+                        call_temperature = UNUSABLE_RETRY_TEMPERATURE
                 # Honor a server-suggested retry delay (rate limits carry one);
                 # otherwise exponential backoff. Free-tier limits need seconds.
                 suggested = _retry_delay_seconds(e)
@@ -564,6 +643,7 @@ class OllamaLLMClient(_LLMBase):
         kw.setdefault("min_interval_s", float(os.environ.get("FORUM_LLM_MIN_INTERVAL_S", 0.0)))
         self.base_url = os.environ.get("FORUM_OLLAMA_URL", DEFAULT_OLLAMA_URL).rstrip("/")
         self.num_ctx = int(os.environ.get("FORUM_OLLAMA_NUM_CTX", DEFAULT_OLLAMA_NUM_CTX))
+        self.num_batch = int(os.environ.get("FORUM_OLLAMA_NUM_BATCH", DEFAULT_OLLAMA_NUM_BATCH))
         self._thinking_models: set[str] = set()
         self._no_structured_output: set[str] = set()
         super().__init__(meter, stub=stub, api_key=None, **kw)
@@ -628,6 +708,8 @@ class OllamaLLMClient(_LLMBase):
         options: dict[str, Any] = {
             "temperature": temperature,
             "num_ctx": self.num_ctx,
+            "num_batch": self.num_batch,
+            "presence_penalty": OLLAMA_PRESENCE_PENALTY,
             "num_predict": OLLAMA_MAX_OUTPUT_TOKENS,
         }
         if seed is not None:

@@ -111,10 +111,59 @@ def test_vote_wrapped_in_prose_is_read_correctly():
 ])
 def test_fact_check_reads_quoted_booleans_and_fences(critic_text, flagged):
     final = _deliberate(_Fake(critic_text=critic_text))
-    citizen = [s for s in final["statements"] if s.speaker_id != "moderator"]
+    citizen = [s for s in final["statements"] if s.speaker_id not in ("moderator", "moderator-summary")]
     assert citizen and all(s.flagged_by_critic is flagged for s in citizen)
 
 
 def test_unreadable_fact_check_stops_the_room_instead_of_passing_the_statement():
     with pytest.raises(LLMError):
         _deliberate(_Fake(critic_text="Looks accurate to me."))
+
+
+# ---- A misspelled required key, read only after every attempt failed ----
+
+def _fact_check(obj):
+    from forum.graph import _parse_fact_check
+    return _parse_fact_check(obj)
+
+
+def test_a_misspelled_key_is_read_only_after_every_attempt_failed():
+    # qwen3.6:35b-a3b-q4_K_M at temperature 0: the retry repeats the typo.
+    llm = _Replies('{"flaged": false, "note": ""}', '{"flaged": false, "note": ""}')
+    assert generate_json(llm, model="m", system="s", user="u", seed=11,
+                         parse=_fact_check) == (False, None)
+    assert llm.seeds == [11, 12]            # both attempts were made first
+    assert llm.repaired_replies == 1        # and the repair is counted
+
+
+def test_a_usable_retry_wins_and_nothing_is_repaired():
+    llm = _Replies('{"flaged": true, "note": "x"}', '{"flagged": false, "note": ""}')
+    assert generate_json(llm, model="m", system="s", user="u", seed=1,
+                         parse=_fact_check) == (False, None)
+    assert getattr(llm, "repaired_replies", 0) == 0
+
+
+@pytest.mark.parametrize("reply", [
+    '{"flagd": false, "flaged": true}',      # two near-misses: don't guess between them
+    '{"verdict": false, "note": ""}',        # nothing close to "flagged"
+])
+def test_an_ambiguous_or_distant_key_is_never_guessed(reply):
+    with pytest.raises(LLMError):
+        generate_json(_Replies(reply, reply), model="m", system="s", user="u", seed=1,
+                      parse=_fact_check)
+
+
+def test_a_repaired_key_with_an_unusable_value_is_still_unusable():
+    reply = '{"stnce": "high", "confidence": 0.5}'
+    with pytest.raises(LLMError):
+        generate_json(_Replies(reply, reply), model="m", system="s", user="u", seed=1,
+                      parse=lambda o: float(o["stance"]))
+
+
+def test_a_room_whose_critic_misspells_its_key_finishes_and_counts_the_repairs():
+    llm = _Fake(critic_text='{"flaged": false, "note": ""}')
+    final = _deliberate(llm)
+    citizen = [s for s in final["statements"] if s.speaker_id not in ("moderator", "moderator-summary")]
+    assert citizen and not any(s.flagged_by_critic for s in citizen)
+    assert llm.repaired_replies == len(citizen)    # one per fact check
+    assert sum(role == "critic" for role, _, _ in llm.calls) == 2 * len(citizen)

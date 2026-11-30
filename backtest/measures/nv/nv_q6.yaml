@@ -1,0 +1,74 @@
+measure_id: nv_q6
+title: "Nevada Question 6 — Constitutional Right to Abortion"
+year: 2026
+state: NV
+topic: abortion
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 63.6
+  no_pct: 36.4
+  passed: true
+
+result_source:
+  yes_votes: 678152
+  no_votes: 388571
+  status: unofficial
+  as_of: "2026-11-13T23:36:19Z"
+  threshold: "simple majority at two successive general elections (Nev. Const. art. 19, sec. 2(4)); 2026 is the second vote"
+  url: "https://web.archive.org/web/20261115094141/https://silverstateelection.nv.gov/data/v2/elections/2a6d1aef-f8eb-424f-9130-ac9bdc2cced5/objects/071af879cc52991877f6f77c5ab94587c62f087c530faae45adb03d8d6e790c1.json"
+  note: "The Nevada SOS results site (silverstateelection.nv.gov) and nvsos.gov are behind Incapsula bot protection, so these come from an Internet Archive capture of the SOS results data feed: release generated 2026-11-13 23:36 UTC (manifest sequence 90, captured Nov. 15), resultsStatus 'Unofficial', 'Statewide Ballot Question No. 6' (fundamental right to an abortion), 17 of 17 counties; the county figures sum to these totals. No later capture with results exists, so the Supreme Court canvass (fourth Tuesday of November, Nov. 24, 2026) is not reflected and certified totals may differ slightly. The feed does not declare an outcome; passed is from the majority rule."
+
+framing: >-
+  Nevada is considering a proposal to amend the state constitution to
+  establish a fundamental right to an abortion performed by a qualified health
+  care practitioner until fetal viability, and at any point in pregnancy when
+  needed to protect the life or health of the pregnant patient. State and
+  local governments could limit the right only through the least restrictive
+  means of protecting the patient's life or health consistent with clinical
+  standards, and after viability abortion could be regulated except where it
+  is needed to protect the patient's life or health. Should the policy be
+  enacted?
+
+briefing: >-
+  Under current state law, abortion is legal within 24 weeks of the start of
+  pregnancy; later, it is allowed only if a physician reasonably believes it
+  necessary to preserve the patient's life or health, and only in a licensed
+  hospital. The constitutional right would apply to all individuals, not only
+  Nevadans. Fetal viability would be the point when, in the professional
+  judgment of the patient's treating practitioner, the fetus has a
+  significant likelihood of surviving outside the uterus without
+  extraordinary medical measures. A government limit would serve a compelling
+  state interest only if it were the least restrictive way to protect or
+  improve the patient's life or health, following clinical standards of
+  practice. The amendment would not require anyone to have an abortion. A no
+  vote would leave the constitution unchanged and would not affect abortion's
+  legal status under existing statute. Legislative fiscal analysts say the
+  financial effect cannot be determined, since it is unknown which existing
+  laws, if any, would need revising. It would take effect in late November,
+  once the statewide vote is canvassed. Supporters argue it keeps abortion
+  decisions with women and their doctors and protects access permanently, no
+  matter who holds office; opponents argue it is unnecessary under current
+  law, lacks clear limits, and could bring costly lawsuits and
+  taxpayer-funded abortions.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'Nevada statewide ballot question materials: explanation, digest, the arguments and rebuttals for and against, and the Legislative Counsel Bureau fiscal note'
+
+provenance:
+- Nevada Secretary of State statewide ballot question materials, State Question No. 6 (ballot question, explanation and digest, arguments and rebuttals for and against, Legislative Counsel Bureau fiscal note), as printed in the Clark County Election Department's All Ballot Questions booklet for the general election
+
+pro_arguments:
+  - "Decisions about abortion should be left to women and their doctors, who pledge to act in their patients' best interests, rather than to politicians who are never better qualified to make personal health care decisions."
+  - "It ensures doctors never risk jail time for treating the patient in front of them, unlike in states with strict bans, where a woman suffering a miscarriage had to be put on a breathing machine before doctors could legally help her."
+  - "It adds a permanent layer of protection so that, no matter who holds office in the state, strict abortion bans like those in other states can never become law in Nevada."
+
+con_arguments:
+  - "It is unnecessary because abortion is already legal in Nevada up to 24 weeks, and later to protect the woman's life or health, under a clear law that only the voters can change."
+  - "It sets no bright-line rule on when abortion is legal, could allow abortions through all nine months of pregnancy, and might not stop non-doctors from performing them outside a hospital, stripping out rules that keep women safe."
+  - "Its fiscal impact cannot be determined, and its unclear terms would invite costly lawsuits that put courts in charge of private medical decisions and could force taxpayers to pay for abortions."
+
+n_rounds: 5

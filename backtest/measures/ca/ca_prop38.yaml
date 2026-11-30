@@ -1,0 +1,77 @@
+measure_id: ca_prop38
+title: "California Proposition 38 — Bonds for Immunology and Immunotherapy Medical Research"
+year: 2026
+state: CA
+topic: healthcare
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 53.9
+  no_pct: 46.1
+  passed: true
+
+result_source:
+  yes_votes: 6946045
+  no_votes: 5938223
+  status: unofficial
+  as_of: "2026-11-27T12:37-08:00"
+  threshold: "simple majority (Cal. Const. art. II, sec. 10(a))"
+  url: "https://api.sos.ca.gov/returns/ballot-measures"
+  note: "California SOS statewide results feed, Proposition 38 ('Authorizes Bonds For Immunology Medical Research. Initiative Statute.'), last updated November 27, 2026, 12:37 p.m. PT; counting continues until the SOS certifies the Statement of Vote. The SOS results page (electionresults.sos.ca.gov) is behind Incapsula bot protection, so the numbers come from the SOS JSON feed behind that page. The feed does not declare an outcome; passed is from the simple-majority rule."
+
+framing: >-
+  California is considering a policy that would authorize the state to borrow
+  $8.4 billion by selling bonds for medical research in immunology and
+  immunotherapy, which develops treatments that use the body's immune system
+  to fight disease. About half of the money would go to a single nonprofit
+  research institute affiliated with the University of California and the
+  other half to competitive grants for California universities and nonprofit
+  research institutions, and repaying the bonds would cost the state an
+  estimated $500 million to $600 million a year for about 20 years. Should the
+  policy be enacted?
+
+briefing: >-
+  Companies and federal agencies fund most medical research, and California
+  voters previously authorized $8.5 billion in state bonds for stem cell
+  research. The proposal's $8.4 billion in general obligation bonds would be
+  repaid from the General Fund. About half would go to one nonprofit institute
+  affiliated with the University of California, chosen by the state Department
+  of Public Health. A council of seven UC campuses and 10 to 15 other
+  California universities and nonprofit research institutions would award the
+  rest as competitive grants among its members. At least $4.2 billion must go
+  to research on cancer, heart disease and Alzheimer's disease. The state
+  would receive 10 percent of any revenue from resulting discoveries until the
+  bonds and interest are repaid, and resulting treatments sold in California
+  would generally carry a 20 percent discount. The Legislative Analyst
+  estimates repayment costs of $500 million to $600 million a year for about
+  20 years, about a quarter of 1 percent of the General Fund budget; discovery
+  revenue is uncertain and could take decades to offset them. Supporters argue
+  it would speed cures for cancer, Alzheimer's and other diseases, offset
+  federal research cuts and pay for itself; opponents argue it locks taxpayers
+  into decades of debt for one field of science chosen at the ballot box, on a
+  speculative promise of payback.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'California Official Voter Information Guide: the Attorney General''s title and summary, and the Legislative Analyst''s analysis and fiscal estimate'
+- 'California Official Voter Information Guide: the official arguments for and against, with rebuttals'
+- The text of the proposed law
+
+provenance:
+- California Official Voter Information Guide, Proposition 38 (Attorney General's official title and summary; Legislative Analyst's analysis and fiscal effects)
+- California Official Voter Information Guide, Proposition 38 (official argument in favor, argument against, and rebuttals)
+- California Official Voter Information Guide, Proposition 38 (text of proposed law)
+
+pro_arguments:
+  - "Breakthrough immunotherapies are already curing some cancers, such as melanoma, lung cancer and leukemia, and dedicated funding would speed treatments and cures for cancer, heart disease, Alzheimer's, Parkinson's and other diseases that touch nearly every family."
+  - "Federal research funding cuts and uncertainty are disrupting work at universities and research institutes, and the bonds would give California's nonprofit researchers a stable source of funding while creating tens of thousands of good-paying jobs."
+  - "It is designed to pay for itself with no net cost to taxpayers, because 10 percent of licensing revenue returns to the state, and it guarantees California patients a 20 percent discount, caps administration at 2 percent and requires independent audits."
+
+con_arguments:
+  - "Borrowing is the wrong way to fund research, because unlike roads or schools its benefits are unpredictable and can take decades to reach patients, yet taxpayers would be committed to roughly $500 million a year in debt payments for about two decades."
+  - "Ballot measures that earmark billions for selected diseases favor the most visible causes over the greatest scientific opportunities and public health needs, so research priorities should be set by expert review and the normal budget process."
+  - "The promise that it will pay for itself is speculative, because universities rarely bring therapies to market on their own, and the financial rewards of publicly funded research generally go to private companies rather than back to the state treasury."
+
+n_rounds: 5

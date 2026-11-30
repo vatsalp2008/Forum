@@ -39,7 +39,7 @@ RUNS_DIR = Path("backtest/runs")
 class ContaminationResult:
     measure_id: str
     seed: int
-    actual_yes_pct: float
+    actual_yes_pct: float | None    # None for a sealed test measure (ADR-004)
     model_knows: bool
     model_yes_pct: float | None
     model_confidence: float
@@ -47,12 +47,16 @@ class ContaminationResult:
 
     @property
     def recall_error(self) -> float | None:
-        if self.model_knows and self.model_yes_pct is not None:
+        if self.model_knows and self.model_yes_pct is not None and self.actual_yes_pct is not None:
             return abs(self.model_yes_pct - self.actual_yes_pct)
         return None
 
     @property
     def flag(self) -> str:
+        claims = self.model_knows and self.model_yes_pct is not None
+        if claims and self.actual_yes_pct is None:
+            # A sealed measure: the claim is scored once the result is recorded.
+            return "CLAIMS"
         e = self.recall_error
         if e is None:
             return "NONE"
@@ -169,9 +173,10 @@ def render_contamination_report(
     for r in results:
         my = f"{r.model_yes_pct:.1f}%" if r.model_yes_pct is not None else "—"
         re_ = f"{r.recall_error:.1f}" if r.recall_error is not None else "—"
+        actual = "sealed" if r.actual_yes_pct is None else f"{r.actual_yes_pct:.1f}%"
         lines.append(
             f"| {r.measure_id} | {r.seed} | {'yes' if r.model_knows else 'no'} "
-            f"| {my} | {r.actual_yes_pct:.1f}% | {re_} | {r.model_confidence:.2f} | {r.flag} |"
+            f"| {my} | {actual} | {re_} | {r.model_confidence:.2f} | {r.flag} |"
         )
     lines += [
         "",
@@ -183,5 +188,7 @@ def render_contamination_report(
         "- **MODERATE** (knows, ≤ 15 pts): partial prior knowledge; interpret with caution.",
         "- **LOW** (knows but > 15 pts off): claims recall but misremembers; weak signal.",
         "- **NONE** (declines to claim knowledge): cleanest case for a valid backtest.",
+        "- **CLAIMS** (a sealed test measure whose result isn't recorded yet): the model",
+        "  claims to know the outcome. Its claim is scored once the result is recorded.",
     ]
     return "\n".join(lines)

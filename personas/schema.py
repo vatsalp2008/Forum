@@ -56,12 +56,27 @@ class DemographicSkeleton(BaseModel):
     state: str  # 2-letter state code
 
 
-class IssuePriors(BaseModel):
-    """Issue-position priors derived from ANES cross-tabs.
+class ItemShare(BaseModel):
+    """Answer distribution of one survey concept in the persona's cell
+    (party x education x age band), weighted and citizens-only (ADR-003).
+    Used for the matched-items prior-only baseline, never shown to agents."""
 
-    Each value is a probability in [0, 1] of the corresponding stance.
-    Conditioned on (party_id x education x age_band) — the canonical ANES
-    coarsening that maintains adequate cell sizes.
+    model_config = {"frozen": True}
+
+    item: str
+    topic: str
+    support: float = Field(ge=0.0, le=1.0)
+    neither: float = Field(ge=0.0, le=1.0)
+    oppose: float = Field(ge=0.0, le=1.0)
+
+
+class IssuePriors(BaseModel):
+    """Issue-position priors derived from ANES + CCES cross-tabs.
+
+    The four scalar fields are the v0.1 cell averages, kept for the v0.1-item
+    prior-only baseline; v0.2 no longer shows them to agents. item_shares holds
+    the ADR-003 concepts' cell distributions. Conditioned on (party_id x
+    education x age_band), the coarsening that keeps cells adequately sized.
     """
 
     model_config = {"frozen": True}
@@ -71,6 +86,18 @@ class IssuePriors(BaseModel):
     p_gun_restriction_support: float = Field(ge=0.0, le=1.0)
     p_tax_on_rich_support: float = Field(ge=0.0, le=1.0)
     ideology_score: float = Field(ge=-1.0, le=1.0)  # -1 liberal, +1 conservative
+    item_shares: tuple[ItemShare, ...] = ()
+
+
+class Attitude(BaseModel):
+    """One view a persona holds: an ADR-003 concept (or its ideology) and the
+    answer level it drew, e.g. ("firearms", "assault_rifle_ban", "oppose")."""
+
+    model_config = {"frozen": True}
+
+    topic: str
+    item: str
+    level: str
 
 
 class Persona(BaseModel):
@@ -83,6 +110,9 @@ class Persona(BaseModel):
     priors: IssuePriors
     sampling_seed: int
     source_versions: dict[str, str]  # e.g., {"acs": "5yr_2018_2022", "anes": "2020_ts"}
+    # Drawn individual views (ADR-003). Empty for libraries built before v0.2;
+    # live runs refuse such personas.
+    attitudes: tuple[Attitude, ...] = ()
 
 
 class PopulationSpec(BaseModel):

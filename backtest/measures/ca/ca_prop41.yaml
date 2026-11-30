@@ -1,0 +1,77 @@
+measure_id: ca_prop41
+title: "California Proposition 41 — Prohibits New State Taxes Excluded from the Spending Limit; Requires Special-Tax Audits"
+year: 2026
+state: CA
+topic: taxes
+split: test
+
+# Official result, recorded after the scored runs finished (ADR-004 A3).
+ground_truth:
+  yes_pct: 44.7
+  no_pct: 55.3
+  passed: false
+
+result_source:
+  yes_votes: 5766490
+  no_votes: 7121789
+  status: unofficial
+  as_of: "2026-11-27T12:37-08:00"
+  threshold: "simple majority (Cal. Const. art. XVIII, sec. 4)"
+  url: "https://api.sos.ca.gov/returns/ballot-measures"
+  note: "California SOS statewide results feed, Proposition 41 ('Prohibits New State Taxes That Exclude Revenues From State Spending Limit. Requires Audits For New State Special Taxes. Initiative Constitutional Amendment.'), last updated November 27, 2026, 12:37 p.m. PT; counting continues until the SOS certifies the Statement of Vote. The SOS results page (electionresults.sos.ca.gov) is behind Incapsula bot protection, so the numbers come from the SOS JSON feed behind that page. The feed does not declare an outcome; passed is from the simple-majority rule. Conflicting Proposition 40 is also below 50% in the same feed (48.0% yes)."
+
+framing: >-
+  California is considering a policy that would amend the state constitution
+  to prohibit any new state tax whose revenue is excluded from the
+  constitutional limit on how much the state may spend each year. It would
+  also require the independent State Auditor to audit the programs a special
+  tax (a tax dedicated to a specific purpose) would fund, both before a
+  special tax proposed by citizen initiative reaches the ballot and every four
+  years after any new or increased special tax is enacted. Should the policy
+  be enacted?
+
+briefing: >-
+  The state constitution caps the tax revenue the state may spend each year,
+  with exclusions such as infrastructure. This proposal would prohibit any
+  state tax enacted or taking effect on or after January 1 of the year it goes
+  before voters if its revenue is excluded from that cap. Once backers of a
+  special-tax initiative gather a quarter of the needed signatures, the
+  independent State Auditor would audit the programs it would fund, including
+  ways to cut costs 10 percent a year, with a summary in the voter guide if it
+  qualifies. Programs funded by special taxes created or raised since that
+  date would be audited every four years. A separate initiative on the same
+  ballot would levy a one-time 5 percent tax on residents worth over $1
+  billion, mostly for health care, with revenue excluded from the cap; this
+  measure declares conflicting measures void if it gets more yes votes. The
+  Legislative Analyst expects audit costs in the low millions of dollars a
+  year, mostly paid from new tax revenue, and an unknown net fiscal effect.
+  Supporters argue public audits would show voters whether programs work
+  before they pay more and keep new taxes under the cap; opponents argue it is
+  really a device to cancel the one-time tax on billionaires and the health
+  care money it would raise.
+
+# Shown to the moderator (as attributable kinds of sources), so it carries no bill
+# numbers, names or dates. The exact citations are in `provenance`, which no agent sees.
+briefing_sources:
+- 'California Official Voter Information Guide: the Attorney General''s title and summary, and the Legislative Analyst''s analysis and fiscal estimate'
+- 'California Official Voter Information Guide: the official arguments for and against, with rebuttals'
+- The text of the proposed law
+- The voter guide's summary and analysis of the separate one-time tax measure on the same ballot
+
+provenance:
+- California Official Voter Information Guide, Proposition 41 (Attorney General's official title and summary; Legislative Analyst's analysis and fiscal effects)
+- California Official Voter Information Guide, Proposition 41 (official argument in favor, argument against, and rebuttals)
+- California Official Voter Information Guide, Proposition 41 (text of proposed law)
+- California Official Voter Information Guide, Proposition 40 (Attorney General's summary and Legislative Analyst's analysis; used only to describe the conflicting measure)
+
+pro_arguments:
+  - "Billions of tax dollars have gone into programs like homelessness efforts with too little to show for it, and independent public audits would track spending, expose waste and fraud, and recommend how to make programs work."
+  - "Before voting on a new tax, voters deserve independent information, printed in the voter guide, on how the programs it would fund are run and whether they really need more money."
+  - "Californians already pay some of the highest taxes in the nation, and the measure raises no taxes while keeping every new tax under the spending limit voters set, including its requirement that excess revenue be refunded to taxpayers."
+
+con_arguments:
+  - "The audit language is a smoke screen, because the measure was written specifically to cancel the separate one-time tax on billionaires on the same ballot and to make any billionaire tax impossible to enforce."
+  - "Canceling that tax would take away the money California needs to replace federal health care cuts, leaving millions of working families facing hospital closures, coverage losses and higher health care costs."
+  - "The measure is funded by billionaires who have long avoided taxes through loopholes and tax breaks and would rather working people pay more than contribute a modest one-time share of their extreme wealth."
+
+n_rounds: 5
