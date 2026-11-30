@@ -1,3 +1,4 @@
 {
+  "gemma4:26b-a4b-it-qat | NVIDIA H200": "015f5820bcdb99827c7749c92ba4d9a5cbbc4b97e697de358e2d51f60c26c23f",
   "qwen3.6:35b-a3b-q4_K_M | NVIDIA H200": "24765e8c95637f187bcbf93ece2268a1aadfbe8997a1f4e84fe533ec1cc82169"
 }
