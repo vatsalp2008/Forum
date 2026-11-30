@@ -130,8 +130,14 @@ def personas_build(
         nv = load_ces(con)
         console.print(
             f"[green]CES:[/green] {nv['party_targets']} state party targets (2024), "
+            f"{nv['voter_targets']} likely-voter targets (2024 vote, ADR-005 B1), "
             f"{nv['turnout']} turnout cells (2022 midterm), {nv['items']} attitude-item rows (2024)"
         )
+        from personas.ces_loader import load_latent
+        console.print("Fitting the latent-class persona model (ADR-005 B2), a few minutes ...")
+        lv = load_latent(con)
+        console.print(f"[green]Latent classes:[/green] K = {lv['latent_k']} on "
+                      f"{lv['latent_n']} validated 2024 voters")
 
 
 @personas_app.command("info")
@@ -254,6 +260,9 @@ def sensitivity(
     ),
     blind: bool = typer.Option(False, help=BLIND_HELP),
     split: str = typer.Option("dev", help=SPLIT_HELP + "; --resume keeps the sweep's own"),
+    variant: str = typer.Option(
+        None, help="ADR-005 v0.4 room: P (packet, ends at the informed vote) or C (packet + cues, "
+                   "full discussion). Omit for the v0.3.1 flow; --resume keeps the sweep's own"),
 ) -> None:
     """Run a sensitivity sweep: each measure x each seed, with aggregate stats.
 
@@ -276,6 +285,7 @@ def sensitivity(
         mids = mids or kept.get("measure_ids")
         seed_list = seed_list or kept.get("seeds") or DEFAULT_SEEDS
         n = n or kept.get("n_personas") or DEFAULT_N
+        variant = variant or kept.get("variant")
         wanted = {(m, s) for m in (mids or list_measures()) for s in seed_list}
         done = len(wanted & completed_rooms(run_id).keys())
         console.print(f"Resuming {run_id}: {done} of {len(wanted)} rooms already finished.")
@@ -287,8 +297,11 @@ def sensitivity(
         run_id = new_sensitivity_run_id(stub)
         console.print(f"Run id {run_id}. If it stops, continue with --resume {run_id}")
     try:
+        if variant not in (None, "P", "C"):
+            console.print(f"[red]--variant must be P or C, got {variant!r}[/red]")
+            raise typer.Exit(code=2)
         rows = run_sensitivity(measure_ids=mids, n_personas=n, seeds=seed_list, stub=stub,
-                               provider=provider, run_id=run_id, blind=blind)
+                               provider=provider, run_id=run_id, blind=blind, variant=variant)
     except (ResumeError, ResultNotRecordedError) as e:
         console.print(f"[red]{e}[/red]")
         raise typer.Exit(code=2) from e

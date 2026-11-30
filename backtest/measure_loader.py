@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
@@ -47,6 +49,31 @@ class LoadedMeasure:
     year: int
     topic: str
     split: str = "dev"
+    # ADR-005: "citizen" or "referral" (the type groups of backtest/select_test_set.py),
+    # the eligible list's exact type and designation, and the legal pass threshold.
+    measure_type: str | None = None
+    type_group: str | None = None
+    designation: str | None = None
+    pass_threshold: dict = field(default_factory=dict)
+
+
+# Keys that hold a recorded result. They are left out of a measure's hash, so
+# recording a result never makes a finished room look stale (ADR-005 E2).
+RESULT_KEYS = ("ground_truth", "result_source", "segment_results")
+
+
+def measure_hash(measure_id: str, missing_ok: bool = False) -> str | None:
+    """sha256 of everything in a measure file except its recorded result.
+    With missing_ok, a measure that has no file (a test double) gives None."""
+    try:
+        path = _measure_path(measure_id)
+    except FileNotFoundError:
+        if missing_ok:
+            return None
+        raise
+    data = yaml.safe_load(path.read_text()) or {}
+    content = {k: v for k, v in data.items() if k not in RESULT_KEYS}
+    return hashlib.sha256(json.dumps(content, sort_keys=True, default=str).encode()).hexdigest()
 
 
 def _measure_path(measure_id: str) -> Path:
@@ -58,13 +85,17 @@ def _measure_path(measure_id: str) -> Path:
     return candidates[0]
 
 
-def _ground_truth(measure_id: str, block: dict | None) -> GroundTruth:
+def _ground_truth(measure_id: str, block: dict | None, require_passed: bool = False) -> GroundTruth:
     if not block or block.get("yes_pct") is None:
         return GroundTruth(measure_id, None, None, None, {})
     yes = float(block["yes_pct"])
     if not math.isfinite(yes) or not 0.0 <= yes <= 100.0:
         raise ValueError(f"{measure_id}: ground_truth.yes_pct must be in [0, 100], got {yes!r}")
     no = float(block.get("no_pct", 100.0 - yes))
+    if require_passed and "passed" not in block:
+        # Thresholds differ (55% in Colorado, 60% in Florida, all ballots cast in
+        # Minnesota), so a v0.4 result must state the declared outcome (ADR-005 A3).
+        raise ValueError(f"{measure_id}: ground_truth.passed must be recorded, not inferred")
     return GroundTruth(measure_id, yes, no, bool(block.get("passed", yes > 50.0)), {})
 
 
@@ -83,8 +114,15 @@ def load_measure(measure_id: str) -> LoadedMeasure:
         n_rounds=int(data.get("n_rounds", 5)),
         year=int(data["year"]) if data.get("year") is not None else None,
         topic=data.get("topic"),
+        identity=str(data.get("identity", "redacted")),
+        state=data.get("state"),
+        designation=data.get("designation"),
+        packet=data.get("packet"),
+        cues=data.get("cues"),
     )
-    gt = _ground_truth(spec.measure_id, data.get("ground_truth"))
+    if spec.identity not in ("redacted", "open"):
+        raise ValueError(f"{spec.measure_id}: identity must be redacted or open, got {spec.identity!r}")
+    gt = _ground_truth(spec.measure_id, data.get("ground_truth"), require_passed=spec.identity == "open")
     gt.segment_results = dict(data.get("segment_results") or {})
     split = data.get("split", "dev")
     if split not in SPLITS:
@@ -96,7 +134,18 @@ def load_measure(measure_id: str) -> LoadedMeasure:
         year=int(data["year"]),
         topic=data["topic"],
         split=split,
+        measure_type=data.get("type"),
+        type_group=_type_group(data.get("type")),
+        designation=data.get("designation"),
+        pass_threshold=dict(data.get("pass_threshold") or {}),
     )
+
+
+def _type_group(measure_type: str | None) -> str | None:
+    if not measure_type:
+        return None
+    from backtest.select_test_set import CITIZEN_TYPES
+    return "citizen" if measure_type.strip().lower() in CITIZEN_TYPES else "referral"
 
 
 def measure_split(path: Path) -> str:

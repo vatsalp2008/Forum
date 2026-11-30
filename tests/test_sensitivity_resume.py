@@ -121,7 +121,7 @@ def test_a_bare_resume_continues_the_sweeps_own_rooms_not_the_defaults(monkeypat
     run_id = first.output.split("Run id ", 1)[1].split(".", 1)[0]
     run_dir = Path("backtest/runs") / run_id
     assert json.loads((run_dir / "sweep.json").read_text()) == {
-        "measure_ids": ["wa_i1631"], "seeds": [11, 12], "n_personas": 4}
+        "measure_ids": ["wa_i1631"], "seeds": [11, 12], "n_personas": 4, "variant": None}
 
     calls = _count_room_runs(monkeypatch)
     resumed = runner.invoke(app, ["sensitivity", "--stub", "--resume", run_id])
@@ -146,4 +146,33 @@ def test_a_bare_resume_of_an_older_run_continues_its_finished_rooms(monkeypatch)
     assert resumed.exit_code == 0, resumed.output         # room size (4) is kept too
     assert "No sweep record" in resumed.output
     assert "Resuming sweep: 4 of 4 rooms already finished." in resumed.output
+    assert calls == []
+
+
+def test_every_room_is_stamped_with_its_measure_and_platform():
+    run_sensitivity(**SWEEP, run_id="sweep")
+    setup = json.loads((RUN_DIR / "wa_i1631-seed1.json").read_text())["report"]["setup"]
+    assert setup["measure_hash"] == run.measure_hash("wa_i1631")
+    assert setup["platform"]["stub"] is True and "attitude_items" in setup["persona_source"]
+
+
+def test_resume_refuses_rooms_whose_measure_file_changed(monkeypatch):
+    run_sensitivity(**SWEEP, run_id="sweep")
+    (RUN_DIR / "wa_i502-seed2.json").unlink()
+    monkeypatch.setattr(run, "measure_hash", lambda mid: "materials edited since")
+    calls = _count_room_runs(monkeypatch)
+    with pytest.raises(ResumeError, match="measure file for wa_i1631 changed"):
+        run_sensitivity(**SWEEP, run_id="sweep")
+    assert calls == []
+
+
+def test_resume_refuses_rooms_from_two_platforms(monkeypatch):
+    run_sensitivity(**SWEEP, run_id="sweep")
+    path = RUN_DIR / "wa_i1631-seed1.json"
+    saved = json.loads(path.read_text())
+    saved["report"]["setup"]["platform"] = {"provider": "ollama", "gpu": "NVIDIA H200"}
+    path.write_text(json.dumps(saved))
+    calls = _count_room_runs(monkeypatch)
+    with pytest.raises(ResumeError, match="different platforms"):
+        run_sensitivity(**SWEEP, run_id="sweep")
     assert calls == []

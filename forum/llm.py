@@ -89,6 +89,19 @@ DEFAULT_OLLAMA_NUM_BATCH = 512
 OLLAMA_PRESENCE_PENALTY = 0.0
 OLLAMA_CONTEXT_FILL = 0.8
 OLLAMA_MAX_OUTPUT_TOKENS = 2048   # a runaway reply is cut here and treated as unusable
+# Sampling settings a model's Ollama package would otherwise supply, pinned in
+# every request so a re-pulled package can't change them (ADR-005 B5). Values
+# are the packages' own as of 2026-11-30 (`/api/show`), plus Ollama 0.40.19's
+# effective defaults for what a package leaves unset (repeat_penalty is 1.0
+# there, not the older 1.1). Checked on the Mac from fresh model loads: every
+# reply is byte-identical with and without pinning. Temperature, presence
+# penalty and the output cap are set per call and override these.
+OLLAMA_PINNED_SAMPLING: dict[str, dict[str, float | int]] = {
+    "qwen3.6:35b-a3b-q4_K_M": {"top_k": 20, "top_p": 0.95, "min_p": 0.0,
+                               "repeat_penalty": 1.0, "repeat_last_n": 64},
+    "gemma4:26b-a4b-it-qat": {"top_k": 64, "top_p": 0.95, "min_p": 0.0,
+                              "repeat_penalty": 1.0, "repeat_last_n": 64},
+}
 DEFAULT_OLLAMA_TIMEOUT_S = 600.0  # the first call loads the model into memory
 
 PROVIDER_GEMINI = "gemini"
@@ -396,6 +409,25 @@ def _is_retryable(err: Exception) -> bool:
     return status == 429 or status == 408 or (status >= 500 and status != 501)
 
 
+def gpu_name() -> str:
+    """The accelerator rooms run on: FORUM_GPU_NAME if a job script set it, else
+    the first NVIDIA GPU, else the machine (Apple silicon has no nvidia-smi)."""
+    if os.environ.get("FORUM_GPU_NAME"):
+        return os.environ["FORUM_GPU_NAME"]
+    import platform
+    import shutil
+    import subprocess
+    if shutil.which("nvidia-smi"):
+        try:
+            out = subprocess.run(["nvidia-smi", "--query-gpu=name", "--format=csv,noheader"],
+                                 capture_output=True, text=True, timeout=10).stdout.strip()
+            if out:
+                return out.splitlines()[0].strip()
+        except (OSError, subprocess.SubprocessError):
+            pass
+    return f"{platform.system()}-{platform.machine()}"
+
+
 class _LLMBase:
     """Shared throttle + retry + fail-loud skeleton for all providers."""
 
@@ -448,6 +480,11 @@ class _LLMBase:
         """Stable stamp of the models used, for report reproducibility."""
         models = sorted({self.citizen_model, self.moderator_model, self.critic_model})
         return f"{self.provider}:" + "+".join(models)
+
+    def platform_stamp(self) -> dict:
+        """What a room's text depends on beyond its prompts and seed (ADR-005
+        E2). Rooms whose stamps differ are never mixed in one sweep."""
+        return {"provider": self.provider, "models": self.model_version, "stub": self.stub}
 
     def _init_client(self) -> None:  # pragma: no cover - provider specific
         raise NotImplementedError
@@ -674,6 +711,18 @@ class OllamaLLMClient(_LLMBase):
             if "thinking" in (r.json().get("capabilities") or []):
                 self._thinking_models.add(m)
 
+    def platform_stamp(self) -> dict:
+        if self.stub:
+            return super().platform_stamp()
+        version = self._client.get(f"{self.base_url}/api/version").json().get("version")
+        tags = {m.get("name"): m.get("digest")
+                for m in self._client.get(f"{self.base_url}/api/tags").json().get("models", [])}
+        models = sorted({self.citizen_model, self.moderator_model, self.critic_model})
+        return {"provider": self.provider, "ollama_version": version,
+                "model_digests": {m: tags.get(m) for m in models}, "gpu": gpu_name(),
+                "num_ctx": self.num_ctx, "num_batch": self.num_batch,
+                "sampling": {m: OLLAMA_PINNED_SAMPLING.get(m, {}) for m in models}}
+
     def _unload_all_models(self, timeout_s: float = 60.0) -> None:
         """Start every client (one room) from the same server state.
 
@@ -706,6 +755,7 @@ class OllamaLLMClient(_LLMBase):
                 f"{self.num_ctx}-token context; raise FORUM_OLLAMA_NUM_CTX"
             )
         options: dict[str, Any] = {
+            **OLLAMA_PINNED_SAMPLING.get(model, {}),
             "temperature": temperature,
             "num_ctx": self.num_ctx,
             "num_batch": self.num_batch,

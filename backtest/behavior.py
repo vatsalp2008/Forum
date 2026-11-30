@@ -91,10 +91,17 @@ def _pearson(xs: list[float], ys: list[float]) -> float | None:
 
 
 def _first_and_final(room: dict) -> tuple[dict[str, float], dict[str, float]]:
+    """The votes before and after the discussion. In a v0.4 room (ADR-005) the
+    discussion starts after the private informed vote (round 1), so that vote,
+    not the cold one, is "first"; a P room has no discussion and gives nothing."""
     rounds = sorted({v["round"] for v in room["votes"]})
     if len(rounds) < 2:
         return {}, {}
-    first = {v["persona_id"]: v["stance"] for v in room["votes"] if v["round"] == rounds[0]}
+    variant = (room.get("report", {}).get("setup") or {}).get("variant")
+    if variant == "P":
+        return {}, {}
+    start = rounds[1] if variant == "C" and len(rounds) >= 3 else rounds[0]
+    first = {v["persona_id"]: v["stance"] for v in room["votes"] if v["round"] == start}
     final = {v["persona_id"]: v["stance"] for v in room["votes"] if v["round"] == rounds[-1]}
     return first, final
 

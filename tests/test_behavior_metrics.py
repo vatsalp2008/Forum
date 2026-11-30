@@ -143,3 +143,15 @@ def test_the_report_shows_bounds_and_net_shift_without_any_result():
     assert "Net shift" in text and "-0.20" in text
     for word in ("actual", "predicted", "MAE", "Brier", "yes%"):
         assert word.lower() not in text.lower()
+
+
+def test_a_v04_c_room_measures_the_discussion_from_the_informed_vote():
+    """ADR-005: in a C room the cold vote precedes the packet; the discussion's
+    effect runs from the informed vote (round 1) to the final vote."""
+    from backtest.behavior import _first_and_final
+    votes = [{"persona_id": "a", "round": 0, "stance": 0.1}, {"persona_id": "a", "round": 1, "stance": 0.7},
+             {"persona_id": "a", "round": 6, "stance": 0.6}]
+    c_room = {"votes": votes, "report": {"setup": {"variant": "C"}}}
+    assert _first_and_final(c_room) == ({"a": 0.7}, {"a": 0.6})
+    assert _first_and_final({"votes": votes[:2], "report": {"setup": {"variant": "P"}}}) == ({}, {})
+    assert _first_and_final({"votes": votes, "report": {}}) == ({"a": 0.1}, {"a": 0.6})   # v0.3 rooms

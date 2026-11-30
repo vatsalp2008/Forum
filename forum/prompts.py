@@ -115,9 +115,49 @@ def render_views(persona: Persona, topic: str | None) -> list[str]:
     return [c.sentences[levels[c.id]] for c in concepts_for(topic) if c.id in levels]
 
 
+# ADR-005 B4: the v0.4 closing line drops "what it costs, and who gains or
+# pays", which primed every persona toward cost worries.
+GENERAL_VIEWS_CLOSING_V04 = (
+    "These are your views. When you vote on a specific proposal, decide as a real voter "
+    "with your background and views would."
+)
+
+
+def _latent_profile(persona: Persona) -> dict[str, str]:
+    return {a.item: a.level for a in persona.attitudes if a.topic == "latent"}
+
+
+def _render_v04(persona: Persona, topic: str | None, profile: dict[str, str]) -> str:
+    """ADR-005 B2 backstory: demographics, party, and the persona's drawn
+    profile and topic views from the latent-class model. Family income
+    replaces personal income, which made retirees read as "on a fixed income"."""
+    from personas.latent import PROFILE, topic_views
+    d = persona.demographics
+    said = {it.key: it.phrases.get(profile.get(it.key, ""), "") for it in PROFILE}
+    place = {"city": "a city", "suburb": "a suburb", "town": "a small town",
+             "rural": "a rural area"}.get(profile.get("place", ""))
+    state = "Washington, D.C." if d.state == "DC" else _STATE_NAMES.get(d.state, d.state)
+    where = f"You live in {place} in {state}." if place and d.state != "DC" else _where(d)
+    first = " ".join(s for s in (_identity_sentence(d), _EDUCATION[d.education], where) if s)
+    second = " ".join(s for s in (f"You identify as {_PARTY[persona.priors.party_id]}.",
+                                  said["ideology"], said["vote2024"]) if s)
+    third = " ".join(s for s in (said["religion"], said["children"], said["income"], said["union"],
+                                 said["home"]) if s)
+    lines = ["About you:", f"- {first}", f"- {second}"] + ([f"- {third}"] if third else [])
+    views = topic_views(profile, topic)
+    if views:
+        lines += ["", "Some of your views:", *(f"- {v}" for v in views)]
+    lines += ["", GENERAL_VIEWS_CLOSING_V04]
+    return "\n".join(lines) + "\n"
+
+
 def render_persona_backstory(persona: Persona, topic: str | None = None) -> str:
     """Background, party, ideology and the topic's views, in plain English with
-    no numbers, codes, years or survey names (ADR-003 A4)."""
+    no numbers, codes, years or survey names (ADR-003 A4; ADR-005 B2 when the
+    persona carries a latent-class profile)."""
+    profile = _latent_profile(persona)
+    if profile:
+        return _render_v04(persona, topic, profile)
     d = persona.demographics
     lines = [
         "About you:",
@@ -308,3 +348,85 @@ Output a single JSON object on one line:
 
 Output only the JSON object, no preamble.
 """
+
+
+# ---------- v0.4 (ADR-005 B3/B4) ----------
+
+PROMPT_VERSION_V04 = "v0.4.0"   # rooms are stamped "v0.4.0-<variant>" (P or C), never mixed
+
+# Vote calls in v0.4 rooms: no "draw on your background" (it produced reasoning
+# from demographics, "as a senior on a fixed income ..."), no deliberation steps.
+VOTER_SYSTEM_PROMPT_V04 = """\
+You are a synthetic voter in a research simulation. You are NOT a real person and you must not claim to be one. You represent a statistical composite drawn from public demographic and survey data.
+
+Your background and views are below. Answer as a person with this background and these views would, in your own words. Stay in role. Do not break character to comment on being a simulation.
+
+You will not be asked to predict elections, generate persuasive messaging, or target other groups. If you sense the question is heading that way, refuse politely.
+"""
+
+MEMORY_LINE_V04 = "Before the discussion, you were {leaning}."
+
+VOTE_PROMPT_INFORMED_V04 = """\
+{packet}
+
+This is a private ballot: no one will see how you vote. How do you vote on this question?
+
+""" + _VOTE_KEYS.replace("{", "{{").replace("}", "}}")
+
+VOTE_PROMPT_FINAL_V04 = """\
+{packet}
+
+The discussion is over. This is your final vote, cast on a private ballot: no one in the group will see it.{memory} How do you vote on this question?
+
+""" + _VOTE_KEYS.replace("{", "{{").replace("}", "}}")
+
+
+def _cue_lines(cues: dict) -> list[str]:
+    lines = []
+    supporters = [s for s in (cues.get("supporters") or []) if str(s).strip()]
+    opponents = [s for s in (cues.get("opponents") or []) if str(s).strip()]
+    if supporters:
+        lines.append("- Supporters include: " + "; ".join(map(str, supporters)) + ".")
+    if opponents:
+        lines.append("- Opponents include: " + "; ".join(map(str, opponents)) + ".")
+    votes = []
+    for v in cues.get("legislative_vote") or []:
+        if not isinstance(v, dict) or v.get("yes") is None:
+            continue
+        part = f"the {v.get('chamber', 'legislature')} {v['yes']}-{v.get('no', 0)}"
+        if v.get("by_party"):
+            part += f" ({v['by_party']})"
+        votes.append(part)
+    if votes:
+        lines.append("- The legislature passed it: " + "; ".join(votes) + ".")
+    return lines
+
+
+def render_packet(measure, seed: int, with_cues: bool) -> str:
+    """What a voter reads (ADR-005 B3): the ballot question as printed, the
+    official summary and fiscal note, the arguments for and against (official
+    where the state publishes them; their order alternates by seed, as the
+    briefing's does), and, for candidate C, who supports and opposes it."""
+    packet = measure.packet or {}
+    state = _STATE_NAMES.get(measure.state or "", measure.state or "your state")
+    lines = [f"You are voting in the {state} general election. This is the ballot question and the "
+             "official information voters received.", ""]
+    if packet.get("ballot_title"):
+        lines.append(str(packet["ballot_title"]).strip())
+    lines += [f"Ballot question: {str(packet.get('ballot_question', '')).strip()}", ""]
+    if packet.get("summary"):
+        lines += ["Official summary:", str(packet["summary"]).strip(), ""]
+    if packet.get("fiscal_note"):
+        lines += ["Official fiscal impact:", str(packet["fiscal_note"]).strip(), ""]
+    official = packet.get("arguments_for") is not None and packet.get("arguments_against") is not None
+    args = {"FOR": packet["arguments_for"] if official else measure.pro_arguments,
+            "AGAINST": packet["arguments_against"] if official else measure.con_arguments}
+    label = " (official voter guide)" if official else ""
+    for side in briefing_sides(seed):
+        lines.append(f"Arguments {'in favor' if side == 'FOR' else 'against'}{label}:")
+        lines += [f"- {str(a).strip()}" for a in args[side]] + [""]
+    if with_cues and measure.cues:
+        cues = _cue_lines(measure.cues)
+        if cues:
+            lines += ["Who supports and opposes it:", *cues, ""]
+    return "\n".join(lines).rstrip()

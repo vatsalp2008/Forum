@@ -196,3 +196,21 @@ def test_party_targets_weighted_citizens_only_with_minimum_n():
     assert t.loc["WA", "p_dem"] == pytest.approx(0.75)
     assert t.loc["WA", "p_rep"] == pytest.approx(0.25)
     assert t.loc["WA", "n_respondents"] == 120
+
+
+def test_likely_voters_hit_the_voter_target_after_turnout_weighting(tmp_path):
+    """ADR-005 B1. v0.3 raked to the adult target and then weighted by turnout,
+    so a high-turnout Republican-leaning group skewed every electorate."""
+    con = _db(tmp_path)
+    _two_group_state(con)
+    con.execute("INSERT INTO turnout_propensity VALUES ('30-44','graduate','white_nh',0.2,500)")
+    con.execute("INSERT INTO turnout_propensity VALUES ('30-44','hs','white_nh',0.8,500)")
+    con.execute("INSERT INTO party_state_targets VALUES ('WA', 0.52, 0.12, 0.36, 1300)")
+    share = lambda ps, k: sum(p.priors.party_id == k for p in ps) / len(ps)  # noqa: E731
+    v03 = sample_personas(con, _spec(n=6000, seed=4, likely_voters=True))
+    assert share(v03, "dem") < 0.52 - 0.04                    # the bug's direction
+    con.execute("INSERT INTO party_voter_targets VALUES ('WA', 0.50, 0.10, 0.40, 900)")
+    v04 = sample_personas(con, _spec(n=6000, seed=4, likely_voters=True))
+    assert abs(share(v04, "dem") - 0.50) < 0.03 and abs(share(v04, "rep") - 0.40) < 0.03
+    adults = sample_personas(con, _spec(n=6000, seed=4))        # adults keep the adult target
+    assert abs(share(adults, "dem") - 0.52) < 0.03

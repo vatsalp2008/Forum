@@ -213,6 +213,27 @@ def _load_party_targets(con: duckdb.DuckDBPyConnection) -> dict[str, np.ndarray]
     return {s: np.array([d, i, r], dtype=float) for s, d, i, r in rows}
 
 
+def _load_latent(con: duckdb.DuckDBPyConnection):
+    """ADR-005 B2 latent-class model (cells, item probabilities), or None if the
+    library was built without one."""
+    from personas import latent
+    try:
+        row = con.execute("SELECT model_json FROM latent_model WHERE version = ?",
+                          [latent.LATENT_VERSION]).fetchone()
+    except duckdb.CatalogException:
+        return None
+    return latent.model_from_json(row[0]) if row else None
+
+
+def _load_voter_targets(con: duckdb.DuckDBPyConnection) -> dict[str, np.ndarray]:
+    """ADR-005 B1 likely-voter party targets; {} if the library has none."""
+    try:
+        rows = con.execute("SELECT state, p_dem, p_ind, p_rep FROM party_voter_targets").fetchall()
+    except duckdb.CatalogException:
+        return {}
+    return {s: np.array([d, i, r], dtype=float) for s, d, i, r in rows}
+
+
 def _party_probs(dist: dict, age: str, edu: str, race: str) -> np.ndarray:
     """National P(party | age, education, race).
 
@@ -269,18 +290,22 @@ def rake_party_factors(
 
 
 def _state_party_factors(
-    pool: list[tuple], indices: np.ndarray, dist: dict, targets: dict[str, np.ndarray]
+    pool: list[tuple], indices: np.ndarray, dist: dict, targets: dict[str, np.ndarray],
+    weights: np.ndarray | None = None,
 ) -> dict[str, np.ndarray]:
     """Raking factors for every drawn state that has a party target.
 
-    Calibrated on the (adult-citizen) pool weights *before* turnout weighting,
-    because the targets describe a state's adult citizens, not its voters.
+    Calibrated on the pool weights the targets describe: the adult-citizen
+    weights for adult-citizen targets (the default), or the turnout-weighted
+    weights for likely-voter targets (ADR-005 B1), so the drawn electorate,
+    not the adult population, ends up with the target's party mix.
     """
     states = {pool[i][_STATE] for i in indices} & set(targets)
     groups: dict[str, dict] = {s: defaultdict(float) for s in states}
-    for row in pool:
+    for j, row in enumerate(pool):
         if row[_STATE] in groups:
-            groups[row[_STATE]][(row[_AGE], row[_EDU], row[_RACE])] += row[_WEIGHT]
+            w = row[_WEIGHT] if weights is None else weights[j]
+            groups[row[_STATE]][(row[_AGE], row[_EDU], row[_RACE])] += w
     return {s: rake_party_factors(groups[s], dist, targets[s]) for s in states}
 
 
@@ -519,8 +544,14 @@ def sample_personas(
     )
 
     dist = _load_party_distribution(con)
-    factors = _state_party_factors(pool, indices, dist, _load_party_targets(con))
+    voter_targets = _load_voter_targets(con) if spec.likely_voters else {}
+    if voter_targets:
+        # ADR-005 B1: rake after turnout weighting, to the electorate's party mix.
+        factors = _state_party_factors(pool, indices, dist, voter_targets, weights=draw_weights)
+    else:
+        factors = _state_party_factors(pool, indices, dist, _load_party_targets(con))
     item_table = load_item_table(con)
+    latent_model = _load_latent(con)
 
     personas: list[Persona] = []
     for draw_index, i in enumerate(indices):
@@ -539,6 +570,13 @@ def sample_personas(
             draw_attitudes(item_table, pid, party_id, skeleton.education, skeleton.age_band)
             if item_table else ((), ())
         )
+        if latent_model is not None:
+            # ADR-005 B2: the persona's class and profile, seeded by its id alone.
+            from personas import latent
+            profile = latent.draw_profile(
+                pid, (party_id, skeleton.age_band, skeleton.education, skeleton.race_eth), *latent_model)
+            attitudes = tuple(attitudes) + tuple(
+                Attitude(topic="latent", item=k, level=v) for k, v in profile.items())
         personas.append(
             Persona(
                 persona_id=pid,

@@ -88,6 +88,27 @@ CREATE TABLE IF NOT EXISTS party_state_targets (
     n_respondents   INTEGER NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS latent_model (
+    -- ADR-005 B2: the frozen latent-class persona model (personas/latent.py):
+    -- classes, item probabilities and P(class | party, age, education, race),
+    -- as one JSON document per version.
+    version     VARCHAR PRIMARY KEY,
+    model_json  VARCHAR NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS party_voter_targets (
+    -- ADR-005 B1 (revised, deviation log). Party-ID shares of a state's likely
+    -- electorate: independents from CES 2024 validated voters (shrunk toward
+    -- the national share), Democrats and Republicans split so the implied 2024
+    -- presidential vote equals the state's real result. Likely-voter samples
+    -- are raked to these after turnout weighting.
+    state           VARCHAR PRIMARY KEY,
+    p_dem           DOUBLE  NOT NULL,
+    p_ind           DOUBLE  NOT NULL,
+    p_rep           DOUBLE  NOT NULL,
+    n_respondents   INTEGER NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS item_priors (
     -- Answer shares of the ADR-003 survey concepts (personas/items.py), weighted
     -- and citizens-only, per (party x education x age band) cell. Rows with

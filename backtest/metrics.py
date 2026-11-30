@@ -139,6 +139,9 @@ class Baselines:
     prior_only_mae: float | None = None
     matched_prior_pct: float | None = None
     matched_prior_mae: float | None = None
+    # ADR-005: a v0.4 room's private informed vote, after the official packet.
+    informed_vote_pct: float | None = None
+    informed_vote_mae: float | None = None
 
 
 def compute_baselines(
@@ -178,7 +181,8 @@ def rescore_report(report: dict, ground_truth) -> dict:
         base["pre_vote_mae"] = mean_absolute_error(base["pre_vote_pct"], actual)
         base["coin_flip_mae"] = mean_absolute_error(COIN_FLIP_PCT, actual)
         for pct, mae in (("prior_only_pct", "prior_only_mae"),
-                         ("matched_prior_pct", "matched_prior_mae")):
+                         ("matched_prior_pct", "matched_prior_mae"),
+                         ("informed_vote_pct", "informed_vote_mae")):
             base[mae] = None if base.get(pct) is None else mean_absolute_error(base[pct], actual)
         out["baselines"] = base
     return out
@@ -300,6 +304,7 @@ class SensitivityRow:
     # yes share and the matched-items prediction, alongside predicted_weighted.
     pre_predicted: list[float | None] = field(default_factory=list)
     matched_prior_pct: list[float | None] = field(default_factory=list)
+    informed_predicted: list[float | None] = field(default_factory=list)   # ADR-005
 
     @staticmethod
     def _mean_known(xs: list) -> float | None:
@@ -311,6 +316,15 @@ class SensitivityRow:
     @property
     def pooled_first(self) -> float | None:
         return self._mean_known(self.pre_predicted)
+
+    @property
+    def pooled_informed(self) -> float | None:
+        return self._mean_known(self.informed_predicted)
+
+    @property
+    def pooled_informed_miss(self) -> float | None:
+        v = self.pooled_informed
+        return None if v is None else abs(v - self.actual_yes_pct)
 
     @property
     def pooled_final_miss(self) -> float:
@@ -480,6 +494,11 @@ def render_pooled_section(rows: list[SensitivityRow]) -> list[str]:
     if first:
         lo, hi = bootstrap_mean_ci(first)
         lines.append(f"- First-vote forecast: {mean(first):.1f} ({lo:.1f}–{hi:.1f})")
+    informed = [r.pooled_informed_miss for r in rows if r.pooled_informed_miss is not None]
+    if informed:
+        lo, hi = bootstrap_mean_ci(informed)
+        lines.append(f"- Informed vote (after the official packet, ADR-005): {mean(informed):.1f} "
+                     f"({lo:.1f}–{hi:.1f})")
     lines.append(f"- Coin flip: {mean([r.coin_flip_mae for r in rows]):.1f}")
     if matched:
         n = len(matched)
@@ -572,6 +591,9 @@ class MeasureReport:
     ci_high: float = 0.0
     segments: dict = field(default_factory=dict)
     baselines: Baselines | None = None
+    # ADR-005 E2: measure hash, platform (Ollama version, model digests, GPU,
+    # context and batch sizes, pinned sampling) and persona source.
+    setup: dict = field(default_factory=dict)
 
     def render(self) -> str:
         lines = [

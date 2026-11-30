@@ -48,6 +48,17 @@ class MeasureSpec(BaseModel):
     # Topic (e.g. "climate"): picks which of the persona's views its backstory
     # shows (personas/items.py). Not itself shown to agents.
     topic: str | None = None
+    # ADR-005 B3. "redacted": no agent sees the measure's identity (ADR-004).
+    # "open": a measure decided after the models' release, whose official
+    # packet is shown as printed.
+    identity: str = "redacted"
+    state: str | None = None
+    designation: str | None = None
+    # What a voter reads: ballot_title, ballot_question, summary, fiscal_note,
+    # arguments_for, arguments_against (docs/measure_schema_v04.md).
+    packet: dict | None = None
+    # Candidate C's cues: legislative_vote, supporters, opponents.
+    cues: dict | None = None
 
 
 class DeliberationState(TypedDict, total=False):
@@ -62,5 +73,6 @@ class DeliberationState(TypedDict, total=False):
     finished: bool
     seed: int
     mode: str  # "stub" (no LLM calls) or "live" (real LLM calls)
+    variant: str | None  # ADR-005: None (v0.3.1 flow), "P" or "C" (v0.4 rooms)
     model_version: str
     prompt_version: str

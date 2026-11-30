@@ -30,14 +30,19 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
+from personas import latent
 from personas.cces_loader import WEIGHT_VAR, _party_targets, _replace_table, _turnout_table
 from personas.db import record_source_version, write_item_priors
 from personas.items import item_share_rows, sources_for
 
 CES24_CSV = Path("personas/data/raw/ces2024/CCES24_Common_OUTPUT_vv_topost_final.csv")
 CES22_CSV = Path("personas/data/raw/ces2022/CCES22_Common_OUTPUT_vv_topost.csv")
-CES_VERSION = "2024_cc+2022_vv"
+# MIT Election Data and Science Lab, U.S. President 1976-2024 (CC0), md5 405af83db7625cb35d8c19a5ebe029ff.
+PRES_CSV = Path("personas/data/raw/medsl/1976-2024-president.csv")
+CES_VERSION = "2024_cc+2022_vv+2024_voters"
 ITEM_SURVEY = "ces24"
+# ADR-005 B1: a state's voter target counts as this many national pseudo-respondents.
+VOTER_TARGET_SHRINK = 100
 
 _FIPS_TO_USPS = {
     1: "AL", 2: "AK", 4: "AZ", 5: "AR", 6: "CA", 8: "CO", 9: "CT", 10: "DE", 11: "DC",
@@ -87,6 +92,53 @@ def recode(df: pd.DataFrame, survey_year: int) -> pd.DataFrame:
     )
 
 
+def pres_2024_dem_share(path: Path | None = None) -> dict[str, float]:
+    """Each state's 2024 two-party Democratic share of the presidential vote
+    (MIT Election Data and Science Lab, CC0, doi:10.7910/DVN/42MVDX)."""
+    df = pd.read_csv(path or PRES_CSV)
+    d = df[df["year"] == 2024]
+    g = d.groupby(["state_po", "party_simplified"])["candidatevotes"].sum().unstack(fill_value=0)
+    return {s: float(v) for s, v in (g["DEMOCRAT"] / (g["DEMOCRAT"] + g["REPUBLICAN"])).items()}
+
+
+def voter_party_targets(df: pd.DataFrame, pres: dict[str, float],
+                        shrink: float = VOTER_TARGET_SHRINK) -> pd.DataFrame:
+    """Party-ID shares of each state's likely electorate (ADR-005 B1, as revised
+    in its deviation log): the electorate votes as the state did in 2024.
+
+    `df` is a recoded CES 2024 frame with `voted24`, `vvweight`, `vvweight_post`
+    and `pres24` (CC24_410: 1 Harris, 2 Trump).
+    - h_party: national share voting Harris among each party's validated
+      two-party voters (vvweight_post).
+    - independent share: the state's validated voters (vvweight), shrunk toward
+      the national voter share with `shrink` pseudo-respondents.
+    - the Democratic share solves dem*h_dem + ind*h_ind + rep*h_rep = the
+      state's 2024 two-party Democratic share, so the persona electorate's
+      implied 2024 vote matches the real one.
+    """
+    voters = df[df["voted24"] & df["citizen"]].dropna(subset=["party_id", "state"])
+    two = voters[voters["pres24"].isin([1, 2])]
+    h = {}
+    for k in ("dem", "ind", "rep"):
+        g = two[two["party_id"] == k]
+        total = float(g["vvweight_post"].sum())
+        h[k] = float((g["vvweight_post"] * (g["pres24"] == 1)).sum() / total) if total > 0 else 0.5
+    w = voters["vvweight"]
+    national_ind = float(w[voters["party_id"] == "ind"].sum() / w.sum())
+    rows: list[dict] = []
+    for state, dem2 in sorted(pres.items()):
+        grp = voters[voters["state"] == state]
+        n = len(grp)
+        wg = grp["vvweight"]
+        raw_ind = float(wg[grp["party_id"] == "ind"].sum() / wg.sum()) if wg.sum() > 0 else national_ind
+        ind = (n * raw_ind + shrink * national_ind) / (n + shrink)
+        dem = (dem2 - ind * h["ind"] - (1 - ind) * h["rep"]) / (h["dem"] - h["rep"])
+        dem = min(max(dem, 0.02), 1 - ind - 0.02)
+        rows.append({"state": state, "p_dem": dem, "p_ind": ind, "p_rep": 1 - ind - dem,
+                     "n_respondents": int(n)})
+    return pd.DataFrame(rows, columns=["state", "p_dem", "p_ind", "p_rep", "n_respondents"])
+
+
 def _read(path: Path, columns: list[str]) -> pd.DataFrame:
     if not path.exists():
         raise FileNotFoundError(
@@ -119,7 +171,38 @@ def load_ces(con: duckdb.DuckDBPyConnection) -> dict[str, int]:
     ces22 = ces22.assign(voted=validated.between(1, 6))   # 7 = no vote; missing = unmatched
     turnout = _turnout_table(ces22)
 
+    voters24 = recode(_read(CES24_CSV, [*_CORE, "TS_g2024", "vvweight", "vvweight_post", "CC24_410"]),
+                      survey_year=2024)
+    voters24 = voters24.assign(
+        voted24=pd.to_numeric(voters24["TS_g2024"], errors="coerce").between(1, 6),
+        vvweight=pd.to_numeric(voters24["vvweight"], errors="coerce").fillna(0.0),
+        vvweight_post=pd.to_numeric(voters24["vvweight_post"], errors="coerce").fillna(0.0),
+        pres24=pd.to_numeric(voters24["CC24_410"], errors="coerce"))
+    voter_targets = voter_party_targets(voters24, pres_2024_dem_share())
+
     _replace_table(con, "party_state_targets", targets)
+    _replace_table(con, "party_voter_targets", voter_targets)
     _replace_table(con, "turnout_propensity", turnout)
     record_source_version(con, "ces", CES_VERSION)
-    return {"party_targets": len(targets), "turnout": len(turnout), "items": n_items}
+    return {"party_targets": len(targets), "voter_targets": len(voter_targets),
+            "turnout": len(turnout), "items": n_items}
+
+
+def load_latent(con: duckdb.DuckDBPyConnection) -> dict[str, int]:
+    """Fit the ADR-005 B2 latent-class model on CES 2024 validated voters and
+    store it in the library. Takes several minutes (13 class counts x 3 starts)."""
+    cols = list(dict.fromkeys([*_CORE, "TS_g2024", "vvweight", *(it.var for it in latent.ALL_ITEMS)]))
+    df = recode(_read(CES24_CSV, cols), survey_year=2024)
+    voted = pd.to_numeric(df["TS_g2024"], errors="coerce").between(1, 6)
+    w = pd.to_numeric(df["vvweight"], errors="coerce").fillna(0.0)
+    cell_cols = ["party_id", "age_band", "education", "race_eth"]
+    keep = voted & df["citizen"] & (w > 0) & df[cell_cols].notna().all(axis=1)
+    d, wv = df[keep].reset_index(drop=True), w[keep].to_numpy()
+    x = latent.encode(d)
+    model = latent.select_model(x, wv, [len(it.categories) for it in latent.ALL_ITEMS])
+    cells = latent.class_given_cell(model, x, wv, d[cell_cols])
+    by_party = latent.party_theta(model, x, wv, d["party_id"])
+    con.execute("DELETE FROM latent_model WHERE version = ?", [latent.LATENT_VERSION])
+    con.execute("INSERT INTO latent_model VALUES (?, ?)",
+                [latent.LATENT_VERSION, latent.model_to_json(model, cells, by_party)])
+    return {"latent_k": model.k, "latent_n": int(len(d))}

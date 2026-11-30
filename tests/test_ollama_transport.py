@@ -14,6 +14,7 @@ import pytest
 
 from forum.budget import CostMeter
 from forum.llm import (
+    OLLAMA_PINNED_SAMPLING,
     UNUSABLE_RETRY_TEMPERATURE,
     LLMError,
     OllamaLLMClient,
@@ -97,7 +98,8 @@ def test_request_carries_seed_context_window_and_json_mode(ollama):
     assert vote["stream"] is False
     assert vote["think"] is False                      # thinking model: switched off
     assert vote["format"] == "json"
-    assert vote["options"] == {"temperature": 0.6, "num_ctx": 16384, "num_batch": 512,
+    assert vote["options"] == {**OLLAMA_PINNED_SAMPLING[MODEL],   # package sampling pinned
+                               "temperature": 0.6, "num_ctx": 16384, "num_batch": 512,
                                "presence_penalty": 0.0,   # a packaged penalty can't bend keys
                                "num_predict": 2048, "seed": 42}   # batch pinned: exact repeats
     assert "format" not in statement and "seed" not in statement["options"]
@@ -275,3 +277,14 @@ def test_cli_probe_and_multigroup_accept_the_ollama_provider():
     groups = runner.invoke(app, ["multigroup", "wa_i1631", "--provider", "ollama", "--stub",
                                  "--groups", "2", "--size", "4"])
     assert groups.exit_code == 0, groups.output
+
+
+def test_every_request_pins_the_models_sampling_settings(ollama):
+    """A re-pulled model package can't change sampling (ADR-005 B5); the call's
+    own temperature still wins over anything pinned."""
+    llm, chats = ollama(lambda r: httpx.Response(200, json=_chat("ok")))
+    llm.generate(model=MODEL, system="s", user="u", temperature=0.6, seed=5)
+    opts = chats[0]["options"]
+    for key, value in OLLAMA_PINNED_SAMPLING[MODEL].items():
+        assert opts[key] == value
+    assert opts["temperature"] == 0.6 and opts["seed"] == 5
