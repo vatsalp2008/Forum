@@ -220,3 +220,31 @@ provenance:
   source: "Colorado Legislative Council Staff, 2026 Blue Book, arguments for and against Proposition NN; The Colorado Sun explainer, 2026-10-03"
   url: "https://web.archive.org/web/20261003105740/https://coloradosun.com/2026/10/03/proposition-nn-colorado-tabor-refunds-would-be-diverted-to-k-12-education/"
   date: "2026-10-03"
+ground_truth:
+  yes_pct: 57.07
+  no_pct: 42.93
+  passed: true
+  yes_votes: 1514453
+  no_votes: 1139300
+  certified: true
+  certified_date: '2026-11-27'
+  count_as_of: null
+result_source:
+  source: Colorado Secretary of State, 2026 General Election State Abstract of Votes
+    Cast (statewide abstract certified by Secretary of State Jena Griswold, 27 November
+    2026)
+  url: https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: Integers read from the official Colorado SOS Clarity ENR summary feed (https://results.enr.clarityelections.com/CO/127407/387525/json/en/summary.json;
+    contest key 6070, 'Proposition NN (STATUTORY)', choices 'Yes/For'/'No/Against';
+    feed updated 12/2/2026 9:33:58 AM MST, data version 387525, 4297/4297 precincts
+    reporting) and matched digit-for-digit to the Yes/For and No/Against lines under
+    this measure on p.47 of the certified abstract. The abstract is an image-only
+    scan (Xerox, created 2026-11-27) with no text layer, so it was OCR'd (tesseract)
+    and checked by script only; the certificate page reads 'this twenty seventh day
+    of November 2026'. passed is as declared on the abstract's line for this measure.
+    The Clarity feed itself declares no winner (W flags 0; final/canvass upload flags
+    false). Abstract marks it PASSED; consistent with the simple-majority rule (57.07%
+    yes).

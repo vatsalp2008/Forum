@@ -1,0 +1,93 @@
+{
+  "pass": "A",
+  "group": "G1",
+  "recorded": "2026-12-02",
+  "measures": {
+    "ar_issue1": {
+      "yes_votes": 598428,
+      "no_votes": 268196,
+      "yes_pct": 69.05,
+      "no_pct": 30.95,
+      "passed": true,
+      "certified": false,
+      "certified_date": null,
+      "count_as_of": "2026-11-24T13:17:12.6324247Z",
+      "source": "Arkansas Secretary of State official election results (arkansas.tally-enr.com, Tally ENR results API)",
+      "source_url": "https://enr-results-api.totalresults.com/Contest/GetSingleContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide&contestID=ed4b81f1-d1b5-4be4-96fe-0793c4b0fd6c",
+      "retrieved": "2026-12-02",
+      "notes": "Election '2026 General Election & Judical Runoff' (2026-11-03); contest 'ISSUE NO. 1' (contestType Statewide), choices 'FOR ISSUE NO. 1' / 'AGAINST ISSUE NO. 1'. Each choice total = Absentee + Early Voting + Election Day (checked) and equals the 75-county roll-up; 2768/2768 precincts reporting, 0 partial, no recount. Feed version v239, lastUpdated 2026-11-24T13:17:12Z, and the feed flags the election isOfficial=true. No passed/failed is declared (isWinner false for both choices), so passed comes from the pass rule (simple majority of votes on the measure: 69.05% yes). certified=false because no state certified canvass or certification document for 2026 was found on the SOS election-results pages (latest certification reports listed are from 2004); only the feed's official flag. The SOS site links to arkansas.tally-enr.com as its results site; the API routes came from that app's own bundle and appConfig.json."
+    },
+    "co_a81": {
+      "yes_votes": 1189668,
+      "no_votes": 1473804,
+      "yes_pct": 44.67,
+      "no_pct": 55.33,
+      "passed": false,
+      "certified": true,
+      "certified_date": "2026-11-27",
+      "count_as_of": null,
+      "source": "Colorado Secretary of State, 2026 General Election State Abstract of Votes Cast (statewide abstract certified by Secretary of State Jena Griswold, 27 November 2026)",
+      "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Integers read from the official Colorado SOS Clarity ENR summary feed (https://results.enr.clarityelections.com/CO/127407/387525/json/en/summary.json; contest key 6000, 'Amendment 81 (CONSTITUTIONAL)', choices 'Yes/For'/'No/Against'; feed updated 12/2/2026 9:33:58 AM MST, data version 387525, 4297/4297 precincts reporting) and matched digit-for-digit to the Yes/For and No/Against lines under this measure on p.47 of the certified abstract. The abstract is an image-only scan (Xerox, created 2026-11-27) with no text layer, so it was OCR'd (tesseract) and checked by script only; the certificate page reads 'this twenty seventh day of November 2026'. passed is as declared on the abstract's line for this measure. The Clarity feed itself declares no winner (W flags 0; final/canvass upload flags false). Abstract marks it FAILED; consistent with the 55% rule (44.67% yes)."
+    },
+    "co_a83": {
+      "yes_votes": 1191765,
+      "no_votes": 1448343,
+      "yes_pct": 45.14,
+      "no_pct": 54.86,
+      "passed": false,
+      "certified": true,
+      "certified_date": "2026-11-27",
+      "count_as_of": null,
+      "source": "Colorado Secretary of State, 2026 General Election State Abstract of Votes Cast (statewide abstract certified by Secretary of State Jena Griswold, 27 November 2026)",
+      "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Integers read from the official Colorado SOS Clarity ENR summary feed (https://results.enr.clarityelections.com/CO/127407/387525/json/en/summary.json; contest key 6020, 'Amendment 83 (CONSTITUTIONAL)', choices 'Yes/For'/'No/Against'; feed updated 12/2/2026 9:33:58 AM MST, data version 387525, 4297/4297 precincts reporting) and matched digit-for-digit to the Yes/For and No/Against lines under this measure on p.47 of the certified abstract. The abstract is an image-only scan (Xerox, created 2026-11-27) with no text layer, so it was OCR'd (tesseract) and checked by script only; the certificate page reads 'this twenty seventh day of November 2026'. passed is as declared on the abstract's line for this measure. The Clarity feed itself declares no winner (W flags 0; final/canvass upload flags false). Abstract marks it FAILED; consistent with the 55% rule (45.14% yes)."
+    },
+    "co_a85": {
+      "yes_votes": 1353305,
+      "no_votes": 1292486,
+      "yes_pct": 51.15,
+      "no_pct": 48.85,
+      "passed": false,
+      "certified": true,
+      "certified_date": "2026-11-27",
+      "count_as_of": null,
+      "source": "Colorado Secretary of State, 2026 General Election State Abstract of Votes Cast (statewide abstract certified by Secretary of State Jena Griswold, 27 November 2026)",
+      "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Integers read from the official Colorado SOS Clarity ENR summary feed (https://results.enr.clarityelections.com/CO/127407/387525/json/en/summary.json; contest key 6040, 'Amendment 85 (CONSTITUTIONAL)', choices 'Yes/For'/'No/Against'; feed updated 12/2/2026 9:33:58 AM MST, data version 387525, 4297/4297 precincts reporting) and matched digit-for-digit to the Yes/For and No/Against lines under this measure on p.47 of the certified abstract. The abstract is an image-only scan (Xerox, created 2026-11-27) with no text layer, so it was OCR'd (tesseract) and checked by script only; the certificate page reads 'this twenty seventh day of November 2026'. passed is as declared on the abstract's line for this measure. The Clarity feed itself declares no winner (W flags 0; final/canvass upload flags false). Abstract marks it FAILED: a majority voted yes (51.15%) but below the 55% threshold for an initiated constitutional amendment, so it fails under the pass rule too."
+    },
+    "co_prop_nn": {
+      "yes_votes": 1514453,
+      "no_votes": 1139300,
+      "yes_pct": 57.07,
+      "no_pct": 42.93,
+      "passed": true,
+      "certified": true,
+      "certified_date": "2026-11-27",
+      "count_as_of": null,
+      "source": "Colorado Secretary of State, 2026 General Election State Abstract of Votes Cast (statewide abstract certified by Secretary of State Jena Griswold, 27 November 2026)",
+      "source_url": "https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Integers read from the official Colorado SOS Clarity ENR summary feed (https://results.enr.clarityelections.com/CO/127407/387525/json/en/summary.json; contest key 6070, 'Proposition NN (STATUTORY)', choices 'Yes/For'/'No/Against'; feed updated 12/2/2026 9:33:58 AM MST, data version 387525, 4297/4297 precincts reporting) and matched digit-for-digit to the Yes/For and No/Against lines under this measure on p.47 of the certified abstract. The abstract is an image-only scan (Xerox, created 2026-11-27) with no text layer, so it was OCR'd (tesseract) and checked by script only; the certificate page reads 'this twenty seventh day of November 2026'. passed is as declared on the abstract's line for this measure. The Clarity feed itself declares no winner (W flags 0; final/canvass upload flags false). Abstract marks it PASSED; consistent with the simple-majority rule (57.07% yes)."
+    }
+  },
+  "not_recorded": {
+    "az_prop141": "Official sources refused automated fetch on 2026-12-02: results.arizona.vote returned HTTP 403 with a Cloudflare 'Just a moment' challenge page (no results), and azsos.gov (checked for the certified state canvass) returned the same Cloudflare challenge. Per the brief, neither was retried or routed around; no other official statewide source was reachable.",
+    "az_prop144": "Official sources refused automated fetch on 2026-12-02: results.arizona.vote returned HTTP 403 with a Cloudflare 'Just a moment' challenge page (no results), and azsos.gov (checked for the certified state canvass) returned the same Cloudflare challenge. Per the brief, neither was retried or routed around; no other official statewide source was reachable.",
+    "az_prop317": "Official sources refused automated fetch on 2026-12-02: results.arizona.vote returned HTTP 403 with a Cloudflare 'Just a moment' challenge page (no results), and azsos.gov (checked for the certified state canvass) returned the same Cloudflare challenge. Per the brief, neither was retried or routed around; no other official statewide source was reachable.",
+    "ca_prop2": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop3": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop38": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop39": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop4": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop40": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop41": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop42": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop43": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service.",
+    "ca_prop44": "electionresults.sos.ca.gov returned an Imperva/Incapsula 'Request unsuccessful' block page (1 KB, no results) on 2026-12-02; per the brief it was not retried or routed around. The certified Statement of Vote for the 2026-11-03 general election is not yet posted: the SOS statewide-election-results page (sos.ca.gov) lists only the June 2, 2026 primary Statement of Vote. The data feed behind the results app was not tried, because using it after the refusal would route around the refused service."
+  },
+  "exposures": []
+}

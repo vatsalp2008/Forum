@@ -181,3 +181,31 @@ provenance:
   source: "Arkansas Advocate pre-election explainer, 2026-10-29"
   url: "https://web.archive.org/web/20261031120256/https://arkansasadvocate.com/2026/10/29/arkansas-amendment-aims-to-prohibit-noncitizens-from-voting-in-local-elections/"
   date: "2026-10-31"
+ground_truth:
+  yes_pct: 69.05
+  no_pct: 30.95
+  passed: true
+  yes_votes: 598428
+  no_votes: 268196
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-24T13:17:12.6324247Z'
+result_source:
+  source: Arkansas Secretary of State official election results (arkansas.tally-enr.com,
+    Tally ENR results API)
+  url: https://enr-results-api.totalresults.com/Contest/GetSingleContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide&contestID=ed4b81f1-d1b5-4be4-96fe-0793c4b0fd6c
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Election ''2026 General Election & Judical Runoff'' (2026-11-03); contest
+    ''ISSUE NO. 1'' (contestType Statewide), choices ''FOR ISSUE NO. 1'' / ''AGAINST
+    ISSUE NO. 1''. Each choice total = Absentee + Early Voting + Election Day (checked)
+    and equals the 75-county roll-up; 2768/2768 precincts reporting, 0 partial, no
+    recount. Feed version v239, lastUpdated 2026-11-24T13:17:12Z, and the feed flags
+    the election isOfficial=true. No passed/failed is declared (isWinner false for
+    both choices), so passed comes from the pass rule (simple majority of votes on
+    the measure: 69.05% yes). certified=false because no state certified canvass or
+    certification document for 2026 was found on the SOS election-results pages (latest
+    certification reports listed are from 2004); only the feed''s official flag. The
+    SOS site links to arkansas.tally-enr.com as its results site; the API routes came
+    from that app''s own bundle and appConfig.json.'

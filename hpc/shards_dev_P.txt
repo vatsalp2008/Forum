@@ -1,0 +1,1 @@
+ar_issue1,az_prop141,az_prop144,az_prop317,ca_prop2,ca_prop3,ca_prop38,ca_prop39,ca_prop4,ca_prop40,ca_prop41,ca_prop42,ca_prop43,ca_prop44,co_a81,co_a83,co_a85,co_prop_nn,fl_a1,fl_a2,ga_a1,ga_a2,id_hjr4,id_prop1,in_pq1,la_a2,la_a3,la_a6,ma_q2,ma_q3,mt_ci133,nc_ca_property_tax_limit,ne_im441,ne_im442,nm_ca3,nv_q6,ok_sq844,ri_q3,ri_q4,sd_ca_i,sd_ca_l,tn_ca2,va_q3,wa_il26_638

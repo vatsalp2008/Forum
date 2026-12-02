@@ -44,6 +44,9 @@ echo "== R task $TASK on $(hostname): $MODEL/$SPLIT, measures $MEASURES"
 start_ollama $((11500 + TASK % 400)) || exit 1
 check_digest "$FORUM_OLLAMA_MODEL" "$DIGEST" || { stop_ollama; exit 1; }
 ( cd "$FORUM_DIR" && forum_python && python hpc/replay_check.py "$FORUM_OLLAMA_MODEL" ) || { stop_ollama; exit 1; }
+# R's own interpreter links against the cluster's Python module, so load it in this shell too
+# (the subshell above loads it only for the replay check).
+if [ -n "$PY_MODULE" ]; then module load "$PY_MODULE" >/dev/null 2>&1 || true; fi
 
 IFS=',' read -r -a MIDS <<< "$MEASURES"
 ARGS=()
