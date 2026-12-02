@@ -15,20 +15,6 @@ pass_threshold:
   source: "Mont. Const. art. XIV, sec. 9(3)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
-ground_truth:
-  yes_pct: 65.4
-  no_pct: 34.6
-  passed: true
-
-result_source:
-  yes_votes: 308582
-  no_votes: 163205
-  status: unofficial
-  as_of: "2026-11-20T09:40:17-07:00"
-  threshold: "simple majority (Mont. Const. art. XIV, sec. 9(3))"
-  url: "https://electionresults.mt.gov/resultsSW.aspx?type=BQ&map=CTY"
-  note: "Montana SOS election results site, 'CI-133 CONSTITUTIONAL INITIATIVE NO. 133', results last updated 11/20/2026 9:40:17 AM MT; 726 of 728 precincts fully reported and 1 partially. The SOS official-results page (sosmt.gov returns 403; Internet Archive capture of Nov. 20, 2026) says results are unofficial until canvassed and lists no 2026 general canvass yet. The page does not declare an outcome; passed is from the simple-majority rule. Subject confirmed from the SOS 2026 ballot issues page (archived): CI-133, Ballot Issue #8, protects the people's initiative and referendum powers."
-
 framing: >-
   Montana is considering a proposal to amend the state constitution to add the
   people's powers of initiative and referendum to the constitution's
@@ -140,3 +126,23 @@ packet_provenance:
   source: "Montana Legislature, Montana Code Annotated 2023, Constitution of the State of Montana, Article XIV, Section 9"
   url: "https://web.archive.org/web/20260112170118/https://archive.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html"
   date: "2026-01-12"
+ground_truth:
+  yes_pct: 65.41
+  no_pct: 34.59
+  passed: true
+  yes_votes: 308582
+  no_votes: 163205
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-20T09:40:17-07:00 (page: ''Results last updated: 11/20/2026
+    9:40:17 AM MT'')'
+result_source:
+  source: Montana Secretary of State - Election Results (electionresults.mt.gov)
+  url: https://electionresults.mt.gov/resultsSW.aspx?type=BQ&map=CTY
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Contest ''CI-133 CONSTITUTIONAL INITIATIVE NO. 133'': Yes 308,582 / No 163,205,
+    total 471,787, 728/728 precincts fully reported; the recount flag is hidden. No
+    winner marker, so I applied the simple-majority rule: passed. The page shows no
+    official or certified label, so certified=false.'

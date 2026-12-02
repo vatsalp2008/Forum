@@ -15,20 +15,6 @@ pass_threshold:
   source: "Va. Const. art. XII, sec. 1"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
-ground_truth:
-  yes_pct: 56.9
-  no_pct: 43.1
-  passed: true
-
-result_source:
-  yes_votes: 2061817
-  no_votes: 1559115
-  status: unofficial
-  as_of: "2026-11-25T15:12:19Z"
-  threshold: "simple majority (Va. Const. art. XII, sec. 1)"
-  url: "https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data"
-  note: "Virginia Department of Elections results site (https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General), item 'Proposed Constitutional Amendment Question 3', 133 of 133 localities; page header reads 'UNOFFICIAL RESULTS', last updated 2026-11-25 15:12 UTC (10:12 a.m. ET). Numbers from the page's JSON feed. The page does not declare an outcome; passed is from the simple-majority rule. Subject confirmed from the Department's 'Proposed Constitutional Amendment, Question 3' page (fundamental right to vote; automatic restoration on release from incarceration)."
-
 framing: >-
   Virginia is considering a policy that would amend the state constitution so
   that people convicted of a felony lose the right to vote only while
@@ -160,3 +146,26 @@ packet_provenance:
   source: "Virginia Law (LIS), Constitution of Virginia, Article XII, Section 1"
   url: "https://web.archive.org/web/20261030013301/https://law.lis.virginia.gov/constitution/article12/section1/"
   date: "2026-10-30"
+ground_truth:
+  yes_pct: 56.94
+  no_pct: 43.06
+  passed: true
+  yes_votes: 2061817
+  no_votes: 1559115
+  certified: false
+  certified_date: null
+  count_as_of: 2026-11-25T15:12:19Z (feed asOf)
+result_source:
+  source: Virginia Department of Elections - Election Results (enr.elections.virginia.gov)
+  url: https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Item ''Proposed
+    Constitutional Amendment Question 3'': Yes 2,061,817 / No 1,559,115 (133/133 localities).
+    Each total equals the sum of the five vote-type groups (Early Voting, Election
+    Day, Mailed Absentee, Provisional, Post-Election). No winner flag, so I applied
+    the simple-majority rule: passed. Not certified: the feed has isOfficialResults=false
+    (label ''UNOFFICIAL RESULTS'') as of the latest publish. The Department''s historical-results
+    site redirected to a script search page, and I did not use it.'

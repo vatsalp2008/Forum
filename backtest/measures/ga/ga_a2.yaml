@@ -15,20 +15,6 @@ pass_threshold:
   source: "Ga. Const. art. X, sec. I, para. II"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
-ground_truth:
-  yes_pct: 68.4
-  no_pct: 31.6
-  passed: true
-
-result_source:
-  yes_votes: 2752872
-  no_votes: 1274297
-  status: certified
-  as_of: "2026-11-20"
-  threshold: "simple majority (Ga. Const. art. X, sec. I, para. II)"
-  url: "https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data"
-  note: "Georgia SOS results site (https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection), item 'Proposed Constitutional Amendment 2', 159 of 159 counties; page header reads 'OFFICIAL RESULTS', last updated 2026-11-20 15:50 UTC. Numbers from the page's JSON feed; identical in the SOS 'Total Votes' Excel report. The page does not declare an outcome; passed is from the simple-majority rule. Subject confirmed from the SOS 2026 amendments booklet (Internet Archive capture, Oct. 28, 2026): Amendment 2 is HR 251, nonpartisan election of all probate court judges."
-
 framing: >-
   Georgia is considering a policy that would amend the state constitution to
   require that all probate court judges, the county judges who handle wills,
@@ -149,3 +135,26 @@ packet_provenance:
   source: "Georgia Secretary of State, Constitution of the State of Georgia"
   url: "https://web.archive.org/web/20260831145433/https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf"
   date: "2026-08-31"
+ground_truth:
+  yes_pct: 68.36
+  no_pct: 31.64
+  passed: true
+  yes_votes: 2752872
+  no_votes: 1274297
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-20T15:50:56Z'
+result_source:
+  source: Georgia Secretary of State - Election Results (results.sos.ga.gov)
+  url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Item ''Proposed
+    Constitutional Amendment 2'': Yes 2,752,872 / No 1,274,297 (159/159 counties),
+    equal to the sum of the four vote-type groups. No winner flag (isWinner null),
+    so I applied the simple-majority rule: passed. The feed flags isOfficialResults=true
+    (page label ''OFFICIAL RESULTS''), published 2026-11-20T15:51Z, which is GA''s
+    statutory state-certification deadline (17th day after the election). certified_date
+    is that official-results publish date, not a date read from a certification document. '

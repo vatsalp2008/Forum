@@ -196,3 +196,23 @@ provenance:
   source: "Florida Farm Bureau Federation, Vote YES on Amendment 2"
   url: "https://web.archive.org/web/20260911185910/https://floridafarmbureau.org/news/vote-yes-on-amendment-2/"
   date: "2026-09-11"
+ground_truth:
+  yes_pct: 58.21
+  no_pct: 41.79
+  passed: false
+  yes_votes: 4547646
+  no_votes: 3264960
+  certified: false
+  certified_date: null
+  count_as_of: 2026-12-02T22:00:46Z (time retrieved; the page shows no as-of timestamp)
+result_source:
+  source: Florida Department of State, Division of Elections - Florida Election Watch
+  url: https://floridaelectionwatch.gov/Amendments
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Statewide ''Amendment No. 2'' block: ''Yes for Approval'' 4,547,646 (58.21%),
+    ''No for Rejection'' 3,264,960 (41.79%), total 7,812,606. Declared: the page marks
+    ''No for Rejection'' as the winner (CSS class ''winner''); 58.21% < the 60% rule,
+    so it failed despite a yes majority. Certification: same as fl_a1 (no flag on
+    the page; ECC was scheduled to certify on 2026-11-17), so certified=false.'

@@ -15,20 +15,6 @@ pass_threshold:
   source: "R.I. Const. art. VI, sec. 16; P.L. 2026, ch. 084, art. 5, sec. 3"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
-ground_truth:
-  yes_pct: 47.7
-  no_pct: 52.3
-  passed: false
-
-result_source:
-  yes_votes: 162914
-  no_votes: 178645
-  status: certified
-  as_of: "2026-11-25"
-  threshold: "simple majority (state bond referendum; R.I. Const. art. VI, sec. 16)"
-  url: "https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data"
-  note: "Rhode Island state election results site (https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection), item '3. ECONOMIC DEVELOPMENT - $100,000,000', 39 of 39 cities and towns; page header reads 'OFFICIAL RESULTS', last updated 2026-11-25 15:49 UTC. Choices are Approve/Reject, recorded as yes/no. Numbers from the page's JSON feed. The page does not declare an outcome; Approve is below 50%, so the bond failed under the majority rule. The Board of Elections main site (elections.ri.gov) is behind a Cloudflare challenge and was not used."
-
 framing: >-
   Rhode Island is considering a policy that would authorize the state to
   borrow $100 million by selling bonds for economic development: $55 million
@@ -162,3 +148,26 @@ packet_provenance:
   source: "Rhode Island General Assembly, Rhode Island Constitution, Article VI"
   url: "https://web.archive.org/web/20240617111137/https://webserver.rilegislature.gov/RiConstitution/C06.html"
   date: "2024-06-17"
+ground_truth:
+  yes_pct: 47.7
+  no_pct: 52.3
+  passed: false
+  yes_votes: 162914
+  no_votes: 178645
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-25T15:49:28Z'
+result_source:
+  source: Rhode Island Department of State - Election Results (electionresults.ri.gov)
+  url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Ballot item 01000000-59ac-daed-251e-08df1e27a51d
+    (the ID from the brief''s URL), named ''3. ECONOMIC DEVELOPMENT - $100,000,000''
+    (the only item numbered ''3.''): Approve 162,914 / Reject 178,645 (39/39 cities
+    and towns). Each total equals Election Day + Early Voting + Mail Ballots. No winner
+    flag, so I applied the majority rule: failed. The feed flags isOfficialResults=true
+    (label ''OFFICIAL RESULTS''), published 2026-11-25T15:49Z. certified_date is that
+    official-results publish date, not a date read from a certification document. '

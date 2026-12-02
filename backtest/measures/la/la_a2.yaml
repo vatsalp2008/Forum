@@ -195,3 +195,27 @@ provenance:
   source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 521 (Enrolled)"
   url: "https://web.archive.org/web/20261029105102/https://legis.la.gov/legis/ViewDocument.aspx?d=1471612"
   date: "2026-10-29"
+ground_truth:
+  yes_pct: 41.97
+  no_pct: 58.03
+  passed: false
+  yes_votes: 596656
+  no_votes: 824812
+  certified: false
+  certified_date: null
+  count_as_of: votes file has no version timestamp (VersionDateTime unset); race file
+    regenerated 2026-12-02T05:01
+result_source:
+  source: Louisiana Secretary of State - Election Results (voterportal.sos.la.gov)
+  url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Race ID 13836, ''CA No. 2 (ACT No. 273, 2026-RS - HB 521)'' (names from
+    Data?blob=20261103/RacesCandidates_Multiparish.htm): YES 596,656 / NO 824,812,
+    3722/3722 precincts. Declared: the official feed sets Outcome=''Defeated'' on
+    NO. Certified: the election list feed (Data?blob=ElectionDates.htm) has ResultsOfficial=''1''
+    for 11/03/2026, so the app shows ''Official Results'' (it shows Approved/Defeated
+    outcomes only for official results). No certification date is shown; the official
+    human-readable results workbook on S3 was last modified 2026-11-20. certified_date
+    left null. '

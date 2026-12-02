@@ -15,20 +15,6 @@ pass_threshold:
   source: "Wash. Const. art. II, sec. 1(d)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
-ground_truth:
-  yes_pct: 55.9
-  no_pct: 44.1
-  passed: true
-
-result_source:
-  yes_votes: 1784100
-  no_votes: 1407222
-  status: certified
-  as_of: "2026-11-24"
-  threshold: "simple majority, with votes on the measure at least one-third of all votes cast (Wash. Const. art. II, sec. 1(d))"
-  url: "https://results.votewa.gov/results/public/api/elections/washington/20261103/data"
-  note: "Washington SOS results site (https://results.votewa.gov/results/public/washington/elections/20261103). The results page lists the measure as 'Initiative Measure No. IL26-638' ('concerns participation in athletics at K-12 schools'); no other initiative number appears, and the SOS measure-assignment list names IL26-638 'Fairness in Girls' Athletics'. Matched by subject. 39 of 39 counties; page header reads 'FINAL RESULTS' and the page says the election is certified on November 24, 2026 (county certification); last updated 2026-11-25 07:59 UTC. The Secretary of State's statewide certification document (due within 30 days of the election) was not yet posted. Identical totals in the SOS 'All Results' Excel report, whose 39 county rows sum to them. Over-votes (219) and under-votes (47,544) excluded."
-
 framing: >-
   Washington State is considering a policy that would require school
   districts and the nonprofit associations that run interschool athletics to
@@ -167,3 +153,30 @@ packet_provenance:
   source: "Washington State Legislature, Washington State Constitution, Article II, Section 1"
   url: "https://web.archive.org/web/20261030005740/https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?section=13c8f0de-58d7-4cee-b367-4478b3be34fb"
   date: "2026-10-30"
+ground_truth:
+  yes_pct: 55.9
+  no_pct: 44.1
+  passed: true
+  yes_votes: 1784160
+  no_votes: 1407284
+  certified: false
+  certified_date: null
+  count_as_of: '2026-12-02T18:26:52Z'
+result_source:
+  source: Washington Secretary of State - Election Results (results.votewa.gov)
+  url: https://results.votewa.gov/results/public/api/elections/washington/20261103/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Item ''Initiative
+    Measure No. IL26-638'': Yes 1,784,160 / No 1,407,284 (39/39 counties). No winner
+    flag, so I applied the rule: majority met, and votes cast on the measure (3,191,444)
+    are at least one-third of total ballots cast. The measure''s ''Ballots Cast''
+    row in the official All Results Excel is 3,211,167, one-third of which is 1,070,389.
+    That Ballots Cast figure is below yes+no+over (109)+under (47,536) = 3,239,089,
+    but the condition holds by a wide margin either way, even against the 5,172,363
+    registered voters in the feed. So passed. Certified: the feed flags isOfficialResults=true,
+    shown as ''FINAL RESULTS'', published 2026-12-02T18:26Z. The site notice says
+    the election is certified on 2026-11-24 (county certification). certified_date
+    is the FINAL-flag publish date, not a date from the Secretary''s certificate.'

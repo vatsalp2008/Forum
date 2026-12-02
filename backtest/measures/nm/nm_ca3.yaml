@@ -244,3 +244,24 @@ provenance:
   source: "Source NM, New Mexico Election 2026: Constitutional Amendments 1-3 (2026-09-17)"
   url: "https://web.archive.org/web/20261028164950/https://sourcenm.com/2026/09/17/new-mexico-election-2026-constitutional-amendments-1-3/"
   date: "2026-10-28"
+ground_truth:
+  yes_pct: 69.96
+  no_pct: 30.04
+  passed: true
+  yes_votes: 445181
+  no_votes: 191159
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-20T16:02-07:00 (page: ''Results last updated: 11/20/2026 4:02
+    PM MT'')'
+result_source:
+  source: New Mexico Secretary of State - Election Results (electionresults.sos.nm.gov)
+  url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY&eid=2917
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Contest ''Constitutional Amendment 3'' (Art. 12, Sec. 13 nominating commissions):
+    Yes 445,181 / No 191,159, total 636,340, 2204/2204 precincts. No winner marker,
+    so I applied the simple-majority rule (the three-fourths rule doesn''t apply):
+    passed. Certified: the page header reads ''Official Results''. No certification
+    date is shown (last update 2026-11-20), so certified_date is null.'

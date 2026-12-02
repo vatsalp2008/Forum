@@ -190,3 +190,26 @@ provenance:
   source: "Rhode Island Department of State news releases"
   url: "https://web.archive.org/web/20260611093605/https://www.sos.ri.gov/article?articleno=50309"
   date: "2026-06-11"
+ground_truth:
+  yes_pct: 49.4
+  no_pct: 50.6
+  passed: false
+  yes_votes: 170378
+  no_votes: 174510
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-25T15:49:28Z'
+result_source:
+  source: Rhode Island Department of State - Election Results (electionresults.ri.gov)
+  url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Ballot item 01000000-59ac-daed-d4dc-08df1e27a545
+    (the ID from the brief''s URL), named ''4. CULTURAL ECONOMY - $50,000,000'' (the
+    only item numbered ''4.''): Approve 170,378 / Reject 174,510 (39/39). Each total
+    equals the sum of the three vote-type groups. No winner flag, so I applied the
+    majority rule: failed. The feed flags isOfficialResults=true (label ''OFFICIAL
+    RESULTS''), published 2026-11-25T15:49Z. certified_date is that official-results
+    publish date, not a date read from a certification document. '

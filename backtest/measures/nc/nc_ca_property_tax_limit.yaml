@@ -187,3 +187,25 @@ provenance:
   source: "NC Newsline, 2026-05-12"
   url: "https://web.archive.org/web/20260803061336/https://ncnewsline.com/2026/05/12/constitutional-property-tax-amendment-passes-key-nc-house-panel-despite-concerns/"
   date: "2026-08-03"
+ground_truth:
+  yes_pct: 60.42
+  no_pct: 39.58
+  passed: true
+  yes_votes: 2503666
+  no_votes: 1640183
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-24 10:14 am ET (statewide row: last county import/submission;
+    results_0.txt Last-Modified 2026-11-24T16:00:48Z)'
+result_source:
+  source: North Carolina State Board of Elections - Election Results (er.ncsbe.gov)
+  url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Statewide contest ''CONSTITUTIONAL AMENDMENT - PROPERTY TAX LEVY LIMIT''
+    (lid 1393; the feed''s name omits ''(S.L. 2026-5)'', and it is the only statewide
+    contest with this name): For 2,503,666 (60.42%) / Against 1,640,183, 2626/2626
+    precincts. Each total equals Election Day + one-stop + absentee + provisional.
+    No pass flag, so I applied the simple-majority rule: passed. Not certified: the
+    statewide header reads ''11/03/2026 UNOFFICIAL GENERAL ELECTION RESULTS - STATEWIDE''.'

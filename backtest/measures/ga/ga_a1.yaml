@@ -165,3 +165,27 @@ provenance:
   source: "Georgia Conservancy, Conservation Is On The November Ballot"
   url: "https://web.archive.org/web/20261031170916/https://georgiaconservancy.org/cuva-amendment-1/"
   date: "2026-10-31"
+ground_truth:
+  yes_pct: 53.85
+  no_pct: 46.15
+  passed: true
+  yes_votes: 2163712
+  no_votes: 1854433
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-20T15:50:56Z'
+result_source:
+  source: Georgia Secretary of State - Election Results (results.sos.ga.gov)
+  url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Item ''Proposed
+    Constitutional Amendment 1'': Yes 2,163,712 / No 1,854,433 (159/159 counties).
+    Totals equal the sum of the four vote-type groups (Election Day, Advance Voting,
+    Absentee by Mail, Provisional). No winner flag in the feed (isWinner null), so
+    I applied the simple-majority rule: passed. The feed flags isOfficialResults=true
+    (page label ''OFFICIAL RESULTS''), published 2026-11-20T15:51Z, which is GA''s
+    statutory state-certification deadline (17th day after the election). certified_date
+    is that official-results publish date, not a date read from a certification document. '

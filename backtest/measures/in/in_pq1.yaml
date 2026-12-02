@@ -186,3 +186,26 @@ provenance:
   source: "ACLU of Indiana, Public Question 1 page"
   url: "https://web.archive.org/web/20261024014720/https://www.aclu-in.org/campaigns-initiatives/presumption-of-innocence-is-on-the-ballot-this-november-public-question-1/"
   date: "2026-10-24"
+ground_truth:
+  yes_pct: 58.36
+  no_pct: 41.64
+  passed: true
+  yes_votes: 1063872
+  no_votes: 759197
+  certified: false
+  certified_date: null
+  count_as_of: 2026-12-01T16:03:19 (feed WriteTime, local Indiana time; data version
+    20261201_160109)
+result_source:
+  source: Indiana Election Division - Election Night Reporting (enr.indianavoters.in.gov)
+  url: https://enr.indianavoters.in.gov/site/data/JurR_{FIPS}_B.json (all 92 county
+    files; settings at https://enr.indianavoters.in.gov/site/data/settings.json)
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Statewide totals aren''t published as a single figure. The ENR app sums
+    the per-county referendum files for type ''Ratification Of State Constitutional
+    Amendment'', and I did the same for REFERENDUM_TITLE ''Public Question #1'': POSITIVE
+    (yes) 1,063,872 / NEGATIVE (no) 759,197 across all 92 counties. No pass flag,
+    so I applied the simple-majority rule: passed. Not certified: the feed''s settings.json
+    has Certified=''F''.'

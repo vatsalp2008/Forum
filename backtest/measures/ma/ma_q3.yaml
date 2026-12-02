@@ -202,3 +202,26 @@ provenance:
   source: "Massachusetts Republican Party statement"
   url: "https://web.archive.org/web/20260715191014/https://massgop.com/mass-gop-opposes-an-all-party-state-primary/"
   date: "2026-07-15"
+ground_truth:
+  yes_pct: 39.11
+  no_pct: 60.89
+  passed: false
+  yes_votes: 1036345
+  no_votes: 1613458
+  certified: false
+  certified_date: null
+  count_as_of: 2026-12-02 (time retrieved; page shows no timestamp)
+result_source:
+  source: Massachusetts Secretary of the Commonwealth, Elections Division - ElectionStats
+    (PD43+)
+  url: https://electionstats.state.ma.us/ballot_questions/view/11791/
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Per-question page ''2026 - Statewide - Question 3'', Totals row: Yes 1,036,345
+    / No 1,613,458 / Blanks 99,806 / Total Votes Cast 2,749,609; the municipality
+    CSV sums to the same totals (351 municipalities). Pass: the page marks the statewide
+    No cell ''winner'', and yes is short of a majority, so it failed (yes would have
+    cleared the 30% threshold of 824,882.7). Certified: the Secretary''s site navigation
+    labels electionstats.state.ma.us ''Certified Election Results''. The page shows
+    no certification date, so certified_date is null. '

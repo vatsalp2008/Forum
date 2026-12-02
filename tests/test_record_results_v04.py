@@ -27,6 +27,11 @@ def test_compare_agrees_only_on_identical_counts_and_outcome():
     assert not agreed and "no_votes" in problems["xx_q1"]
     agreed, problems = rec.compare(A, {})
     assert problems["xx_q1"] == "recorded in one pass only"
+    agreed, _ = rec.compare(A, {"xx_q1": dict(A["xx_q1"], certified=False)})
+    assert agreed["xx_q1"]["certified"] is False and agreed["xx_q1"]["certified_date"] is None
+    undeclared = {"xx_q1": dict(A["xx_q1"], passed=None)}         # e.g. Tennessee before the governor canvass
+    agreed, problems = rec.compare(undeclared, undeclared)
+    assert not agreed and "not declared" in problems["xx_q1"]
 
 
 def test_write_records_without_changing_the_measure_hash(tmp_path, monkeypatch):

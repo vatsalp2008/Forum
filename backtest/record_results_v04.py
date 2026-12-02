@@ -43,12 +43,17 @@ def compare(a: dict[str, dict], b: dict[str, dict]) -> tuple[dict[str, dict], di
             problems[mid] = "recorded in one pass only"
             continue
         ra, rb = a[mid], b[mid]
+        if ra.get("passed") is None or rb.get("passed") is None:
+            problems[mid] = "outcome not declared yet (passed is null); not recorded"
+            continue
         diffs = [k for k in ("yes_votes", "no_votes", "passed") if ra.get(k) != rb.get(k)]
         if diffs:
             problems[mid] = "passes differ on " + ", ".join(
                 f"{k} (A {ra.get(k)!r}, B {rb.get(k)!r})" for k in diffs)
             continue
-        agreed[mid] = ra
+        both_certified = bool(ra.get("certified")) and bool(rb.get("certified"))   # conservative
+        agreed[mid] = dict(ra, certified=both_certified,
+                           certified_date=ra.get("certified_date") if both_certified else None)
     return agreed, problems
 
 

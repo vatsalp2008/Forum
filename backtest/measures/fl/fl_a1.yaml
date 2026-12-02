@@ -203,3 +203,28 @@ provenance:
   source: "Florida TaxWatch, The Florida Taxpayer's Guide for the 2026 Constitutional Amendments"
   url: "https://web.archive.org/web/20261025225006/https://floridataxwatch.org/the-florida-taxpayers-guide-for-the-2026-constitutional-amendments/"
   date: "2026-10-25"
+ground_truth:
+  yes_pct: 40.9
+  no_pct: 59.1
+  passed: false
+  yes_votes: 3174295
+  no_votes: 4586161
+  certified: false
+  certified_date: null
+  count_as_of: 2026-12-02T22:00:46Z (time retrieved; the page shows no as-of timestamp)
+result_source:
+  source: Florida Department of State, Division of Elections - Florida Election Watch
+  url: https://floridaelectionwatch.gov/Amendments
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Statewide ''Amendment No. 1'' block: ''Yes for Approval'' 3,174,295 (40.9%),
+    ''No for Rejection'' 4,586,161 (59.1%), total 7,760,456; page note ''Amendments
+    require 60% to pass''. Declared: the page marks the ''No for Rejection'' bar as
+    the winner (CSS class ''winner''); 40.90% is also below the 60% rule. Certification:
+    the page carries no certification flag or timestamp (''Official Election Results''
+    is the site banner). The site''s Timeline page says the Elections Canvassing Commission
+    was to meet Tue 2026-11-17 to certify the Official Returns, so these are probably
+    the certified figures, but that isn''t stated, so certified=false. The DOS results
+    text file (flelectionfiles.floridados.gov) failed TLS verification (self-signed
+    cert in chain) and was not used.'

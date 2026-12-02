@@ -183,3 +183,22 @@ provenance:
   source: "South Dakota Searchlight, 2026-09-29"
   url: "https://web.archive.org/web/20260930053121/https://southdakotasearchlight.com/2026/09/29/passing-medicaid-ballot-measure-would-reduce-services-and-spike-insurance-costs-opponents-say/"
   date: "2026-09-30"
+ground_truth:
+  yes_pct: 44.23
+  no_pct: 55.77
+  passed: false
+  yes_votes: 131203
+  no_votes: 165420
+  certified: false
+  certified_date: null
+  count_as_of: 2026-12-02T22:19:53Z (time retrieved; page shows no timestamp)
+result_source:
+  source: South Dakota Secretary of State - Election Results (electionresults.sd.gov)
+  url: https://electionresults.sd.gov/resultsSW.aspx?type=BQ&map=CTY
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Contest ''Constitutional Amendment I'' (repeals expanded Medicaid if federal
+    share drops below 90%): Yes 131,203 / No 165,420, total 296,623, 671/671 precincts.
+    Declared: the page shows its winner icon on ''No''. Not certified: the page header
+    reads ''Unofficial Results''.'

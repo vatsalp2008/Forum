@@ -222,3 +222,25 @@ provenance:
   source: "Idaho Voter Pamphlet 2026, pro and con arguments and rebuttals for Proposition One"
   url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
   date: "2026-10-29"
+ground_truth:
+  yes_pct: 44.09
+  no_pct: 55.91
+  passed: false
+  yes_votes: 320210
+  no_votes: 406097
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-23T18:57:24Z'
+result_source:
+  source: Idaho Secretary of State - Election Results (results.voteidaho.gov)
+  url: https://results.voteidaho.gov/results/public/api/elections/id/nov2026/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Item ''Proposition
+    1: Reproductive Freedom & Privacy Act'': YES 320,210 / NO 406,097 (44/44 counties).
+    isWinner=false on both options (not a declaration), so I applied the majority
+    rule: failed. The feed flags isOfficialResults=true (label ''OFFICIAL RESULTS''),
+    published 2026-11-23T20:01Z. certified_date is that official-results publish date,
+    not a date read from a canvass document. '

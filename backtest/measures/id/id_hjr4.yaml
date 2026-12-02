@@ -176,3 +176,25 @@ provenance:
   source: "Idaho Legislature, HJR 4 statement of purpose"
   url: "https://web.archive.org/web/20261022065529/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR004SOP.pdf"
   date: "2026-10-22"
+ground_truth:
+  yes_pct: 33.74
+  no_pct: 66.26
+  passed: false
+  yes_votes: 240832
+  no_votes: 472957
+  certified: false
+  certified_date: null
+  count_as_of: '2026-11-23T18:57:24Z'
+result_source:
+  source: Idaho Secretary of State - Election Results (results.voteidaho.gov)
+  url: https://results.voteidaho.gov/results/public/api/elections/id/nov2026/data
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
+    only this ballot item was printed, matched by exact designation. Item ''Idaho
+    Constitutional Amendment: House Joint Resolution 4'': YES 240,832 / NO 472,957
+    (44/44 counties). The feed sets isWinner=false on both options, which is not a
+    declaration, so I applied the majority rule: failed. The feed flags isOfficialResults=true
+    (label ''OFFICIAL RESULTS''), published 2026-11-23T20:01Z. certified_date is that
+    official-results publish date, not a date read from a canvass document. '

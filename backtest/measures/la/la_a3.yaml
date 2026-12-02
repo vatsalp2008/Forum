@@ -15,20 +15,6 @@ pass_threshold:
   source: "La. Const. art. XIII, sec. 1(C)"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
-ground_truth:
-  yes_pct: 67.8
-  no_pct: 32.2
-  passed: true
-
-result_source:
-  yes_votes: 972731
-  no_votes: 461882
-  status: certified
-  as_of: "2026-11-20"
-  threshold: "simple majority of votes on the proposition statewide (La. Const. art. XIII, sec. 1(C))"
-  url: "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm"
-  note: "Louisiana SOS results data for the 11/03/2026 election, shown on https://voterportal.sos.la.gov/graphical as 'Official Results'. Race 'CA No. 3 (ACT No. 271, 2026-RS - HB 51) -- Prohibits release on bail for defendants who have been convicted of certain offenses against a child'; 3,722 of 3,722 precincts; the SOS marks YES 'Approved'. Identical totals in the SOS official results workbook (https://s3-us-west-2.amazonaws.com/mediaresults.sos.la.gov/HumanReadableElectionResults/20261103/Election+Results+(11-03-2026).xlsx), whose 64 parish rows sum to them. The page gives no certification date; as_of is that workbook's Last-Modified date (2026-11-20 11:02 GMT)."
-
 framing: >-
   Louisiana is considering a policy that would amend the state constitution to
   prohibit bail after conviction for anyone convicted of an aggravated offense
@@ -192,3 +178,26 @@ packet_provenance:
   source: "Louisiana State Senate, Constitution of 1974, Article XIII"
   url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
   date: "2026-06-18"
+ground_truth:
+  yes_pct: 67.8
+  no_pct: 32.2
+  passed: true
+  yes_votes: 972731
+  no_votes: 461882
+  certified: false
+  certified_date: null
+  count_as_of: votes file has no version timestamp (VersionDateTime unset); race file
+    regenerated 2026-12-02T05:01
+result_source:
+  source: Louisiana Secretary of State - Election Results (voterportal.sos.la.gov)
+  url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Race ID 13834, ''CA No. 3 (ACT No. 271, 2026-RS - HB 51)'': YES 972,731
+    / NO 461,882, 3722/3722 precincts. Declared: the official feed sets Outcome=''Approved''
+    on YES. Certified: the election list feed (Data?blob=ElectionDates.htm) has ResultsOfficial=''1''
+    for 11/03/2026, so the app shows ''Official Results'' (it shows Approved/Defeated
+    outcomes only for official results). No certification date is shown; the official
+    human-readable results workbook on S3 was last modified 2026-11-20. certified_date
+    left null. '
