@@ -8,24 +8,49 @@
 #   stop_ollama
 
 start_ollama() {
-    local port="${1:-11500}"
+    # Starts the server and checks that it found the GPU. Ollama gives GPU
+    # discovery 30 s; on a slow node it times out and silently falls back to
+    # the CPU (seen on d4053, 2026-12-02), so a CPU start is restarted, and
+    # after three tries the job fails at once instead of running on the CPU.
+    local port="${1:-11500}" dir="${OLLAMA_LOG_DIR:-$PWD}" log attempt
+    log="$dir/ollama_${port}.log"
     export APPTAINERENV_OLLAMA_MODELS="$OLLAMA_MODELS_DIR"
     export APPTAINERENV_OLLAMA_HOST="127.0.0.1:$port"
     export APPTAINERENV_OLLAMA_NUM_PARALLEL=1
     export APPTAINERENV_OLLAMA_MAX_LOADED_MODELS=1
-    mkdir -p "$OLLAMA_MODELS_DIR" "${OLLAMA_LOG_DIR:-$PWD}"
-    apptainer run --nv -B /scratch:/scratch -B "$HOME:$HOME" "$OLLAMA_SIF" \
-        > "${OLLAMA_LOG_DIR:-$PWD}/ollama_${port}.log" 2>&1 &
-    OLLAMA_PID=$!
+    export APPTAINERENV_OLLAMA_VULKAN=0     # every run computes on CUDA; skip the Vulkan probe
     export FORUM_OLLAMA_URL="http://127.0.0.1:$port"
-    for _ in $(seq 1 90); do
-        if curl -s --noproxy '*' "$FORUM_OLLAMA_URL/api/version" >/dev/null; then
-            echo "ollama $(curl -s --noproxy '*' "$FORUM_OLLAMA_URL/api/version") on port $port (pid $OLLAMA_PID)"
+    mkdir -p "$OLLAMA_MODELS_DIR" "$dir"
+    for attempt in 1 2 3; do
+        apptainer run --nv -B /scratch:/scratch -B "$HOME:$HOME" "$OLLAMA_SIF" > "$log" 2>&1 &
+        OLLAMA_PID=$!
+        local up=0 _
+        for _ in $(seq 1 90); do
+            if curl -s --noproxy '*' "$FORUM_OLLAMA_URL/api/version" >/dev/null; then up=1; break; fi
+            sleep 2
+        done
+        if [ "$up" = 1 ] && [ "${OLLAMA_REQUIRE_GPU:-1}" = 0 ]; then   # model setup on a CPU node
+            echo "ollama $(curl -s --noproxy '*' "$FORUM_OLLAMA_URL/api/version") on port $port (pid $OLLAMA_PID), GPU not required"
             return 0
         fi
-        sleep 2
+        if [ "$up" = 1 ]; then
+            for _ in $(seq 1 90); do       # wait for discovery to finish
+                grep -q 'msg="inference compute"' "$log" && break
+                sleep 2
+            done
+            if grep -qE 'msg="inference compute".*library=CUDA' "$log"; then
+                echo "ollama $(curl -s --noproxy '*' "$FORUM_OLLAMA_URL/api/version") on port $port (pid $OLLAMA_PID), GPU found on try $attempt"
+                return 0
+            fi
+            echo "try $attempt: ollama found no GPU (CPU fallback); restarting" >&2
+        else
+            echo "try $attempt: ollama did not start on port $port" >&2
+        fi
+        stop_ollama
+        cp "$log" "$dir/ollama_${port}.try${attempt}.log" 2>/dev/null
+        sleep 5
     done
-    echo "ollama did not start on port $port; see ollama_${port}.log" >&2
+    echo "ollama found no GPU after 3 tries; see $dir/ollama_${port}.try*.log" >&2
     return 1
 }
 

@@ -26,7 +26,7 @@ if [ ! -s "$OLLAMA_SIF" ]; then
     apptainer pull "$OLLAMA_SIF" "docker://ollama/ollama:$OLLAMA_VERSION" || exit 1
 fi
 export OLLAMA_LOG_DIR="$OLLAMA_DIR"
-start_ollama 11499 || exit 1
+OLLAMA_REQUIRE_GPU=0 start_ollama 11499 || exit 1
 for model in "$QWEN_MODEL" "$GEMMA_MODEL"; do
     echo "== pulling $model"
     ollama_cli pull "$model" || { stop_ollama; exit 1; }
