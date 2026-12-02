@@ -1,0 +1,148 @@
+measure_id: nh_q1
+title: "New Hampshire Question 1 (CACR 13) — Eliminate the office of register of probate"
+year: 2026
+state: NH
+designation: "Question 1 (CACR 13)"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "two-thirds of the votes cast on the question (an amendment 'shall become a part of the Constitution only after approval by two-thirds of the qualified voters present and voting on the subject')"
+  share: 66.67
+  source: "N.H. Const. pt. 2, art. 100"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  New Hampshire is considering a policy that would amend the state constitution
+  to eliminate the elected county office of register of probate and remove every
+  reference to it, since the office's duties were moved to the clerks of the
+  probate division of the circuit court. Should the policy be enacted?
+briefing: >-
+  New Hampshire's constitution lists registers of probate among the county
+  officers, along with treasurers, county attorneys, sheriffs and registers of
+  deeds, whom the voters of each county elect, and it bars judges and registers of
+  probate from acting as counsel in probate cases in their county. When the
+  legislature reorganized the district, probate and family courts into a single
+  circuit court, it moved all of the register's responsibilities to the clerk of
+  the circuit court's probate division. Registers are still elected but have had
+  no duties since then, and each still receives an annual salary of $100. The
+  proposal would remove the office and every reference to it from the two
+  constitutional articles, leaving the other elected county offices and the bar
+  on judges acting as counsel unchanged. No official cost estimate was published.
+  The change would take effect when the governor proclaims it, and it requires
+  the support of two-thirds of those voting on the question. Supporters say the
+  office is an empty title that voters are still asked to fill, and that removing
+  it brings the constitution in line with how the courts actually work. The main
+  argument against is that voters should not give up an elected county office
+  written into the constitution, especially when keeping it costs only about $100
+  a year per county.
+briefing_sources:
+- The concurrent resolution proposing the amendment, with its ballot question and voters' guide statement
+- The state constitution's articles on county officers and on amendments
+- The legislative committee report explaining the change
+pro_arguments:
+- >-
+  The register of probate has had no duties since its work moved to the circuit
+  court clerks, so the office now exists only on paper.
+- >-
+  Electing people to an office with no responsibilities wastes voters' time and
+  clutters county ballots with a race that means nothing.
+- >-
+  Removing the office cleans outdated references out of the constitution so it
+  accurately describes how the state's courts work today.
+con_arguments:
+- >-
+  Voters have long elected registers of probate, and dropping an elected county
+  office from the constitution reduces the offices citizens choose directly.
+- >-
+  The office costs only about $100 a year in each county, so there is little
+  practical gain from amending the constitution.
+- >-
+  Keeping the office leaves room for the legislature to give an elected official
+  a role in probate matters again if the court system changes.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Are you in favor of eliminating the office of register of probate by amending
+    articles 71 and 81 of the second part of the constitution to read as follows:
+    [Art.] 71. [County Treasurers, County Attorneys, Sheriffs, and Registers of
+    Deeds Elected.] The county treasurers, county attorneys, sheriffs and registers
+    of deeds, shall be elected by the inhabitants of the several towns, in the
+    several counties in the State, according to the method now practiced, and the
+    laws of the state, provided nevertheless the legislature shall have authority to
+    alter the manner of certifying the votes, and the mode of electing those
+    officers; but not so as to deprive the people of the right they now have of
+    electing them. [Art.] 81. [Judges Not to Act as Counsel.] No judge shall be of
+    counsel, act as advocate, or receive any fees as advocate or counsel, in any
+    probate business which is pending, or may be brought into any court of probate
+    in the county of which he or she is judge.
+  summary: >-
+    AT THE PRESENT TIME, the constitution references registers of probate while the
+    office's duties were redistributed to circuit court clerks in 2011. IF THE
+    AMENDMENT IS ADOPTED, the constitution will eliminate the position of register
+    of probate.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 325
+    no: 15
+    by_party: null
+  - chamber: Senate
+    yes: 23
+    no: 1
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question (section V, "the wording of the question put to the qualified voters", verbatim without its enclosing quotation marks) and summary (section VIII, "Voters' Guide", verbatim); the resolution passed both chambers as introduced. The Secretary of State's printed ballot, which in New Hampshire also carries a heading and each chamber's vote, could not be checked in an archived copy. Fetched from the General Court's site (a fixed bill-version PDF; no archive capture exists); dated by introduction
+  source: "New Hampshire General Court, CACR 13 (2026 session), as introduced (LSR 26-2597)"
+  url: "https://gc.nh.gov/bill_status/pdf.aspx?id=24745&q=billVersion"
+  date: "2026-01-07"
+- what: legislative vote, House (docket entry "Ought to Pass - MA DV 325-15 By Necessary Three-Fifths Vote 02/05/2026"; a division vote, so no names or parties are recorded) and the committee report (Ought to Pass, 13-2)
+  source: "New Hampshire General Court, CACR 13 bill docket"
+  url: "https://web.archive.org/web/20260312154055/https://gc.nh.gov/bill_status/billinfo.aspx?id=1803"
+  date: "2026-03-12"
+- what: legislative vote, Senate (roll call on the Ought to Pass motion, 23 yeas and 1 nay, 2026-03-26, followed the same day by third reading and final passage in a group of bills without a separate roll call); the journal lists senators by name without party, so by_party is null. Fetched from the General Court's site (a fixed journal PDF; no archive capture exists)
+  source: "New Hampshire Senate Journal, 26 March 2026 (Nos. 6-7)"
+  url: "https://gc.nh.gov/senate/calendars_journals/Journals/2026/SJ%2007%20March%2026,%202026.PDF"
+  date: "2026-03-26"
+- what: fiscal note - none; the resolution carries no fiscal note, and New Hampshire's voters' guide statement in the resolution includes no cost estimate
+  source: "New Hampshire General Court, CACR 13 (2026 session), as introduced"
+  url: "https://gc.nh.gov/bill_status/pdf.aspx?id=24745&q=billVersion"
+  date: "2026-01-07"
+- what: official arguments - none; New Hampshire publishes no official arguments for or against constitutional amendments
+  source: "New Hampshire General Court, CACR 13 (2026 session), as introduced"
+  url: "https://gc.nh.gov/bill_status/pdf.aspx?id=24745&q=billVersion"
+  date: "2026-01-07"
+- what: supporters and opponents - none found; no state party, governor or statewide group statement for or against was found in the official sources consulted (archived New Hampshire party-site addresses were checked through the archive's URL index)
+  source: "New Hampshire House Record No. 5 (2026-01-30), Judiciary committee report on CACR 13"
+  url: "https://gc.nh.gov/house/calendars_journals/calendars/2026/No%205%20January%2030%202026.pdf"
+  date: "2026-01-30"
+- what: pass threshold (pt. 2, art. 100 - approval by two-thirds of the qualified voters present and voting on the subject; the resolution itself, section VII, also says the amendment takes effect if approved by 2/3 of those voting on it)
+  source: "New Hampshire Secretary of State, Constitution of New Hampshire (PDF)"
+  url: "https://web.archive.org/web/20261028222805/https://mm.nh.gov/files/uploads/sos/docs/nh-constitution.pdf"
+  date: "2026-10-28"
+
+provenance:
+- what: framing and briefing (current articles 71 and 81; the amended text; effective on the governor's proclamation)
+  source: "Constitution of New Hampshire (Secretary of State PDF); CACR 13 text"
+  url: "https://web.archive.org/web/20261028222805/https://mm.nh.gov/files/uploads/sos/docs/nh-constitution.pdf"
+  date: "2026-10-28"
+- what: court reorganization, the register's duties moved to the probate division clerk, no duties since, $100 annual salary, and the supporters' rationale
+  source: "New Hampshire House Record No. 5 (2026-01-30), Judiciary committee report on CACR 13"
+  url: "https://gc.nh.gov/house/calendars_journals/calendars/2026/No%205%20January%2030%202026.pdf"
+  date: "2026-01-30"
+- what: opponents' arguments - no published opposition statement was found; the con arguments are the curator's statement of the main case against, grounded in the constitution's list of elected county offices and the minority votes recorded (15 in the House, 1 in the Senate)
+  source: "New Hampshire General Court, CACR 13 bill docket"
+  url: "https://web.archive.org/web/20260312154055/https://gc.nh.gov/bill_status/billinfo.aspx?id=1803"
+  date: "2026-03-12"

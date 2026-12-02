@@ -1,0 +1,185 @@
+measure_id: mn_ca_school_fund
+title: "Minnesota Constitutional Amendment (Permanent School Fund) — Larger payouts from the permanent school fund"
+year: 2026
+state: MN
+designation: "Constitutional Amendment (Permanent School Fund)"
+election_date: "2026-11-03"
+topic: education
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "majority of all ballots cast in the election ('If a majority of all the electors voting at the election vote to ratify an amendment, it becomes a part of this constitution'); a ballot left blank on the question counts the same as a no vote"
+  share: null
+  source: "Minn. Const. art. IX, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Minnesota is considering a policy that would amend the state constitution to
+  change how the permanent school fund, a trust built from the proceeds of state
+  school lands, is managed and paid out, allowing yearly payments to school
+  districts set by law instead of limiting them to the fund's interest and
+  dividends, while requiring management that preserves the fund's purchasing
+  power over time. Should the policy be enacted?
+briefing: >-
+  Minnesota's permanent school fund holds the proceeds of lands the federal
+  government granted for schools, mostly from mining, timber and leases, and its
+  principal recently stood at about $2.2 billion. The constitution requires the fund to be
+  invested for the maximum return consistent with keeping it perpetual, declares
+  its principal perpetual and inviolate forever, and lets only the net interest
+  and dividends be paid out; those payments, shared equally per pupil by school
+  districts and charter schools, have run about 2 to 2.5 percent of the fund's
+  value a year. The proposal would instead require the fund to be managed as a
+  perpetual resource solely to support school districts, preserving its
+  purchasing power for current and future students, with the payout set by law. A
+  companion law would set yearly payments at 4.5 percent of the fund's average
+  value over the prior three years, starting the following July, estimated at
+  about $27 more per pupil. A fiscal note on an earlier version found almost no
+  state cost and about $139,000 in county costs to add the question to ballots,
+  and the investment board warned the fund could lose principal if returns fall short of
+  the payout. Supporters say the change puts well-invested money to work for every
+  district without raising taxes. Opponents say a simple legislative majority
+  could later change the payout, making the fund a political bargaining chip and
+  risking drawing it down.
+briefing_sources:
+- The session law proposing the amendment, with its ballot question and ballot title
+- The attorney general's statement of the amendment's purpose and effect
+- The legislature's nonpartisan research summary and a fiscal note on an earlier version
+- Legislative news coverage of floor and conference committee debate
+- A statewide parent group's letter of support
+pro_arguments:
+- >-
+  The fund is well invested but may pay out only interest and dividends, so much
+  of its growth sits unused instead of helping students today.
+- >-
+  Larger payouts would send unrestricted money to every school district and
+  charter school on an equal per-pupil basis, without raising taxes.
+- >-
+  A payout rule tied to the fund's average value would give schools steadier,
+  more predictable payments while still protecting future students.
+con_arguments:
+- >-
+  Leaving the payout rate to ordinary law would let a future one-party
+  legislature change it by simple majority, making the fund a bargaining chip.
+- >-
+  If investment returns fall short of the payout rate, the fund could lose
+  principal and leave less for future generations of students.
+- >-
+  The amendment deletes the constitution's promise that the fund's principal is
+  perpetual and inviolate forever, weakening a long-standing safeguard.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Increasing funding to school districts"
+  ballot_question: >-
+    Shall the Minnesota Constitution be amended to increase the funding going to
+    all school districts from the permanent school fund, which is a fund that
+    supports school districts without raising individual income or property taxes,
+    effective July 1, 2027?
+  summary: >-
+    In May, the Minnesota Legislature enacted a proposal to amend Article XI,
+    Section 8, of the state constitution, which addresses the state’s permanent
+    school fund. The constitution currently requires the fund to be invested to
+    secure the maximum return consistent with maintaining the fund’s perpetuity. If
+    adopted, the proposed constitutional amendment would (1) require the fund to be
+    managed as a perpetual financial resource for the sole purpose of apportioning
+    money to school districts, (2) require that management of the fund preserve its
+    purchasing power over time while balancing the needs of current and future
+    beneficiaries, (3) authorize payment from the fund of reasonable and necessary
+    administrative costs associated with managing the fund or school trust lands in
+    the manner prescribed by law, and (4) provide that the fund’s distribution
+    policy be prescribed by law consistent with the above principles. The
+    legislature passed additional legislation that will take effect if voters
+    approve the amendment. Specifically, the related legislative amendments would:
+    • Require the State Board of Investment to (1) calculate an annual distributable
+    amount equal to 4.5 percent of the average net asset value of the fund over the
+    preceding three fiscal years and (2) report that amount annually to the
+    Legislative Permanent School Fund Commission and the Commissioner of Education.
+    If the amendment is approved by voters, the above provisions will go into effect
+    on July 1, 2027, for aid payable in fiscal year 2028.
+  fiscal_note: >-
+    This fiscal note covers only the cost of proposing the constitutional amendment.
+    There are costs to local government, including for adding the amendment
+    question to the ballot card, programming tabulating machines and counting votes
+    cast, and printing and publishing notices of the constitutional amendment. The
+    bulk of the costs are for adding the question to that 2,778,461 optical scan
+    ballots. It is estimated that there is a five cent per ballot cost for that
+    function: 2,778,461 ballots @ $.05/ballot/constitutional question = $138,923.05
+    This bill affects the distribution mechanics of an existing constitutional trust
+    fund. Therefore, there is no state cost to MDE. The fund's long term investment
+    performance will impact the amount of distributions from the fund. In the event
+    the fund's performance does not meet or exceed the withdrawal rate of 4.5%, the
+    fund may experience loss of principal.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 134
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 43
+    no: 24
+    by_party: null
+  supporters:
+  - "Minnesota PTA"
+  opponents: []
+
+packet_provenance:
+- what: ballot question and ballot title (chapter 114, section 2 - the question "must be" as printed, and the title required under Minn. Stat. 204D.15, subd. 1, "shall be" "Increasing funding to school districts.", recorded here without the closing period)
+  source: "Minnesota Revisor of Statutes, 2026 Minnesota Session Laws, Chapter 114 (H.F. No. 3900)"
+  url: "https://web.archive.org/web/20261029072219/https://www.revisor.mn.gov/laws/2026/0/Session%2BLaw/Chapter/114/"
+  date: "2026-10-29"
+- what: summary (the Attorney General's statement of the purpose and effect of the amendment under Minn. Stat. 3.21, published by the Secretary of State; trimmed - omitted are the opening sentence, the quoted text of the amended Article XI, sec. 8, the second and third bullets on fund transfers and the school endowment fund, and the legal citation sentences such as "Id. § 3"; Minnesota publishes no other official explanation)
+  source: "Office of the Minnesota Attorney General, letter to Secretary of State Steve Simon, Proposed 2026 Constitutional Amendment (2026-07-28)"
+  url: "https://web.archive.org/web/20261101164406/https://www.sos.mn.gov/media/xa4b2h3i/ag-letter-to-simon-explaining-proposed-2026-constitutional-amendment.pdf"
+  date: "2026-11-01"
+- what: fiscal note (consolidated fiscal note completed 2026-02-22 for the Senate companion draft SF9033-0, posted with the House Education Finance Committee's documents for H.F. 3900; it covers an earlier version, so dates in it differ from the enacted law, but the 4.5% payout rule is the same; excerpted at sentence boundaries - the Secretary of State's assumptions and local fiscal impact, the Department of Education's assumption, and the State Board of Investment's long-term fiscal consideration; omitted are the ballot-count method, the $195 Secretary of State cost and the second-ballot printing estimate)
+  source: "Minnesota Management and Budget / Legislative Budget Office, Consolidated Fiscal Note, SF9033-0, Permanent School Fund Dist. Mod.; Const. Amend."
+  url: "https://web.archive.org/web/20260324030012/https://www.house.mn.gov/comm/docs/RiLzizEZpU2xpFAnZsrDKg.pdf"
+  date: "2026-03-24"
+- what: legislative vote (final passage after conference - House repassed 134-0 on 2026-05-16; Senate adopted the conference report 38-29 and repassed the bill 43-24 on third reading on 2026-05-16, after a motion to reject the report did not prevail 33-34; the House first passed it 133-0 and the Senate 59-8); the status page and journals list members without party, so no party breakdown is given
+  source: "Minnesota Legislature, H.F. 3900 bill status (94th Legislature)"
+  url: "https://web.archive.org/web/20261002190518/https://www.revisor.mn.gov/bills/94/2026/0/HF/3900/"
+  date: "2026-10-02"
+- what: official arguments - none; Minnesota publishes no official arguments for or against constitutional amendments
+  source: "Office of the Minnesota Attorney General, statement of purpose and effect (2026-07-28)"
+  url: "https://web.archive.org/web/20261101164406/https://www.sos.mn.gov/media/xa4b2h3i/ag-letter-to-simon-explaining-proposed-2026-constitutional-amendment.pdf"
+  date: "2026-11-01"
+- what: supporter (Minnesota PTA letter of support for H.F. 3900, "to put a Constitutional Amendment before Minnesota voters", dated 2026-03-14; a letter from northeastern Minnesota superintendents is regional, so it is not listed); no state party, governor or registered campaign committee statement was found in the sources consulted (the archive's URL index could not be searched for the two major parties' sites), and no opponent statement was found
+  source: "Minnesota PTA, letter to the House Education Finance Committee re H.F. 3900 (2026-03-14), in committee documents"
+  url: "https://web.archive.org/web/20260324021654/https://www.house.mn.gov/comm/docs/NUOYEwppZ0mIryaWfUCbkA.pdf"
+  date: "2026-03-24"
+- what: pass threshold (art. IX, sec. 1 - a majority of all the electors voting at the election; the House Research summary of the bill notes that a constitutional question must receive a majority of all votes cast in the election)
+  source: "Minnesota Revisor of Statutes, Minnesota Constitution"
+  url: "https://web.archive.org/web/20261030192828/https://www.revisor.mn.gov/constitution/"
+  date: "2026-10-30"
+
+provenance:
+- what: framing and briefing (current and amended Article XI, sec. 8; the 4.5 percent payout law and its effective date)
+  source: "2026 Minnesota Session Laws, Chapter 114"
+  url: "https://web.archive.org/web/20261029072219/https://www.revisor.mn.gov/laws/2026/0/Session%2BLaw/Chapter/114/"
+  date: "2026-10-29"
+- what: current payouts of about 2 to 2.5 percent, per-pupil distribution, origin of the fund's revenue
+  source: "Minnesota House Research Department, Bill Summary, H.F. 3900 Conference Committee Report (2026-05-16)"
+  url: "https://web.archive.org/web/20261026061827/https://www.house.mn.gov/hrd/bs/94/HF3900.pdf"
+  date: "2026-10-26"
+- what: fund principal of about $2.2 billion, about $27 more per pupil, supporters' arguments (money well invested but not distributed; funding without raising taxes or a mandate; statewide reach)
+  source: "Minnesota House Session Daily, Bipartisan bill aims to boost distribution of dollars from state's Permanent School Fund"
+  url: "https://web.archive.org/web/20261027202132/https://www.house.mn.gov/sessiondaily/Story/19144"
+  date: "2026-10-27"
+- what: opponents' arguments (a future single-party majority could change the payout; the fund as a political bargaining chip and protection from being drawn down)
+  source: "Minnesota House Session Daily, Conference committee strikes agreement on proposed school funding constitutional amendment"
+  url: "https://web.archive.org/web/20261026081547/https://www.house.mn.gov/sessiondaily/Story/19173"
+  date: "2026-10-26"
+- what: costs and the risk of losing principal if returns fall short of the 4.5 percent payout
+  source: "Consolidated Fiscal Note, SF9033-0"
+  url: "https://web.archive.org/web/20260324030012/https://www.house.mn.gov/comm/docs/RiLzizEZpU2xpFAnZsrDKg.pdf"
+  date: "2026-03-24"
+- what: supporters' arguments (steady, predictable revenue; protecting the fund for future generations)
+  source: "Minnesota PTA letter re H.F. 3900 (2026-03-14)"
+  url: "https://web.archive.org/web/20260324021654/https://www.house.mn.gov/comm/docs/NUOYEwppZ0mIryaWfUCbkA.pdf"
+  date: "2026-03-24"

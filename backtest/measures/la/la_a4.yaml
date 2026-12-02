@@ -1,0 +1,182 @@
+measure_id: la_a4
+title: "Louisiana Amendment No. 4 — Lifetime limit of two terms for governor"
+year: 2026
+state: LA
+designation: "Amendment No. 4"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution so
+  that anyone who has served more than one and a half terms as governor could
+  never again be elected governor, replacing the current rule, which bars only
+  a third consecutive term and lets a former two-term governor run again after
+  sitting out at least one term. Should the policy be enacted?
+briefing: >-
+  Louisiana governors serve four-year terms. The constitution now provides
+  that a person who has served more than one and a half terms in two
+  consecutive terms, at least six of the eight years, cannot be elected to the
+  next term. A former governor may run again after sitting out at least one
+  term, and in the last century two governors served more than two terms by
+  returning after a break. The proposal would make the limit lifetime: anyone
+  who has served more than one and a half terms as governor could never again
+  be elected governor, whether or not the terms were consecutive. Some lawyers
+  have suggested it might apply only to future governors, not to those who
+  have already served. Thirty-seven states limit their governors' terms; nine,
+  including Arkansas, California and Mississippi, allow two terms in a
+  lifetime, while most others limit consecutive terms. If enacted, the change
+  would take effect twenty days after the governor's proclamation. No fiscal
+  note was issued on the proposal. Supporters say term limits bring fresh
+  ideas into office and keep a former governor's money and influence from
+  crowding out other candidates. Opponents say term limits are undemocratic
+  because they deny voters the chance to return an experienced former governor
+  they want.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The state constitution's provisions on the governor's term and on when amendments take effect
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Term limits bring fresh ideas and new perspectives into the governor's
+  office instead of allowing the same few people to return to power again and
+  again.
+- >-
+  A former governor running again has large advantages in money, name
+  recognition and influence that discourage other capable candidates from
+  entering the race.
+- >-
+  Voters benefit from having as many viable candidates as possible in a
+  governor's race, and a lifetime limit of two terms keeps the field open to
+  newcomers.
+con_arguments:
+- >-
+  Term limits are undemocratic because they take away voters' right to choose
+  the candidate they prefer, including a former governor seeking to return.
+- >-
+  A former governor with years of experience should be free to serve the state
+  again if voters want that background and judgment back in office.
+- >-
+  The current rule already forces a governor to step aside after two
+  consecutive terms, which is enough to keep anyone from holding power without
+  a break.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to prohibit a person who has served more than
+    one and one-half terms as governor from being elected as governor for any
+    future term? (Amends Article IV, Section 3(B))
+  summary: >-
+    Abstract: Places a lifetime term limit on a person who has served as
+    governor for more than one and one-half terms
+
+    Present Constitution provides that a person who has served as governor for
+    more than one and one-half terms in two consecutive terms shall not be
+    elected governor for the succeeding term.
+
+    Proposed Constitutional Amendment provides that no person who has served as
+    governor for more than one and one-half terms shall be elected governor for
+    any future term.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 73
+    no: 25
+    by_party: null
+  - chamber: Senate
+    yes: 28
+    no: 10
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 4, Act 414 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 4: abstract, present constitution and proposed amendment, given in full; the proposition and act line are left out because they are in ballot_question)"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 414, House Bill No. 225, enrolled, Section 3; Section 2 sets the November 3, 2026 election; the act sets no special effective date)"
+  source: "Louisiana Legislature, Act No. 414 (HB 225), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193441/https://legis.la.gov/legis/ViewDocument.aspx?d=1479667"
+  date: "2026-11-01"
+- what: "fiscal note - none: the bill page's document lists show no Legislative Fiscal Office fiscal note for any version of HB 225, so fiscal_note is null"
+  source: "Louisiana Legislature, HB225 bill page (2026 Regular Session), documents and notes"
+  url: "https://web.archive.org/web/20260813081522/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB225&sbi=y"
+  date: "2026-08-13"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: House final passage 05/05/2026, yeas 73, nays 25 (two earlier House final-passage roll calls, 67-22 on 04/22 and 67-21 on 04/28, fell short of the two-thirds required); Senate final passage 05/26/2026, 28 yeas and 10 nays; returned to the House without amendments. The records list members by name with no party breakdown"
+  source: "Louisiana Legislature, HB225 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20260813081522/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB225&sbi=y"
+  date: "2026-08-13"
+- what: "legislative vote record, House final passage (sequence 896, 5/05/2026): yeas 73, nays 25, absent 7"
+  source: "Louisiana House of Representatives, roll call on HB 225"
+  url: "https://web.archive.org/web/20261028222334/https://www.legis.la.gov/legis/ViewDocument.aspx?d=1468954"
+  date: "2026-10-28"
+- what: "legislative vote record, Senate final passage (sequence 1332, 5/26/2026): yeas 28, nays 10, absent 1"
+  source: "Louisiana Senate, roll call on HB 225"
+  url: "https://web.archive.org/web/20261028222334/https://www.legis.la.gov/legis/ViewDocument.aspx?d=1476775"
+  date: "2026-10-28"
+- what: "supporters and opponents - none found: the nonpartisan guide makes no recommendation, and the archived pre-election pages of the state Republican Party, the state Democratic Party and the governor (next three entries) showed no position"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents check - Republican Party of Louisiana home page (its news page, captured 2026-10-05, and vote.lagop.com, captured 2026-09-04, were also checked): no position on the amendments"
+  source: "Republican Party of Louisiana, lagop.com"
+  url: "https://web.archive.org/web/20261026053435/https://lagop.com/"
+  date: "2026-10-26"
+- what: "supporters and opponents check - Louisiana Democratic Party home page: the only October capture before the election is a bot-verification page and later captures are 404s, so no position could be read"
+  source: "Louisiana Democratic Party, louisianademocrats.org"
+  url: "https://web.archive.org/web/20261017150909/http://louisianademocrats.org/"
+  date: "2026-10-17"
+- what: "supporters and opponents check - Office of the Governor home page and news listing (newsroom listing captured 2026-10-08 also checked): no statement on the amendments"
+  source: "Office of the Governor of Louisiana, gov.louisiana.gov"
+  url: "https://web.archive.org/web/20261101193535/https://gov.louisiana.gov/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it, effective twenty days after the governor's proclamation unless the amendment provides otherwise)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: the current consecutive-term rule, its history, the proposed lifetime limit, other states' limits, the question of application to past governors, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text (no special effective date)
+  source: "Louisiana Legislature, Act No. 414 (HB 225), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193441/https://legis.la.gov/legis/ViewDocument.aspx?d=1479667"
+  date: "2026-11-01"
+- what: no fiscal note issued
+  source: "Louisiana Legislature, HB225 bill page (2026 Regular Session)"
+  url: "https://web.archive.org/web/20260813081522/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB225&sbi=y"
+  date: "2026-08-13"
+- what: effective date of amendments (twenty days after the governor's proclamation)
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"

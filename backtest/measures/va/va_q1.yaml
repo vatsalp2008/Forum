@@ -1,0 +1,234 @@
+measure_id: va_q1
+title: "Virginia Question 1 — Right to reproductive freedom"
+year: 2026
+state: VA
+designation: "Question 1"
+election_date: "2026-11-03"
+topic: abortion
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "If a majority of those voting vote in favor of any amendment, it shall become part of the Constitution on the date prescribed by the General Assembly in submitting the amendment to the voters."
+  share: 50
+  source: "Va. Const. art. XII, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Virginia is considering a policy that would amend the state constitution to
+  establish a fundamental right to reproductive freedom, covering decisions
+  about prenatal care, childbirth, postpartum care, contraception, abortion,
+  miscarriage management and fertility care, while allowing the state to
+  regulate abortion in the third trimester as long as abortion remains
+  available when a physician judges it necessary for the patient's life or
+  health or the fetus is not viable. Should the policy be enacted?
+briefing: >-
+  Virginia's constitution does not explicitly protect a right to reproductive
+  freedom. Abortion is legal under state law, which allows most abortions
+  through the second trimester and limits them later in pregnancy, and those
+  rules can be changed by ordinary legislation. The proposal would add to the
+  Bill of Rights a fundamental right to make and carry out decisions about
+  one's own prenatal care, childbirth, postpartum care, contraception,
+  abortion, miscarriage management and fertility care. The state could burden
+  that right only for a compelling interest, defined as maintaining or
+  improving the health of the person seeking care, pursued by the least
+  restrictive means. The state could regulate abortion in the third trimester
+  but could not prohibit it when a physician judges it medically indicated to
+  protect the patient's life or physical or mental health, or when the fetus
+  is not viable. The state could not penalize people for their own pregnancy
+  outcomes, such as miscarriage or stillbirth, or for helping someone exercise
+  the right with consent. The state budget office put the elections
+  department's cost of referendum notices at about $205,000. A majority of
+  those voting decides it. Supporters say it would
+  protect personal medical decisions, including fertility and miscarriage
+  care, from future bans and keep politicians out of those choices. Opponents
+  say its broad wording would allow abortion late in pregnancy and could
+  override parental consent and clinic safety rules.
+briefing_sources:
+- The department of elections' list of statewide questions and its explanation for voters
+- The state constitution's amendment procedure
+- The state budget office's fiscal impact statement on the referendum bill
+- Nonpartisan news reports on the legislative debate and the campaigns
+- The websites of advocacy groups on both sides
+pro_arguments:
+- >-
+  Decisions about pregnancy, contraception, fertility treatment and miscarriage
+  care belong to patients and their doctors, and a constitutional right would
+  keep politicians out of those choices.
+- >-
+  Protections that rest on court rulings or ordinary statutes can be erased by
+  a new majority, as happened when federal abortion protections were
+  overturned; a constitutional guarantee is far more durable.
+- >-
+  The amendment still lets the state regulate abortion in the third trimester,
+  while protecting care when a patient's life or health is at risk or a
+  pregnancy cannot survive.
+con_arguments:
+- >-
+  The broad wording, including mental health as grounds for an abortion late
+  in pregnancy, would in practice allow abortion up to birth and leave little
+  room for limits.
+- >-
+  Requiring a compelling interest tied only to the patient's health could undo
+  parental consent for minors and the safety standards that now govern
+  abortion facilities.
+- >-
+  State law already protects abortion access through the second trimester, so
+  writing an expansive right into the constitution is unnecessary and would be
+  very hard to undo.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Should the Constitution of Virginia be amended to (i) protect the freedom to
+    make personal decisions about prenatal care, childbirth, postpartum care,
+    birth control, abortion, miscarriage management, and fertility care; (ii)
+    protect doctors, nurses, and patients from being punished for these
+    decisions; and (iii) allow for restrictions on access to abortion during the
+    third trimester of pregnancy except when the patient's health is at risk or
+    the pregnancy cannot survive?
+  summary: >-
+    Present Law
+
+    Currently, the Virginia Constitution does not explicitly provide to its
+    citizens a right to reproductive freedom nor does it explicitly protect or
+    prohibit certain kinds of health care procedures or decisions.
+
+    Proposed Amendment
+
+    The proposed amendment would add to the Virginia Constitution's Bill of
+    Rights the fundamental right to make and carry out decisions about a
+    person’s own reproductive care with only certain, specific exceptions. The
+    proposed amendment specifically allows the state government to pass laws to
+    regulate abortion care in the third trimester of pregnancy, but requires any
+    such law to allow for abortion care when it is medically needed to protect
+    the life and health of the pregnant person or because the fetus is not
+    viable.
+  fiscal_note: >-
+    Fiscal Summary: There is an anticipated fiscal impact to the Department of
+    Elections to meet the provisions of this bill.
+
+    General Fund Expenditure Impact: The Department of Elections FY2027 $205,000
+
+    Fiscal Analysis: The Department of Elections (ELECT) estimates the cost to
+    meet the requirements of section 30-19.9 of the Code of Virginia, required
+    ELECT to run advertisements in state newspapers and prepare posters and
+    pamphlets providing public notice about statewide referendums. Based on
+    current estimates the cost will be $205,000.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: "House of Delegates (first reference, 2025 session, HJ 1)"
+    yes: 51
+    no: 48
+    by_party: null
+  - chamber: "Senate (first reference, 2025 session, HJ 1)"
+    yes: 21
+    no: 18
+    by_party: null
+  - chamber: "House of Delegates (second reference, 2026 session, HJ 1)"
+    yes: 64
+    no: 34
+    by_party: null
+  - chamber: "Senate (second reference, 2026 session, HJ 1)"
+    yes: 21
+    no: 18
+    by_party: null
+  supporters:
+  - "Governor Abigail Spanberger"
+  - "Virginians for Reproductive Freedom (coalition including Repro Rising Virginia and Planned Parenthood Advocates of Virginia)"
+  opponents:
+  - "The Family Foundation"
+  - "Virginia Catholic Conference"
+
+packet_provenance:
+- what: "ballot question (Proposed Constitutional Amendment Question 1, statewide, ballot order 27), verbatim"
+  source: "Virginia Department of Elections, November 2026 Proposed Constitutional Amendments and Local Referenda"
+  url: "https://web.archive.org/web/20261031064224/https://www.elections.virginia.gov/casting-a-ballot/candidate-list/november-2026-proposed-constitutional-amendments/"
+  date: "2026-10-31"
+- what: "ballot question cross-check and the official explanation ('EXPLANATION FOR VOTERS – QUESTION 1': Present Law and Proposed Amendment, verbatim and complete)"
+  source: "Virginia Department of Elections, Proposed Constitutional Amendments to be voted on at the November 3, 2026 Election (voter brochure, English)"
+  url: "https://web.archive.org/web/20260918142840/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-09-18"
+- what: "fiscal note (Department of Planning and Budget, State Fiscal Impact Statement on HB781ER, the bill providing for the referendum, published 2/11/2026): the fiscal summary, the expenditure table row (FY2027 $205,000; all other years blank) and the fiscal analysis, verbatim; the header fields, bill summary and 'Budget Amendment Necessary: Yes, Item 77' line are omitted"
+  source: "Virginia Department of Planning and Budget, 2026 State Fiscal Impact Statement, HB781ER"
+  url: "https://web.archive.org/web/20260305073545/https://lis.blob.core.windows.net/files/1141203.PDF"
+  date: "2026-03-05"
+- what: "official arguments - none; the Department of Elections publishes only the question and the neutral explanation, with no arguments for or against"
+  source: "Virginia Department of Elections, voter brochure (English)"
+  url: "https://web.archive.org/web/20260918142840/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-09-18"
+- what: "legislative vote, first reference (2025 session, HJ 1): 'H Agreed to by House (51-Y 48-N)' 1/14/2025 (roll call 2518174); 'S Agreed to by Senate (21-Y 18-N)' 1/31/2025 (roll call SV246). The identical companion SJ 247 was agreed to by the Senate 21-19 on 1/21/2025 and by the House 51-46 on 2/13/2025. The legislature's bill pages load their data by script and were not archived with it, so the Legislative Information System's published session data files are used; their roll calls list members by ID with no party, so by_party is null"
+  source: "Virginia Legislative Information System, 2025 session data file HISTORY.CSV"
+  url: "https://web.archive.org/web/20250705203133/https://lis.blob.core.windows.net/lisfiles/20251/HISTORY.CSV"
+  date: "2025-07-05"
+- what: "legislative vote, first reference, roll-call check: member-by-member votes 2518174 (51 Y, 48 N, 1 not voting) and SV246 (21 Y, 18 N, 1 not voting)"
+  source: "Virginia Legislative Information System, 2025 session data file VOTE.CSV"
+  url: "https://web.archive.org/web/20250705203134/https://lis.blob.core.windows.net/lisfiles/20251/VOTE.CSV"
+  date: "2025-07-05"
+- what: "legislative vote, second reference (2026 session, HJ 1): 'H Agreed to by House (64-Y 34-N 0-A)' 1/14/2026 (roll call 2619792); Senate 'Passed Senate' and 'Agreed to by Senate' 1/16/2026 (roll call SV26; the history line gives no tally). The identical companion SJ 1 was agreed to by the Senate 21-18 on 1/16/2026 and by the House 59-35 on 2/2/2026"
+  source: "Virginia Legislative Information System, 2026 session data file HISTORY.CSV"
+  url: "https://web.archive.org/web/20260618133605/https://lis.blob.core.windows.net/lisfiles/20261/HISTORY.CSV"
+  date: "2026-06-18"
+- what: "legislative vote, second reference, roll calls: the Senate count 21-18 is tallied from roll call SV26 (21 Y, 18 N, 1 not voting); the House count 64-34 is the history line's tally (the member-by-member row 2619792 lists 63 Y, 34 N and 2 not voting, one yes fewer than the stated tally). No party is given"
+  source: "Virginia Legislative Information System, 2026 session data file VOTE.CSV"
+  url: "https://web.archive.org/web/20260424151547/https://lis.blob.core.windows.net/lisfiles/20261/VOTE.CSV"
+  date: "2026-04-24"
+- what: "supporter (Governor Abigail Spanberger: after signing the referendum bill she 'said in a statement that Virginia women deserve the freedom to make their own reproductive healthcare decisions without politicians dictating their choices', and said she would stump for the reproductive rights amendment, February 6, 2026)"
+  source: "Virginia Mercury, Spanberger signs bills to send constitutional amendments to voters this year (Charlotte Rene Woods, February 6, 2026)"
+  url: "https://web.archive.org/web/20261012165017/https://virginiamercury.com/2026/02/06/spanberger-signs-bills-to-send-constitutional-amendments-to-voters-this-year/"
+  date: "2026-10-12"
+- what: "supporter (Virginians for Reproductive Freedom, 'which includes organizations like Repro Rising and Planned Parenthood Advocates of Virginia', preparing public engagement and advertising before the November election), and the Governor's earlier pledge to campaign for the amendment"
+  source: "Virginia Mercury, Virginia lawmakers send reproductive rights amendment toward November vote (Charlotte Rene Woods, January 19, 2026)"
+  url: "https://web.archive.org/web/20260119104926/https://virginiamercury.com/2026/01/19/virginia-lawmakers-send-reproductive-rights-amendment-toward-november-vote/"
+  date: "2026-01-19"
+- what: "opponent (The Family Foundation's 'Stop Extremist Abortion Amendment' page on Question 1; its blog post of amendment resources)"
+  source: "The Family Foundation, Virginia Question 1 (2026): The Abortion Amendment"
+  url: "https://web.archive.org/web/20261029223153/https://www.familyfoundation.org/stopunlimitedabortion"
+  date: "2026-10-29"
+- what: "opponent (Virginia Catholic Conference: 'Stop the Extreme Abortion Constitutional Amendment', linking the 'Protect Virginia 2026' campaign of the Catholic bishops of Richmond and Arlington, which explains 'Why Oppose the Amendment')"
+  source: "Virginia Catholic Conference, Stop the Extreme Abortion Amendment"
+  url: "https://web.archive.org/web/20261029191945/https://vacatholic.org/amendment/"
+  date: "2026-10-29"
+- what: "state parties - no position found: the Democratic Party of Virginia's 2026 elections page (October 19, 2026 capture) lists dates and candidates but takes no position on the November questions, and the archive's index of the Republican Party of Virginia site was unavailable (offline) when checked, so it was not searched further"
+  source: "Democratic Party of Virginia, 2026 Upcoming Elections"
+  url: "https://web.archive.org/web/20261019182230/https://vademocrats.org/2026-upcoming-elections/"
+  date: "2026-10-19"
+- what: "pass threshold (art. XII, sec. 1, quoted in pass_threshold.rule)"
+  source: "Code of Virginia (Legislative Information System), Constitution of Virginia, Article XII, Section 1"
+  url: "https://web.archive.org/web/20261030013301/https://law.lis.virginia.gov/constitution/article12/section1/"
+  date: "2026-10-30"
+
+provenance:
+- what: the ballot question and the official explanation (present law, proposed amendment)
+  source: "Virginia Department of Elections, voter brochure on the proposed constitutional amendments"
+  url: "https://web.archive.org/web/20260918142840/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-09-18"
+- what: the amendment's full text (compelling-interest standard, third-trimester regulation, non-penalization, self-executing clause)
+  source: "Virginia Department of Elections, voter brochure, full text of amendment"
+  url: "https://web.archive.org/web/20260918142840/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-09-18"
+- what: referendum notice cost
+  source: "Virginia Department of Planning and Budget, State Fiscal Impact Statement, HB781ER"
+  url: "https://web.archive.org/web/20260305073545/https://lis.blob.core.windows.net/files/1141203.PDF"
+  date: "2026-03-05"
+- what: majority rule and effective date set by the legislature
+  source: "Constitution of Virginia, Article XII, Section 1"
+  url: "https://web.archive.org/web/20261030013301/https://law.lis.virginia.gov/constitution/article12/section1/"
+  date: "2026-10-30"
+- what: current law allowing most abortions through the second trimester; opponents' concerns (parental consent, abortion late in pregnancy); supporters' case (protection from partisan shifts)
+  source: "Virginia Mercury, Amid passionate debate, civil rights resolutions clear Virginia legislature (January 21, 2025)"
+  url: "https://web.archive.org/web/20260610125248/https://virginiamercury.com/2025/01/21/amid-passionate-debate-civil-rights-resolutions-clear-virginia-legislature/"
+  date: "2026-06-10"
+- what: supporters' arguments (whole scope of reproductive care, decisions without politicians) and opponents' concerns
+  source: "Virginia Mercury, Virginia lawmakers send reproductive rights amendment toward November vote (January 19, 2026); Spanberger signs bills to send constitutional amendments to voters this year (February 6, 2026)"
+  url: "https://web.archive.org/web/20260119104926/https://virginiamercury.com/2026/01/19/virginia-lawmakers-send-reproductive-rights-amendment-toward-november-vote/"
+  date: "2026-01-19"
+- what: opponents' arguments (abortion up to birth, parental consent, safety standards, difficulty of repeal)
+  source: "The Family Foundation, Question 1 page; Protect Virginia 2026 campaign page"
+  url: "https://web.archive.org/web/20261029223153/https://www.familyfoundation.org/stopunlimitedabortion"
+  date: "2026-10-29"

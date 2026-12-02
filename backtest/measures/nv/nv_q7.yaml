@@ -1,0 +1,196 @@
+measure_id: nv_q7
+title: "Nevada Question 7 — Voter identification for in-person and mail voting"
+year: 2026
+state: NV
+designation: "Question 7"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the voters voting on the question at the second of two successive general elections ('If a majority of such voters votes approval of such amendment, it shall, unless precluded by subsection 5 or 6, become a part of this Constitution upon completion of the canvass of votes by the Supreme Court')"
+  share: 50
+  source: "Nev. Const. art. 19, sec. 2(4)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Nevada is considering a policy that would amend the state constitution to
+  require voters to show one of the listed forms of photo identification to vote
+  in person, and
+  to require mail voters to write the last four digits of their Nevada driver's
+  license or Social Security number, or a number assigned by the county clerk, so
+  that officials can verify their identity. Should the policy be enacted?
+briefing: >-
+  Nevada voters now must show identification only in limited cases tied to how
+  and when they registered: people who registered by mail or online and have not
+  voted in a federal election in the state, and people who register online within
+  14 days of an election, who must vote in person with identification and proof
+  of residency. The proposal would add two sections to the constitution.
+  In-person voters, during early voting or on election day, would have to show
+  photo identification that is current or expired no more than four years, or of
+  any age for voters 70 and older, from a list of government-issued photo IDs
+  such as a Nevada driver's license, passport, military ID or tribal ID. Mail voters
+  would enter the last four digits of their Nevada driver's license or Social
+  Security number, or the number the county clerk assigned at registration. This
+  is the second of two required statewide votes on the amendment; it would take
+  effect when the vote is canvassed later that month, with related laws to follow
+  for the next election cycle. Legislative fiscal analysts estimate about $6,750
+  to update voting systems, plus an undetermined cost for free identification for
+  voters who lack one. Supporters say photo ID is a sensible step to make
+  elections more secure and restore confidence. Opponents say voter impersonation
+  almost never happens and that ID rules would keep eligible voters, especially in
+  rural and tribal communities, from voting.
+briefing_sources:
+- The initiative's official ballot question, explanation and digest
+- The official arguments for and against and their rebuttals, from the statewide ballot question guide
+- The legislative fiscal analysts' fiscal note
+- The state constitution's initiative provisions
+pro_arguments:
+- >-
+  Requiring photo identification is a sensible, effective step that makes
+  elections more secure and gives people more confidence in the results.
+- >-
+  Most states already require photo ID to vote without major complaints, and
+  turnout in those states has not dropped as critics predicted.
+- >-
+  People already need photo ID to work, bank, fly or see a doctor, and the
+  legislature can provide free options for the few voters without one.
+con_arguments:
+- >-
+  In-person voter impersonation almost never happens, so the requirement
+  overreacts to a problem that does not exist in the state.
+- >-
+  IDs cost money and take time to get, and rural and tribal voters may have to
+  travel long distances to a motor vehicle office to obtain one.
+- >-
+  Strict ID rules reduce turnout among eligible voters, especially in underserved
+  communities, and producing free IDs costs taxpayers money.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Should the Nevada Constitution be amended to require voters to either present
+    photo identification to verify their identity when voting in-person or to
+    provide certain personal information to verify their identity when voting by
+    mail ballot?
+  summary: >-
+    EXPLANATION— This initiative, if enacted, changes Article 2 of the Nevada
+    Constitution to create a requirement for voters to provide identification before
+    they receive a ballot. Voters who vote in-person at a polling place would need to
+    show an ID that is current or that has not been expired for more than four
+    years. If a voter is more than 70 years old, the identification could be expired
+    for any length of time so long as it is otherwise valid. Voters who vote by mail
+    ballot would need to include certain information so that election officials can
+    use it to verify the voter’s identity. That information includes: 1. The last
+    four digits of their Nevada driver’s license number. 2. If the voter does not
+    possess a Nevada driver’s license, the last four digits of their Social Security
+    number. 3. If the voter has neither a Nevada driver’s license or a Social
+    Security number, the number provided by the county clerk when the voter
+    registered to vote. A “Yes” vote would amend Article 2 of the Nevada
+    Constitution to require in-person Nevada voters present certain identification
+    and mail ballot voters to provide certain information in order to cast a legal
+    ballot. A “No” vote would keep the Nevada Constitution in its current form.
+    DIGEST— Under current law, Nevada voters must only show identification in
+    certain situations. These situations are rare and related to the method and
+    timing of how they register to vote.
+  fiscal_note: >-
+    FINANCIAL IMPACT – YES The provisions of the Initiative are anticipated to have
+    a financial impact upon the State and local governments relating to procedures
+    and systems utilized during the election process. Based on information provided
+    by the Secretary of State’s Office, the estimated costs to make these changes to
+    voter systems in Nevada would be approximately $6,750, and these changes would
+    need to be made in time for the elections that would be held in the year 2028.
+    Thus, the financial effect upon the State or local governments relating to the
+    issuance of an alternative identity document to those voters who will require
+    such a document in order to vote in person cannot be determined with any
+    reasonable degree of certainty.
+  arguments_for:
+  - >-
+    Flaws in the nation’s registration and voting laws are being seen as creating a
+    lack of confidence in election outcomes. Many people lost trust in how elections
+    were run. New voting technology raised worries about mistakes. More mail-in
+    ballots also led to fears of fraud. A national bipartisan committee reviewed
+    voting laws in many states. One of their recommendations in their report was to
+    require Voter ID. Requiring voters to show a photo ID before voting is a sensible
+    and effective step to help make our elections more secure and to give people
+    more confidence in the results.
+  - >-
+    Opponents say that “impersonating someone else at the polls never happens.” But
+    without a photo ID required, how can they be sure? To try to back their argument,
+    opponents cite an opinion column from Washington, DC, from over ten years ago.
+    This was before Nevada adopted new election laws in 2021. Opponents also claim
+    that “21% of all voting-age Americans don’t have a valid driver’s license.”
+    However, the same study shows that only 1% lack some other acceptable photo ID.
+    The Legislature can find a way to help these voters, just like 36 other states
+    have done.
+  arguments_against:
+  - >-
+    When it comes to voting rights, we shouldn’t be leaving anyone behind. The ID
+    requirements in Question 7 will mean fewer eligible people will cast ballots,
+    while the new law would do nothing to prevent voter fraud. The measure’s
+    supporters say they want more confidence in elections, but they don’t tell you
+    that impersonating someone else at the polls never happens. One study found that
+    out of more than a billion votes cast, it happened 31 times—statistically zero.
+    You have a better chance of being struck by lightning. Question 7 overreacts to a
+    problem that simply does not exist.
+  - >-
+    The people who support Question 7 talk a lot about fear and mistrust. They’ve
+    spent years trying to make us doubt our election system. But they can’t show us
+    even one time when voter ID would have actually made our elections safer in
+    Nevada. They don’t tell you what bad things voter ID will stop because there
+    haven’t been any. They don’t mention that identity theft has never changed any
+    election here. They don’t talk about how many Nevadans—people just like you and
+    me—don’t have the ID that Question 7 needs. They also don’t explain how Question
+    7 helps people get those IDs. It doesn’t.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Nevada Republican Party"
+  - "Repair The Vote PAC (the initiative's sponsoring committee)"
+  - "Official ballot question committee in favor (David Gibbs, chair; Chuck Muth; David O'Mara)"
+  opponents:
+  - "Official ballot question committee opposed (Jennifer Fleischmann Willoughby, chair; Daniel Bravo; Jessica Rodriguez)"
+
+packet_provenance:
+- what: ballot question ("condensation"), explanation and digest, arguments for and against passage, rebuttals and fiscal note for State Question No. 7 (Initiative Petition C-02-2023), as reprinted for the November 3, 2026 ballot; the text is identical to the Secretary of State's guide for the first vote. Summary trimmed at sentence boundaries - omitted are the list of nine acceptable forms of identification and the rest of the digest (the registration-related ID rules and the sentence on next steps after the 2024 and 2026 votes). Fiscal note excerpted - "FINANCIAL IMPACT – YES" and three sentences from "Financial Impact of the Initiative"; omitted are the overview, the two-election rule and effective date, the Secretary of State's description of system changes, and the assumptions about legislatively created free identification. Arguments are contiguous excerpts (each side's opening passage and the opposing committee's rebuttal), footnote markers omitted; omitted passages include the supporters' poll figures and the opponents' turnout and cost figures. Nevada prints no separate ballot title
+  source: "Clark County Election Department, Ballot Questions, General Election November 3, 2026 (State Question No. 7)"
+  url: "https://web.archive.org/web/20261013131750/https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:e74294d7-218d-41cc-995f-0e16bc0a9e1f/original/as/all-quests-26g.pdf"
+  date: "2026-10-13"
+- what: the same official texts in the Secretary of State's own guide (first-vote edition); the Secretary of State's 2026 Ballot Question Guide could not be opened, because nvsos.gov blocks automated access and the archive's only captures of the 2026 guide's address (showpublisheddocument/20519) are the site's bot-check page; no workaround was attempted
+  source: "Nevada Secretary of State, 2024 Ballot Question Guide, State Question No. 7"
+  url: "https://web.archive.org/web/20241009091215/https://www.nvsos.gov/sos/home/showpublisheddocument/14396/638602785602700000"
+  date: "2024-10-09"
+- what: legislative vote - none; a citizen-initiated constitutional amendment, not referred by the legislature
+  source: "Clark County Election Department, Ballot Questions, General Election November 3, 2026"
+  url: "https://web.archive.org/web/20261013131750/https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:e74294d7-218d-41cc-995f-0e16bc0a9e1f/original/as/all-quests-26g.pdf"
+  date: "2026-10-13"
+- what: supporters (Nevada Republican Party, whose chairman called the initiative "crucial for maintaining the integrity and transparency of our electoral system", and Repair The Vote PAC, named in the same release as the committee behind the petition) - an undated release from the petition stage, before either vote
+  source: "Nevada Republican Party, Press Release - Nevada Republican Party Commends Voter ID Initiative Progress and Partnership with Repair The Vote"
+  url: "https://web.archive.org/web/20260411084621/https://nevadagop.org/press-release-nevada-republican-party-commends-voter-id-initiative-progress-and-partnership-with-repair-the-vote/"
+  date: "2026-04-11"
+- what: supporters and opponents (the ballot question committees appointed under NRS 293.252 that signed the official arguments and rebuttals); no Democratic Party, governor or other statewide group statement was found in the sources consulted
+  source: "Clark County Election Department, Ballot Questions, General Election November 3, 2026"
+  url: "https://web.archive.org/web/20261013131750/https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:e74294d7-218d-41cc-995f-0e16bc0a9e1f/original/as/all-quests-26g.pdf"
+  date: "2026-10-13"
+- what: pass threshold (art. 19, sec. 2(4) - approval by a majority of the voters voting on the question at two successive general elections; the archived page shows proposed sections 1B and 1C with the note that they take effect only if ratified at the 2026 General Election)
+  source: "Nevada Legislature, Constitution of the State of Nevada"
+  url: "https://web.archive.org/web/20261102190323/https://www.leg.state.nv.us/Const/NvConst.html"
+  date: "2026-11-02"
+
+provenance:
+- what: framing and briefing (current ID rules, the proposed sections and the list of acceptable IDs, mail-ballot identifiers, effective timing)
+  source: "Clark County reprint of the State Question No. 7 explanation and digest; Constitution of the State of Nevada, proposed sections 1B and 1C"
+  url: "https://web.archive.org/web/20261102190323/https://www.leg.state.nv.us/Const/NvConst.html"
+  date: "2026-11-02"
+- what: costs (about $6,750 for system changes; undetermined cost of free alternative identification)
+  source: "Legislative Counsel Bureau fiscal note, as reprinted for the 2026 ballot"
+  url: "https://web.archive.org/web/20261013131750/https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:e74294d7-218d-41cc-995f-0e16bc0a9e1f/original/as/all-quests-26g.pdf"
+  date: "2026-10-13"
+- what: supporters' and opponents' arguments (official arguments and rebuttals)
+  source: "Nevada Secretary of State, 2024 Ballot Question Guide, State Question No. 7"
+  url: "https://web.archive.org/web/20241009091215/https://www.nvsos.gov/sos/home/showpublisheddocument/14396/638602785602700000"
+  date: "2024-10-09"

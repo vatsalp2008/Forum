@@ -1,0 +1,168 @@
+measure_id: mo_a6
+title: "Missouri Amendment 6 — Initiative and referendum as fundamental rights"
+year: 2026
+state: MO
+designation: "Amendment 6"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes cast on the amendment (art. XII, sec. 2(b)); if the August 4, 2026 Amendment 4 (HCS HJR 3, 2025) took effect, an amendment proposed by initiative would also need a majority of the votes in each congressional district (its proposed art. III, sec. 54.6)"
+  share: 50
+  source: "Mo. Const. art. XII, sec. 2(b); HCS HJR 3 (2025, Second Extraordinary Session), proposed art. III, sec. 54.6"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy, proposed by citizen petition, that would
+  amend the state constitution to make the initiative and referendum fundamental
+  rights, bar the legislature from weakening them, forbid lawmakers to change or
+  repeal voter-enacted laws and amendments unless 80% of each chamber refers the
+  change to a public vote, protect courts' power to rewrite unfair ballot
+  summaries, and keep the current signature and majority-vote rules. Should the
+  policy be enacted?
+briefing: >-
+  Missouri's constitution lets citizens propose laws and constitutional
+  amendments by petition and force a public vote on laws the legislature enacts.
+  Petitions for laws need signatures from 5% of legal voters, and those for
+  amendments 8%, in each of two-thirds of the congressional districts. The
+  legislature can amend or repeal laws enacted by initiative through ordinary
+  legislation, and courts can rewrite ballot summaries they find unfair or
+  insufficient. The proposal would make initiative and referendum fundamental
+  rights, subject laws restricting them to strict scrutiny, and bar the
+  legislature from weakening them, such as by raising signature thresholds,
+  shortening collection time or making a statewide majority insufficient; any
+  such measure the legislature proposed since the start of last year would be
+  barred. Lawmakers could not change or repeal a law or amendment enacted by
+  initiative, or revive a law voters vetoed by referendum, unless at least 80% of
+  the members of each chamber referred the change to a public vote, covering
+  measures enacted over roughly the past sixteen years. It would require clear,
+  unbiased ballot summaries, bar laws limiting courts' power to rewrite them, and
+  write existing signature requirements and a simple statewide majority into the
+  constitution. State and local governments estimate
+  no costs or savings. Supporters say it would stop politicians from overriding
+  laws voters enact. Opponents say elected lawmakers need room to fix initiated
+  laws as circumstances change, and that it upsets the balance among voters,
+  lawmakers and courts.
+briefing_sources:
+- The initiative petition's full text and the constitutional provisions on the initiative and referendum
+- The official ballot title, fiscal note summary and fair ballot language statement
+- A nonpartisan news report on the petition campaign presenting supporters' arguments
+- A state party resolution presenting opponents' arguments
+pro_arguments:
+- >-
+  Lawmakers have repealed or gutted laws that voters enacted by petition, such
+  as a paid sick leave requirement, and this would stop politicians from undoing
+  decisions the people themselves made.
+- >-
+  The initiative has come under attack from whichever party holds power in
+  Jefferson City, so protecting it as a fundamental right is a nonpartisan
+  safeguard for every voter.
+- >-
+  Requiring clear, unbiased ballot summaries and protecting courts' power to fix
+  misleading ones helps voters know exactly what they are deciding.
+con_arguments:
+- >-
+  Elected legislators need to be able to amend, repeal or clarify laws enacted
+  by initiative when circumstances, evidence or the state's needs change, and an
+  80% bar makes that nearly impossible.
+- >-
+  The constitution gives separate roles to the people, the legislature and the
+  courts, and this measure upsets that balance by freezing initiated laws and
+  inviting judges to rewrite ballot language.
+- >-
+  Constitutional amendments should preserve, not restrict, the ability of
+  elected representatives to respond to changing circumstances and the
+  legitimate needs of Missouri citizens.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: |-
+    Shall the Missouri Constitution be amended to:
+    • expand the initiative and referendum petition process by making it a fundamental right;
+    • allow courts to revise ballot summaries through lawsuits;
+    • prohibit the legislature from weakening initiative or referendum powers;
+    • prohibit the legislature from changing or repealing laws enacted through the initiative process, or passing laws similar to those rejected by referendum, without approval from at least 80% of both chambers; and
+    • preserve existing majority vote and signature requirements for initiative and referendum petitions?
+  summary: |-
+    A “yes” vote will prohibit the people’s elected representatives from directly amending or changing any law enacted through the initiative process; require that any modifications to laws enacted through the initiative process be referred to the people by a vote of at least 80% of each chamber of the General Assembly; restrict the legislature from passing laws that limit the ability to pursue initiatives and referenda; maintain the current signature requirements of five percent of the individual legal voters in each of two-thirds of Missouri’s congressional districts for proposing a law; maintain the current signature requirement of eight percent of individual legal voters in each of two-thirds of Missouri’s congressional districts for proposing a constitutional amendment; and maintain the current requirement that a simple statewide majority of votes cast on a measure by individual legal voters is sufficient to enact any law or constitutional amendment.
+    A “no” vote will not change the current constitutional provisions, which already give citizens the right to propose initiatives and referenda.
+    If passed, this measure will not increase or decrease taxes.
+  fiscal_note: >-
+    State and local governmental entities estimate no costs or savings.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Respect MO Voters Coalition (petition campaign)"
+  opponents:
+  - "Missouri Republican Party (Missouri Republican State Committee resolution)"
+
+packet_provenance:
+- what: ballot question (the official ballot title's question) and fiscal note summary for initiative petition 2026-106, official ballot title certified by the Secretary of State on 2025-09-09
+  source: "Missouri Secretary of State, 2026 Initiative Petitions Approved for Circulation, petition 2026-106"
+  url: "https://web.archive.org/web/20260222073904/https://www.sos.mo.gov/petitions/2026IPcirculation"
+  date: "2026-02-22"
+- what: ballot question, fiscal note summary and fair ballot language (summary), verbatim, untrimmed, and the measure's designation as Amendment 6 on the November 3, 2026 ballot (only the Amendment 3 and Amendment 6 sections of this capture were read)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20261031204808/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-10-31"
+- what: ballot_title null - Missouri prints no separate caption; its official ballot title is the question (ballot_question) followed by the fiscal note summary (fiscal_note)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20261031204808/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-10-31"
+- what: official arguments - none; Missouri publishes no official arguments for or against statewide measures
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20261031204808/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-10-31"
+- what: legislative vote - not applicable; citizen-initiated amendment (initiative petition 2026-106, received by the Secretary of State 2025-07-18)
+  source: "Missouri Secretary of State, full text of initiative petition 2026-106"
+  url: "https://web.archive.org/web/20260915134913/https://www.sos.mo.gov/CMSImages/Elections/Petitions/2026-106.pdf"
+  date: "2026-09-15"
+- what: supporter Respect MO Voters Coalition (turned in petition signatures for the amendment; co-founder quoted)
+  source: "Missouri Independent, 'Missouri group turns in signatures for amendment to protect ballot initiatives' (2026-05-04)"
+  url: "https://web.archive.org/web/20260504121237/https://missouriindependent.com/2026/05/04/missouri-group-turns-in-signatures-for-amendment-to-protect-ballot-initiatives/"
+  date: "2026-05-04"
+- what: opponent Missouri Republican Party (Missouri Republican State Committee resolution opposing Amendment 6, adopted 2026-09-26, posted 2026-09-29; only sentences free of references to other measures were read)
+  source: "Republican Party of Missouri, 'Missouri GOP Opposes Amendment 6'"
+  url: "https://web.archive.org/web/20261026053345/https://missouri.gop/2026/09/29/missouri-gop-opposes-amendment-6/"
+  date: "2026-10-26"
+- what: pass threshold (art. XII, sec. 2(b) - an amendment proposed by the initiative takes effect if a majority of the votes cast thereon is in favor)
+  source: "Missouri Revisor of Statutes, Constitution art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260530042114/https://revisor.mo.gov/main/OneSection.aspx?section=XII+++2%28b%29"
+  date: "2026-05-30"
+- what: pass threshold, conditional rule (proposed art. III, sec. 54.6 - initiated constitutional amendments approved only if a majority of voters in each congressional district vote yes; self-executing if adopted at the August 4, 2026 election)
+  source: "HCS HJR 3, Second Extraordinary Session, truly agreed and finally passed (3353H.03T)"
+  url: "https://web.archive.org/web/20260103211538/https://documents.house.mo.gov/billtracking/bills254/hlrbillspdf/3353H.03T.pdf"
+  date: "2026-01-03"
+
+provenance:
+- what: framing and briefing (proposed art. III, secs. 54-59 - ballot summaries, fundamental rights and strict scrutiny, ban on weakening measures proposed after January 1, 2025, 80% referral rule for measures enacted after January 1, 2010, existing signature and majority rules)
+  source: "Missouri Secretary of State, full text of initiative petition 2026-106"
+  url: "https://web.archive.org/web/20260915134913/https://www.sos.mo.gov/CMSImages/Elections/Petitions/2026-106.pdf"
+  date: "2026-09-15"
+- what: current signature requirements, cost estimate and fair ballot language
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20261031204808/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-10-31"
+- what: courts' current role in rewriting ballot summaries
+  source: "Missouri Independent, report on ballot language litigation (2026-06-12)"
+  url: "https://web.archive.org/web/20260613085216/https://missouriindependent.com/2026/06/12/missouri-courts-keep-rewriting-ballot-language-as-fights-over-direct-democracy-intensify/"
+  date: "2026-06-13"
+- what: legislative repeal of voter-enacted measures (background for supporters' argument)
+  source: "Missouri Independent explainer (2026-07-13)"
+  url: "https://web.archive.org/web/20260713145047/https://missouriindependent.com/2026/07/13/amendment-4-puts-rural-missouri-at-center-of-fight-over-ballot-power/"
+  date: "2026-07-13"
+- what: supporters' arguments (politicians' power grabs, nonpartisan protection of the citizen initiative)
+  source: "Missouri Independent, petition campaign report (2026-05-04)"
+  url: "https://web.archive.org/web/20260504121237/https://missouriindependent.com/2026/05/04/missouri-group-turns-in-signatures-for-amendment-to-protect-ballot-initiatives/"
+  date: "2026-05-04"
+- what: opponents' arguments (legislature's ability to amend initiated laws, constitutional balance among the people, legislature and courts, court revision of ballot summaries)
+  source: "Republican Party of Missouri, state committee resolution (adopted 2026-09-26)"
+  url: "https://web.archive.org/web/20261026053345/https://missouri.gop/2026/09/29/missouri-gop-opposes-amendment-6/"
+  date: "2026-10-26"

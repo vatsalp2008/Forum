@@ -1,0 +1,217 @@
+measure_id: la_a7
+title: "Louisiana Amendment No. 7 — Public funds for hazardous drinking water service lines on customers' property"
+year: 2026
+state: LA
+designation: "Amendment No. 7"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  allow local governments to spend public money to identify, inventory, remove
+  or replace drinking water service lines made of or affected by lead and other
+  hazardous materials listed in federal rules, including the sections of those
+  lines on customers' private property. Should the policy be enacted?
+briefing: >-
+  The Louisiana Constitution generally bars the state and local governments,
+  including public water systems, from loaning, pledging or donating public
+  money or property to private persons or businesses, with listed exceptions.
+  Lead service lines, common in older homes, can leach a toxic metal into
+  drinking water, and federal rules require their replacement within about ten
+  years. Federal funding requires replacing the whole line, including the
+  customer-owned section between the street and the house. The
+  proposal would add an exception letting local governments use public funds
+  to identify, inventory, remove or replace lines made of or affected by
+  materials listed in the federal lead and copper rules on customers'
+  property. Using it would be voluntary. One large city's water utility sought
+  the change to spend federal money on such lines; its officials testified that
+  up to 50,000 homes there may have lead pipes. The attorney general had issued
+  an opinion that the work is already allowed, but such opinions are not
+  binding. If enacted, it would take effect twenty days
+  after the governor's proclamation. The legislature's fiscal office said local
+  spending would rise to the extent governments use the exception, and the
+  state may face minor ballot costs. Supporters say safe drinking water is
+  essential and the narrow exception removes legal doubt that could cost
+  federal funding. Opponents say the change is unnecessary under current law
+  and could create expectations that water systems replace private lines they
+  cannot afford.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The legislative fiscal office's fiscal note on the resolution
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Safe drinking water is essential, and this narrowly written exception
+  applies only to replacing lines that expose families to lead and similar
+  hazards.
+- >-
+  An attorney general's opinion is not legally binding, so putting the
+  authority in the constitution removes doubts that could stall projects or
+  forfeit federal funding.
+- >-
+  Federal programs require full replacement of a lead line, and other
+  communities could benefit as more money for water system improvements
+  becomes available.
+con_arguments:
+- >-
+  The change is unnecessary because current law already allows these
+  replacements, as the attorney general's opinion concluded, and the
+  constitution should not be cluttered.
+- >-
+  A new constitutional exception could create expectations that every water
+  system must replace lines on private property, even where local budgets
+  cannot afford it.
+- >-
+  Spending public money on privately owned property is a significant step,
+  and each new exception weakens the general ban on donating public funds.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to allow for the use of public funds by a
+    political subdivision for the purpose of identifying, inventorying,
+    removing or replacing drinking water utility service lines made of or
+    affected by materials as specified or prescribed by the Lead and Copper Rule
+    Improvements of the United States Environmental Protection Agency,
+    promulgated October 30, 2024, or subsequent promulgation, on property owned
+    by utility customers? (Amends Article VII, Section 14)
+  summary: >-
+    Abstract: Authorizes the use of public funds to identify, inventory,
+    remove, or replace certain water lines on property owned by utility
+    customers
+
+    Present Constitution provides that the funds, credit, property, or things of
+    value of the state or of any political subdivision shall not be loaned,
+    pledged, or donated to or for any person, association, or corporation,
+    public or private.
+
+    Proposed Constitutional Amendment retains present constitution.
+
+    Present Constitution provides exceptions to the general prohibition against
+    loaning, pledging, or donating such funds, credits, property or other things
+    of value of the state or any political subdivision.
+
+    Proposed Constitutional Amendment provides an additional exception that
+    authorizes the use of public funds by a political subdivision for the
+    purpose of identifying, inventorying, removing or replacing drinking water
+    utility service lines made of, or affected by, materials as specified or
+    prescribed by the Lead and Copper Rule Improvements of the U.S.
+    Environmental Protection Agency, promulgated October 30, 2024, or subsequent
+    promulgation, on property owned by utility customers.
+  fiscal_note: >-
+    Proposed constitutional amendment may increase local fund expenditures for
+    political subdivisions. The proposed constitutional amendment provides for
+    the use of public funds by a political subdivision for the purpose of
+    remedying drinking water utility service lines on private property for lines
+    that are made of or affected by hazardous materials. To the extent that
+    political subdivisions use public funds to remedy drinking water utility
+    service lines, a corresponding increase in expenditures will occur. In
+    certain circumstances, the Secretary of State may incur minimal ballot
+    processing costs associated with this measure. ... There is no anticipated
+    direct material effect on governmental revenues as a result of this measure.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 28
+    no: 9
+    by_party: null
+  - chamber: House
+    yes: 79
+    no: 13
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 7, Act 607 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 7: abstract, present constitution and proposed amendment, given in full; the proposition and act line are left out because they are in ballot_question)"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 607, Senate Bill No. 228, enrolled, Section 3; Section 2 sets the November 3, 2026 election; the act sets no special effective date)"
+  source: "Louisiana Legislature, Act No. 607 (SB 228), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193438/https://legis.la.gov/legis/ViewDocument.aspx?d=1480189"
+  date: "2026-11-01"
+- what: "fiscal note (Legislative Fiscal Office, SB 228 enrolled, June 1, 2026). Trimmed at sentence boundaries, omission marked '...': the sentences on the Secretary of State's budgeting for up to 10 amendments and the timing of any expenditure are omitted; the rest of the expenditure and revenue explanations is given in full"
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on SB 228 (Enrolled)"
+  url: "https://web.archive.org/web/20261029104638/https://legis.la.gov/legis/ViewDocument.aspx?d=1479498"
+  date: "2026-10-29"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: Senate final passage 05/06/2026, 28 yeas and 9 nays (an earlier Senate final-passage vote on 03/31/2026, 24 yeas and 11 nays, fell short of the two-thirds required); House final passage 05/29/2026 (amended), yeas 79, nays 13; Senate concurrence in the House amendments 05/31/2026, 32 yeas and 4 nays (not listed in cues, which give each chamber's final-passage roll call). The records list members by name with no party breakdown"
+  source: "Louisiana Legislature, SB228 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261029104638/https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB228"
+  date: "2026-10-29"
+- what: "legislative vote record, Senate final passage (sequence 619, 5/06/2026): yeas 28, nays 9, absent 2"
+  source: "Louisiana Senate, roll call on SB 228"
+  url: "https://web.archive.org/web/20260717201403/https://www.legis.la.gov/legis/ViewDocument.aspx?d=1469617"
+  date: "2026-07-17"
+- what: "legislative vote record, House final passage (sequence 1647, 5/29/2026): yeas 79, nays 13, absent 13"
+  source: "Louisiana House of Representatives, roll call on SB 228"
+  url: "https://web.archive.org/web/20260717203437/https://www.legis.la.gov/legis/ViewDocument.aspx?d=1479058"
+  date: "2026-07-17"
+- what: "legislative vote record, Senate concurrence in House amendments (sequence 1586, 5/31/2026): yeas 32, nays 4, absent 3"
+  source: "Louisiana Senate, roll call on SB 228"
+  url: "https://web.archive.org/web/20260713071044/https://www.legis.la.gov/legis/ViewDocument.aspx?d=1479257"
+  date: "2026-07-13"
+- what: "supporters and opponents - none found: the nonpartisan guide makes no recommendation (it reports that a local water utility requested the change, which is not a published statewide position), and the archived pre-election pages of the state Republican Party, the state Democratic Party and the governor (next three entries) showed no position"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents check - Republican Party of Louisiana home page (its news page, captured 2026-10-05, and vote.lagop.com, captured 2026-09-04, were also checked): no position on the amendments"
+  source: "Republican Party of Louisiana, lagop.com"
+  url: "https://web.archive.org/web/20261026053435/https://lagop.com/"
+  date: "2026-10-26"
+- what: "supporters and opponents check - Louisiana Democratic Party home page: the only October capture before the election is a bot-verification page and later captures are 404s, so no position could be read"
+  source: "Louisiana Democratic Party, louisianademocrats.org"
+  url: "https://web.archive.org/web/20261017150909/http://louisianademocrats.org/"
+  date: "2026-10-17"
+- what: "supporters and opponents check - Office of the Governor home page and news listing (newsroom listing captured 2026-10-08 also checked): no statement on the amendments"
+  source: "Office of the Governor of Louisiana, gov.louisiana.gov"
+  url: "https://web.archive.org/web/20261101193535/https://gov.louisiana.gov/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it, effective twenty days after the governor's proclamation unless the amendment provides otherwise)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: the ban on donating public funds, lead service lines and federal replacement rules, the proposed exception, the attorney general's opinion, the local request, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text (no special effective date)
+  source: "Louisiana Legislature, Act No. 607 (SB 228), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193438/https://legis.la.gov/legis/ViewDocument.aspx?d=1480189"
+  date: "2026-11-01"
+- what: fiscal effects (local spending rises to the extent the exception is used; minor ballot costs)
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on SB 228 (Enrolled)"
+  url: "https://web.archive.org/web/20261029104638/https://legis.la.gov/legis/ViewDocument.aspx?d=1479498"
+  date: "2026-10-29"
+- what: effective date of amendments (twenty days after the governor's proclamation)
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"

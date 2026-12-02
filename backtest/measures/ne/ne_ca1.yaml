@@ -1,0 +1,165 @@
+measure_id: ne_ca1
+title: "Nebraska Constitutional Amendment 1 (LR19CA) — Three consecutive terms for state senators"
+year: 2026
+state: NE
+designation: "Constitutional Amendment 1 (LR19CA)"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "majority of the electors voting on the amendment, and the yes votes must also equal at least 35% of the total votes cast at the election"
+  share: 50
+  source: "Neb. Const. art. XVI, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Nebraska is considering a policy that would amend the state constitution to
+  let members of its one-house Legislature serve three consecutive four-year
+  terms, or 12 years, before having to sit out, instead of the current limit of
+  two consecutive terms. Should the policy be enacted?
+briefing: >-
+  Nebraska's 49 state senators serve four-year terms in a one-house, officially
+  nonpartisan Legislature. The state constitution bars anyone from serving in
+  the Legislature for four years after completing two consecutive terms;
+  service before the limits began is not counted, and serving more than half a
+  term counts as a full term. The limits, which Nebraskans put in place
+  themselves, first took effect almost two decades ago. The proposal would
+  allow three consecutive terms, or 12 years, before the four-year waiting
+  period applies. No fiscal note was published. According to the Legislature's
+  news service, the change would take effect in the year of the next
+  legislative elections. Supporters say the two-term limit forces senators out just as they learn the
+  job, that in a one-house system they cannot move to a second chamber, and
+  that inexperienced lawmakers lean more on lobbyists and the executive branch;
+  in a recent session nearly a third of senators were in their first year and
+  most committee chairs were new to the role. Opponents say term limits were
+  meant to prevent career politicians and entrenched power networks, and that
+  the state should keep the turnover the limits were designed to bring.
+briefing_sources:
+- The legislative resolution with its ballot language and the legislative council's official ballot statement
+- The state constitution's term limit and amendment provisions
+- The legislature's own news service reports on the hearing and floor debates
+pro_arguments:
+- >-
+  Two terms is too short: senators are forced out just as they master the
+  budget and the legislative process, so the Legislature keeps losing its most
+  experienced members.
+- >-
+  Because Nebraska has only one chamber, term-limited senators cannot carry
+  their experience to another house, as lawmakers in every other state can.
+- >-
+  Inexperienced lawmakers rely more on lobbyists, staff and the governor's
+  office, and a third term would restore expertise and working relationships
+  across the Legislature.
+con_arguments:
+- >-
+  Nebraskans put term limits in place to stop career politicians, and
+  stretching consecutive service to 12 years would weaken the reform they chose
+  for themselves.
+- >-
+  Longer tenures help incumbents build entrenched power networks, making races
+  less competitive and reducing the turnover that brings in fresh perspectives.
+- >-
+  Voters can already return experienced senators after a four-year break, so
+  the current limit balances experience with renewal without longer unbroken
+  service.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    A constitutional amendment to change the limit on legislative terms from two
+    consecutive terms to three consecutive terms.
+  summary: >-
+    A vote FOR will amend the state constitution to increase the term limit for
+    state legislators from two consecutive four-year terms (eight years) to three
+    consecutive four-year terms (12 years). A vote AGAINST will not amend the
+    Nebraska Constitution, so the current limit of two consecutive four-year
+    terms will remain in effect. State legislators will continue to be
+    ineligible for office in the Legislature for four years after serving two
+    consecutive terms.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Legislature (unicameral)
+    yes: 39
+    no: 10
+    by_party: null
+  supporters:
+  - "Nebraska Chamber of Commerce and Industry"
+  - "Nebraska Farm Bureau, Nebraska Cattlemen, Nebraska Corn Growers Association, Nebraska Pork Producers, Nebraska Sorghum Producers Association, Nebraska State Dairy Association, Nebraska Wheat Growers Association and Renewable Fuels Nebraska (joint testimony)"
+  - "League of Nebraska Municipalities"
+  - "Civic Nebraska"
+  - "Open Sky Policy Institute"
+  - "Nebraska Civic Engagement Table"
+  opponents: []
+
+packet_provenance:
+- what: >-
+    ballot question - the ballot language set by section 2 of the resolution ("For / Against" boxes not repeated);
+    the resolution as passed by the Legislature May 28, 2025, with the current and amended text of article III,
+    section 12
+  source: "Nebraska Legislature, Legislative Resolution 19CA (One Hundred Ninth Legislature, First Session), slip law"
+  url: "https://web.archive.org/web/20251007220759/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LR19CA.pdf"
+  date: "2025-10-07"
+- what: >-
+    summary - the ballot statement approved by the Executive Board of the Legislative Council on June 10, 2026 and
+    received by the Secretary of State June 26, 2026 (scanned letter; text transcribed verbatim from the scan)
+  source: "Nebraska Legislative Council Executive Board, Ballot Statement - LR19CA (2025), posted by the Secretary of State"
+  url: "https://web.archive.org/web/20261101190108/https://sos.nebraska.gov/sites/default/files/doc/elections/2026/LR19CA_Approved_Ballot_Statement_Language.pdf"
+  date: "2026-11-01"
+- what: >-
+    fiscal note - none; the bill page lists the introduced and final reading copies, slip law, committee statement,
+    statement of intent and recorded votes but no fiscal note, and the Secretary of State's materials print none.
+    Official arguments - none; the Secretary of State's informational pamphlet covers only the initiative measures.
+    The Secretary of State's elections page lists LR19CA as the "Constitutional Amendment passed by the Nebraska
+    Legislature for the 2026 General Election"
+  source: "Nebraska Legislature, LR19CA bill page; Nebraska Secretary of State, 2026 Elections page"
+  url: "https://web.archive.org/web/20261028053417/https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=59458"
+  date: "2026-10-28"
+- what: >-
+    legislative vote - final reading May 28, 2025: Yes 39, No 10, present not voting 0, absent 0, excused 0 (49
+    members; three-fifths, 30 votes, needed). by_party is null because the Nebraska Legislature is officially
+    nonpartisan
+  source: "Nebraska Legislature, Recorded Vote, LR19CA, Final Reading"
+  url: "https://web.archive.org/web/20251117040118/https://nebraskalegislature.gov/bills/view_votes.php?KeyID=12916"
+  date: "2025-11-17"
+- what: >-
+    supporters - the groups that testified for the resolution at its Executive Board hearing on February 27, 2025
+    (Nebraska Chamber of Commerce; Nebraska Farm Bureau with the agricultural groups named, in joint testimony;
+    League of Nebraska Municipalities; Civic Nebraska; Open Sky Policy Institute; Nebraska Civic Engagement Table);
+    no one testified in opposition. No campaign committee, state party or governor's position for or against was
+    found in archived pre-election sources (ne.gop and nebraskademocrats.org pages show no ballot measure positions)
+  source: "Nebraska Legislature, Committee Statement, LR19CA, Executive Board"
+  url: "https://web.archive.org/web/20251008083951/https://nebraskalegislature.gov/FloorDocs/109/PDF/CS/LR19CA.pdf"
+  date: "2025-10-08"
+- what: >-
+    pass threshold - Neb. Const. art. XVI, sec. 1 ("If a majority of the electors voting on any such amendment adopt
+    the same, it shall become a part of this Constitution, provided the votes cast in favor of such amendment shall
+    not be less than thirty-five per cent of the total votes cast at such election")
+  source: "Nebraska Legislature, Nebraska State Constitution, Article XVI-1"
+  url: "https://web.archive.org/web/20261028222805/https://nebraskalegislature.gov/laws/articles.php?article=XVI-1"
+  date: "2026-10-28"
+
+provenance:
+- what: framing and briefing (current limit, uncounted service before the limits, half-term rule, the change, ballot language)
+  source: "Nebraska Legislature, LR19CA slip law, and the Legislative Council's approved ballot statement"
+  url: "https://web.archive.org/web/20251007220759/https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LR19CA.pdf"
+  date: "2025-10-07"
+- what: hearing testimony and arguments (reliance on lobbyists and other branches, one-house system, history of the limits, effective timing)
+  source: "Unicameral Update, Potential third term proposed for legislators (hearing of Feb. 27, 2025)"
+  url: "https://web.archive.org/web/20260609153048/https://update.legislature.ne.gov/?p=37705"
+  date: "2026-06-09"
+- what: floor debate arguments (inexperienced chairs and first-year senators, career politicians, entrenched power networks, balance of experience and renewal)
+  source: "Unicameral Update, Potential third term for legislators clears first round; Potential third term for legislators amended, advanced"
+  url: "https://web.archive.org/web/20261029043819/https://update.legislature.ne.gov/?p=38831"
+  date: "2026-10-29"
+- what: first-round debate (one-third of senators in their first year, 11 of 15 chairs new)
+  source: "Unicameral Update, Potential third term for legislators clears first round"
+  url: "https://web.archive.org/web/20260306214356/https://update.legislature.ne.gov/?p=38672"
+  date: "2026-03-06"

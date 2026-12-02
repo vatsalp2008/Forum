@@ -1,0 +1,225 @@
+measure_id: md_q2
+title: "Maryland Question 2 — Temporary appointments to the Commission on Judicial Disabilities"
+year: 2026
+state: MD
+designation: "Question 2"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast at the election on the amendment cast in favor)"
+  share: 50
+  source: "Md. Const. art. XIV, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Maryland is considering a policy that would amend the state constitution so
+  that, when a member of the commission that investigates complaints against
+  judges is recused or disqualified, or a member's term ends without a
+  replacement, the commission chair could recall a former member as a temporary
+  substitute or ask the governor to appoint a temporary substitute or extend a
+  current member's term. Should the policy be enacted?
+briefing: >-
+  Maryland's Commission on Judicial Disabilities investigates complaints against
+  state judges and recommends discipline to the state's highest court. Its 11
+  members, appointed by the governor with Senate consent, are three judges,
+  three lawyers and five members of the public. Members whose terms expire may keep serving until the governor names a
+  successor, but the constitution has no provision for temporarily filling
+  seats when members recuse themselves or are disqualified; under court rules,
+  a substitute can be named to complete a quorum only with the consent of the
+  judge under investigation. The proposal would let the commission chair, when
+  a member is recused or disqualified or a term ends without a replacement,
+  recall a former member as a temporary substitute or ask the governor to
+  appoint one or extend a current member's term. Substitutes would need the same qualifications as the member replaced,
+  could not be someone the Senate had refused to confirm, and, if judges or
+  lawyers, would need good standing with the state bar. It replaces a nearly identical amendment proposed the year before, which
+  lacked the Senate safeguard, and would take effect upon the governor's
+  proclamation after the election. Analysts expect operational efficiencies
+  and no material cost. Supporters say it keeps
+  discipline cases moving when recusals or vacancies would leave the commission
+  short. No organized opposition was reported; possible objections are that
+  substitutes would skip Senate confirmation and holdovers already fill expired
+  terms.
+briefing_sources:
+- The bill proposing the amendment, the official ballot question and the legislature's official summary of the question
+- The legislature's fiscal and policy note on the bill, describing the commission's membership, terms, recusal and quorum rules
+- The state constitution's provisions on the judicial disabilities commission
+pro_arguments:
+- >-
+  When members recuse themselves or their terms lapse, the commission can lack
+  the judges, lawyers or public members it needs, delaying discipline cases;
+  temporary substitutes keep it working.
+- >-
+  Recalling experienced former members lets the commission fill gaps quickly
+  with people who already know its rules and procedures, improving efficiency
+  at no material cost.
+- >-
+  Safeguards remain: substitutes must meet the same qualifications, cannot be
+  people the Senate previously turned away, and judges or lawyers must be in
+  good standing.
+con_arguments:
+- >-
+  Substitutes chosen by the chair or appointed by the governor would serve
+  without Senate confirmation, weakening a check on who sits in judgment of
+  judges.
+- >-
+  Letting the governor extend terms or pick temporary members for set periods
+  could give the executive more influence over pending judicial discipline
+  cases.
+- >-
+  Members already keep serving after their terms expire, and court rules allow
+  substitutes to complete a quorum, so a constitutional change is not needed.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    Constitutional Amendment (Ch. 878 of the 2026 Legislative Session) Temporary
+    Appointments on the Commission on Judicial Disabilities
+  ballot_question: >-
+    Authorizing temporary substitute appointments to the Commission on Judicial
+    Disabilities when a member is recused or disqualified, or when a member's
+    term expires. In these situations, the Commission Chair may recall a former
+    member of the Commission, or the Governor, at the request of the Commission
+    Chair, may appoint a temporary substitute member or extend the term of a
+    current member until a permanent replacement is appointed. Only individuals
+    who meet the constitutional eligibility requirements may be recalled or
+    appointed to the Commission. A vote FOR this amendment means that temporary
+    appointments to the Commission are allowed if a member is recused,
+    disqualified, or if a member's term ends without a replacement. The
+    Commission Chair can temporarily fill an opening on the Commission with a
+    former member. The Governor can, at the request of the Commission Chair,
+    pick a temporary substitute to fill an opening on the Commission or extend
+    the term of a current member until a replacement is appointed. Only
+    individuals who meet the constitutional eligibility requirements may be
+    recalled or appointed to the Commission. A vote AGAINST the amendment means
+    that current membership rules for the Commission stay the same. Temporary
+    appointments are not allowed if a member is recused, disqualified, or if a
+    member's term ends. (Amending Article IV of the Maryland Constitution) For
+    the Constitutional Amendment / Against the Constitutional Amendment
+  summary: >-
+    The Commission on Judicial Disabilities is responsible for investigating
+    complaints against State court justices and judges and recommending
+    disciplinary action to the Supreme Court of Maryland, as appropriate. There
+    are no provisions in current law governing the membership of the commission
+    when there is a vacancy at the end of an expired term, a recusal, or a
+    disqualification. This constitutional amendment would authorize the
+    commission chair, in the event of a vacancy at the end of an expired term, a
+    recusal, or a disqualification, to recall a former member to serve as a
+    temporary substitute member of the Commission or request that the Governor
+    appoint a temporary substitute member or extend a current member’s term. If
+    the commission chair requests that the Governor take action, the Governor
+    would be authorized to appoint a temporary substitute member for a specified
+    period or extend a current member’s term until a replacement member is
+    appointed. Under the constitutional amendment, a temporary substitute
+    member: (1) is subject to the same qualifications that applied to the member
+    who is being temporarily replaced; (2) may not have been previously rejected
+    by the Senate for appointment to the commission; and (3) if the member is a
+    judge or an attorney, must be in good standing with the Maryland bar.
+  fiscal_note: >-
+    State Effect: If the constitutional amendment is approved by the voters, the
+    Commission on Judicial Disabilities experiences operational efficiencies;
+    there is otherwise no material impact on State finances or operations. Local
+    Effect: None. Small Business Effect: None.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 41
+    no: 0
+    by_party: null
+  - chamber: House
+    yes: 134
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+checker_allow:
+- "If the constitutional amendment is approved by the voters"
+
+packet_provenance:
+- what: >-
+    ballot title (the "Constitutional Amendment (Ch. 878 ...)" and title lines) and ballot question (the
+    question text, the FOR and AGAINST explanations, the "(Amending Article IV ...)" line and the two choices,
+    joined here with " / "), as printed on the official specimen ballot; identical in every county. Checked
+    against the page image
+  source: "Maryland State Board of Elections, Official Ballot, Gubernatorial General Election, November 3, 2026, Kent County (specimen ballot PDF)"
+  url: "https://web.archive.org/web/20261008195412/https://elections.maryland.gov/elections/2026/general_ballots/Kent.pdf"
+  date: "2026-10-08"
+- what: >-
+    cross-check of the ballot question text as certified by the Secretary of State and posted by the State Board
+    of Elections, with links to the bill (SB 933, Ch. 878), the Department of Legislative Services summaries and
+    the amendment text
+  source: "Maryland State Board of Elections, Ballot Questions for the November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261102215039/https://elections.maryland.gov/elections/2026/ballot_questions.html"
+  date: "2026-11-02"
+- what: >-
+    summary: the Department of Legislative Services' summary of Question 2 under Election Law sec. 7-105(b),
+    approved by the Attorney General on 2026-08-07 and sent to the State Administrator of Elections on
+    2026-08-11, in full (scanned pages; the text was read from the page images)
+  source: "Maryland Department of Legislative Services, letter to the State Administrator of Elections enclosing the 2026 statewide ballot question summaries"
+  url: "https://web.archive.org/web/20261101163705/https://elections.maryland.gov/elections/2026/2026_Ballot_Question_SBE_Letter.pdf"
+  date: "2026-11-01"
+- what: >-
+    fiscal note: the Fiscal Summary section (State Effect, Local Effect, Small Business Effect) of the
+    Department of Legislative Services' Fiscal and Policy Note, Third Reader (March 21, 2026), verbatim. Its
+    conditional phrase "If the constitutional amendment is approved by the voters" is listed under checker_allow
+    because the outcome check reads it as an outcome
+  source: "Maryland Department of Legislative Services, Fiscal and Policy Note, SB 933 (2026 Session), Third Reader"
+  url: "https://web.archive.org/web/20261101163712/https://mgaleg.maryland.gov/2026RS/fnotes/bil_0003/sb0933.pdf"
+  date: "2026-11-01"
+- what: >-
+    legislative vote, Senate (SB 933 on third reading, calendar date March 20, 2026; 41 yeas, 0 nays, 2 not
+    voting, 0 excused, 4 absent); the roll call lists members by name only, with no party breakdown
+  source: "Senate of Maryland, 2026 Regular Session, roll call SEQ NO. 576"
+  url: "https://web.archive.org/web/20260710144842/https://mgaleg.maryland.gov/2026RS/votes/senate/0576.pdf"
+  date: "2026-07-10"
+- what: >-
+    legislative vote, House (SB 933 "Third Reading Passed (134-0)", calendar date 2026-04-10; the House passed
+    the Senate bill without amendment, so no further Senate vote was needed) and bill history (Chapter 878,
+    "enactment subject to constitutional referendum", 2026-05-31). The House roll call PDF (SEQ NO. 1379) has no
+    archive capture, so the counts are taken from the archived legislation page; no party breakdown
+  source: "Maryland General Assembly, SB0933 (2026 Regular Session) legislation page"
+  url: "https://web.archive.org/web/20261101163508/https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0933?ys=2026RS"
+  date: "2026-11-01"
+- what: >-
+    official arguments - none; Maryland publishes no official arguments for or against statewide ballot
+    questions. The State Board of Elections posts only the question text, the Department of Legislative
+    Services summaries and the amendment text
+  source: "Maryland State Board of Elections, Ballot Questions for the November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261102215039/https://elections.maryland.gov/elections/2026/ballot_questions.html"
+  date: "2026-11-02"
+- what: >-
+    supporters and opponents - none found; no published pre-election position by the state Democratic or
+    Republican party, the governor or a statewide group or committee turned up in the State Board of Elections
+    materials, the parties' and governor's archived pages, or archived statewide news coverage
+  source: "Maryland State Board of Elections, Ballot Questions for the November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261102215039/https://elections.maryland.gov/elections/2026/ballot_questions.html"
+  date: "2026-11-02"
+- what: >-
+    pass threshold (Md. Const. art. XIV, sec. 1: an amendment becomes part of the Constitution if "a majority of
+    the votes cast at said election on said amendment" were cast in favor)
+  source: "Maryland Manual On-Line (Maryland State Archives), Constitution of Maryland, Article XIV"
+  url: "https://web.archive.org/web/20261029040751/https://msa.maryland.gov/msa/mdmanual/43const/html/14art14.html"
+  date: "2026-10-29"
+
+provenance:
+- what: >-
+    framing and briefing (the commission's role, 11-member composition and four-year terms, holdover members,
+    quorum substitutes under court rules, the earlier nearly identical amendment it withdraws, fiscal effect)
+  source: "Maryland Department of Legislative Services, Fiscal and Policy Note, SB 933 (2026 Session)"
+  url: "https://web.archive.org/web/20261101163712/https://mgaleg.maryland.gov/2026RS/fnotes/bil_0003/sb0933.pdf"
+  date: "2026-11-01"
+- what: amendment text (Article IV, secs. 4A(d) and 4B(a)(5) as they would read)
+  source: "Maryland State Board of Elections, text of proposed constitutional amendments"
+  url: "https://web.archive.org/web/20261101163526/https://elections.maryland.gov/elections/2026/SBE_Proposed_Constitutional_Amendment_Text.pdf"
+  date: "2026-11-01"
+- what: official summary of the change and its safeguards
+  source: "Maryland Department of Legislative Services, 2026 statewide ballot question summaries"
+  url: "https://web.archive.org/web/20261101163705/https://elections.maryland.gov/elections/2026/2026_Ballot_Question_SBE_Letter.pdf"
+  date: "2026-11-01"

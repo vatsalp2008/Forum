@@ -1,0 +1,196 @@
+measure_id: mi_proposal1
+title: "Michigan Proposal 2026-1 — Call a convention to revise the state constitution"
+year: 2026
+state: MI
+designation: "Proposal 2026-1"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: other
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the electors voting on the question)"
+  share: 50
+  source: "Mich. Const. art. XII, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Michigan is considering a policy that would call a convention of elected
+  delegates, to meet the following year, to draft a general revision of the
+  state constitution; any new constitution or amendments the convention
+  proposed would then go to the state's voters for their approval or
+  rejection. Should the policy be enacted?
+briefing: >-
+  Michigan's constitution requires the question of a general revision of the
+  constitution to go before voters every 16 years. If a majority of those
+  voting on the question favor a convention, voters in each of the 110 state
+  House districts and 38 state Senate districts would elect one delegate, 148
+  in all, in partisan elections held within six months, and the delegates
+  would convene in Lansing the following October. Laws to run those elections
+  and fund the convention would have to be enacted. The convention would
+  choose its own officers, rules and staff, would have no time limit, and could
+  write an entirely new constitution, make a few changes, or leave the current
+  one in place. Anything it proposed would need a majority of all delegates
+  and would take effect only if a majority of voters accepted it at a
+  statewide election held at least 90 days after the convention adjourned.
+  Nonpartisan legislative fiscal staff estimated the convention itself at
+  roughly $10 million to $22 million or more, depending on its length, and each
+  extra statewide election at $20 million to $28 million; one estimate put the
+  likely total near $78 million. Supporters say the constitution has grown complicated and
+  outdated, and a convention could streamline it and reform education,
+  budgeting and government transparency. Opponents say the current
+  constitution works and can already be amended, and a convention would be
+  costly, uncertain and open to special interests.
+briefing_sources:
+- The constitutional provision requiring the question to go to voters every 16 years, and the ballot wording
+- The nonpartisan legislative fiscal agencies' ballot proposal analyses, including cost estimates and summaries of supporters' and opponents' views
+- The opposing campaign committee's website
+pro_arguments:
+- >-
+  The current constitution has become long and complicated over the decades,
+  and elected delegates could streamline it into a clearer document that
+  residents can actually read.
+- >-
+  A convention offers a way to fix government structures that some see as
+  fostering corruption and secrecy, and to reform the education system and the
+  state budget process.
+- >-
+  Delegates chosen by voters could revisit recent controversial constitutional
+  changes and initiated laws, giving the public a fresh chance to reshape the
+  state's founding rules.
+con_arguments:
+- >-
+  The current constitution has lasted longer than any before it because
+  citizens can already amend it when needed, so there is no reason to reopen
+  the entire document.
+- >-
+  A convention would operate with little transparency or accountability,
+  letting lobbyists and special interests push sweeping changes, including
+  reversing amendments voters chose.
+- >-
+  The process would cost taxpayers tens of millions of dollars and unsettle
+  businesses planning for the future, and it could end with no change if
+  voters turn down the result.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    Proposal 2026-1
+
+    A PROPOSAL TO CONVENE A CONSTITUTIONAL CONVENTION FOR THE PURPOSE OF
+    DRAFTING A GENERAL REVISION OF THE STATE CONSTITUTION
+  ballot_question: >-
+    Shall a convention of elected delegates be convened in 2027 to draft a
+    general revision of the State Constitution for presentation to the state’s
+    voters for their approval or rejection?
+
+    [ ] YES
+
+    [ ] NO
+  summary: >-
+    Proposal 26-1 would convene a constitutional convention for the purpose of
+    drafting a general revision to the state constitution. ... If Proposal 26-1
+    passes, the legislature would have to enact laws for the election of
+    delegates and to provide funding for the convention, among other
+    requirements. ... Under section 3 of Article XII, if a majority of voters
+    decide in favor of a convention, delegates would have to be selected in a
+    partisan election no later than six months after the date the approval was
+    certified. The voters in each of the 110 House of Representatives districts
+    and each of the 38 Senate districts would elect a delegate, for a total of
+    148 delegates. The elected delegates would then convene in Lansing on the
+    first Tuesday in October after the election (October 5, 2027), or earlier
+    if provided by law. ... A convention could produce an entirely new document,
+    make only a handful of substantive amendments, or simply eliminate obsolete
+    language or provisions that have been found to violate the U.S.
+    Constitution. ... To be adopted, any proposed new constitution or amendment
+    to the current constitution would require the approval of a majority of all
+    delegates elected to and serving in the convention. All proposals adopted by
+    the convention would then be submitted (as a single document) to Michigan
+    voters no earlier than 90 days after the final adjournment of the convention
+    and would take effect only upon the approval of a majority of voters.
+  fiscal_note: >-
+    If approved by voters, Proposal 26-1 would result in substantial costs to
+    the state, estimated at approximately $78.3 million (assuming that current
+    delegate compensation caps are adjusted for inflation). The state would
+    incur costs from administering the convention and reimbursing local costs
+    for administering required elections. Actual costs could vary significantly
+    and would depend on various factors described below that are unknown at
+    this time, most notably the length of time the constitutional convention is
+    active, delegate and staff salaries, and the number of elections held and
+    requiring reimbursements to local units of government.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote: null
+  supporters: []
+  opponents:
+  - "Protect MI Constitution from Special Interests"
+
+packet_provenance:
+- what: >-
+    ballot title and ballot question (the analysis prints "the official language as it will appear on
+    the ballot", reproduced here with its capitalization and curly apostrophe); official summary = the
+    analysis's SUMMARY and BACKGROUND sections, trimmed to fit 250 words at sentence boundaries ('...'):
+    omitted are the sentences on the 16-year schedule and on earlier convention votes, the sentence that
+    no implementing statute exists, the sentence on what happens if the proposal is not adopted, the
+    convention's list of powers, delegate pay and vacancy rules, the paragraph on the absence of a time
+    limit, the sentence that the constitution is silent on a convention's subjects, the sentence that a
+    convention could make no changes, and the footnotes; fiscal note = the first paragraph of FISCAL
+    IMPACT, complete (the analysis puts the total at $22.3 million for the convention plus $56.0 million
+    for two elections)
+  source: "Michigan House Fiscal Agency, Ballot Proposal 1 of 2026: State Constitutional Convention (complete to 10-7-26)"
+  url: "https://web.archive.org/web/20261028160818/https://www.house.mi.gov/hfa/PDF/Alpha/Ballot_Proposal_1_of_2026.pdf"
+  date: "2026-10-28"
+- what: >-
+    ballot wording cross-check (the Senate Fiscal Agency prints the same title and question, with
+    "State's voters" capitalized); also the source of the convention cost approaches ($10.2 million based
+    on 1961 costs; about $22.0 million a year based on the redistricting commission; about $3.9 million
+    a month based on a legislature's budget) and the $20.3 million per-election estimate used in the
+    briefing, and of the supporters' and opponents' views. The Secretary of State's own ballot-wording
+    document was not found in the archive (the Bureau of Elections' proposals pages redirect to a 404
+    page in pre-election captures)
+  source: "Michigan Senate Fiscal Agency, November 2026 Ballot Proposal 26-1: An Overview"
+  url: "https://web.archive.org/web/20261026000157/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-1.pdf"
+  date: "2026-10-26"
+- what: >-
+    legislative vote - none: the constitution places the general-revision question on the ballot
+    automatically every 16th year from 1978, so the legislature did not vote to refer it
+    (legislative_vote is null); also the pass threshold ("If a majority of the electors voting on the
+    question decide in favor of a convention ...")
+  source: "Michigan Legislature, Constitution of Michigan of 1963, art. XII, sec. 3"
+  url: "https://web.archive.org/web/20250910224652/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-XII-3"
+  date: "2025-09-10"
+- what: official arguments - none; Michigan publishes no official arguments for or against statewide ballot proposals
+  source: "Michigan House Fiscal Agency, Ballot Proposal 1 of 2026"
+  url: "https://web.archive.org/web/20261028160818/https://www.house.mi.gov/hfa/PDF/Alpha/Ballot_Proposal_1_of_2026.pdf"
+  date: "2026-10-28"
+- what: >-
+    opponent (Protect MI Constitution from Special Interests, the "Vote NO on Proposal 1" campaign; the
+    site is paid for with regulated funds by the committee and describes a bipartisan coalition urging a
+    no vote)
+  source: "Protect MI Constitution from Special Interests, campaign website (pre-election capture)"
+  url: "https://web.archive.org/web/20261026024329/https://www.protectmiconstitution.com/"
+  date: "2026-10-26"
+- what: >-
+    supporters - none found; the Senate Fiscal Agency overview cites 2025 news coverage of two Republican
+    legislative leaders backing a convention, but no published position of the governor, either state
+    party or a committee supporting the proposal was found in archived pages
+  source: "Michigan Senate Fiscal Agency, November 2026 Ballot Proposal 26-1: An Overview (Views on Proposal 26-1)"
+  url: "https://web.archive.org/web/20261026000157/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-1.pdf"
+  date: "2026-10-26"
+
+provenance:
+- what: framing and briefing (16-year requirement, delegate elections, convening date, convention powers, adoption by delegates and then voters)
+  source: "Mich. Const. art. XII, sec. 3; House Fiscal Agency, Ballot Proposal 1 of 2026"
+  url: "https://web.archive.org/web/20261028160818/https://www.house.mi.gov/hfa/PDF/Alpha/Ballot_Proposal_1_of_2026.pdf"
+  date: "2026-10-28"
+- what: cost estimates for the convention and for additional elections; supporters' and opponents' views
+  source: "Senate Fiscal Agency, November 2026 Ballot Proposal 26-1: An Overview"
+  url: "https://web.archive.org/web/20261026000157/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-1.pdf"
+  date: "2026-10-26"
+- what: opponents' arguments (special interests, lack of accountability, an existing amendment process, cost)
+  source: "Opposing campaign committee website"
+  url: "https://web.archive.org/web/20261026024329/https://www.protectmiconstitution.com/"
+  date: "2026-10-26"

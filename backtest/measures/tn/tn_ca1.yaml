@@ -1,0 +1,246 @@
+measure_id: tn_ca1
+title: "Tennessee Constitutional Amendment 1 — Denial of bail for certain serious offenses"
+year: 2026
+state: TN
+designation: "Constitutional Amendment 1"
+election_date: "2026-11-03"
+topic: criminal-justice
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "if the people shall approve and ratify such amendment or amendments by a majority of all the citizens of the State voting for Governor, voting in their favor (Secretary of State: more yes than no votes, and yes votes must exceed half of all votes cast in the governor's race)"
+  share: null                     # counted against all votes cast for governor, so no fixed share of votes on the measure
+  source: "Tenn. Const. art. XI, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Tennessee is considering a policy that would amend the state constitution to
+  let courts deny bail before trial, when the proof is evident or the
+  presumption great, to people accused of terrorism, second degree murder,
+  aggravated rape of a child, aggravated rape, grave torture, or any offense
+  that requires a convicted person to serve at least eighty-five percent of the
+  sentence, and to require judges to state on the record their reasons for
+  granting or denying bail in those cases. Should the policy be enacted?
+briefing: >-
+  Tennessee's constitution guarantees release on bail with sufficient sureties
+  to everyone held before trial, except people charged with capital offenses
+  when the proof is evident or the presumption great; in practice that
+  exception covers first degree murder and the rape of a child under twelve.
+  The proposal would add acts of terrorism, second degree murder, aggravated
+  rape of a child, aggravated rape, grave torture, and any offense for which,
+  as of the election date, a convicted person must serve at least eighty-five
+  percent of the sentence before release, a category that takes in dozens of
+  felonies, among them vehicular homicide, aggravated burglary and some repeat
+  drug offenses. Judges and magistrates could still grant bail in these cases,
+  but would have to put their reasons for granting or denying it in the record.
+  The ballot does not list every affected offense. Legislative fiscal staff
+  estimated a one-time cost of about $9,400 for counties to publish longer
+  sample ballots; critics warn that holding more defendants would add jail
+  costs for counties. To take effect, the amendment needs more yes than no
+  votes, and its yes votes must exceed half of all votes cast for governor.
+  Supporters say it would keep violent defendants from posting bail and
+  committing new crimes before trial, and would make bail decisions
+  transparent. Opponents say it erodes the presumption of innocence, would
+  jail people who have not been convicted, and would strain crowded county
+  jails.
+briefing_sources:
+- The joint resolutions placing the amendment on the ballot, with the ballot question
+- The secretary of state's amendment page, with the attorney general's summary and the ratification rule
+- The state constitution's current bail provision
+- The legislature's fiscal note on the resolution
+- Nonpartisan news reports describing the proposal, the affected offenses and the debate
+- A civil liberties group's ballot guide
+pro_arguments:
+- >-
+  When the evidence is strong, judges should be able to hold people accused of
+  the most violent crimes without bail, so dangerous defendants cannot post
+  bond and commit new offenses before trial.
+- >-
+  Requiring judges and magistrates to put their reasons for granting or
+  denying bail on the record would make these decisions transparent and
+  accountable to the public.
+- >-
+  Denial would not be automatic, because judges keep their discretion, and
+  clear authority to deny bail could end the practice of inflating charges to
+  set bail out of reach.
+con_arguments:
+- >-
+  People accused of crimes are presumed innocent, and widening detention
+  without bail would jail people who have not been convicted, costing them
+  jobs, housing and time with their families.
+- >-
+  Judges can already set conditions, electronic monitoring and bail to protect
+  the public, while holding more defendants would crowd county jails and push
+  costs onto local taxpayers.
+- >-
+  The ballot does not list every affected offense, which sentencing law
+  defines, and decisions could vary from county to county depending on each
+  judge's approach to bail.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall Article I, Section 15 of the Constitution of Tennessee be amended by
+    deleting the following:
+
+    That all prisoners shall be bailable by sufficient sureties, unless for
+    capital offences, when the proof is evident, or the presumption great. And
+    the privilege of the writ of Habeas Corpus shall not be suspended, unless
+    when in case of rebellion or invasion, the General Assembly shall declare
+    the public safety requires it.
+
+    and substituting instead the following:
+
+    (a) All prisoners shall be bailable by sufficient sureties unless for the
+    following when the proof is evident or the presumption great:
+
+    (1) A capital offense;
+
+    (2) An act of terrorism;
+
+    (3) Second degree murder;
+
+    (4) Aggravated rape of a child;
+
+    (5) Aggravated rape;
+
+    (6) Grave torture; and
+
+    (7) Any other offense for which, as of November 3, 2026, a defendant, if
+    convicted, could not be released prior to the expiration of at least
+    eighty-five percent of the entire sentence imposed.
+
+    (b) In any case in which bail for an offense listed in subsection (a) is
+    granted or denied before conviction, the judge or magistrate shall place in
+    the record the judge's or magistrate's reasons for granting or denying bail.
+
+    (c) The privilege of the writ of Habeas Corpus shall not be suspended,
+    unless when in case of rebellion or invasion, the General Assembly shall
+    declare the public safety requires it.
+  summary: >-
+    This amendment changes Article I, section 15 of the Tennessee Constitution
+    by allowing a court to hold a defendant without bail before trial when that
+    defendant is accused of: an offense punishable by the death penalty, an act
+    of terrorism, second degree murder, aggravated rape of a child, aggravated
+    rape, grave torture, or any crime for which a convicted person would be
+    required to serve eighty-five percent of their sentence. This amendment
+    requires courts to state on the record the reasons for their decision to
+    grant or deny bail in those cases.
+  fiscal_note: >-
+    LOCAL GOVERNMENT EXPENDITURES Mandatory FY26-27 $9,400
+
+    Pursuant to Tenn. Code Ann. § 2-5-211(b), at least five days before the
+    beginning of early voting, the county election commission shall either
+    publish a sample ballot in a newspaper of general circulation or mail the
+    sample ballot to every active registered voter. The requirement to add this
+    constitutional amendment to the 2026 general election ballot will increase
+    the size of the sample ballot to be published and subsequently increase
+    printing costs. The one-time increase in local expenditures in FY26-27 for
+    publishing costs is estimated to be $9,400 based upon the cost of recent
+    publications incurred by the Secretary of State.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: "Senate (first adoption, 113th General Assembly)"
+    yes: 22
+    no: 6
+    by_party: null
+  - chamber: "House (first adoption, 113th General Assembly)"
+    yes: 82
+    no: 15
+    by_party: null
+  - chamber: "Senate (second adoption by two-thirds, 114th General Assembly)"
+    yes: 23
+    no: 6
+    by_party: null
+  - chamber: "House (second adoption by two-thirds, 114th General Assembly)"
+    yes: 84
+    no: 10
+    by_party: null
+  supporters:
+  - "Tennessee Sheriffs' Association"
+  - "Tennessee District Attorneys General Conference"
+  opponents:
+  - "ACLU of Tennessee"
+  - "Tennessee Association of Professional Bail Agents"
+
+packet_provenance:
+- what: "ballot question (Constitutional Amendment #1, as proposed by Senate Joint Resolution No. 919 (113th) and Senate Joint Resolution 25 (114th)), the Attorney General's summary, and the Secretary of State's explanation of the two conditions for adoption"
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments (2026 Amendments)"
+  url: "https://web.archive.org/web/20261101171814/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-11-01"
+- what: "ballot question cross-check (SJR 25, 114th General Assembly: the deleted and substituted language of art. I, sec. 15; submission at the November general election in which a governor is chosen)"
+  source: "Tennessee General Assembly, Senate Joint Resolution 25 (114th General Assembly)"
+  url: "https://web.archive.org/web/20261029051857/https://capitol.tn.gov/Bills/114/Bill/SJR0025.pdf"
+  date: "2026-10-29"
+- what: "fiscal note (Fiscal Review Committee, SJR 25, January 18, 2025): the fiscal impact table row and three of the five assumptions, verbatim; the table's note quoting art. II, sec. 24 and the first two assumptions (amendment procedure, first passage) are omitted. The first-passage resolution, SJR 919 (113th), carried the fiscal summary NOT SIGNIFICANT"
+  source: "Tennessee General Assembly, Fiscal Review Committee, Fiscal Note on SJR 25"
+  url: "https://web.archive.org/web/20260513074246/https://capitol.tn.gov/Bills/114/Fiscal/SJR0025.pdf"
+  date: "2026-05-13"
+- what: "official arguments - none; the Secretary of State's page prints only the Attorney General's summary and the question, and Tennessee publishes no official arguments"
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments"
+  url: "https://web.archive.org/web/20261101171814/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-11-01"
+- what: "legislative vote, first adoption by majority (SJR 919, 113th General Assembly): Senate adopted 3/7/2024, ayes 22, noes 6, present and not voting 2; House concurred 4/23/2024, ayes 82, noes 15, present and not voting 1. The record lists members by name with no party breakdown"
+  source: "Tennessee General Assembly, SJR 0919 bill history and floor votes (113th General Assembly)"
+  url: "https://web.archive.org/web/20260513141842/https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SJR0919&ga=113"
+  date: "2026-05-13"
+- what: "legislative vote, second adoption by two-thirds (SJR 25, 114th General Assembly): Senate adopted 3/17/2025, ayes 23, noes 6, present and not voting 1; House concurred 4/21/2025, ayes 84, noes 10, present and not voting 1. The record lists members by name with no party breakdown"
+  source: "Tennessee General Assembly, SJR 0025 bill history and floor votes (114th General Assembly)"
+  url: "https://web.archive.org/web/20260925044813/https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SJR0025"
+  date: "2026-09-25"
+- what: "supporters (news report on the House's final vote, April 22, 2025: 'The proposed amendment has seen support from the Tennessee Sheriff's Association and the Tennessee District Attorneys General Conference')"
+  source: "Tennessee Lookout, Tennessee voters will decide whether those accused of some felonies lose right to pretrial bail (Cassandra Stephenson, April 22, 2025)"
+  url: "https://web.archive.org/web/20260603162419/https://tennesseelookout.com/2025/04/22/tennessee-voters-will-decide-whether-those-accused-of-some-felonies-lose-right-to-pretrial-bail/"
+  date: "2026-06-03"
+- what: "opponent (Tennessee Association of Professional Bail Agents 'is preparing to mount a campaign against the ballot question'; its president: 'We are completely opposed', June 3, 2026). The article also reports no organized campaign for the amendment"
+  source: "Tennessee Lookout, Voters face three constitutional questions in November election (Sam Stockard, June 3, 2026)"
+  url: "https://web.archive.org/web/20261021095249/https://tennesseelookout.com/2026/06/03/voters-face-three-constitutional-questions-in-november-election/"
+  date: "2026-10-21"
+- what: "opponent (ACLU of Tennessee: 'The ACLU of Tennessee opposes Amendment 1'). No governor's statement and no state party statement on this amendment was found in archived pre-election pages; the House sponsor's statements are not listed because he is neither the governor, a party nor a statewide group"
+  source: "ACLU of Tennessee, What's on the ballot in Tennessee?"
+  url: "https://web.archive.org/web/20261101171825/https://www.aclu-tn.org/news/what-is-on-the-ballot-in-tennessee/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XI, sec. 3, quoted in pass_threshold.rule)"
+  source: "Tennessee Secretary of State, Constitution of the State of Tennessee (2023 compilation)"
+  url: "https://web.archive.org/web/20250416162438/https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf"
+  date: "2025-04-16"
+
+provenance:
+- what: amendment text, the Attorney General's summary, and the ratification rule
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments"
+  url: "https://web.archive.org/web/20261101171814/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-11-01"
+- what: current art. I, sec. 15 (bail for all prisoners except capital offences when the proof is evident or the presumption great)
+  source: "Tennessee Secretary of State, Constitution of the State of Tennessee (2023 compilation)"
+  url: "https://web.archive.org/web/20250416162438/https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf"
+  date: "2025-04-16"
+- what: the substituted language and the two-General-Assembly process
+  source: "Tennessee General Assembly, Senate Joint Resolution 25 (114th General Assembly)"
+  url: "https://web.archive.org/web/20261029051857/https://capitol.tn.gov/Bills/114/Bill/SJR0025.pdf"
+  date: "2026-10-29"
+- what: one-time county publishing cost
+  source: "Tennessee General Assembly, Fiscal Review Committee, Fiscal Note on SJR 25"
+  url: "https://web.archive.org/web/20260513074246/https://capitol.tn.gov/Bills/114/Fiscal/SJR0025.pdf"
+  date: "2026-05-13"
+- what: offenses now excepted in practice (first degree murder, rape of a child under twelve); examples of affected offenses; judges' discretion; supporters' argument on inflated charges and bail; opponents' due-process argument
+  source: "Tennessee Lookout, Tennessee voters will decide whether those accused of some felonies lose right to pretrial bail (April 22, 2025)"
+  url: "https://web.archive.org/web/20260603162419/https://tennesseelookout.com/2025/04/22/tennessee-voters-will-decide-whether-those-accused-of-some-felonies-lose-right-to-pretrial-bail/"
+  date: "2026-06-03"
+- what: supporters' arguments (repeat offending, transparency); critics' arguments (presumption of innocence, jail costs, inequity between judges, offenses not listed on the ballot)
+  source: "Tennessee Lookout, Voters face three constitutional questions in November election (June 3, 2026)"
+  url: "https://web.archive.org/web/20261021095249/https://tennesseelookout.com/2026/06/03/voters-face-three-constitutional-questions-in-november-election/"
+  date: "2026-10-21"
+- what: critics' argument on county jail construction costs
+  source: "Tennessee Lookout, Bail industry gears up for battle over next Tennessee constitutional amendment (May 29, 2024)"
+  url: "https://web.archive.org/web/20250724233447/https://tennesseelookout.com/2024/05/29/bail-industry-gears-up-for-battle-over-next-tennessee-constitutional-amendment/"
+  date: "2025-07-24"
+- what: opponents' arguments (presumption of innocence, existing release conditions, harm of pretrial detention, jail capacity)
+  source: "ACLU of Tennessee, What's on the ballot in Tennessee? (2026 voter guide)"
+  url: "https://web.archive.org/web/20261101171825/https://www.aclu-tn.org/news/what-is-on-the-ballot-in-tennessee/"
+  date: "2026-11-01"

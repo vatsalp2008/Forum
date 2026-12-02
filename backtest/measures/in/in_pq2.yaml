@@ -1,0 +1,165 @@
+measure_id: in_pq2
+title: "Indiana Public Question 2 — Where city and town court judges may live"
+year: 2026
+state: IN
+designation: "Public Question 2"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority ('If a majority of the electors voting on the amendment ratify the amendment, the amendment becomes a part of this Constitution')"
+  share: 50
+  source: "Ind. Const. art. 16, sec. 1(c)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Indiana is considering a policy that would amend the state constitution to let
+  the judge of a city or town court live either in the county where the court is
+  located or in the bordering Indiana county closest to that city or town,
+  measured by the shortest distance from the city or town limits to the county
+  line. Should the policy be enacted?
+briefing: >-
+  Indiana's constitution requires all county, township and town officers to live
+  within their respective counties, townships and towns, and the amendment's
+  sponsor describes the current rule as requiring a city or town court judge to
+  live in the county where the court sits. The proposal would keep that general
+  rule but add an exception for city and town court judges, who could live either
+  in the county where the court is located or in the bordering Indiana county
+  closest to the city or town, measured by the shortest distance from the city or
+  town limits to the county line. As the constitution requires, two separately
+  elected legislatures agreed to the amendment, and a separate law set the ballot
+  wording. No official cost estimate was found. The change would take effect if a
+  majority of those voting on it ratify it. Supporters say rural areas face a
+  growing shortage of lawyers who could serve as judges, with about 2.3 lawyers
+  for every 1,000 residents and nearly half the state's lawyers in or around the
+  capital, so widening the area where these judges may live would make the courts
+  easier to staff without forcing lawyers to move. The main argument against is
+  that a judge serving a city or town should live in and answer to the community
+  whose cases the judge decides.
+briefing_sources:
+- The joint resolution agreeing to the amendment and the statute setting its ballot wording
+- The state election division's summary of election legislation, including the amendment and its ballot question
+- The state constitution's provisions on where local officers must live and on amendments
+- A legislative sponsor's statements on the amendment
+pro_arguments:
+- >-
+  Many rural communities have few lawyers, so letting city and town court judges
+  live in a neighboring county widens the pool of qualified candidates.
+- >-
+  Lawyers who could later serve as judges would not have to move their homes just
+  to provide essential legal services to a nearby community.
+- >-
+  The change is narrow: judges must still live in the court's county or the one
+  closest bordering county, keeping them near the courts they serve.
+con_arguments:
+- >-
+  A judge who serves a city or town should live in the community whose cases the
+  judge decides and whose residents the judge answers to.
+- >-
+  Letting a local judge live in another county weakens the long-standing rule
+  that local officers reside in the communities they serve.
+- >-
+  A shortage of local lawyers could be addressed in other ways, without carving
+  an exception for one office into the state constitution.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall the Constitution of the State of Indiana be amended to permit the judge
+    of a city or town court to reside in: (1) the county in which the court is
+    located; or (2) the bordering county closest to the city or town in which the
+    court is located? (This question concerns Article 6, Section 6 of the
+    Constitution of the State of Indiana.)
+  summary: >-
+    In 2023 and 2025 the General Assembly adopted a joint resolution proposing to
+    amend Article 6, Section 6 of the Constitution of the State of Indiana to allow
+    a judge of a city or town court to live in the county where the court is
+    located or the bordering Indiana county that is the closest Indiana county to
+    the city or town in which the court is located, calculated by measuring the
+    shortest distance from the city or town limits to the county line. This
+    proposed amendment has been agreed to by the 123rd and 124th General Assembly.
+    Therefore, the next step to amend the state constitution is to submit the
+    proposed amendment to the state’s voters for ratification. The amendment will
+    take effect if ratified by a majority of the state's voters voting on the
+    amendment as a public question on the ballot at the November 3, 2026, general
+    election.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 81
+    no: 7
+    by_party: null
+  - chamber: Senate
+    yes: 43
+    no: 3
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question (printed under the heading "Public Question #2"; Indiana prints no separate ballot title), summary (the Election Division's explanation, "Residence for Town and City Court Judges", first two paragraphs, verbatim) and the ratification rule
+  source: "Indiana Election Division (Secretary of State), 2026 Indiana Election Legislation Summary, Indiana Constitutional Amendments section"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: ballot question cross-check (House Enrolled Act 1019, P.L. 18-2026, prescribes the ballot language; the post quotes it)
+  source: "Indiana Office of Court Services, Legislative Update, Constitutional amendment ballot question (2026-03-13)"
+  url: "https://web.archive.org/web/20260608111613/https://legislativeupdate.courts.in.gov/2026/03/13/constitutional-amendment-ballot-question-3/"
+  date: "2026-06-08"
+- what: amendment text (House Enrolled Joint Resolution No. 1 of 2025, agreeing by the 124th General Assembly to the Article 6, sec. 6 amendment first agreed to by the 123rd)
+  source: "Indiana General Assembly, House Enrolled Joint Resolution No. 1 (2025)"
+  url: "https://web.archive.org/web/20261006233731/https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HJ0001/HJ0001.04.ENRS.pdf"
+  date: "2026-10-06"
+- what: legislative vote, House (Roll Call 57, 2025-01-30, HJR 1 third reading - 81 yea, 7 nay, 9 excused, 3 not voting); the roll call lists names without party, so by_party is null. These are the second agreement's votes (124th General Assembly); the 2023 first-agreement votes are not recorded here
+  source: "Indiana House of Representatives, Roll Call 57, HJR 1 (2025)"
+  url: "https://web.archive.org/web/20250130231533/https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HJ0001/rollcalls/HJ0001.57_H.pdf"
+  date: "2025-01-30"
+- what: legislative vote, Senate (Roll Call 234, 2025-03-17, HJR 1 third reading - 43 yea, 3 nay, 2 excused, 2 not voting); names without party, so by_party is null
+  source: "Indiana Senate, Roll Call 234, HJR 1 (2025)"
+  url: "https://web.archive.org/web/20261002003545/https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HJ0001/rollcalls/HJ0001.234_S.pdf"
+  date: "2026-10-02"
+- what: fiscal note - none found; the archived documents for HJR 1 (2025) include no fiscal note, and the Election Division's summary has no fiscal statement
+  source: "Indiana Election Division, 2026 Indiana Election Legislation Summary"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: official arguments - none; Indiana publishes no official arguments for or against constitutional amendments
+  source: "Indiana Election Division, 2026 Indiana Election Legislation Summary"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: supporters and opponents - none found; the only published statements found are the sponsor's (Rep. Michael Aylesworth) House Republican caucus press releases, and no state party, governor or statewide group statement for or against was found (archived Indiana party-site addresses were checked through the archive's URL index; none concerned this question)
+  source: "Indiana House Republicans, Rep. Aylesworth authors legislation to help Indiana's rural judicial shortage (2026-01-14)"
+  url: "https://web.archive.org/web/20261022062408/https://www.indianahouserepublicans.com/news/press-releases/rep.-aylesworth-authors-legislation-to-help-indiana-s-rural-judicial-shortage/"
+  date: "2026-10-22"
+- what: pass threshold (art. 16, sec. 1(c), ratification by a majority of the electors voting on the amendment)
+  source: "Indiana General Assembly, Constitution of the State of Indiana (as amended 2024)"
+  url: "https://web.archive.org/web/20261006180600/https://iga.in.gov/publications/indiana_constitution/Constitution%20(as%20amended%202024).pdf"
+  date: "2026-10-06"
+
+provenance:
+- what: framing and briefing (amendment text; current Article 6, sec. 6 residence rule; ratification rule)
+  source: "House Enrolled Joint Resolution No. 1 (2025); Constitution of the State of Indiana (as amended 2024)"
+  url: "https://web.archive.org/web/20261006233731/https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HJ0001/HJ0001.04.ENRS.pdf"
+  date: "2026-10-06"
+- what: two agreements by separately elected General Assemblies and the ballot-wording statute
+  source: "Indiana Election Division, 2026 Indiana Election Legislation Summary"
+  url: "https://web.archive.org/web/20261101183655/https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf"
+  date: "2026-11-01"
+- what: supporters' arguments (rural lawyer shortage, 2.3 lawyers per 1,000 residents, nearly half of the state's lawyers in or around Indianapolis, lawyers not having to move; the sponsor's description of the current rule)
+  source: "Indiana House Republicans, Rep. Aylesworth authors resolution to address Indiana's judicial shortage in rural areas (2025-02-04)"
+  url: "https://web.archive.org/web/20250326180928/https://www.indianahouserepublicans.com/news/press-releases/rep.-aylesworth-authors-resolution-to-address-indiana-s-judicial-shortage-in-rural-areas/"
+  date: "2025-03-26"
+- what: supporters' arguments (lawyers who could later serve as judges would not have to move)
+  source: "Indiana House Republicans, Rep. Aylesworth authors legislation to help Indiana's rural judicial shortage (2026-01-14)"
+  url: "https://web.archive.org/web/20261022062408/https://www.indianahouserepublicans.com/news/press-releases/rep.-aylesworth-authors-legislation-to-help-indiana-s-rural-judicial-shortage/"
+  date: "2026-10-22"
+- what: opponents' arguments - no published opposition statement was found; the con arguments are the curator's statement of the main case against, grounded in the constitution's rule that local officers live where they serve and in the minority votes recorded in each chamber
+  source: "Indiana House Roll Call 57 and Senate Roll Call 234, HJR 1 (2025)"
+  url: "https://web.archive.org/web/20250130231533/https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HJ0001/rollcalls/HJ0001.57_H.pdf"
+  date: "2025-01-30"

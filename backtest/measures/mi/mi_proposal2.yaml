@@ -1,0 +1,220 @@
+measure_id: mi_proposal2
+title: "Michigan Proposal 2026-2 — Ban on campaign contributions from regulated utilities and large government contractors, with wider disclosure"
+year: 2026
+state: MI
+designation: "Proposal 2026-2"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority of the votes cast thereon)"
+  share: 50
+  source: "Mich. Const. art. II, sec. 9"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Michigan is considering a policy that would bar state-regulated electric and
+  gas utilities, businesses with more than $250,000 a year in state or local
+  government contracts, and people and groups closely tied to them from
+  contributing to the campaigns of officials and candidates whose offices
+  affect them, and would extend campaign finance reporting and
+  sponsor-disclosure rules to more political communications, including paid
+  internet ads. Should the policy be enacted?
+briefing: >-
+  Michigan's campaign finance law treats companies and individuals alike as
+  contributors, requires printed campaign material to name who paid for it,
+  and requires reports on independent spending that expressly urges a vote.
+  Spending on communications that mention candidates without expressly urging
+  a vote is largely unreported, and paid internet ads are not expressly
+  covered by sponsor-identification rules. The proposal, an initiated law,
+  would bar electric and gas utilities regulated by the state's public service
+  commission, their principals and affiliated entities from contributing to
+  the governor, attorney general, legislators, candidates for those offices,
+  party committees and the commission's members, with civil fines of up to 10
+  times the contribution. Contractors seeking or holding more than $250,000 a
+  year in state or local contracts could not contribute to candidates for that
+  government's offices, enforceable 18 months after the law takes effect, and
+  violators could lose contracts. Anyone spending $5,000 or more a year on
+  electioneering communications would have to file reports, and paid internet
+  communications would have to identify who paid. Legislative fiscal staff
+  projected minor enforcement and court costs and indeterminate fine revenue
+  for libraries. It would take effect 10 days after the official declaration
+  of the vote. Supporters say it would close a disclosure loophole and keep
+  companies that depend on state contracts or rate decisions from buying
+  influence. Opponents say it would restrict political speech, single out
+  particular industries, and invite costly court challenges.
+briefing_sources:
+- The ballot wording for the initiated law, and the state election board's draft of it
+- The nonpartisan legislative fiscal agency's ballot proposal analysis, including its fiscal estimate and summary of supporters' and opponents' views
+- A regional business association's published position on the measure
+pro_arguments:
+- >-
+  Large donors can stay anonymous by funding ads that mention candidates
+  without expressly urging a vote; requiring reports on that spending would
+  close the loophole.
+- >-
+  Companies that profit from state contracts or depend on state decisions
+  about their rates should not be able to give money to the officials making
+  those decisions.
+- >-
+  Most state legislators have taken political money from energy utilities, and
+  donations that large can tilt votes toward the companies instead of
+  residents.
+con_arguments:
+- >-
+  The measure would expand government regulation of political speech, with a
+  disproportionate impact on business owners and their employees who want a
+  voice.
+- >-
+  Barring specific industries from supporting candidates singles out
+  particular groups and sets a bad legal precedent for selectively limiting
+  free speech.
+- >-
+  Its rules would reach nearly a thousand entities and loosely defined
+  connected people, inviting costly court challenges that could end with the
+  law struck down.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    Proposal 2026-2
+
+    A proposed initiated law to prohibit campaign contributions from certain
+    regulated utilities and government contractors and apply campaign finance
+    laws and regulations to additional types of political communications
+  ballot_question: >-
+    The proposal would:
+
+    -- Prohibit regulated electric and gas utilities, contractors with over
+    $250,000 annually in government contracts, and people and organizations with
+    substantial connections to these utilities/contractors from making direct
+    or indirect campaign contributions to those who run for or hold offices that
+    impact them.
+
+    -- Expand laws governing spending on political communications, including
+    those requiring disclosing donor information, to apply to communications
+    clearly identifying candidates or ballot questions, even if they do not
+    expressly advocate voting for/against them.
+
+    -- Expressly apply the law requiring disclosure of who paid for political
+    communications to internet political communications.
+
+    Should this proposal be adopted?
+
+    YES [ ]
+
+    NO [ ]
+  summary: >-
+    The proposal would amend the MCFA to prohibit an electric or gas utility
+    that is regulated by the Michigan Public Service Commission (MPSC), a
+    principal (i.e., generally, a director, officer, or majority or substantial
+    shareholder (i.e., a shareholder who owns 5% or more of the utility)) of
+    such a utility, or an entity that was affiliated with such a utility from
+    making a contribution or donation directly or indirectly to any of the
+    following: -- The Governor, Attorney General, a State senator, a State
+    representative, or a candidate for such office. -- A State or local party
+    committee. -- A committee, other than an independent expenditure committee
+    or ballot question committee, that made contributions to a candidate for an
+    office described above. -- A member of the MPSC. ... An MPSC-regulated
+    utility that violated these provisions would be subject to a maximum civil
+    fine of 10 times the amount of the contribution or donation. ... The Act
+    generally requires a billboard, placard, poster, or other printed matter
+    having reference to an election, a candidate, or a ballot question to
+    display an identification that contains the name and address of the person
+    paying for the matter. The proposal would add an internet communication to
+    this list. ... The proposal would require any person, other than a
+    committee, who made electioneering communications aggregating $5,000 or more
+    in a calendar year to file a report within 10 days of making electioneering
+    communications in excess of $5,000.
+  fiscal_note: >-
+    Department of Attorney General: The proposal would have a minor negative
+    fiscal impact on the Department of the Attorney General. ... Courts: The
+    proposal could have a minor negative fiscal impact on State district courts.
+    ... Corrections and Fines: Adoption of the proposal would have negative and
+    corresponding positive fiscal impacts on local government. ... The proposal
+    also would impose new civil fines on MPSC-regulated electric or gas
+    utilities of up to 10 times the contribution amount. Revenue collected from
+    civil fines is used to support local libraries and county law libraries. The
+    amount of revenue for local libraries is indeterminate and would depend on
+    the actual number of violations. Department of State: The proposal could
+    have a negative fiscal impact on the Department of State, depending on the
+    number of investigations into potential violations that it conducted.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Michiganders for Money Out of Politics"
+  opponents:
+  - "Detroit Regional Chamber"
+
+packet_provenance:
+- what: >-
+    ballot title and ballot question (the overview says the proposal "will appear on the ballot as
+    follows"; reproduced with its heading, its three dash-led items and the YES/NO boxes); official
+    summary = sentences from "Proposed Amendments to the MCFA", trimmed to fit 250 words at sentence
+    boundaries ('...'): kept are the utility-contribution prohibition (complete, with its list), the
+    utility fine, the printed-matter identification rule extended to internet communications, and the
+    electioneering-communication report; omitted are the Summary of the Issue, contributions to
+    affiliated entities, the definitions, the government-contractor provisions (including the 18-month
+    delay and contract penalties), the audio, video and disclaimer rules, the independent-expenditure
+    reporting changes and the footnotes; fiscal note = the Fiscal Impact section trimmed to fit 150
+    words ('...'), omitting the Attorney General staffing sentences, the court-volume sentence, the jail
+    and misdemeanor-fine sentences and the Department of State staffing sentences, with a colon added
+    after each heading
+  source: "Michigan Senate Fiscal Agency, November 2026 Ballot Proposal 26-2: An Overview"
+  url: "https://web.archive.org/web/20261026000156/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-2.pdf"
+  date: "2026-10-26"
+- what: >-
+    ballot wording cross-check and sponsor. The Director of Elections' draft of the 100-word summary,
+    numbered "Proposal 2026-2 or 2026-3", read "... FROM CERTAIN REGULATED UTILITIES AND APPLY ..." in
+    the title and "Expand laws regulating spending" in the second item; the October overview used above
+    adds "and government contractors" to the title and reads "governing". The board's final certified
+    wording and the Secretary of State's ballot-wording document were not found in the archive. The
+    agenda names the sponsor of the initiated law, Michiganders for Money Out of Politics
+  source: "Michigan Board of State Canvassers, meeting agenda for August 17, 2026 (item 5)"
+  url: "https://web.archive.org/web/20260831063956/https://www.michigan.gov/sos/-/media/Project/Websites/sos/BSC-Announcements/2026/20260817-Meeting-Agenda.pdf?rev=7493c45fe53d46f4a1852db60d4c1008"
+  date: "2026-08-31"
+- what: official arguments - none; Michigan publishes no official arguments for or against statewide ballot proposals
+  source: "Michigan Senate Fiscal Agency, November 2026 Ballot Proposal 26-2: An Overview"
+  url: "https://web.archive.org/web/20261026000156/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-2.pdf"
+  date: "2026-10-26"
+- what: >-
+    supporter (Michiganders for Money Out of Politics, the committee that sponsored the initiative
+    petition and whose material the overview cites for proponents' views). No published position of the
+    governor or either state party was found in archived pages
+  source: "Michigan Senate Fiscal Agency, November 2026 Ballot Proposal 26-2: An Overview (Views on Proposal 26-2)"
+  url: "https://web.archive.org/web/20261026000156/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-2.pdf"
+  date: "2026-10-26"
+- what: >-
+    opponent (Detroit Regional Chamber, "Vote 'No' on Prop 2, Protect Free Speech"; its page quotes the
+    second ballot item with the draft word "regulating")
+  source: "Detroit Regional Chamber, Vote 'No' on Prop 2, Protect Free Speech (pre-election capture)"
+  url: "https://web.archive.org/web/20261025221218/https://www.detroitchamber.com/vote-no-on-prop-2-protect-free-speech/"
+  date: "2026-10-25"
+- what: pass threshold ("approved by a majority of the votes cast thereon"; takes effect 10 days after the official declaration of the vote)
+  source: "Michigan Legislature, Constitution of Michigan of 1963, art. II, sec. 9"
+  url: "https://web.archive.org/web/20260401210918/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-II-9"
+  date: "2026-04-01"
+
+provenance:
+- what: framing and briefing (current law, the utility and contractor bans, fines, reporting and disclosure rules, the fiscal estimate)
+  source: "Senate Fiscal Agency, November 2026 Ballot Proposal 26-2: An Overview"
+  url: "https://web.archive.org/web/20261026000156/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-2.pdf"
+  date: "2026-10-26"
+- what: effective timing (10 days after the official declaration of the vote)
+  source: "Mich. Const. art. II, sec. 9"
+  url: "https://web.archive.org/web/20260401210918/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-II-9"
+  date: "2026-04-01"
+- what: supporters' arguments (disclosure loophole, contractors and utilities, legislators taking utility money) and opponents' arguments (regulation of speech, singling out industries, court challenges)
+  source: "Senate Fiscal Agency overview, Views on Proposal 26-2"
+  url: "https://web.archive.org/web/20261026000156/https://sfa.senate.michigan.gov/Publications/BallotProps/Proposal26-2.pdf"
+  date: "2026-10-26"
+- what: opponents' argument (nearly 1,000 entities affected, undefined connections, costly court challenges)
+  source: "Detroit Regional Chamber position page"
+  url: "https://web.archive.org/web/20261025221218/https://www.detroitchamber.com/vote-no-on-prop-2-protect-free-speech/"
+  date: "2026-10-25"

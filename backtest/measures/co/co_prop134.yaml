@@ -1,0 +1,234 @@
+measure_id: co_prop134
+title: "Colorado Proposition 134 — Sex-based school and college sports teams"
+year: 2026
+state: CO
+designation: "Proposition 134"
+election_date: "2026-11-03"
+topic: LGBT
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (initiated statute)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(a); Blue Book: \"Passes with a majority vote\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would create a state law requiring
+  every school and college sports team, from elementary school through college
+  and including intramural teams, to be designated as male, female or
+  coeducational based on biological sex. Students could compete only on teams
+  matching their biological sex or on coeducational teams, and no government
+  body or athletic association could investigate or penalize a school for
+  keeping teams for females only. Should the policy be enacted?
+briefing: >-
+  Under current state anti-discrimination law, public schools, colleges and
+  universities may not exclude students from extracurricular activities that
+  match their gender identity, even when it differs from their biological sex.
+  Under a recent legal settlement, the high school athletics association lets
+  schools keep separate teams by biological sex without penalty; college
+  athletics rules already limit women's events to athletes assigned female at
+  birth; and the U.S. Supreme Court recently ruled that federal law lets states
+  keep sports separated by biological sex. The proposal would require every
+  school-based team and sport at public, charter, private and religious schools,
+  from elementary school through college, including intramural and
+  school-sponsored after-school programs, to be designated male, female or
+  coeducational. Students could compete only on teams matching their biological
+  sex, defined by reproductive cells, or on coeducational teams, though females
+  could join male teams when no female team exists. It sets no method for
+  verifying sex, leaving that to each school or district, and the state
+  education commissioner would enforce it for public school districts.
+  Legislative staff expect minimal costs for schools and indeterminate state
+  enforcement costs. It would take effect the following January 1. Supporters
+  say it ensures fair and safe competition for female athletes under one
+  statewide standard. Opponents say it would invite invasive testing and harm
+  transgender students who want to play alongside their peers.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed statute and its ballot title
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  Females should be able to compete against other females; allowing biological
+  males on female teams creates an unfair advantage that can cost female
+  athletes wins, records, podium spots and scholarships.
+- >-
+  Physical differences between the sexes in strength, stature and lung capacity
+  raise the risk of injury, and shared locker rooms raise privacy concerns, so
+  teams based on biological sex protect female athletes.
+- >-
+  One statewide standard would replace a patchwork of school and district
+  policies, so female athletes compete under the same rules no matter where
+  they live.
+con_arguments:
+- >-
+  With no clear method for proving biological sex, schools would write their
+  own rules, and some athletes could face invasive or expensive testing or be
+  singled out for their strength, appearance or success.
+- >-
+  School sports should build confidence, teamwork and belonging for every
+  child; forcing transgender students onto teams that do not match their gender
+  identity leads to harassment, shame and isolation.
+- >-
+  The rigid rules would reach children of all ages, including young students in
+  intramural and after-school play who just want to be on teams with their
+  friends, not compete for titles or scholarships.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only "Proposition 134 (STATUTORY)" and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be a change to the Colorado Revised Statutes creating new law
+    restricting participation in all K-12 and collegiate school sports based on
+    the participant’s sex as determined by certain aspects of their biological
+    reproductive system, and, in connection therewith, requiring a school,
+    institution of higher education, or athletic association to designate each
+    school or intramural athletic team or sport as male, female, or
+    coeducational; only allowing participants to compete on the team or sport of
+    their designated sex or to compete on a coeducational team; creating an
+    exception to allow a female to participate on a male-designated team or
+    sport if there is no female team available; prohibiting a government entity,
+    licensing or accrediting organization, or athletic association from
+    entertaining a complaint, opening an investigation, or taking other adverse
+    action against a school for maintaining separate teams or sports for
+    females; and providing the commissioner of education with the authority to
+    enforce the proposed initiative for K-12 school districts?
+  summary: >-
+    A “yes” vote on Proposition 134 means that all school-based athletic teams
+    and sports must be designated as being for biological males or biological
+    females only, or as mixed, and requires schools and school districts to
+    adopt policies on sex eligibility for sports. A “no” vote on Proposition 134
+    means that individual schools, school districts, and athletic associations
+    may continue to set their own policies in alignment with current state and
+    federal law about who is eligible to participate on a team or in a sport.
+    Under the measure, students must compete on teams that match their
+    biological sex or on a coeducational team. Biological females are allowed to
+    participate on a team or sport designated for biological males if there is
+    no equivalent female team offered for that sport. Participation on a
+    coeducational or mixed team or sport is open to all. In addition, the
+    measure prohibits any government entity, licensing or accrediting
+    organization, or athletic association from investigating or penalizing a
+    school for designating a team or sport as being only for biological females.
+    The measure does not impose a specific method for determining or
+    demonstrating biological sex. Individual schools or school districts must
+    determine their own verification procedures. Public K-12 schools, colleges,
+    and universities may not exclude students from extracurricular activities
+    that align with their gender identity, even if their gender identity is
+    different from their biological sex. It is unclear at this time how the
+    measure will impact current state law.
+  fiscal_note: >-
+    Proposition 134 will increase workload and legal costs by an indeterminate
+    amount in the Colorado Department of Education if a school district is
+    intentionally out of compliance with the measure and the Commissioner of
+    Education is required to take remedial action. In addition, state
+    institutions of higher education will have increased costs to adopt or
+    update policies for interscholastic or intramural athletic programs to align
+    with the requirements in the measure. Any costs are assumed to be paid by
+    institutional revenue, such as tuition, fees, or athletic department
+    revenue. Proposition 134 will increase workload and may increase costs for
+    schools, school districts and charter schools that offer interscholastic or
+    intramural athletic programs to update and implement their policies. These
+    costs are expected to be minimal. To the extent the Colorado Department of
+    Education takes remedial action for noncompliance, legal and other costs may
+    also increase for school districts.
+  arguments_for:
+  - >-
+    Females should be able to compete against other females. Allowing biological
+    males to participate on female teams creates an unfair advantage for the
+    males and can prevent female athletes from achieving wins, records, podium
+    spots, and scholarship opportunities. The measure protects the
+    accomplishments of female athletes and creates a consistent, statewide
+    standard for participation on female teams. Without uniform rules, female
+    athletes across the state compete under different policies and conditions,
+    resulting in an uneven playing field. The measure ensures that all female
+    athletes can compete fairly no matter where they live.
+  - >-
+    Allowing biological males to participate on female teams or in female sports
+    jeopardizes the safety and physical and emotional boundaries of female
+    athletes. Regardless of one’s gender identity, genetic differences between
+    biological males and biological females can affect physical strength,
+    stature, lung capacity, muscle tone, and growth. Males and females are
+    separated in certain sports due to the physical differences between the
+    sexes and the risk for injury. Beyond the field of play, shared locker rooms
+    raise privacy concerns. The measure creates a reasonable policy grounded in
+    biological sex that promotes the safety of all participants.
+  arguments_against:
+  - >-
+    The measure does not protect fairness; it turns athletic eligibility into a
+    body inspection and manufactures new grounds for discrimination. It could
+    subject many athletes, not just those who are transgender, to uncomfortable
+    physical inspections. Mandating a statewide eligibility standard, but not a
+    clear method for determining eligibility, will require schools and districts
+    to create their own separate policies, which will likely lead to unfair and
+    uneven treatment of student athletes across the state. Some athletes may be
+    forced to undergo invasive or expensive testing to prove their biological
+    sex, while others may be able to simply provide a note from a doctor.
+  - >-
+    School sports should be a space where all kids can build confidence, health,
+    and belonging and have the opportunity to learn teamwork, leadership, and
+    goal setting. Targeting an at-risk group of students by preventing them from
+    playing on teams with their peers and instead requiring them to play on
+    teams that do not match their gender identity leads to harassment, shame,
+    embarrassment, and feelings of isolation and exclusion. The measure’s rigid
+    participation standards apply to kids of all ages and abilities, affecting
+    even young children who just want to play on teams with their friends and
+    peers and are not competing for championships or scholarships.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Protect Kids Colorado – Issue Committee (registered issue committee in favor)"
+  - "Protect Our Children (registered issue committee in favor)"
+  - "Colorado Republican Party (state assembly resolution supporting sports participation based on biological sex and \"the Support Girls Sports ballot initiative\")"
+  opponents:
+  - "Colorado Democratic Party"
+  - "The People’s No (registered issue committee opposed)"
+  - "Families not Politics (registered issue committee opposed)"
+  - "No on 134 and 135 (registered issue committee opposed)"
+  - "Protect Trans Kids (registered issue committee opposed)"
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+  - "Watchdog for the People (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title), from the Quick Ballot Reference Guide and Title and Text of Proposition 134
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), full accessible booklet"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: "summary (\"What Your Vote Means\" plus sentences from \"What does the measure do?\", \"How does the measure define biological males and females?\" and \"How does the measure interact with state and federal anti-discrimination law?\"; headings, the bullet list of team designations, and the paragraphs on scope, enforcement, federal law and athletic associations trimmed for length), official arguments for and against (numbering dropped; the first argument against was 121 words, so its last sentence, \"Certain athletes could even be targeted for additional testing based on their physical strength, appearance, or athletic success.\", was cut; the other three are complete), and fiscal note (\"Fiscal Impact of Proposition 134\"; section headings omitted and the sentence \"Legal services are provided by the Department of Law.\" trimmed for length)"
+  source: "Blue Book, Proposition 134: Male and Female Participation in School and Collegiate Sports, pp. 55-58"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: fiscal note cross-check and effective date (Legislative Council Staff fiscal impact statement for Proposition 134, dated 2026-09-10; takes effect January 1, 2027)
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: "ballot question cross-check, pass threshold (\"Passes with a majority vote.\"), and supporters and opponents (registered issue committees in favor and opposed; the designated representatives are listed as individuals with no organization)"
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: "opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists \"Proposition 134: Male and Female Participation in School Sports\" under \"opposes\")"
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: "supporter (Colorado Republican Party, Resolutions for Colorado State Assembly 2026, \"Biological Protections In Sports\": supports participation in school sports based on biological sex and \"the Support Girls Sports ballot initiative\"; the resolution predates the measure's number and does not cite it, but no other school-sports initiative is on the 2026 ballot)"
+  source: "Colorado Republican Party website, Resolutions page"
+  url: "https://web.archive.org/web/20260517212752/https://colorado.gop/resolutions/"
+  date: "2026-05-17"
+- what: "governor - no published position on Proposition 134 found; the governor's website has no pre-election archive captures for August-November 2026, and no other official statement was found"
+  source: "Colorado Republican Party website (colorado.gop), homepage capture checked for a later ballot-measure guide (none posted)"
+  url: "https://web.archive.org/web/20261015103355/https://colorado.gop/?guid=1d5d0c90-cfb8-48eb-b7b2-b24ee79bfc13"
+  date: "2026-10-15"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis; the two official arguments a side split into three points from their own text)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Proposition 134: Male and Female Participation in School and Collegiate Sports"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: cost estimates and effective date
+  source: "Legislative Council Staff fiscal impact statement, Proposition 134, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"

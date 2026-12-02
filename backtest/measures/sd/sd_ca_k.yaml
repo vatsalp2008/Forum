@@ -1,0 +1,197 @@
+measure_id: sd_ca_k
+title: "South Dakota Constitutional Amendment K — Trust for unclaimed property fund"
+year: 2026
+state: SD
+designation: "Constitutional Amendment K"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (becomes a part of the Constitution only when approved by a majority of the votes cast thereon)"
+  share: 50
+  source: "S.D. Const. art. XXIII, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  South Dakota is considering a policy that would amend the state constitution
+  to create a permanent trust fund for unclaimed property proceeds, invested by
+  the State Investment Council, with only a portion of its yearly earnings sent
+  to the general fund. Should the policy be enacted?
+briefing: >-
+  Under state law, intangible property such as bank deposits and insurance
+  proceeds is presumed abandoned if unclaimed for three years; it then goes to
+  the state treasurer, who must give public notice and pay owners whenever they
+  come forward. Receipts have surged, reaching a record $308 million in a
+  recent year. The state long spent much of this money while setting aside
+  part for claims; a recent law limits that use and counts only interest from
+  a holding fund as budget revenue. The proposal would create a constitutional
+  trust fund: after claims, authorized expenses and deposits allowed by law,
+  the treasurer would deposit the remaining receipts into it, and the State
+  Investment Council would invest it in stocks, bonds and similar holdings.
+  Each July a portion of the fund's earnings would go to the general fund, in
+  an amount set by law to keep both the fund and the payout growing. The money
+  could otherwise be used only for claims, for legally required returns of
+  property, or by a three-fourths vote of each chamber. No fiscal note was
+  published. It would take effect on the July 1 after the official canvass,
+  when the first payout is also scheduled. Supporters say it permanently
+  protects owners' money while earning higher returns for public services
+  without new taxes. The main concern raised in legislative debate was that
+  the budget would get less one-time money and slowly lose ongoing revenue from
+  this source.
+briefing_sources:
+- The state's official ballot pamphlet, with the attorney general's title and explanation and the proponent's statement
+- The legislative resolution placing the amendment on the ballot
+- Nonpartisan news coverage of unclaimed property revenue and of the related state law
+pro_arguments:
+- >-
+  Unclaimed money would sit in a permanent trust, so it stays protected and is
+  always there to pay rightful owners in full whenever they come forward.
+- >-
+  The Investment Council earns far more on the state's other trust funds than
+  the 3 to 4 percent this money earns now, so the change brings stronger
+  returns.
+- >-
+  Only investment earnings would flow to the budget, giving the state a steady
+  new source of revenue for roads, schools and services without raising taxes.
+con_arguments:
+- >-
+  Moving the money into a locked trust leaves the budget with less one-time
+  cash and slowly shrinks ongoing revenue that lawmakers now count on.
+- >-
+  Writing the fund into the constitution, with a three-fourths vote needed to
+  tap it, takes flexibility away from lawmakers in a budget emergency.
+- >-
+  Investing owners' money in stocks exposes it to market losses, and a state
+  law already limits budget use of these receipts without a constitutional
+  change.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "An Amendment to the South Dakota Constitution Establishing the Trust for Unclaimed Property Fund."
+  ballot_question: >-
+    Vote “Yes” to adopt the amendment. Vote “No” to leave the Constitution as it
+    is.
+  summary: >-
+    Under South Dakota statute, intangible property is presumed to be abandoned
+    if it remains unclaimed by the owner for more than three years after it
+    became payable or distributable. Examples of intangible property are
+    traveler’s checks, money orders, bank deposits, refunds, stocks, funds owed
+    under a life insurance policy, and property held in a safe deposit box.
+    Abandoned intangible property is transferred to the State Treasurer to hold
+    while waiting for the owner to claim it. The State Treasurer must provide
+    public notice of the abandoned property. This proposed constitutional
+    amendment establishes a trust fund where unclaimed abandoned property will
+    be deposited. Portions of the interest and income from this fund will be
+    distributed into the general fund for the benefit of the state. This
+    proposed amendment requires the Legislature to determine the amount to be
+    distributed that promotes the growth of the trust fund and the distributed
+    amount.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Amendment K is a win-win for all South Dakotans. If voters approve it,
+    unclaimed property dollars will be held in a permanent trust fund. The
+    interest those dollars earn becomes a new permanent source of state revenue
+    for roads, schools, and other public services without raising taxes.
+    Unclaimed funds like forgotten bank accounts, refunds, and insurance
+    proceeds stay protected for their rightful owners. Amendment K also delivers
+    stronger returns. Today, those dollars sit in a temporary fund earning only
+    3 to 4 %. Our other state trust funds, managed by the South Dakota
+    Investment Council are doing considerably better; School and Public Lands at
+    8.3 % and Education Enhancement at 7.9 %.
+  arguments_against:
+  - '“No statement provided”'
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 35
+    no: 0
+    by_party: null
+  - chamber: House
+    yes: 69
+    no: 0
+    by_party: null
+  supporters:
+  - "South Dakota Republican Party"
+  - "State Treasurer Josh Haeder (author of the official statement in favor)"
+  opponents: []
+
+packet_provenance:
+- what: >-
+    ballot title, the Attorney General's explanation (given as summary, verbatim) and the "Yes"/"No" statements
+    printed on the ballot (given as ballot_question), and the official statements. The statement in favor, by State
+    Treasurer Josh Haeder, is given without its heading line ("Vote YES on Amendment K") and is cut after its seventh
+    sentence ("... Education Enhancement at 7.9 %."), dropping the rest, which begins "Voting yes puts unclaimed
+    property dollars in the same hands." The pamphlet's column for the statement against prints only "No statement
+    provided", which is given verbatim as arguments_against (no argument was invented)
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet, Constitutional Amendment K (PDF created 2026-09-02, modified 2026-10-22)"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: >-
+    fiscal note - none; the pamphlet, which by SDCL 12-13-23 includes a fiscal note "if applicable", prints none
+    for Amendment K, and the Legislature's fiscal note list for SJR 505 is empty
+    (https://sdlegislature.gov/api/Bills/FiscalNotes/25479)
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: >-
+    legislative vote on SJR 505 (2025), Senate - do pass as amended on the floor, 35 yeas, 0 nays (2025-02-20,
+    Senate Journal p. 325). Official roll call record from the Legislature's data service (fetched live; a fixed
+    record of the 2025 vote that carries no election information). by_party is null because the roll call lists
+    members by name only, without party
+  source: "South Dakota Legislature, roll call vote 81598, SJR 505"
+  url: "https://sdlegislature.gov/api/Votes/81598"
+  date: "2025-02-20"
+- what: >-
+    legislative vote on SJR 505 (2025), House - do pass on the consent calendar, 69 yeas, 0 nays, 1 excused
+    (2025-03-06, House Journal p. 478); the House did not amend it, and it went to the Secretary of State on
+    2025-03-12. Same record type as above; by_party null for the same reason
+  source: "South Dakota Legislature, roll call vote 82375, SJR 505"
+  url: "https://sdlegislature.gov/api/Votes/82375"
+  date: "2025-03-06"
+- what: >-
+    supporter (South Dakota Republican Party, "Ballot Question K - Unclaimed Property Trust Fund ... SDGOP POSITION -
+    VOTE YES"). The South Dakota Democratic Party's guide lists "NO STANCE" on Amendment K
+    (https://web.archive.org/web/20261021073547/https://www.sddp.org/2026-midterm-elections, 2026-10-21), so it is
+    not listed either way
+  source: "South Dakota Republican Party, 2026 Ballot Questions"
+  url: "https://web.archive.org/web/20261029044643/https://www.sdgop.com/2026-ballot-questions/"
+  date: "2026-10-29"
+- what: >-
+    opponents - none found: "No organized opposition to the amendment has surfaced", and the pamphlet prints no
+    statement against
+  source: "South Dakota Searchlight, Amendment K: Lawmakers ask voters to approve investing unclaimed property proceeds in a trust fund (2026-10-15)"
+  url: "https://web.archive.org/web/20261019232225/https://southdakotasearchlight.com/2026/10/15/amendment-k-lawmakers-ask-voters-to-approve-investing-unclaimed-property-proceeds-in-a-trust-fund/"
+  date: "2026-10-19"
+- what: >-
+    pass threshold - S.D. Const. art. XXIII, sec. 3 as in force before the election ("Any constitutional amendment
+    or revision must be submitted to the voters and shall become a part of the Constitution only when approved by a
+    majority of the votes cast thereon"), shown as the struck current text in HJR 5003 as introduced; the pamphlet's
+    Attorney General explanation of Amendment L also says a proposed amendment "currently" becomes part of the
+    Constitution if approved by a majority. Amendment L, on the same ballot, would raise the rule for later
+    amendments only; effective date - the pamphlet (SDCL 2-1-12, the first day of July after the official canvass)
+  source: "South Dakota Legislature, 2025 House Joint Resolution 5003, introduced version (document 274747)"
+  url: "https://mylrc.sdlegislature.gov/api/Documents/274747.html"
+  date: "2025-01-12"
+
+provenance:
+- what: framing and briefing (current unclaimed property law, the trust fund's terms, three-fourths vote, distributions from July 1, effective date)
+  source: "South Dakota 2026 Ballot Question Pamphlet, Constitutional Amendment K; enrolled SJR 505 (2025)"
+  url: "https://mylrc.sdlegislature.gov/api/Documents/284191.html"
+  date: "2025-03-10"
+- what: record receipts, the state's past budget use, the related law limiting that use, the proponents' case
+  source: "South Dakota Searchlight, Amendment K explainer (2026-10-15)"
+  url: "https://web.archive.org/web/20261019232225/https://southdakotasearchlight.com/2026/10/15/amendment-k-lawmakers-ask-voters-to-approve-investing-unclaimed-property-proceeds-in-a-trust-fund/"
+  date: "2026-10-19"
+- what: the concern raised in legislative debate (less one-time money and slowly reduced ongoing revenue), as stated by the state treasurer
+  source: "South Dakota Searchlight, Lawmakers aim to stabilize 'volatile' unclaimed property revenue with trust fund (2025-02-18)"
+  url: "https://web.archive.org/web/20250219121611/https://southdakotasearchlight.com/2025/02/18/lawmakers-stabilize-volatile-unclaimed-property-revenue-trust-fund/"
+  date: "2025-02-19"
+- what: the con arguments on constitutional rigidity and market exposure are drawn from the amendment's own terms (three-fourths vote, investment in stocks), since no organized opposition or official statement against exists
+  source: "South Dakota Legislature, 2025 Senate Joint Resolution 505, enrolled (document 284191)"
+  url: "https://mylrc.sdlegislature.gov/api/Documents/284191.html"
+  date: "2025-03-10"

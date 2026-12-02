@@ -1,0 +1,223 @@
+measure_id: ks_scr1611
+title: "Kansas Constitutional Amendment (SCR 1611) — Election of supreme court justices"
+year: 2026
+state: KS
+designation: "Constitutional Amendment (SCR 1611)"
+election_date: "2026-08-04"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if a majority of the electors voting on any such amendment shall vote for the amendment, the same shall become a part of the constitution)"
+  share: 50
+  source: "Kan. Const. art. 14, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Kansas is considering a policy that would amend the state constitution so
+  that voters elect the seven justices of the state supreme court to six-year
+  terms, replacing the current system in which a nominating commission with a
+  majority of lawyers sends the governor three candidates for each vacancy, and
+  abolishing that commission. Should the policy be enacted?
+briefing: >-
+  Kansas supreme court justices are now chosen through a merit-selection system
+  set out in the state constitution. When a seat opens, a nine-member nominating
+  commission, made up of five lawyers chosen by the state's licensed attorneys
+  and four non-lawyers appointed by the governor, sends three names to the
+  governor, who must appoint one within 60 days or the chief justice makes the
+  choice. Justices then face a retention vote, with no opponent, after their
+  first year and every six years after that. The proposal would replace this
+  system with direct election of all seven justices to six-year terms, phased in
+  at three general elections two years apart, with vacancies also filled by
+  election. It would abolish the nominating commission and leave the election
+  rules, including whether races are partisan, to be set by law. It would also
+  lift the constitutional ban on justices contributing to or holding office in
+  political parties and taking part in campaigns, and let district judges
+  campaign when running for an appellate seat. No fiscal estimate was published.
+  Supporters say lawyers control the commission, leaving most citizens without a
+  voice in choosing the court, and that elections would make justices
+  accountable to the people. Opponents say the current system, created after a
+  scandal over a politically arranged court appointment, has kept partisanship
+  and campaign money out of the court and focused selection on merit.
+briefing_sources:
+- The concurrent resolution placing the amendment on the ballot, with its explanatory statement and the statements of the effect of a vote for and against
+- The secretary of state's published ballot text and the state constitution's provisions on the supreme court
+- The legislative research department's summary of the resolution
+- Legislative committee testimony from supporters and opponents, and the governor's office description of the current selection process
+pro_arguments:
+- >-
+  Lawyers chosen by other lawyers hold five of the nine seats on the nominating
+  commission, so a small professional group controls who can reach the court
+  while most citizens have no vote at all.
+- >-
+  Contested elections would link justices directly to the citizens who choose
+  them and make the state's highest court accountable to the people it serves,
+  as in many other states.
+- >-
+  Retention votes offer no real choice because justices never face an opponent,
+  and research cited by supporters finds elected justices at least as productive
+  and independent as appointed ones.
+con_arguments:
+- >-
+  The merit-selection system was created after a scandal over a politically
+  arranged court appointment, and for decades it has chosen justices for legal
+  skill rather than political loyalty.
+- >-
+  Campaigns would force justices to raise money and invite outside spending, so
+  litigants could doubt whether a justice ruling on their case is beholden to
+  donors or special interests.
+- >-
+  Letting justices hold party office and join political campaigns would inject
+  partisanship into the court, weaken judicial independence and erode public
+  trust in impartial rulings.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall the following be adopted? § 5. Selection of justices of the supreme
+    court. The citizens of Kansas who are qualified electors shall elect the
+    justices of the supreme court. The rules applicable for such elections and
+    the designation of position numbers shall be provided by law. Justice
+    positions 1, 2 and 3 shall be elected at the general election in November of
+    2028, justice positions 4 and 5 in November of 2030 and justice positions 6
+    and 7 in November of 2032, and every six years thereafter, respectively. Any
+    vacancy occurring on the supreme court for an unexpired term shall be filled
+    by election as provided by law. § 8. Prohibition of political activity by
+    justices and certain judges. No judge of the district court holding office
+    under a nonpartisan method authorized in subsection (a) of section 6 of this
+    article shall directly or indirectly make any contribution to or hold any
+    office in a political party or organization or take part in any political
+    campaign, except when such judge is a candidate for election to a position on
+    an appellate court. § 15. Removal of justices and judges. Justices of the
+    supreme court may be removed from office by impeachment and conviction as
+    prescribed in article 2 of this constitution. In addition to removal by
+    impeachment and conviction, justices may be retired after appropriate hearing,
+    upon certification to the governor, by the supreme court that such justice is
+    so incapacitated as to be unable to perform adequately his duties. Other
+    judges shall be subject to retirement for incapacity, and to discipline,
+    suspension and removal for cause by the supreme court after appropriate
+    hearing.
+  summary: >-
+    Explanatory statement. This amendment gives the voters the right to elect the
+    justices of the Kansas supreme court. The justices shall serve terms of six
+    years, with the elections of justice positions 1, 2 and 3 to occur in 2028,
+    positions 4 and 5 to occur in 2030 and positions 6 and 7 to occur in 2032, and
+    every six years thereafter. The rules applicable for such elections and the
+    designation of position numbers shall be provided by law. Any vacancy on the
+    court for an unexpired term shall be filled at an election as provided by law.
+    A vote for this proposition would give Kansas citizens the right to elect
+    Kansas supreme court justices as provided by law. Justices will hold office for
+    terms of six years. The Kansas supreme court nominating commission, whose
+    membership consists of a majority of lawyers, would be abolished. A vote
+    against this proposition would continue the current system in which the Kansas
+    supreme court nominating commission, whose membership consists of a majority of
+    lawyers, provides the governor a list of three individuals to choose from for
+    vacancies on the Kansas supreme court. Justices hold office for a term of six
+    years and retain their offices if they win a retention election in which they
+    do not face an opponent.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 27
+    no: 13
+    by_party: null
+  - chamber: House
+    yes: 84
+    no: 40
+    by_party: null
+  supporters:
+  - "Kansas Attorney General"
+  - "Americans for Prosperity-Kansas"
+  - "Kansas Chamber"
+  opponents:
+  - "ACLU of Kansas"
+  - "Kansas Bar Association"
+  - "Kansas Trial Lawyers Association"
+  - "Kansas Association of Defense Counsel"
+
+packet_provenance:
+- what: ballot question and summary (the explanatory statement and the statements of the effect of a vote for and against, printed on the ballot above "Shall the following be adopted?"; under Kan. Const. art. 14, sec. 1 this statement is the proposition's title). The ballot printed the amended sections 5, 8 and 15 of article 3 with deleted text struck through and new text in italics; plain text cannot show strikethrough, so the struck text (all of current section 5(a)-(g), the words "justice of the supreme court who is appointed or retained under the procedure of section 5 of this article, nor any" in section 8, and "nominating commission" in section 15) is omitted and the sections read as amended, every remaining word verbatim and in order; the statement's opening quotation marks are dropped
+  source: "Kansas Secretary of State, Proposed Constitutional Amendments page (August 4, 2026 Primary Election)"
+  url: "https://web.archive.org/web/20260801003116/https://sos.ks.gov/elections/proposed-constitutional-amendments.html"
+  date: "2026-08-01"
+- what: ballot text cross-check (SCR 1611 as enrolled, sec. 2 ballot statement; sec. 3 calls a special election on August 4, 2026, held with the primary)
+  source: "Kansas Legislature, SCR 1611 enrolled"
+  url: "https://web.archive.org/web/20250406121541/https://www.kslegislature.gov/li/b2025_26/measures/documents/scr1611_enrolled.pdf"
+  date: "2025-04-06"
+- what: legislative vote, Senate final action, adopted as amended by the required two-thirds majority, 27-13, March 6, 2025; the roll call lists members by name only, with no party breakdown
+  source: "Kansas Legislature, SCR 1611 vote view (Senate final action)"
+  url: "https://web.archive.org/web/20260118054920/https://www.kslegislature.gov/li/b2025_26/measures/vote_view/je_20250306152736_842568/"
+  date: "2026-01-18"
+- what: legislative vote, House emergency final action, adopted by the required two-thirds majority, 84-40, March 19, 2025; the roll call lists members by name only, with no party breakdown
+  source: "Kansas Legislature, SCR 1611 vote view (House emergency final action)"
+  url: "https://web.archive.org/web/20250512075124/https://www.kslegislature.gov/li/b2025_26/measures/vote_view/je_20250319121859_287432/"
+  date: "2025-05-12"
+- what: legislative history (both final votes; enrolled and presented to the Secretary of State March 28, 2025); the bill page lists no fiscal note
+  source: "Kansas Legislature, SCR 1611 bill page"
+  url: "https://web.archive.org/web/20260401222121/https://kslegislature.gov/li/b2025_26/measures/scr1611/"
+  date: "2026-04-01"
+- what: fiscal note - none published; the supplemental note says a fiscal note was not available when the Senate committee acted, and the bill page lists none. Supporters and opponents - groups that testified for and against the resolution, as listed in the note (the Attorney General, Americans for Prosperity and the Kansas Chamber as proponents; the ACLU of Kansas, Kansas Bar Association, Kansas Trial Lawyers Association and Kansas Association of Defense Counsel as opponents)
+  source: "Kansas Legislative Research Department, Supplemental Note on SCR 1611, as amended by Senate Committee of the Whole"
+  url: "https://web.archive.org/web/20250407214211/https://www.kslegislature.gov/li/b2025_26/measures/documents/supp_note_scr1611_02_0000.pdf"
+  date: "2025-04-07"
+- what: supporter (Kansas Attorney General, proponent testimony, February 25, 2025)
+  source: "Senate Committee on Federal and State Affairs, testimony of Kansas Attorney General Kris Kobach on SCR 1611"
+  url: "https://web.archive.org/web/20251206175300/https://kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_03.pdf"
+  date: "2025-12-06"
+- what: supporter (Americans for Prosperity Kansas, written proponent testimony, February 25, 2025)
+  source: "Senate Committee on Federal and State Affairs, testimony of Americans for Prosperity Kansas on SCR 1611"
+  url: "https://web.archive.org/web/20260117143353/https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_12.pdf"
+  date: "2026-01-17"
+- what: supporter (Kansas Chamber, testimony in support, February 25, 2025)
+  source: "Senate Committee on Federal and State Affairs, testimony of the Kansas Chamber on SCR 1611"
+  url: "https://web.archive.org/web/20260117145613/https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_47.pdf"
+  date: "2026-01-17"
+- what: opponent (ACLU of Kansas, in-person opponent testimony, February 25, 2025)
+  source: "Senate Committee on Federal and State Affairs, testimony of the ACLU of Kansas on SCR 1611"
+  url: "https://web.archive.org/web/20260116131037/https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_26.pdf"
+  date: "2026-01-16"
+- what: opponent (Kansas Association of Defense Counsel, opponent testimony, February 2025)
+  source: "Senate Committee on Federal and State Affairs, testimony of the Kansas Association of Defense Counsel on SCR 1611"
+  url: "https://web.archive.org/web/20260109062559/https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_23.pdf"
+  date: "2026-01-09"
+- what: official arguments - none; Kansas publishes no voter pamphlet or official arguments, and the Secretary of State's page prints only the ballot text
+  source: "Kansas Secretary of State, Proposed Constitutional Amendments page"
+  url: "https://web.archive.org/web/20260801003116/https://sos.ks.gov/elections/proposed-constitutional-amendments.html"
+  date: "2026-08-01"
+- what: pass threshold (art. 14, sec. 1)
+  source: "Kansas Secretary of State, Kansas Constitution, Article 14 - Constitutional Amendment and Revision"
+  url: "https://web.archive.org/web/20260713020926/https://sos.ks.gov/publications/kansas-constitution/kansas-constitution-article-14.html"
+  date: "2026-07-13"
+
+provenance:
+- what: framing and briefing (ballot text, explanatory statement and amendment text, including the removal of the political-activity ban and the appellate-candidate exception)
+  source: "Kansas Secretary of State, Proposed Constitutional Amendments page; SCR 1611 as enrolled"
+  url: "https://web.archive.org/web/20260801003116/https://sos.ks.gov/elections/proposed-constitutional-amendments.html"
+  date: "2026-08-01"
+- what: current selection process (commission makeup, 60-day appointment, retention after first year and every six years), fiscal information, and summaries of proponents' and opponents' arguments
+  source: "Kansas Legislative Research Department, Supplemental Note on SCR 1611"
+  url: "https://web.archive.org/web/20250407214211/https://www.kslegislature.gov/li/b2025_26/measures/documents/supp_note_scr1611_02_0000.pdf"
+  date: "2025-04-07"
+- what: commission makeup (four lay members appointed by the governor, four attorneys elected by attorneys, attorney chair elected statewide by attorneys) and retention votes
+  source: "Office of the Governor, Governor Kelly Appoints Judge K. Christopher Jayaram to Fill Vacancy on the Kansas Supreme Court"
+  url: "https://web.archive.org/web/20260718085102/https://www.governor.ks.gov/Home/Components/News/News/1088/55"
+  date: "2026-07-18"
+- what: supporters' arguments (lawyer-controlled commission, accountability, research on elected justices; election rules including partisanship left to the legislature)
+  source: "Testimony of the Kansas Attorney General on SCR 1611"
+  url: "https://web.archive.org/web/20251206175300/https://kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_03.pdf"
+  date: "2025-12-06"
+- what: opponents' arguments (system created after a scandal over a court appointment, fundraising and partisanship, judicial independence)
+  source: "Testimony of the ACLU of Kansas on SCR 1611"
+  url: "https://web.archive.org/web/20260116131037/https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_26.pdf"
+  date: "2026-01-16"
+- what: opponents' arguments (campaign contributions, outside spending, doubts about impartial rulings)
+  source: "Testimony of the Kansas Women Attorneys Association for Freedom on SCR 1611"
+  url: "https://web.archive.org/web/20260109034551/https://www.kslegislature.gov/li/b2025_26/committees/ctte_s_fed_st_1/documents/testimony/20250225_25.pdf"
+  date: "2026-01-09"

@@ -1,0 +1,202 @@
+measure_id: ks_hcr5004
+title: "Kansas Constitutional Amendment (HCR 5004) — Citizenship requirement to vote"
+year: 2026
+state: KS
+designation: "Constitutional Amendment (HCR 5004)"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if a majority of the electors voting on any such amendment shall vote for the amendment, the same shall become a part of the constitution)"
+  share: 50
+  source: "Kan. Const. art. 14, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Kansas is considering a policy that would amend the state constitution's voter
+  qualifications to state that no person is a qualified voter unless the person
+  is a United States citizen, at least 18 years old and a resident of the voting
+  area, instead of saying that every citizen who meets those conditions is
+  qualified. Should the policy be enacted?
+briefing: >-
+  The Kansas constitution now says that every United States citizen who is at
+  least 18 and lives in the voting area where he or she seeks to vote is a
+  qualified voter, with exceptions letting some people who have recently moved
+  vote in presidential races or in their former voting area. The constitution
+  once let immigrants who had declared their intent to become citizens vote, but
+  that was removed more than a century ago, and people registering to vote must
+  attest, under penalty of law, that they are citizens. The proposal would
+  reword the provision to say that no person is a qualified voter unless the
+  person is a citizen, is at least 18 and, subject to the same exceptions, lives
+  in the voting area, and would replace "he or she" with "such person." It would
+  govern state and local elections alike. No fiscal note was published; the
+  secretary of state's office estimated that publishing the required public
+  notice of the amendment costs about $50,000 from the state general fund.
+  Supporters say the current wording grants the vote to citizens without
+  expressly reserving it to them, leaving room for cities to let noncitizens
+  vote, as some have in other states, and that the change would remove any
+  other reading. Opponents say the constitution and the courts have long made
+  clear that only citizens may vote, so the change is unnecessary and could
+  confuse voters and feed distrust of immigrants.
+briefing_sources:
+- The concurrent resolution placing the amendment on the ballot, with its explanatory statement and the statements of the effect of a vote for and against
+- The secretary of state's published ballot text and the current constitutional provision on voter qualifications
+- The legislative research department's summary of the resolution, including the secretary of state's publication cost estimate
+- Legislative committee testimony from supporters, opponents and the secretary of state's office
+pro_arguments:
+- >-
+  The current wording grants the vote to citizens but never expressly reserves
+  it to them, which could let a city or school board open its elections to
+  noncitizens, as some localities in other states have done.
+- >-
+  Stating plainly that no one but a citizen may vote would remove any
+  alternative reading of the constitution and settle the question for every
+  state and local election.
+- >-
+  Many other states have recently added the same explicit language to their
+  constitutions, and citizenship is a special status that the right to vote
+  should be reserved to.
+con_arguments:
+- >-
+  The constitution has required citizenship to vote for more than a century,
+  courts have affirmed it, and registrants already swear they are citizens, so
+  the change accomplishes nothing.
+- >-
+  Rewording a clear provision could confuse voters about who is eligible, and it
+  spends public money and attention on a problem the current text already
+  addresses.
+- >-
+  The measure feeds false claims of widespread noncitizen voting that stoke
+  distrust and hostility toward immigrants, and could pave the way for stricter
+  proof-of-citizenship rules.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall the following be adopted? § 1. Qualifications of electors. (a) No
+    person shall be deemed a qualified elector unless such person: (1) Is a
+    citizen of the United States; (2) has attained the age of eighteen years; and
+    (3) except as provided in subsection (b) or (c), resides in the voting area in
+    which such person seeks to vote. (b) Laws of this state relating to voting for
+    presidential electors and candidates for the office of president and
+    vice-president of the United States shall comply with the laws of the United
+    States relating thereto. A citizen of the United States, who is otherwise
+    qualified to vote in Kansas for presidential electors and candidates for the
+    offices of president and vice-president of the United States may vote for
+    such officers either in person or by absentee ballot notwithstanding the fact
+    that such person may have become a nonresident of this state if such person's
+    removal from this state occurs during a period in accordance with federal law
+    next preceding such election. (c) A person who is otherwise a qualified
+    elector may vote in the voting area of such person's former residence either
+    in person or by absentee ballot notwithstanding the fact that such person may
+    have become a nonresident of such voting area during a period prescribed by
+    law next preceding the election at which such person seeks to vote, if such
+    person's new residence is in another voting area in the state of Kansas.
+  summary: >-
+    Explanatory statement. This amendment would clarify that only a person who is
+    a citizen of the United States is eligible to vote in this state. A vote for
+    this proposition would clarify that only a person who is a citizen of the
+    United States is eligible to vote in this state. A vote against this
+    proposition would make no change to the constitution of the state of Kansas,
+    and the language concerning voter qualifications would remain the same.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 90
+    no: 28
+    by_party: null
+  - chamber: Senate
+    yes: 37
+    no: 3
+    by_party: null
+  supporters:
+  - "Americans for Citizen Voting"
+  - "Opportunity Solutions Project"
+  opponents:
+  - "Loud Light Civic Action"
+  - "ACLU of Kansas"
+  - "League of Women Voters of Kansas"
+
+packet_provenance:
+- what: ballot question and summary (the explanatory statement and the statements of the effect of a vote for and against, printed on the ballot above "Shall the following be adopted?"). The ballot printed amended section 1 of article 5 with deleted words struck through and new words in italics; plain text cannot show strikethrough, so the struck words ("Every", "who" twice, "shall be deemed a qualified elector", and the replaced "he or she", "his or her" and "his") are omitted and the section reads as amended, every remaining word verbatim and in order; the statement's opening quotation marks are dropped. The page's statement completes the explanatory sentence and reads "United States", where the enrolled resolution's section 2 has "only a person who is a citizen of the United States." and "United State"; the page's printed text is used
+  source: "Kansas Secretary of State, Proposed Constitutional Amendments page (November 3, 2026 General Election)"
+  url: "https://web.archive.org/web/20261101191305/https://www.sos.ks.gov/elections/proposed-constitutional-amendments.html"
+  date: "2026-11-01"
+- what: amendment text cross-check (HCR 5004 as enrolled; sec. 3 submits it at the November 2026 general election)
+  source: "Kansas Legislature, HCR 5004 enrolled"
+  url: "https://web.archive.org/web/20251108193225/https://www.kslegislature.gov/li/b2025_26/measures/documents/hcr5004_enrolled.pdf"
+  date: "2025-11-08"
+- what: legislative vote, House final action, adopted as amended by the required two-thirds majority, 90-28, February 5, 2025; the roll call lists members by name only, with no party breakdown
+  source: "Kansas Legislature, HCR 5004 vote view (House final action)"
+  url: "https://web.archive.org/web/20260317163638/https://www.kslegislature.gov/li/b2025_26/measures/vote_view/je_20250205113014_665923/"
+  date: "2026-03-17"
+- what: legislative vote, Senate emergency final action, adopted by the required two-thirds majority, 37-3, March 25, 2025; the roll call lists members by name only, with no party breakdown
+  source: "Kansas Legislature, HCR 5004 vote view (Senate emergency final action)"
+  url: "https://web.archive.org/web/20260122032940/https://kslegislature.gov/li/b2025_26/measures/vote_view/je_20250325115304_770753/"
+  date: "2026-01-22"
+- what: legislative history (both final votes; enrolled and presented to the Secretary of State April 2, 2025); the bill page lists no fiscal note
+  source: "Kansas Legislature, HCR 5004 bill page"
+  url: "https://web.archive.org/web/20260213170553/https://www.kslegislature.gov/li/b2025_26/measures/hcr5004/"
+  date: "2026-02-13"
+- what: fiscal note - none published; the supplemental note says no fiscal note was available when the House committee acted and records the Secretary of State's estimate of $50,000 from the State General Fund to publish public notice of constitutional resolutions. Supporters and opponents - groups that testified for and against the resolution, as listed in the note (Americans for Citizen Voting and Opportunity Solutions Project as proponents; Loud Light Civic Action, the ACLU of Kansas and the League of Women Voters of Kansas as opponents; the Secretary of State neutral)
+  source: "Kansas Legislative Research Department, Supplemental Note on HCR 5004, as amended by House Committee on Elections"
+  url: "https://web.archive.org/web/20250218072613/https://kslegislature.gov/li/b2025_26/measures/documents/supp_note_hcr5004_01_0000.pdf"
+  date: "2025-02-18"
+- what: supporter (Americans for Citizen Voting, testimony in support, January 23, 2025)
+  source: "House Committee on Elections, testimony of Americans for Citizen Voting on HCR 5004"
+  url: "https://web.archive.org/web/20250811120811/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_07.pdf"
+  date: "2025-08-11"
+- what: supporter (Opportunity Solutions Project, testimony in support, January 23, 2025)
+  source: "House Committee on Elections, testimony of Opportunity Solutions Project on HCR 5004"
+  url: "https://web.archive.org/web/20250811121141/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_06.pdf"
+  date: "2025-08-11"
+- what: opponent (Loud Light Civic Action, oral opponent testimony, January 23, 2025)
+  source: "House Committee on Elections, testimony of Loud Light Civic Action on HCR 5004"
+  url: "https://web.archive.org/web/20250725071029/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_10.pdf"
+  date: "2025-07-25"
+- what: opponent (ACLU of Kansas, written opposition testimony, January 23, 2025)
+  source: "House Committee on Elections, testimony of the ACLU of Kansas on HCR 5004"
+  url: "https://web.archive.org/web/20250811120826/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_01.pdf"
+  date: "2025-08-11"
+- what: opponent (League of Women Voters of Kansas, written opponent testimony, January 23, 2025)
+  source: "House Committee on Elections, testimony of the League of Women Voters of Kansas on HCR 5004"
+  url: "https://web.archive.org/web/20250811120827/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_08.pdf"
+  date: "2025-08-11"
+- what: official arguments - none; Kansas publishes no voter pamphlet or official arguments, and the Secretary of State's page prints only the ballot text
+  source: "Kansas Secretary of State, Proposed Constitutional Amendments page"
+  url: "https://web.archive.org/web/20261101191305/https://www.sos.ks.gov/elections/proposed-constitutional-amendments.html"
+  date: "2026-11-01"
+- what: pass threshold (art. 14, sec. 1)
+  source: "Kansas Secretary of State, Kansas Constitution, Article 14 - Constitutional Amendment and Revision"
+  url: "https://web.archive.org/web/20260713020926/https://sos.ks.gov/publications/kansas-constitution/kansas-constitution-article-14.html"
+  date: "2026-07-13"
+
+provenance:
+- what: framing and briefing (ballot text, explanatory statement, current and amended wording of art. 5, sec. 1)
+  source: "Kansas Secretary of State, Proposed Constitutional Amendments page; HCR 5004 as enrolled"
+  url: "https://web.archive.org/web/20261101191305/https://www.sos.ks.gov/elections/proposed-constitutional-amendments.html"
+  date: "2026-11-01"
+- what: current provision, fiscal information (publication cost estimate) and summaries of proponents' and opponents' testimony
+  source: "Kansas Legislative Research Department, Supplemental Note on HCR 5004"
+  url: "https://web.archive.org/web/20250218072613/https://kslegislature.gov/li/b2025_26/measures/documents/supp_note_hcr5004_01_0000.pdf"
+  date: "2025-02-18"
+- what: history of the provision (original constitution let declarant aliens vote; changed by amendment more than a century ago) and publication cost
+  source: "Testimony of the Secretary of State's office on HCR 5004"
+  url: "https://web.archive.org/web/20250811121219/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_02.pdf"
+  date: "2025-08-11"
+- what: supporters' arguments (current wording grants but does not reserve the vote; local noncitizen voting elsewhere; other states' similar language)
+  source: "Testimony of Americans for Citizen Voting and Opportunity Solutions Project on HCR 5004"
+  url: "https://web.archive.org/web/20250811120811/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_07.pdf"
+  date: "2025-08-11"
+- what: opponents' arguments (citizenship already required and affirmed by courts; registrants attest to citizenship; voter confusion; rhetoric about immigrants; proof-of-citizenship concern; cost)
+  source: "Testimony of Loud Light Civic Action, the ACLU of Kansas and the League of Women Voters of Kansas on HCR 5004"
+  url: "https://web.archive.org/web/20250725071029/https://www.kslegislature.gov/li/b2025_26/committees/ctte_h_electns_1/documents/testimony/20250123_10.pdf"
+  date: "2025-07-25"

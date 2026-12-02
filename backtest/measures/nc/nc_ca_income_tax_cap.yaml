@@ -1,0 +1,231 @@
+measure_id: nc_ca_income_tax_cap
+title: "North Carolina Constitutional Amendment - Maximum Income Tax Rate of 3.5% (S.L. 2026-4) — Lower the constitutional income tax cap from 7% to 3.5%"
+year: 2026
+state: NC
+designation: "Constitutional Amendment - Maximum Income Tax Rate of 3.5% (S.L. 2026-4)"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of votes cast on the question in favor)"
+  share: 50
+  source: "N.C. Const. art. XIII, sec. 4; S.L. 2026-4, secs. 3-4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  North Carolina is considering a policy that would amend the state
+  constitution to lower the maximum rate of tax the state may levy on personal
+  and corporate incomes from 7% to 3.5%, beginning with taxable years that
+  start on or after the January 1 following the vote.
+  Should the policy be enacted?
+briefing: >-
+  North Carolina's constitution now says the rate of tax on incomes may not
+  exceed 7%, and requires personal exemptions and deductions so that only net
+  incomes are taxed. The state's personal income tax is a flat 3.99%, and
+  current law lowers it in half-point steps whenever state revenue exceeds set
+  targets; the legislature's fiscal staff projected it would fall to 3.49% the
+  next year and 2.99% the year after. The corporate income tax rate is 2% and
+  is scheduled to reach zero within a few years. The proposal would lower the
+  constitutional ceiling from 7% to 3.5% for both personal and corporate
+  income, starting with taxable years that begin on or after the January 1
+  after the vote, and would take effect when the vote is certified. The fiscal
+  staff estimated no fiscal impact, because projected rates are already below
+  3.5% and the added election costs would be minimal, but noted the cap would
+  bind if revenue fell short of the targets. Supporters say the cap would
+  protect taxpayers from future income tax increases, lock in recent rate
+  cuts, and let voters decide how much they can be taxed. Opponents say it
+  would restrict revenue for schools and services as the state grows, hamper
+  responses to disasters and downturns, and mainly benefit the wealthy and
+  corporations.
+briefing_sources:
+- The legislation placing the amendment on the ballot, with its ballot question
+- The legislature's nonpartisan staff bill summary and fiscal note, including projected income tax rates
+- Nonpartisan news coverage of the legislative debate and of the campaign over the measure, and an opinion column by the leader of an opposing advocacy group
+pro_arguments:
+- >-
+  A lower constitutional ceiling would protect taxpayers from future income
+  tax increases, giving families and businesses confidence that rates cannot
+  climb back toward the old 7% limit.
+- >-
+  The state has steadily cut income tax rates in recent years, and the cap
+  would write that approach into the constitution so a future legislature
+  could not simply reverse it.
+- >-
+  With families squeezed by higher prices for gas and food, voters themselves,
+  not lawmakers, should get to decide the maximum rate at which their income
+  can be taxed.
+con_arguments:
+- >-
+  Locking a low ceiling into the constitution would restrict the state's
+  ability to raise revenue as the population grows and costs rise, squeezing
+  schools, teachers and other services.
+- >-
+  A rigid cap would leave the state in a bind when hurricanes or recessions
+  strike, and could push lawmakers toward higher other taxes, more borrowing
+  and a weaker bond rating.
+- >-
+  The cap mainly benefits the wealthiest residents and profitable
+  corporations, and would block future leaders from asking them to pay more
+  to meet public needs.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "CONSTITUTIONAL AMENDMENT - MAXIMUM INCOME TAX RATE OF 3.5%"
+  ballot_question: >-
+    [ ] FOR [ ] AGAINST Constitutional amendment to keep the State income tax
+    rate from being raised higher than three and one-half percent (3.5%).
+  summary: >-
+    OVERVIEW: Senate Bill 1080 would propose an amendment to the North Carolina
+    Constitution to cap the tax rate on both personal and corporate incomes at
+    3.5% for taxable years beginning on or after January 1, 2027, and places
+    that amendment on the ballot in the 2026 general election. CURRENT LAW: ...
+    The General Assembly is restricted by the Constitution of North Carolina
+    from imposing a tax rate on personal or corporate income that exceeds 7%.
+    The current tax rate on corporate income is 2%. The current tax rate on
+    personal income is 3.99%. ... BILL ANALYSIS: ... If approved by a majority
+    of the voters, the amendment would limit the maximum allowable tax rate on
+    both personal and corporate incomes to 3.5% for taxable years beginning on
+    or after January 1, 2027. The limit, if approved, would not reduce the
+    current corporate income tax rate since it is below 3.5%. The personal
+    income tax rate may also be below 3.5% for the taxable year beginning on
+    January 1, 2027, if the first rate reduction trigger is met. Therefore, if
+    the trigger is met and the amendment is approved, the limit would not
+    reduce the personal income tax rate. EFFECTIVE DATE: If approved by a
+    majority of the voters in the State at the statewide general election in
+    November 2026, the constitutional amendment would become effective upon
+    certification and apply to taxable years beginning on or after January 1,
+    2027.
+  fiscal_note: >-
+    FISCAL IMPACT SUMMARY: The bill would require a referendum to be held on a
+    Constitutional Amendment that would decrease the maximum allowable income
+    tax rate, including both personal income tax and corporate income tax, from
+    7% to 3.5%, beginning on January 1, 2027. This bill is estimated to have no
+    fiscal impact for the following reasons: The outcome of the ballot measure
+    is unknown. The personal income tax rate is expected to be below the
+    maximum allowable rate due to the projected impact of exceeding statutory
+    revenue triggers. The statutory corporate income tax rate is and will be
+    below the maximum allowable rate. Additional costs associated with
+    administering the election for the referendum are anticipated to be
+    minimal.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 30
+    no: 18
+    by_party: "Republicans 30-0, Democrats 0-18"
+  - chamber: House
+    yes: 73
+    no: 46
+    by_party: "Republicans 71-0, unaffiliated 2-0, Democrats 0-46"
+  supporters:
+  - "North Carolina Republican Party"
+  opponents:
+  - "Down Home North Carolina"
+  - "Carolina Federation"
+
+packet_provenance:
+- what: >-
+    ballot question (prescribed by Section 2; voters mark FOR or AGAINST), amendment text (Article V,
+    sec. 2(6) as rewritten), effective date on certification for taxable years beginning on or after
+    January 1, 2027 (Section 4), and the majority rule in Sections 3-4
+  source: "North Carolina General Assembly, Session Law 2026-4 (Senate Bill 1080), ratified 2026-05-21"
+  url: "https://web.archive.org/web/20260721013456/https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-4.pdf"
+  date: "2026-07-21"
+- what: >-
+    ballot title (the contest name in the State Board's referendum list; whether ballots print it as a
+    heading is not shown) and ballot wording cross-check (matches Section 2 of the session law)
+  source: "North Carolina State Board of Elections, Referendum Choices List Grouped by Referendum, election 11/03/2026 (report dated 2026-09-02)"
+  url: "https://web.archive.org/web/20261029031222/https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/statewide_referendums_20261103.pdf"
+  date: "2026-10-29"
+- what: >-
+    summary - the General Assembly's Legislative Analysis Division bill summary (analysis of the first
+    edition, prepared for House Rules, 2026-05-19), trimmed to fit 250 words at sentence boundaries
+    ('...'): under CURRENT LAW, the sentences on amendment by convention or legislative action, the
+    three-fifths vote and the usual January effective date are omitted, as are the scheduled corporate
+    rate cuts and the sentence on personal-rate revenue triggers with its chart; under BILL ANALYSIS,
+    the opening sentence and the quoted ballot question are omitted; footnote markers and footnotes are
+    omitted. The three earlier summaries of the same edition (S1080-SMBA-80 and -82) read the same. No
+    explanation by the Constitutional Amendments Publication Commission was found in the archive (the
+    Secretary of State's Commission page, last captured 2026-07-11, lists only the 2018 amendments), so
+    the legislative staff summary is used
+  source: "North Carolina General Assembly, Legislative Analysis Division, Senate Bill 1080 bill summary S1080-SMBA-83(e1)-v-2"
+  url: "https://web.archive.org/web/20260814160732/https://dashboard.ncleg.gov/api/Services/BillSummary/2025/S1080-SMBA-83(e1)-v-2"
+  date: "2026-08-14"
+- what: >-
+    fiscal note (Fiscal Research Division, Legislative Fiscal Note on Senate Bill 1080, first edition,
+    dated 2026-05-19; the Fiscal Impact Summary section, verbatim, with a colon added after the heading
+    and its four bullets run together; also the source of the trigger and rate projections in the
+    briefing)
+  source: "North Carolina General Assembly, Fiscal Research Division, Legislative Fiscal Note SFN1080v1"
+  url: "https://web.archive.org/web/20260722081803/https://www.ncleg.gov/Sessions/2025/FiscalNotes/Senate/PDF/SFN1080v1.pdf"
+  date: "2026-07-22"
+- what: >-
+    legislative vote, Senate (Roll Call 535, third reading, 2026-05-19 - 30 ayes, 18 noes, 1 excused
+    absence); party lists in the record give Republicans 30 aye, Democrats 18 no (1 Democrat excused)
+  source: "North Carolina General Assembly, Senate Roll Call Vote Transcript #535, SB 1080"
+  url: "https://web.archive.org/web/20261019000019/https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/535"
+  date: "2026-10-19"
+- what: >-
+    legislative vote, House (Roll Call 664, third reading, 2026-05-20 - 73 ayes, 46 noes, 1 excused
+    absence); party lists in the record give Republicans 71 aye, unaffiliated 2 aye, Democrats 46 no
+    (1 Democrat excused)
+  source: "North Carolina General Assembly, House Roll Call Vote Transcript #664, SB 1080"
+  url: "https://web.archive.org/web/20260722082624/https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/664"
+  date: "2026-07-22"
+- what: >-
+    bill history and document list (sponsors, one edition, one fiscal note, second readings with the
+    same tallies as the third readings, ratification as S.L. 2026-4 on 2026-05-21; the House did not
+    amend the bill, so no concurrence vote was needed)
+  source: "North Carolina General Assembly, Bill Lookup, Senate Bill 1080"
+  url: "https://web.archive.org/web/20260713221956/https://www.ncleg.gov/BillLookUp/2025/s1080"
+  date: "2026-07-13"
+- what: official arguments - none; North Carolina publishes no official arguments for or against constitutional amendments
+  source: "North Carolina State Board of Elections, referendum list (question wording only)"
+  url: "https://web.archive.org/web/20261029031222/https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/statewide_referendums_20261103.pdf"
+  date: "2026-10-29"
+- what: >-
+    supporter (North Carolina Republican Party; statement to NC Newsline that the tax amendments
+    "reflect the tax and fiscal approach Republican lawmakers have successfully pursued in Raleigh and
+    would protect those principles in the North Carolina Constitution") and opponents (Down Home North
+    Carolina and the Carolina Federation, which launched the "Fund the Future" campaign against the
+    income tax and property tax amendments). No published position of the governor or the state
+    Democratic Party was found in archived pages, and no registered referendum committee list was
+    available in the archive
+  source: "NC Newsline, NC groups launch campaign to defeat two tax amendments on November ballot (2026-09-08)"
+  url: "https://web.archive.org/web/20260909035209/https://ncnewsline.com/2026/09/08/nc-groups-launch-campaign-to-defeat-two-tax-amendments-on-november-ballot/"
+  date: "2026-09-09"
+- what: opponent cross-check (Carolina Federation co-director's column urging a vote against the amendments, citing Budget and Tax Center revenue estimates)
+  source: "NC Newsline, 3 ballot amendments would cost everyday North Carolinians dearly (2026-10-23)"
+  url: "https://web.archive.org/web/20261023234833/https://ncnewsline.com/2026/10/23/three-ballot-amendments-would-cost-everyday-north-carolinians-dearly/"
+  date: "2026-10-23"
+
+provenance:
+- what: framing and briefing (current 7% cap, new 3.5% cap, application to taxable years, effective date)
+  source: "Session Law 2026-4"
+  url: "https://web.archive.org/web/20260721013456/https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-4.pdf"
+  date: "2026-07-21"
+- what: current personal and corporate rates, revenue triggers, projected rates and the fiscal estimate
+  source: "Legislative Analysis Division bill summary S1080-SMBA-83(e1)-v-2; Fiscal Research Division fiscal note SFN1080v1"
+  url: "https://web.archive.org/web/20260722081803/https://www.ncleg.gov/Sessions/2025/FiscalNotes/Senate/PDF/SFN1080v1.pdf"
+  date: "2026-07-22"
+- what: >-
+    supporters' arguments (commitment to reduce the tax burden, higher gas and food prices, voters
+    deciding) and opponents' arguments (unnecessary and irresponsible, disasters, unpaid bills; a
+    former Republican leader's warning of higher other taxes, more borrowing and risk to the bond rating)
+  source: "NC Newsline, NC Senate approves constitutional amendment capping income tax (2026-05-19)"
+  url: "https://web.archive.org/web/20260519214255/https://ncnewsline.com/2026/05/19/nc-senate-approves-constitutional-amendment-capping-income-tax/"
+  date: "2026-05-19"
+- what: supporters' argument (protecting taxpayers and recent tax policy in the constitution) and opponents' argument (limits on revenue as the state grows; the richest and corporations paying what they owe)
+  source: "NC Newsline, 2026-09-08"
+  url: "https://web.archive.org/web/20260909035209/https://ncnewsline.com/2026/09/08/nc-groups-launch-campaign-to-defeat-two-tax-amendments-on-november-ballot/"
+  date: "2026-09-09"
+- what: opponents' argument (benefits to the wealthy and corporations, school funding)
+  source: "NC Newsline opinion column, 2026-10-23"
+  url: "https://web.archive.org/web/20261023234833/https://ncnewsline.com/2026/10/23/three-ballot-amendments-would-cost-everyday-north-carolinians-dearly/"
+  date: "2026-10-23"

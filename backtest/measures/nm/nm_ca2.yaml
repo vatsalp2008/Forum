@@ -1,0 +1,299 @@
+measure_id: nm_ca2
+title: "New Mexico Constitutional Amendment 2 — Allowing school elections at the same time as partisan elections"
+year: 2026
+state: NM
+designation: "Constitutional Amendment 2"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast on the question); the amendment changes Art. VII, sec. 1, but the official guide states that none of this year's amendments affects a section requiring a three-fourths majority, and the LFC report recounts that in 2017 the state Supreme Court ordered an earlier simple-majority amendment of this same school-election sentence compiled into the constitution"
+  share: 50
+  source: "N.M. Const. art. XIX, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  New Mexico is considering a policy that would amend the state constitution to
+  repeal the requirement that school elections be held at different times from
+  partisan elections, which would let school districts put bond and property-tax
+  questions on the even-year general election ballot and would allow the
+  legislature, by law, to move school board elections onto partisan election
+  ballots. Should the policy be enacted?
+briefing: >-
+  The state constitution requires all school elections to be held at different
+  times from partisan elections. School board races and school bond and
+  property-tax (mill levy) questions therefore go on the regular local election
+  ballot in November of odd-numbered years, alongside nonpartisan city and other
+  local contests. A district that needs a bond or levy question decided at any
+  other time must pay for a special all-mail election, which legislative staff
+  estimate costs $125,000 to $250,000 depending on district size and the number
+  of questions. The rule dates from statehood, when women could vote only in
+  school elections, and was later narrowed so that school elections could share
+  the ballot with nonpartisan races. The proposal would delete the separation
+  requirement. Districts could then place questions on the even-year general
+  election ballot, as other local governments already may, or still hold special
+  elections. The amendment would not itself move school board races, but it
+  would let the legislature do so by law. The state's cost of printing and
+  publishing the amendment is estimated at $35,000 to $50,000. Supporters say it
+  would save districts money and bring far more voters into school decisions.
+  Opponents say it could politicize school governance, lengthen ballots and bury
+  school questions beneath high-profile races.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot title
+- The nonpartisan legislative staff summary, background and arguments for and against in the official voter guide
+- The legislature's fiscal impact report on the joint resolution, with agency comments on special elections and turnout
+pro_arguments:
+- >-
+  A district that needs a bond or levy decided outside the odd-year local
+  election must pay $125,000 to $250,000 for a special all-mail election; using
+  the general election ballot would keep that money in schools.
+- >-
+  Turnout in November general elections is several times higher than in
+  standalone school elections, so school decisions would reflect the whole
+  community rather than a small, well-organized slice of voters.
+- >-
+  The change only gives districts a choice: they could still hold special
+  elections, and they would gain the same ballot access that cities, counties and
+  other local governments already have.
+con_arguments:
+- >-
+  Keeping school elections apart from partisan contests was meant to keep
+  politics out of education; repealing it opens the door to party campaigns
+  shaping school boards and school funding decisions.
+- >-
+  School questions would compete for attention with races for governor, Congress
+  and the legislature, so voters may know little about local school needs and
+  skip questions further down the ballot.
+- >-
+  Adding school questions, and possibly board races, could push general election
+  ballots past two pages in some counties, raising costs and voter fatigue; bond
+  questions alone could have been allowed instead.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    PROPOSING TO AMEND ARTICLE 7, SECTION 1 OF THE CONSTITUTION OF NEW MEXICO TO
+    REMOVE THE REQUIREMENT THAT SCHOOL ELECTIONS BE SEPARATE FROM PARTISAN
+    ELECTIONS.
+  summary: >-
+    Constitutional Amendment 2, passed by the legislature in 2026, would amend
+    Article 7, Section 1 of the Constitution of New Mexico to remove the
+    requirement that school elections be held separately from partisan elections.
+    If the amendment is approved, school districts would have the opportunity to
+    add bond and mill levy questions to ballots in a partisan election such as the
+    regular general election. It would also give the legislature the authority to
+    allow local school board elections to be held with partisan elections.
+  fiscal_note: >-
+    Under Section 1-16-4 NMSA 1978 and the New Mexico Constitution, the Secretary
+    of State (SOS) is required to print samples of the text of each constitutional
+    amendment in both Spanish and English in an amount equal to 10 percent of the
+    registered voters in the state. SOS is required to publish the samples once a
+    week for four weeks preceding the election in newspapers in every county in
+    the state. The number of constitutional amendments on the ballot may impact
+    the ballot page size or cause the ballot to be more than one page, also
+    increasing costs. The estimated cost per constitutional amendment is $35
+    thousand to $50 thousand, depending on the size and number of ballots and if
+    additional ballot stations are needed.
+  arguments_for:
+  - >-
+    1. School districts will save the cost of expensive all-mail ballots. The only
+    statewide election that a school district may participate in is the regular
+    local election held in November of odd-numbered years at which nonpartisan
+    local governing bodies, including many municipalities, hold their elections.
+    That means that school districts must pay for a special mail ballot election
+    if they need to get approval on a bond or mill levy question at any other time
+    during the two-year election cycle. School districts use school funding to pay
+    for the required, expensive all-mail ballots. A special election can cost
+    between $125,000 to $250,000, depending on the size of the district and the
+    number of issues.
+  - >-
+    2. More participation in school elections. Allowing school districts to place
+    a bond or mill levy question on a partisan general election ballot would
+    increase the number of voters who participate in school elections, given that
+    participation rates for statewide general elections tend to be much higher
+    than participation rates for statewide local elections.
+  - >-
+    3. The amendment may increase school districts' participation in the state's
+    public school capital outlay system and result in more new or renovated
+    schools for New Mexico students. The public school capital outlay system was
+    designed to ensure the uniformity and sufficiency of all public school
+    facilities in the state. New school buildings, building renovations and other
+    capital projects that are authorized through this system are funded by the
+    state and school districts through an equitable cost-sharing model. School
+    districts generally cover their share of project costs through bonding and
+    property taxes approved by voters; however, some school districts are unable
+    to get bonding or property taxes approved and cannot afford their share of
+    project costs.
+  - >-
+    4. School districts maintain the choice of holding a special election. School
+    districts are currently the only public bodies that are prohibited from
+    holding elections at the same time as partisan elections. Constitutional
+    Amendment 2 does not require that school elections occur simultaneously with
+    partisan elections; rather, it provides the option and flexibility for school
+    districts to decide the timing of their elections to better suit their needs.
+    School districts may still choose to hold special bond elections, but that
+    will no longer be their only option to have bond or mill levy questions on the
+    ballot outside of the biennial statewide local election.
+  - >-
+    5. Dilutes the outsized influence of education interest groups in deciding
+    school governance. Off-cycle school board elections systematically give an
+    advantage to whichever group is best organized and most motivated to turn out
+    the vote. Education interest groups have leveraged this advantage to elect
+    school board members favorable to their priorities. Folding school elections
+    into the November general election, where voter turnout routinely triples or
+    quadruples that of standalone school elections, would ensure that outcomes
+    reflect the preferences of the full electorate, including parents, taxpayers
+    and other community members who often sit out low-profile, off-cycle contests.
+  arguments_against:
+  - >-
+    1. Adding school questions to the general election ballot could create voter
+    fatigue and increased costs. Adding another ballot question to the general
+    election ballot or allowing the possibility of a future legislature adding
+    school board elections to the general election ballot may cause general
+    election ballots in some counties to exceed two full pages, resulting in voter
+    fatigue and increased costs for producing general election ballots.
+  - >-
+    2. The amendment may lead to politicizing school district elections. Voters
+    overwhelmingly approved the prohibition on holding school elections with
+    partisan elections in 2008. This prohibition was enshrined in the Constitution
+    of New Mexico, thus preventing the legislature or local public bodies from
+    allowing school elections to be held with partisan elections. While
+    Constitutional Amendment 2 only removes the prohibition and does not
+    affirmatively require that school elections be held with partisan elections,
+    it does not limit the legislature's ability to pass future legislation
+    amending the Election Code to allow school board elections to be held with
+    partisan elections. By remaining silent on that issue, Constitutional
+    Amendment 2 may open up school elections to increased political influence.
+  - >-
+    3. Reduces the impact and voting power of experts most familiar with education
+    interests. Characterizing interest group influence in off-cycle school board
+    elections as a problem to be solved through this amendment fundamentally
+    misunderstands what democratic participation looks like in specialized,
+    interest-specific elections. Teachers, school staff and the education
+    associations that represent them are among the most directly affected
+    stakeholders in school governance decisions, and the higher rate of
+    participation in school elections from these experts is not a distortion of
+    democracy.
+  - >-
+    4. School elections will be diminished in general elections. The importance of
+    school issues on a partisan general election ballot may be diminished by the
+    attention provided to candidates for higher office such as the governor, state
+    representative, state senator, the United States presidency and Congress. More
+    information is provided by the media, advocates and opponents on such races so
+    voters may be less informed about local school issues and sometimes ignore
+    down-ballot races and bond questions.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 38
+    no: 0
+    by_party: null
+  - chamber: House
+    yes: 50
+    no: 9
+    by_party: null
+  supporters: []
+  opponents: []
+
+checker_allow:
+- "property taxes approved by voters"
+
+packet_provenance:
+- what: >-
+    ballot question (the joint resolution's title, which the guide says is the only language that appears on the
+    ballot; New Mexico prints no separate ballot title), official summary (Legislative Council Service summary,
+    complete) and official arguments for and against (written by Legislative Council Service staff). Arguments for
+    2, 4 and 5 and against 1 and 4 are complete. Four were cut at a sentence boundary to stay within 120 words: for
+    1 (114 of 158 words; the omitted last sentence says the amendment would let school districts place a bond or
+    mill levy question on the general election ballot in November of even-numbered years, as local governments may,
+    saving the cost of all-mail ballots); for 3 (116 of 171 words; the omitted last sentence says that because
+    partisan elections have higher and more diverse turnout, school bonding and property-tax questions may be more
+    likely to pass, potentially increasing district participation in the public school capital outlay system and
+    producing more new or renovated schools); against 2 (117 of 144 words; the omitted last sentence says that,
+    alternatively, school bond and mill levy elections could be held with general elections while keeping the
+    prohibition on holding school board elections with partisan elections); against 3 (82 of 137 words; the
+    omitted last sentence says moving school issues onto the general election ballot does not necessarily create a
+    more informed electorate but a larger one that may know less about school issues and the need for bonds or mill
+    levies than people with day-to-day knowledge of local schools). For 3's clause "property taxes approved by
+    voters" describes local school levies in general; it is official text kept verbatim and listed under
+    checker_allow
+  source: "New Mexico Legislative Council Service, Summary of and Arguments For and Against the Constitutional Amendments Proposed by the Legislature in 2025 and 2026"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: cross-check - the Secretary of State's voter guide prints the same ballot question, the same summary (as "Purpose") and the same arguments for and against
+  source: "New Mexico Secretary of State, 2026 General Election Voter Guide"
+  url: "https://web.archive.org/web/20261029063735/https://www.sos.nm.gov/wp-content/uploads/2026/09/2026-Voter-Guide-English.pdf"
+  date: "2026-10-29"
+- what: >-
+    fiscal note - the first paragraph of the Fiscal Implications section of the Legislative Finance Committee's
+    fiscal impact report on SJR 1, complete. The section's second paragraph was cut to stay within 150 words (adding
+    even its first sentence would exceed the limit); it says that, should the amendment take effect, more districts
+    could place bond or mill levy questions on partisan ballots, which could increase local capital outlay revenue
+    and matching funds for state school-facility money, and would likely save schools the cost of special
+    elections. The operating-budget table shows $35.0-$50.0 thousand in election costs (nonrecurring, general fund).
+    The report's synopsis dates the next general election to November 2027, an apparent slip; the resolution and both
+    guides place the amendment on the November 3, 2026 ballot
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, Senate Joint Resolution 1 (2026 regular session; original date 1/24/26)"
+  url: "https://web.archive.org/web/20260606022525/https://www.nmlegis.gov/Sessions/26%20Regular/firs/SJR01.PDF"
+  date: "2026-06-06"
+- what: legislative vote on SJR 1 - Senate passage 38-0 (2 absent, 2 excused) on 2026-02-05; the official roll call lists members by name with no party breakdown
+  source: "New Mexico State Senate, Official Roll Call, Senate Joint Resolution 1, RCS# 57"
+  url: "https://web.archive.org/web/20260316114627/https://www.nmlegis.gov/Sessions/26%20Regular/votes/SJR01SVOTE.pdf"
+  date: "2026-03-16"
+- what: >-
+    legislative vote on SJR 1 - House final passage 50-9 (11 excused) on 2026-02-18; the official roll call lists
+    members by name with no party breakdown; the House did not amend the resolution (the roll call and the enrolled
+    text are both plain "SJR 1"), so no further Senate vote was needed
+  source: "New Mexico House of Representatives, Official Roll Call, SJR 1, Final Passage, RCS# 175"
+  url: "https://web.archive.org/web/20260316114523/https://www.nmlegis.gov/Sessions/26%20Regular/votes/SJR01HVOTE.pdf"
+  date: "2026-03-16"
+- what: bill history (sponsors Sen. Linda M. Trujillo and Sen. Natalie Figueroa; Senate Rules and Senate Education committees reported it with do-pass recommendations; the only pre-election capture of this page predates final passage, so the votes come from the roll calls)
+  source: "New Mexico Legislature, SJR 1, 2026 Regular Session, legislation page"
+  url: "https://web.archive.org/web/20260205222252/https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legType=JR&legNo=1&year=26"
+  date: "2026-02-05"
+- what: enrolled text of SJR 1, checked against the guide (same title, same deletion from Article 7, Section 1, submission at the next general election)
+  source: "New Mexico Legislature, SJR 1, final version"
+  url: "https://web.archive.org/web/20260616060953/https://www.nmlegis.gov/Sessions/26%20Regular/final/SJR01.PDF"
+  date: "2026-06-16"
+- what: >-
+    supporters and opponents - none found: no published position by the Democratic or Republican Party of New
+    Mexico, the governor, or a statewide group or campaign committee was found. The Democratic Party's archived news
+    pages through October 2026 carry a statement only on Constitutional Amendment 4; the Republican Party's archived
+    news and voting pages carry none on the ballot questions; the guide's arguments are written by legislative staff,
+    not by advocates
+  source: "Democratic Party of New Mexico, news page"
+  url: "https://web.archive.org/web/20261014021825/https://www.nmdemocrats.org/news/dpnm-backs-constitutional-amendment-four"
+  date: "2026-10-14"
+- what: >-
+    governor - no statement on the ballot questions in the governor's press-release list captured October 29, 2026
+    (releases from September 30 to October 28, 2026) or among the homepage's featured news captured November 1, 2026
+  source: "Office of the Governor, Michelle Lujan Grisham, press releases page"
+  url: "https://web.archive.org/web/20261029173620/https://www.governor.state.nm.us/press-releases/"
+  date: "2026-10-29"
+- what: pass threshold (majority of votes cast on the question; the guide states that none of this year's amendments affects a section requiring a three-fourths majority)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, General Information (citing N.M. Const. art. XIX, sec. 1)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: pass threshold context - the fiscal impact report's history of earlier amendments to this school-election sentence and the 2017 state Supreme Court case (State ex rel. League of Women Voters v. Advisory Committee to the New Mexico Compilation Commission) that ordered an amendment adopted by simple majority compiled into Article 7, Section 1
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, Senate Joint Resolution 1, Other Substantive Issues"
+  url: "https://web.archive.org/web/20260606022525/https://www.nmlegis.gov/Sessions/26%20Regular/firs/SJR01.PDF"
+  date: "2026-06-06"
+
+provenance:
+- what: framing and briefing (amendment text, current separation rule, odd-year local election, origin of the rule, later narrowing, legislature's power over board-election timing)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026 (SJR 1 text, summary, background)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: special-election cost estimate and supporters' and opponents' arguments (cost savings, turnout, district choice; politicization, attention to school issues, ballot length)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, arguments for and against"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: printing and publication cost estimate; agency comments that other local governments already place questions on statewide ballots and on low turnout in off-cycle school elections
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, SJR 1"
+  url: "https://web.archive.org/web/20260606022525/https://www.nmlegis.gov/Sessions/26%20Regular/firs/SJR01.PDF"
+  date: "2026-06-06"

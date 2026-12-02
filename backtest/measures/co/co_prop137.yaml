@@ -1,0 +1,217 @@
+measure_id: co_prop137
+title: "Colorado Proposition 137 — Sporting goods sales tax for conservation"
+year: 2026
+state: CO
+designation: "Proposition 137"
+election_date: "2026-11-03"
+topic: climate-energy
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (initiated statute)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(a); Blue Book: \"Passes with a majority vote\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would direct the state sales tax
+  already collected on sporting goods and recreational equipment, an estimated
+  $175 million a year, to conservation, wildfire prevention, forest and
+  watershed restoration and outdoor recreation programs, and exempt that money
+  from the state's constitutional revenue limit, which would reduce taxpayer
+  refunds in years when revenue exceeds the limit. Should the policy be
+  enacted?
+briefing: >-
+  Colorado's sales tax applies to sporting goods such as bicycles, golf,
+  hunting, fishing and camping gear, boats and recreational vehicles. That
+  revenue now goes into the general
+  budget and counts toward the constitutional revenue limit, under which
+  collections above the limit are refunded to taxpayers. The proposal would
+  direct this revenue, estimated at $175 million in its first full budget year,
+  to conservation and recreation programs without
+  changing tax rates or prices, and would exempt it from the revenue limit.
+  About 47.5 percent would go to the constitutionally created, lottery-funded
+  outdoors grant program for parks, trails and wildlife; 47.5 percent to state
+  forestry and natural resources agencies for wildfire mitigation, forest
+  management and watershed restoration; and 5 percent to outdoor recreation and
+  access programs. These efforts now receive about $114 million a year.
+  Transfers would shrink in years when they would reduce two tax credits for
+  low- and moderate-income households. In years when revenue exceeds the limit,
+  refunds would fall by the amount kept, an estimated $175 million in the first
+  year, eliminating a sales tax refund worth $26 to $166 per return; in other
+  years, less money would
+  remain for other budget priorities. It would take effect when the governor
+  proclaims the official vote. Supporters say it funds wildfire prevention and
+  water and land protection without raising taxes. Opponents say it is a tax
+  increase in disguise that shrinks refunds and limits legislators' budget
+  flexibility.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed statute and its ballot title
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  Without raising tax rates or the price of sporting goods, it directs needed
+  money to wildfire mitigation, watershed protection, land conservation and
+  recreation access while the state budget is squeezed and federal support is
+  unreliable.
+- >-
+  More visitors, ongoing drought and more frequent, destructive wildfires are
+  straining the state's outdoors and threatening communities, water supplies
+  and recreational spaces.
+- >-
+  People who buy or rent sporting goods are natural stakeholders in the
+  outdoors, so tying that tax revenue to conservation means those who benefit
+  most help sustain it.
+con_arguments:
+- >-
+  It is a tax increase in disguise, because every dollar kept under the
+  proposal is a dollar no longer refunded to taxpayers under the constitutional
+  revenue limit.
+- >-
+  In years when revenue is under the limit, the money set aside would leave
+  less for other priorities such as health care and education.
+- >-
+  It sends more money to organizations and agencies with specific interests and
+  limited accountability, many of which already have reliable funding, and ties
+  the hands of legislators who should set budget priorities.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only "Proposition 137 (STATUTORY)" and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be a change to the Colorado Revised Statutes creating new law to
+    increase water and land conservation funding without raising taxes, and, in
+    connection therewith, through a voter-approved revenue change, allowing the
+    state to keep and spend a portion of revenue from the state sales tax on
+    sporting goods and equipment to conserve and protect Colorado’s water, land,
+    and forests, prevent wildfires, support outdoor recreation training and
+    activities, and reduce revenue spent on these conservation purposes if
+    necessary to preserve funding for certain tax credits?
+  summary: >-
+    A “yes” vote on Proposition 137 directs existing sales tax revenue collected
+    from sales of sporting goods to be spent on certain conservation, wildfire
+    risk mitigation, and outdoor recreation programs, and exempts it from state
+    revenue limitations. A “no” vote on Proposition 137 keeps the sales tax
+    revenue collected from sporting goods in the state’s general budget and
+    subject to the state’s revenue limit, with the revenue either spent on
+    priorities decided annually by the legislature or refunded to taxpayers when
+    required. The measure applies to most sporting goods categories and does not
+    change the price of sporting goods or the amount of tax collected. Sporting
+    goods include bicycles, golf equipment, hunting and fishing equipment,
+    camping equipment, boats, recreational vehicles, and campers. It also
+    includes rental services for recreational, sports, and fitness equipment.
+    The measure exempts this portion of state sales tax revenue from the state’s
+    constitutional revenue limit, known as the Taxpayer’s Bill of Rights (TABOR)
+    limit. The measure is estimated to direct about $175 million per year
+    towards the identified conservation purposes, which would be in addition to
+    the approximately $114 million that those efforts currently receive. In
+    years where state revenue exceeds the limit, the measure reduces TABOR
+    refunds by the amount of sporting goods sales tax revenue the state is
+    allowed to keep. In years where state revenue is below the TABOR limit, the
+    measure does not impact TABOR refunds, but it may reduce the amount of money
+    available for other general budget priorities.
+  fiscal_note: >-
+    The measure transfers an estimated $175.0 million in the 2027-28 budget
+    year, and increasing amounts in later years, from the state General Fund to
+    pay for various programs related to forest restoration, wildfire mitigation,
+    conservation, and outdoor recreation. The transferred revenue is divided between
+    programs within GOCO (47.5 percent), Colorado State Forest Service and the
+    Department of Natural Resources (47.5 percent), Colorado Parks and Wildlife
+    (2.5 percent), and the Office of Economic Development and International
+    Trade (2.5 percent). The amount transferred may be reduced in years where
+    the transfer would result in the reduction of certain income tax credits for
+    families. The measure is expected to eliminate six-tier sales tax TABOR
+    refunds in at least the 2027-28 budget year, by between $26 and $83 per
+    single filer and between $52 and $166 per joint filer, with the actual
+    amount dependent on income level.
+  arguments_for:
+  - >-
+    Without increasing tax rates or changing the cost of sporting goods, the
+    measure directs needed money to recreation access, protects land from
+    development, mitigates wildfire risk, and safeguards watersheds. Competing
+    priorities squeeze the state budget, federal support is unreliable, and the
+    state has not kept up with necessary investments to improve the environment
+    and outdoor economy for residents and visitors. The measure funds trusted
+    programs like GOCO, which has supported conservation projects statewide for
+    over 30 years.
+  - >-
+    Colorado’s outdoor spaces are under strain with more visitors, ongoing
+    drought, and more frequent and devastating wildfires. These pressures
+    threaten communities, water resources, and recreational spaces. This measure
+    provides a user-based model for supporting the outdoors, protecting our
+    communities from wildfire, and restoring watersheds. Residents and visitors
+    who rent or buy sporting goods often use them in outdoor-related activities,
+    making them natural stakeholders in protecting Colorado’s lands, water, and
+    wildlife. Linking spending to conservation ensures that those who benefit
+    most from the outdoors help sustain it.
+  arguments_against:
+  - >-
+    This measure is a tax increase in disguise because it reduces or eliminates
+    future TABOR refunds. Keeping state revenue subject to the current
+    constitutional limit is a critical taxpayer protection that is continuously
+    being undermined. Allowing the state to keep even more taxpayer money has
+    the same effect as taxpayers paying higher taxes. Every dollar retained
+    under this measure is a dollar less in either tax refunds or spending on
+    other critical state priorities like health care and education.
+  - >-
+    This measure directs more money to organizations and government entities
+    with specific interests and limited accountability to the legislature or
+    voters. As many of these programs already have dedicated, reliable funding
+    sources, siphoning additional state dollars to these programs reduces the
+    ability of the state to respond to changing conservation needs as best
+    practices evolve. State legislators already have the power to spend money to
+    meet these needs and should have the flexibility to balance their budget
+    priorities without being constrained by this measure.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Protect Colorado’s Land and Water, Prevent Wildfires (registered issue committee in favor)"
+  - "Make Good Change (registered issue committee in favor)"
+  opponents:
+  - "Colorado Democratic Party"
+  - "Protect Colorado's Land, Communities, and Tax Dollars (registered issue committee opposed)"
+  - "Colorado Union of Taxpayers (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title), from the Quick Ballot Reference Guide and Title and Text of Proposition 137
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), full accessible booklet"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: "summary (\"What Your Vote Means\" plus sentences from \"What does Proposition 137 do?\", \"How will the revenue be used?\" and \"How does the measure affect TABOR refunds?\"; trimmed for length: headings, the bullet list of funded programs, the Legislative Council Staff calculation sentences, the section on years when less than the full amount is directed, the per-program funding paragraphs and figure, and the TABOR background sentences), official arguments for and against (numbering dropped, text complete), and fiscal note (\"Fiscal Impact of Proposition 137\"; headings and Table 1 omitted; trimmed for length: the second sentence of the opening paragraph (\"It reduces TABOR refunds in years when revenue exceeds the TABOR limit.\", which the summary covers), the first two sentences of \"State Revenue\" (amount repeated and \"This money would otherwise be available for the general state budget or refunded to taxpayers.\"), the \"State Spending\" section, the first three sentences of \"Taxpayer Impacts\", and \"Interactions with Other Measures\")"
+  source: "Blue Book, Proposition 137: Direct Sporting Goods Sales Tax Revenue for Conservation, pp. 64-68"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: "fiscal note cross-check and effective date (Legislative Council Staff fiscal impact statement for Proposition 137, dated 2026-09-10; takes effect on the governor's proclamation, no later than 30 days after the official canvass)"
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: "ballot question cross-check, pass threshold (\"Passes with a majority vote.\"), and supporters and opponents (registered issue committees in favor and opposed; the designated representatives are listed in care of a law firm, not an advocacy group)"
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: "opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists \"Proposition 137: Designate Sporting Goods Sales Tax Revenue for Conservation\" under \"opposes\")"
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: "Colorado Republican Party - no published position on Proposition 137 found (its 2026 state assembly resolutions defend TABOR but do not mention this initiative; the Colorado Compact and homepage captures list no ballot measures)"
+  source: "Colorado Republican Party website, Resolutions page"
+  url: "https://web.archive.org/web/20260517212752/https://colorado.gop/resolutions/"
+  date: "2026-05-17"
+- what: "governor - no published position on Proposition 137 found; the governor's website has no pre-election archive captures for August-November 2026, and no other official statement was found"
+  source: "Colorado Republican Party website (colorado.gop), homepage capture checked for a later ballot-measure guide (none posted)"
+  url: "https://web.archive.org/web/20261015103355/https://colorado.gop/?guid=1d5d0c90-cfb8-48eb-b7b2-b24ee79bfc13"
+  date: "2026-10-15"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis, funding distribution and arguments; the two official arguments a side split into three points from their own text)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Proposition 137: Direct Sporting Goods Sales Tax Revenue for Conservation"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: transfer amounts, refund effects and effective date
+  source: "Legislative Council Staff fiscal impact statement, Proposition 137, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"

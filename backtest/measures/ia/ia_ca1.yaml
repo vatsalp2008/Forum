@@ -1,0 +1,215 @@
+measure_id: ia_ca1
+title: "Iowa Constitutional Amendment 1 — Two-thirds legislative vote to raise income tax rates or create a new income tax"
+year: 2026
+state: IA
+designation: "Constitutional Amendment 1"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (ratified by a majority of the electors voting thereon)"
+  share: 50
+  source: "Iowa Const. art. X, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Iowa is considering a policy that would amend the state constitution to
+  require the votes of at least two-thirds of the members of each legislative
+  chamber to pass any bill that raises the individual or corporate income tax
+  rate, or the rate of another state tax based on income, or that creates a
+  new state tax on income. Should the policy be enacted?
+briefing: >-
+  Iowa's constitution lets the legislature pass any bill, including a tax
+  increase, with a majority of the members elected to each chamber: 51 of 100
+  representatives and 26 of 50 senators. Iowa now taxes individual income at
+  a flat 3.8% rate after several years of cuts. The proposal would add an
+  article requiring at least two-thirds of the members elected to each
+  chamber, 67 representatives and 34 senators, to pass a bill that raises the
+  individual or corporate income tax rate, or the rate of any other tax based
+  on income or on legal and special reserves, or that creates a new state tax
+  on any type of income or such reserves. Local option taxes would be exempt,
+  and other taxes, such as the sales tax, fuel tax and fees, could still be
+  raised by a simple majority. A lawsuit claiming a bill was not properly
+  enacted under the rule would have to be filed within one year, each covered
+  bill would have to state the requirement, and the legislature would pass
+  laws to carry it out. It would take effect on ratification and has no
+  direct cost; no fiscal estimate was published. Supporters say tax increases
+  should need broad consensus, not a narrow majority, so families need not
+  fear future hikes. Opponents say it would lock in recent cuts that favored
+  top earners and push future budget gaps onto sales taxes, fees and cuts to
+  schools and services.
+briefing_sources:
+- The joint resolutions adopted by two successive legislatures, with the amendment text and the legislative staff explanation
+- The state constitution's provisions on passing bills and ratifying amendments, and the state election law on amendment ballots
+- Nonpartisan news reports on the supporting and opposing campaigns
+pro_arguments:
+- >-
+  If lawmakers want to raise income taxes, there should be broad consensus
+  rather than a narrow majority, and a two-thirds rule would require it.
+- >-
+  Families and businesses could plan without worrying that a slim majority
+  will reverse recent income tax cuts and take more of what they earn.
+- >-
+  The rule would not forbid tax increases; it would only require wider
+  agreement among lawmakers before income taxes go up.
+con_arguments:
+- >-
+  It would lock in recent tax cuts that mostly benefited the highest earners,
+  making it permanently harder to fix the tax system or close budget gaps.
+- >-
+  Because other taxes could still be raised by a simple majority, future gaps
+  would likely be filled with sales taxes and fees that hit lower-income
+  families hardest.
+- >-
+  A minority of lawmakers could block revenue needed for schools and other
+  services in a downturn, leading to cuts in what Iowans rely on.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall the following amendment to the Constitution be adopted?
+
+    ARTICLE XIII. TAXATION LIMITATIONS. Section 1. Two-thirds majority vote for
+    state tax law changes. Passage of a bill that increases the individual
+    income tax rate or the corporate income tax rate, or the rate of any other
+    type of tax based upon income or legal and special reserves, shall require
+    the affirmative votes of at least two-thirds of the members elected to each
+    house of the general assembly. This requirement does not apply to taxes
+    imposed at the option of a local government. Passage of a bill that
+    establishes a new tax on any type of income or legal and special reserves
+    imposed by the state shall require the affirmative votes of at least
+    two-thirds of the members elected to each house of the general assembly. A
+    lawsuit challenging the proper enactment of a bill under this section must
+    be filed no later than one year following the enactment. If such a lawsuit
+    is not filed within the one-year limit, the bill shall be considered
+    properly enacted under this section. Each bill to which this section
+    applies must include a separate provision describing the requirements for
+    enactment prescribed by this section. The general assembly shall enact laws
+    to implement this section.
+  summary: >-
+    This joint resolution proposes an amendment to the Constitution of the
+    State of Iowa, for adoption by the second consecutive general assembly,
+    relating to restrictions on certain tax law changes.
+
+    The amendment requires a bill that increases the individual income tax rate
+    or corporate income tax rate, or the rate of any other type of tax based
+    upon income or legal and special reserves, to be adopted by at least
+    two-thirds of the members elected to each house of the general assembly. In
+    addition, the amendment requires a bill that establishes a new tax on any
+    type of income or legal and special reserves imposed by the state to be
+    adopted by at least two-thirds of the members elected to each house of the
+    general assembly. A lawsuit challenging enactment of a bill subject to the
+    two-thirds majority passage requirement must be filed no later than one
+    year following the enactment of the bill. Finally, the amendment requires
+    the general assembly to enact laws to implement the amendment.
+
+    The resolution, if adopted, would be submitted to the electorate for
+    ratification at the general election in November 2026.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: "House (90th General Assembly, 2024 session, HJR 2006)"
+    yes: 61
+    no: 35
+    by_party: null
+  - chamber: "Senate (90th General Assembly, 2024 session, HJR 2006)"
+    yes: 31
+    no: 13
+    by_party: null
+  - chamber: "Senate (91st General Assembly, 2025 session, SJR 11)"
+    yes: 32
+    no: 15
+    by_party: null
+  - chamber: "House (91st General Assembly, 2026 session, SJR 11)"
+    yes: 57
+    no: 21
+    by_party: null
+  supporters:
+  - "Iowans for Tax Relief"
+  - "Iowa Republican legislators (news conference in support, Sept. 17, 2026)"
+  opponents:
+  - "Fair Taxes for Iowa's Future coalition"
+  - "Common Good Iowa"
+  - "Iowa State Education Association"
+  - "Iowa Federation of Labor AFL-CIO"
+  - "AFSCME Council 61"
+  - "League of Women Voters of Iowa"
+
+packet_provenance:
+- what: "ballot question: the form Iowa law prescribes for a statewide amendment ('Shall the following amendment to the Constitution be adopted?', with the number assigned by the state commissioner centered above it), followed by the full text of the proposed amendment from SJR 11 as enrolled. Not verified against a printed ballot: by law the Secretary of State's written summary is printed between the question and the text (Iowa Code sec. 49.44), and no pre-election copy of that summary or of a sample ballot was found (the Secretary of State's 2026 pages hold no captured amendment page)"
+  source: "Iowa Code sec. 49.45, General form of ballot (Iowa Code 2025)"
+  url: "https://web.archive.org/web/20250207210331/https://www.legis.iowa.gov/docs/code/49.45.pdf"
+  date: "2025-02-07"
+- what: "summary requirement (the state commissioner prepares a written summary printed immediately preceding the text of the amendment on the ballot)"
+  source: "Iowa Code sec. 49.44, Summary (Iowa Code 2025)"
+  url: "https://web.archive.org/web/20250225231645/https://www.legis.iowa.gov/docs/code//49.44.pdf"
+  date: "2025-02-25"
+- what: "amendment text (SJR 11 as enrolled, Section 1) and the Secretary of the Senate's transmittal to the Secretary of State of May 11, 2026, naming it the companion of HJR 2006 adopted April 10, 2024"
+  source: "Iowa Legislature, Senate Joint Resolution 11 (91st General Assembly), enrolled bill with transmittal letter"
+  url: "https://web.archive.org/web/20260516111239/https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SJR11_EnrolledBill.pdf"
+  date: "2026-05-16"
+- what: "official summary: the Legislative Services Agency explanation printed with SJR 11 as introduced, verbatim (its note says the explanation does not constitute agreement by members with its substance). Used because the Secretary of State's ballot summary was not available. The phrase 'if adopted' refers to legislative adoption"
+  source: "Iowa Legislature, Senate Joint Resolution 11 - Introduced, Explanation"
+  url: "https://web.archive.org/web/20260517020448/https://www.legis.iowa.gov/docs/publications/LGI/91/SJR11.pdf"
+  date: "2026-05-17"
+- what: "fiscal note - none; the SJR 11 Bill Book page lists no fiscal note"
+  source: "Iowa Legislature, Bill Book, SJR 11 (91st General Assembly)"
+  url: "https://web.archive.org/web/20261022072141/https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=SJR11"
+  date: "2026-10-22"
+- what: "official arguments - none; Iowa publishes no official arguments for or against amendments"
+  source: "Iowa Code sec. 49.44 and 49.45 (ballot carries only the question, summary and text)"
+  url: "https://web.archive.org/web/20250207210331/https://www.legis.iowa.gov/docs/code/49.45.pdf"
+  date: "2025-02-07"
+- what: "legislative vote, first passage (90th General Assembly, HJR 2006): Passed House, yeas 61, nays 35 (March 26, 2024, H.J. 679); Passed Senate, yeas 31, nays 13 (April 10, 2024, S.J. 801). The bill history gives no party breakdown"
+  source: "Iowa Legislature, Bill History for House Joint Resolution 2006 (90th General Assembly)"
+  url: "https://web.archive.org/web/20250424063751/https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HJR2006&ga=90"
+  date: "2025-04-24"
+- what: "first-passage text (Acts 2024, ch. 1187, HJR 2006), identical to the amendment in SJR 11"
+  source: "Iowa Acts 2024, chapter 1187"
+  url: "https://web.archive.org/web/20250806085218/https://www.legis.iowa.gov/docs/publications/iactc/90.2/CH1187.pdf"
+  date: "2025-08-06"
+- what: "legislative vote, second passage, Senate (91st General Assembly, SJR 11): 'Shall the resolution be adopted?' yeas 32, nays 15, absent 3 (April 15, 2025); the journal lists members by name only, no party breakdown"
+  source: "Journal of the Senate, 93rd Day, Tuesday, April 15, 2025"
+  url: "https://web.archive.org/web/20251222023600/https://www.legis.iowa.gov/docs/publications/SJNL/20250415_SJNL.pdf"
+  date: "2025-12-22"
+- what: "legislative vote, second passage, House (91st General Assembly, SJR 11): 'Shall the joint resolution be adopted and agreed to?' yeas 57, nays 21, absent or not voting 22 (May 2, 2026); names only, no party breakdown"
+  source: "Journal of the House, 111th Day, May 2, 2026"
+  url: "https://web.archive.org/web/20261101021529/https://www.legis.iowa.gov/docs/publications/HJNL/20260502_HJNL.pdf"
+  date: "2026-11-01"
+- what: "opponents (Fair Taxes for Iowa's Future, launched to oppose Amendment 1; members AAUW of Iowa, AFSCME Council 61, Common Good Iowa, Iowa Federation of Labor AFL-CIO, Iowa Hunger Coalition, Iowa State Education Association, League of Women Voters of Iowa, NASW Iowa Chapter, Progress Iowa) and supporter (Iowans for Tax Relief, which 'launched a campaign in July to promote the amendment')"
+  source: "Iowa Capital Dispatch, Coalition launches campaign opposing constitutional amendment on taxes (September 9, 2026)"
+  url: "https://web.archive.org/web/20260909230624/https://iowacapitaldispatch.com/2026/09/09/coalition-launches-campaign-opposing-constitutional-amendment-on-taxes/"
+  date: "2026-09-09"
+- what: "supporters (Iowa Republicans' news conference in Grimes, September 17, 2026, at which Rep. Dan Gehlbach and other speakers urged support) and opponents (Common Good Iowa's arguments). No pre-election statement of position by the governor or a state party organization was found"
+  source: "Iowa Capital Dispatch, Iowa advocates call for attention on proposed income tax constitutional amendment (September 17, 2026)"
+  url: "https://web.archive.org/web/20260918002817/https://iowacapitaldispatch.com/2026/09/17/iowa-advocates-call-for-attention-on-proposed-income-tax-constitutional-amendment/"
+  date: "2026-09-18"
+- what: "pass threshold (art. X, sec. 1: an amendment agreed to by two successive general assemblies becomes part of the constitution if the people approve and ratify it by a majority of the electors qualified to vote for members of the general assembly voting thereon); current majority rule for bills (art. III, sec. 17)"
+  source: "Iowa Legislature, 1857 Constitution of the State of Iowa - Codified"
+  url: "https://web.archive.org/web/20261022052019/https://www.legis.iowa.gov/docs/publications/ICP/1518288.pdf"
+  date: "2026-10-22"
+
+provenance:
+- what: framing and briefing (amendment text and legislative staff explanation)
+  source: "Iowa Legislature, SJR 11 (91st General Assembly), enrolled and introduced versions"
+  url: "https://web.archive.org/web/20260516111239/https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SJR11_EnrolledBill.pdf"
+  date: "2026-05-16"
+- what: current majority requirement for bills
+  source: "Iowa Legislature, 1857 Constitution of the State of Iowa - Codified, art. III, sec. 17"
+  url: "https://web.archive.org/web/20261022052019/https://www.legis.iowa.gov/docs/publications/ICP/1518288.pdf"
+  date: "2026-10-22"
+- what: current 3.8% flat income tax rate, and supporters' and opponents' arguments
+  source: "Iowa Capital Dispatch, 2026-09-09 and 2026-09-17"
+  url: "https://web.archive.org/web/20260909230624/https://iowacapitaldispatch.com/2026/09/09/coalition-launches-campaign-opposing-constitutional-amendment-on-taxes/"
+  date: "2026-09-09"
+- what: other taxes and fees still raised by simple majority; supporters' arguments
+  source: "Iowa Capital Dispatch, 2026-09-17"
+  url: "https://web.archive.org/web/20260918002817/https://iowacapitaldispatch.com/2026/09/17/iowa-advocates-call-for-attention-on-proposed-income-tax-constitutional-amendment/"
+  date: "2026-09-18"

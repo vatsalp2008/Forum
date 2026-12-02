@@ -1,0 +1,242 @@
+measure_id: ar_issue3
+title: "Arkansas Issue No. 3 — Economic development programs and districts"
+year: 2026
+state: AR
+designation: "Issue No. 3"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (adopted if a majority of the electors voting thereon at the election adopt the amendment)"
+  share: 50
+  source: "Ark. Const. art. 19, sec. 22"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arkansas is considering a policy that would amend the state constitution to
+  let the legislature create programs and make loans and grants of public money
+  for economic development, and to let it authorize economic development
+  districts within cities, counties or cooperative areas. Property inside a
+  district would be exempt from other property taxes but could be taxed by the
+  district, and districts could issue bonds that do not count against local
+  debt limits. Should the policy be enacted?
+briefing: >-
+  Arkansas's constitution generally bars cities and counties from giving public
+  money or credit to private businesses, except for certain economic
+  development projects. Tax increment financing districts exist but were
+  limited by a state Supreme Court ruling on school taxes. The proposal would let the legislature create
+  programs and make loans and grants of public money to diversify the economy,
+  reduce unemployment, expand transportation or commerce, or improve real
+  estate, and would authorize economic development districts within cities,
+  counties or cooperative areas. Property in a district would be exempt from
+  other property taxes, including school taxes, but the district could levy its
+  own taxes, assessments or charges; property already exempt, such as churches,
+  would stay exempt. Districts could issue bonds outside local debt limits, and
+  local bonds repaid from property taxes for these programs would need local
+  voters' consent. It would override conflicting constitutional provisions and
+  court decisions; the legislature would set district rules later. The state's
+  finance department said local taxing entities would collect less property tax
+  once a district is created. It would take effect the January 1 after the
+  election. Supporters say
+  neighboring states already offer such tools and that districts would let
+  communities compete for retail, housing and other development under local
+  control without new taxes. Opponents say the measure grows government through
+  unelected districts, lets officials pick winners while shifting tax burdens to
+  others, and puts the change in the constitution before the rules are written.
+briefing_sources:
+- The legislative resolution placing the amendment on the ballot, with its popular name and ballot title
+- The state constitution's provisions on public money for private entities, local debt and property taxation
+- The state finance department's fiscal impact statement on the resolution
+- A university extension service's nonpartisan voter guide summarizing supporters' and opponents' public statements
+- A nonpartisan news explainer quoting supporters and opponents
+pro_arguments:
+- >-
+  Arkansas is the only state in its region without economic development
+  districts, which puts its cities and towns at a disadvantage in competing for
+  retail, tourism and mixed-use projects.
+- >-
+  Districts would let local leaders quickly offer the same rebates,
+  infrastructure and grants that neighboring states use to attract projects,
+  including help for existing local businesses.
+- >-
+  Communities could fund infrastructure, housing and the redevelopment of
+  blighted or abandoned buildings, with developers rather than taxpayers
+  carrying district debt, and without new taxes.
+con_arguments:
+- >-
+  The amendment creates another layer of government that is unelected and hard
+  to hold accountable, and its rules would be written only after the
+  constitution is changed.
+- >-
+  Officials would pick which businesses get incentives, often big out-of-state
+  companies, while longtime local firms paying full taxes compete against
+  subsidized newcomers.
+- >-
+  Property placed in a district comes off the tax rolls for schools, counties
+  and cities, so the cost of those services shifts to everyone outside the
+  district.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    A Constitutional Amendment Concerning Economic Development in the State of
+    Arkansas; and Authorizing the General Assembly to Provide for the Creation of
+    Economic Development Districts Within Cities, Counties, or Cooperative Areas
+    to Promote Economic Development Within the Economic Development District.
+  ballot_question: >-
+    AN AMENDMENT TO THE ARKANSAS CONSTITUTION CONCERNING ECONOMIC DEVELOPMENT IN
+    THE STATE OF ARKANSAS; AND AUTHORIZING THE GENERAL ASSEMBLY TO PROVIDE FOR
+    THE CREATION OF ECONOMIC DEVELOPMENT DISTRICTS WITHIN CITIES, COUNTIES, OR
+    COOPERATIVE AREAS TO PROMOTE ECONOMIC DEVELOPMENT WITHIN THE ECONOMIC
+    DEVELOPMENT DISTRICT.
+  summary: >-
+    SECTION 1. Loans and grants of public money. (a)
+    Notwithstanding any other provision of the Arkansas Constitution, the General
+    Assembly may provide for the creation of programs and the making of loans and
+    grants of public money for the public purposes of: (1) Development and
+    diversification of the economy of the State of Arkansas; (2) The elimination
+    and prevention of unemployment or underemployment in the State of Arkansas;
+    (3) The development or expansion of transportation or commerce in the State
+    of Arkansas; or (4) The development or improvement of real estate in the
+    State of Arkansas that contributes to economic development within the State
+    of Arkansas. (b) The authority under subsection (a) of this section includes
+    without limitation providing for the creation of economic development
+    districts. SECTION 2. Economic development district projects. (a) An
+    economic development district may issue bonds for the purpose of financing
+    projects within the economic development district. ... SECTION 3.
+    Implementation. The General Assembly shall provide by law for the
+    implementation of this amendment. ... SECTION 5. Arkansas Constitution,
+    Article 16, § 5, is amended to read as follows: ... (c) Property located
+    within an economic development district created by the General Assembly
+    shall be exempt from taxation except for taxes, assessments, or other
+    charges levied by the economic development district of which the property
+    is a part. ... SECTION 9. Effective date. This amendment to the Arkansas
+    Constitution shall be effective on and after January 1, 2027.
+  fiscal_note: >-
+    Fiscal Impact: Provided that the voters approve the amendment to the
+    Arkansas Constitution and upon the creation of an economic development
+    district, local tax entities would see a decrease in property tax
+    collections. Taxpayer Impact: An owner of property located in the economic
+    development district would not be required to assess their business
+    personal property and real property would not be subject to mandatory county
+    wide reappraisals. The economic development district would have the ability
+    to levy taxes, assessments, or other charges for property contained within
+    the district. Resources Required: None. Time Required: Adequate time is
+    provided for implementation. Procedural Changes: County assessors would not
+    list or value property located in the district.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 28
+    no: 6
+    by_party: null
+  - chamber: House
+    yes: 74
+    no: 21
+    by_party: null
+  supporters:
+  - "Arkansans For Strong Communities (ballot question committee)"
+  opponents:
+  - "Truth in Politics Against Issue 3 (ballot question committee)"
+  - "League of Women Voters of Arkansas"
+
+packet_provenance:
+- what: >-
+    popular name (given as ballot_title), ballot title (given as ballot_question; voters mark FOR or AGAINST
+    Issue No. 3), and the summary, excerpted from the Secretary of State's public notice and amendment text.
+    Arkansas publishes no separate official summary of a referred amendment. The summary keeps Sections 1 and 3
+    in full, Section 2(a), the new subsection (c) of Article 16, sec. 5 as amended by Section 5 (underlined,
+    i.e. added, text, checked against the page image), and the effective-date section. Cut for length: the
+    notice's opening paragraph (referral under Article 19, sec. 22 to the November 3, 2026 ballot as Issue No.
+    3, the FOR/AGAINST instruction and the sponsor sentence), Section 2(b) (district bonds payable from
+    district funds, outside the Article 12, sec. 4 debt limits and exempt from Article 16, sec. 1 and
+    Amendments 62 and 65), Section 4 (Article 12, sec. 5), the rest of Section 5, Section 6 (Amendment 62,
+    sec. 6), Section 7 (repealer) and Section 8 (severability); '...' marks the cuts
+  source: "Arkansas Secretary of State, Constitutional Amendment Referred to the People by the General Assembly: Issue No. 3 (SJR 15), notice and text"
+  url: "https://web.archive.org/web/20261101193325/https://www.sos.arkansas.gov/uploads/elections/Issue_No._3_SJR_15_of_2026_.pdf"
+  date: "2026-11-01"
+- what: >-
+    cross-check of the popular name and ballot title as they will appear on the ballot (FOR ISSUE NO. 3 /
+    AGAINST ISSUE NO. 3)
+  source: "University of Arkansas System Division of Agriculture, Public Policy Center, 2026 Arkansas Ballot Issues Voter Guide, Issue 3 section"
+  url: "https://web.archive.org/web/20261101064600/https://www.uaex.uada.edu/business-communities/voter-education/docs/2026-Arkansas-Ballot-Issues-Voter-Guide.pdf"
+  date: "2026-11-01"
+- what: >-
+    fiscal note: the Department of Finance and Administration's fiscal impact statement on SJR 15 as amended
+    by Senate Amendment No. 1 (dated 2025-03-16; the latest of the two statements the bill page lists, with the
+    same fiscal and taxpayer impact text as the first). Excerpted: the Fiscal Impact, Taxpayer Impact,
+    Resources Required, Time Required and Procedural Changes sections; the Basic Change summary, Other
+    Comments and Legal Analysis are cut. Later amendments to the resolution were not separately assessed
+  source: "Arkansas Department of Finance and Administration, Fiscal Impact Statement, SJR15, Amendment Number S1"
+  url: "https://web.archive.org/web/20250913012939/https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2025%2F2025R%2FFiscal+Impacts%2FSJR15-DFA2.pdf"
+  date: "2025-09-13"
+- what: >-
+    legislative vote, Senate (SJR 15 read the third time and adopted, Senate vote of Monday, April 14, 2025;
+    28 yeas, 6 nays, 1 non voting, 0 present, 0 excused); the roll call lists members by name only, with no
+    party breakdown. No Internet Archive capture of this roll call exists, so the legislature's page was fetched
+    directly; it is a static record of a 2025 floor vote and shows nothing else
+  source: "Arkansas State Legislature, SJR15 Senate roll call (rcs 1242)"
+  url: "https://arkleg.state.ar.us/Bills/Votes?id=SJR15&rcs=1242&chamber=Senate&ddBienniumSession=2025%2F2025R"
+  date: "2025-04-14"
+- what: >-
+    legislative vote, House (SJR 15 read and adopted, House vote of Wednesday, April 16, 2025; 74 yeas, 21
+    nays, 3 non voting, 2 present, 0 excused); names only, no party breakdown. Fetched directly from the
+    legislature's site because no archive capture exists; a static record of a 2025 floor vote
+  source: "Arkansas State Legislature, SJR15 House roll call (rcs 1362)"
+  url: "https://arkleg.state.ar.us/Bills/Votes?id=SJR15&rcs=1362&chamber=House&ddBienniumSession=2025%2F2025R"
+  date: "2025-04-16"
+- what: >-
+    bill history (Senate adoption 2025-04-14, House adoption 2025-04-16, last action 2025-04-22), the roll call
+    links and the two fiscal impact statements. The only archive capture predates final passage, so the page
+    was fetched directly; it shows only legislative actions, the latest dated 2025-04-22
+  source: "Arkansas State Legislature, SJR15 bill detail page (2025 Regular Session)"
+  url: "https://arkleg.state.ar.us/Bills/Detail?id=SJR15&ddBienniumSession=2025%2F2025R"
+  date: "2025-04-22"
+- what: >-
+    official arguments - none; Arkansas publishes no official arguments for or against legislatively referred
+    amendments, and the Secretary of State's notice prints only the popular name, ballot title and text
+  source: "Arkansas Secretary of State, Issue No. 3 notice and text"
+  url: "https://web.archive.org/web/20261101193325/https://www.sos.arkansas.gov/uploads/elections/Issue_No._3_SJR_15_of_2026_.pdf"
+  date: "2026-11-01"
+- what: >-
+    supporter (Arkansans For Strong Communities, the ballot question committee backing the amendment, chaired by
+    the president of the Arkansas State Chamber of Commerce) and opponents (Truth in Politics Against Issue 3, a
+    ballot question committee formed in opposition; the League of Women Voters of Arkansas, which "opposes the
+    proposal", per its executive director), in a pre-election explainer dated 2026-10-23. Two legislators'
+    video in support is reported there but they are not listed, as individual legislators are not among the
+    cue categories
+  source: "Arkansas Advocate, Arkansas amendment would allow local economic development districts"
+  url: "https://web.archive.org/web/20261025044614/https://arkansasadvocate.com/2026/10/23/arkansas-amendment-would-allow-local-economic-development-districts/"
+  date: "2026-10-25"
+- what: >-
+    pass threshold (Ark. Const. art. 19, sec. 22, cited in the notice; SJR 15's resolving clause, adopted "if a
+    majority of the electors voting thereon at the election adopt the amendment")
+  source: "Arkansas Secretary of State, Issue No. 3 notice and text"
+  url: "https://web.archive.org/web/20261101193325/https://www.sos.arkansas.gov/uploads/elections/Issue_No._3_SJR_15_of_2026_.pdf"
+  date: "2026-11-01"
+
+provenance:
+- what: framing and briefing (programs, loans and grants; districts; tax exemption and district taxes; bonds; repealer; effective date)
+  source: "Arkansas Secretary of State, Issue No. 3 (SJR 15) notice and text"
+  url: "https://web.archive.org/web/20261101193325/https://www.sos.arkansas.gov/uploads/elections/Issue_No._3_SJR_15_of_2026_.pdf"
+  date: "2026-11-01"
+- what: lower local property tax collections once a district is created
+  source: "Arkansas Department of Finance and Administration, fiscal impact statement on SJR 15 (Amendment S1)"
+  url: "https://web.archive.org/web/20250913012939/https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2025%2F2025R%2FFiscal+Impacts%2FSJR15-DFA2.pdf"
+  date: "2025-09-13"
+- what: >-
+    current constitutional limits on public money for private entities, the history of tax increment financing
+    districts and the school-tax court ruling, and supporters' and opponents' public statements
+  source: "University of Arkansas System Division of Agriculture, Public Policy Center, 2026 voter guide, Issue 3 section"
+  url: "https://web.archive.org/web/20261101064600/https://www.uaex.uada.edu/business-communities/voter-education/docs/2026-Arkansas-Ballot-Issues-Voter-Guide.pdf"
+  date: "2026-11-01"
+- what: supporters' local-control and no-new-taxes arguments and opponents' growth-of-government arguments
+  source: "Arkansas Advocate pre-election explainer, 2026-10-23"
+  url: "https://web.archive.org/web/20261025044614/https://arkansasadvocate.com/2026/10/23/arkansas-amendment-would-allow-local-economic-development-districts/"
+  date: "2026-10-25"

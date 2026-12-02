@@ -1,0 +1,238 @@
+measure_id: oh_issue3
+title: "Ohio State Issue 3 — Photo identification to vote"
+year: 2026
+state: OH
+designation: "State Issue 3"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority ('If the majority of the electors voting on the same shall adopt such amendments the same shall become a part of the constitution')"
+  share: 50
+  source: "Ohio Const. art. XVI, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Ohio is considering a policy that would amend the state constitution to require
+  voters to present one of a listed set of government-issued photo
+  identifications to vote in person, with an alternative for people with a
+  sincere religious objection to being photographed, and to require mail and
+  other voters to provide photo identification or, if state law allows, a
+  signature and another unique identifier. Should the policy be enacted?
+briefing: >-
+  Ohio law already requires in-person voters to show an unexpired Ohio driver's
+  license or state ID card, a U.S. passport or passport card, or a U.S. military,
+  Ohio National Guard or Veterans Affairs ID card. Voters without one may cast a
+  provisional ballot and show ID within four days, and voters with a religious
+  objection to being photographed may vote by affidavit. Mail voters now give a
+  driver's license or state ID number, the last four digits of their Social
+  Security number, or a copy of a photo ID. Because these rules are in statute,
+  the legislature can change them. The proposal would add a section to the
+  constitution requiring photo ID from the same list to vote in person, letting
+  state law provide another way to verify voters with a religious objection, and
+  requiring other voters to provide photo ID or, if the law allows, a signature
+  and another unique identifier. The legislature's analysts say it would require
+  no change to current law but would limit future changes. It would take effect
+  immediately; the state pays ballot advertising costs of several hundred
+  thousand dollars. Supporters say a constitutional photo ID rule protects against fraud,
+  builds confidence and keeps election law from shifting with each new majority.
+  Opponents say photo ID is already law, impersonation is essentially
+  nonexistent, and the amendment would block county veterans IDs, digital IDs and
+  future technology while leaving other voting rights unprotected.
+briefing_sources:
+- The joint resolution proposing the amendment, with the official ballot language and explanation
+- The official arguments for and against
+- The legislature's nonpartisan analysis and fiscal note
+- The state constitution's amendment provision
+pro_arguments:
+- >-
+  Checking a photo ID verifies each voter's identity and keeps impostors from
+  casting someone else's vote, so that only legal votes are counted.
+- >-
+  Writing the rule into the constitution keeps election law from changing
+  dramatically every few years with shifting political majorities.
+- >-
+  Voters will not be burdened, because photo ID is already required, free state ID
+  cards are available, and religious objectors keep an alternative.
+con_arguments:
+- >-
+  Photo ID is already the law and voter impersonation is essentially nonexistent,
+  so the amendment adds rigidity without any concrete benefit.
+- >-
+  Locking a list into the constitution blocks county-issued veterans IDs, digital
+  military IDs and future technology that could be more secure.
+- >-
+  The amendment protects none of voters' other rights, leaving early voting, free
+  voter IDs and absentee voting open to future cuts.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "TO REQUIRE VOTERS TO PRESENT PHOTO IDENTIFICATION IN ORDER TO VOTE"
+  ballot_question: >-
+    Proposed Constitutional Amendment TO REQUIRE VOTERS TO PRESENT PHOTO
+    IDENTIFICATION IN ORDER TO VOTE Proposed by Joint Resolution of the General
+    Assembly To enact Section 5 of Article V of the Constitution of the State of
+    Ohio A majority yes vote is required for the adoption of Section 5. This
+    proposed amendment would: • Require voters to present an approved form of
+    government-issued photo identification in order to vote. • Allow state law to
+    provide for an alternative method of verifying a voter’s identity for a voter
+    who has a sincere religious objection to being photographed and, therefore, does
+    not possess an approved form of government-issued photo identification. •
+    Require that voters who do not vote in person provide an approved form of
+    government-issued photo identification, unless the law authorizes those persons
+    to vote by providing a signature and at least one other specified unique
+    identifier. • Define approved forms of government-issued photo identification as
+    an unexpired Ohio driver license or state identification card; a United States
+    passport or passport card; or a United States military identification card, Ohio
+    National Guard identification card, or United States Department of Veterans
+    Affairs identification card. If approved, the amendment shall take effect
+    immediately. A "YES" vote means approval of the amendment. A "NO" vote means
+    disapproval of the amendment. SHALL THE AMENDMENT BE APPROVED?
+  summary: >-
+    Issue 3 asks Ohio voters to consider an amendment to the Constitution of the
+    State of Ohio that was proposed by a three-fifths supermajority of the Ohio
+    General Assembly. If approved, the proposed amendment would require Ohio voters
+    to present a government-issued photo identification in order to vote. To vote in
+    person, voters would be required to present one of the specific types of
+    government-issued photo identification listed. In-person voters who do not
+    possess photo identification because of a sincere religious objection to being
+    photographed would be permitted to provide an alternative verification of their
+    identity, as provided by Ohio law. To vote by another method under Ohio law, such
+    as absentee voting by mail, voters would be required to do one of the following:
+    (1) provide specific types of government-issued photo identification, or (2) if
+    authorized by Ohio law, present a signature and at least one other unique
+    identifier authorized for voting purposes.
+  fiscal_note: >-
+    If the General Assembly adopts this joint resolution, the Secretary of State
+    will incur ballot advertising costs related to placing the proposed changes to
+    the Ohio Constitution on the statewide ballot for the November 3, 2026 general
+    election. These costs will be paid from the Statewide Ballot Advertising Fund
+    (Fund 5FH0). The actual advertising cost for placing the proposed constitutional
+    amendment on the statewide ballot depends on the length of the ballot measure,
+    explanations, and arguments for and against, all of which must be included in
+    printed advertising. In FY 2025, the SOS paid approximately $405,000 in
+    statewide ballot advertising costs for State Issue 1, which appeared on the
+    November 5, 2024 ballot and nearly $358,000 for State Issue 2, which appeared on
+    the May 6, 2025 ballot.
+  arguments_for:
+  - >-
+    Vote YES on Issue 3 Protect Our Elections, Fight Voter Fraud A YES vote on Issue
+    3 protects Ohio’s elections by placing photo ID requirements for voters into
+    Ohio’s Constitution, safeguarding Ohio’s voters from imposters seeking to steal
+    their vote. Requiring a photo ID helps verify a voter’s identity and ensures that
+    only legal votes are counted. This commonsense requirement will protect Ohio’s
+    elections and is the standard to obtain a job, rent an apartment, board a plane,
+    or drive a car. Fighting Fraud: Photo ID checks are a commonsense method to
+    verify identity and detect fraudsters, keeping them from violating a voter’s
+    most-fundamental right—the right to vote.
+  - >-
+    Faith in Fair Elections: Issue 3 not only helps prevent fraud, but also improves
+    people’s faith and confidence in our elections by adding broadly supported
+    requirements to our Constitution. Requiring photo ID to vote is backed by a
+    landslide of voters nationally and in Ohio, repeatedly polling with over 80%
+    support. Safeguarding the Future: States without constitutional voter photo ID
+    requirements have recently repealed photo ID laws. Election laws should not
+    change dramatically every few years based on shifting political majorities, and
+    a constitutional protection provides stability, reliability, and trust in the
+    system.
+  - >-
+    Commonsense Compliance: Issue 3 will not burden Ohio’s voters because photo ID is
+    currently in state law and free state ID cards are available to voting-age
+    residents. Issue 3 also continues to provide alternative methods of compliance to
+    voters who have sincere religious objections. Photo ID is a proven method to
+    protect Ohio’s elections and improve voter confidence. If you can show an ID to
+    drive a car, you can show an ID to decide the future of our state and our
+    country. Protect Our Elections, Fight Fraud, Vote YES on Issue 3.
+  arguments_against:
+  - >-
+    Vote NO on Issue 3 - A Blatant Political Attack on Your Right to Vote Unneeded
+    and Unpopular Issue 3 seeks to scare Ohioans into not trusting our election
+    system to boost weak political candidates. Photo Identification is already the
+    law and this amendment locks in voter burden with no voter protections. Groups
+    from across the political spectrum from gun rights groups, labor unions, and
+    Ohioans across the state opposed Issue 3 for failing to provide any concrete
+    benefit. Vote No because Issue 3 tries to address an issue that does not exist.
+    Voter impersonation is essentially nonexistent! Ohio’s elections are safe and
+    secure.
+  - >-
+    Fails to Protect Your Right to Vote Issue 3 fails to provide any safety measures
+    for our elections while leaving many of our voting rights, such as the right to
+    vote early and the right to free voter IDs, open to attacks by extremists. Issue
+    3 leaves any form of voting other than in-person open to being revoked or
+    restricted in the future. Vote No because Issue 3 provides no protection for your
+    ability to vote absentee, including for servicemembers overseas, students,
+    working parents, and seniors.
+  - >-
+    Bans Innovation Constitutional amendments remove flexibility exactly where
+    flexibility is needed. Issue 3 blocks county issued veterans IDs and digital
+    military IDs currently in use. Today in Ohio you can use your digital wallet to
+    fly but not to vote. This amendment locks out future technology that will be both
+    more secure and more available. Vote No because Issue 3 is nothing more than a
+    partisan power grab by out-of-state elites who want to rig Ohio’s elections. Vote
+    NO on Issue 3
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 22
+    no: 9
+    by_party: "Republicans 22-1, Democrats 0-8"
+  - chamber: House
+    yes: 62
+    no: 30
+    by_party: "Republicans 62-0, Democrats 0-30"
+  supporters:
+  - "Official argument committee in favor (Reps. Adam Bird and Heidi Workman, Sens. Theresa Gavarone and Jane Timken)"
+  opponents:
+  - "Official argument committee against (Sen. Bill DeMora, Reps. Desiree Tims and Terrence Upchurch)"
+
+packet_provenance:
+- what: ballot title and ballot language as certified by the Ohio Ballot Board (printed in full; the two answer boxes are omitted)
+  source: "Ohio Secretary of State, Certified Ballot Language, Proposed Constitutional Amendment (Issue 3), certified 2026-08-03"
+  url: "https://web.archive.org/web/20261031051344/https://www.ohiosos.gov/assets/certified-ballot-language-08-03-2026.pdf"
+  date: "2026-10-31"
+- what: summary (the Ballot Board's "Explanation of Issue 3", verbatim and complete), the full text of Substitute S.J.R. 10 (136th General Assembly), and the arguments as certified for publication, with the Secretary of State's certification dated 2026-08-03
+  source: "Ohio Secretary of State, Proposed Amendment to the Ohio Constitution, Issue 3 (November 3, 2026 statewide issue report)"
+  url: "https://web.archive.org/web/20261031094934/https://www.ohiosos.gov/assets/2026-11-statewide-issue-3-report.pdf"
+  date: "2026-10-31"
+- what: argument for (printed in full in three consecutive excerpts of at most 120 words each; the "***" separators, bullet marks and the preparers' line are omitted; the preparers are Reps. Adam Bird and Heidi Workman and Sens. Theresa Gavarone and Jane Timken)
+  source: "Ohio Secretary of State, Argument in Support of Issue 3"
+  url: "https://web.archive.org/web/20261021122357/https://www.ohiosos.gov/assets/issue-3-argument-in-for.pdf"
+  date: "2026-10-21"
+- what: argument against (printed in full in three consecutive excerpts of at most 120 words each; the preparers' line is omitted; prepared by Sen. Bill DeMora and Reps. Desiree Tims and Terrence Upchurch)
+  source: "Ohio Secretary of State, Argument Against Issue 3"
+  url: "https://web.archive.org/web/20261020045752/https://www.ohiosos.gov/assets/issue-3-argument-against.pdf"
+  date: "2026-10-20"
+- what: fiscal note (LSC Final Fiscal Note & Local Impact Statement on S.J.R. 10, dated 2026-06-11; the Highlights bullet and the last paragraph of the Detailed Analysis, verbatim; omitted are the middle paragraphs describing the resolution and the ballot advertising fund's financing)
+  source: "Ohio Legislative Service Commission, S.J.R. 10 Final Fiscal Note & Local Impact Statement (136th General Assembly)"
+  url: "https://web.archive.org/web/20260808221121/https://www.legislature.ohio.gov/download?key=28678"
+  date: "2026-08-08"
+- what: legislative vote (Senate adopted S.J.R. 10 22-9 on 2026-06-03; House adopted it unchanged 62-30 on 2026-06-10); the roll calls list each member with party, tallied here - in the Senate all 22 yeas were Republicans and the 9 nays were 8 Democrats and 1 Republican; in the House all 62 yeas were Republicans and all 30 nays Democrats
+  source: "Ohio General Assembly, Senate Joint Resolution 10 votes (136th General Assembly)"
+  url: "https://web.archive.org/web/20260710200423/https://www.legislature.ohio.gov/legislation/136/sjr10/votes"
+  date: "2026-07-10"
+- what: supporters and opponents (the legislators who prepared the official arguments, appointed under Ohio Const. art. XVI, sec. 1); no state party, governor or statewide group statement was found in the sources consulted
+  source: "Ohio Secretary of State, Proposed Amendment to the Ohio Constitution, Issue 3 report"
+  url: "https://web.archive.org/web/20261031094934/https://www.ohiosos.gov/assets/2026-11-statewide-issue-3-report.pdf"
+  date: "2026-10-31"
+- what: pass threshold (art. XVI, sec. 1 - a majority of the electors voting on the amendment; the ballot language also states "A majority yes vote is required for the adoption of Section 5.")
+  source: "Ohio Laws and Administrative Rules, Ohio Constitution Article XVI, Section 1"
+  url: "https://web.archive.org/web/20260604115707/https://codes.ohio.gov/ohio-constitution/section-16.1"
+  date: "2026-06-04"
+
+provenance:
+- what: framing and briefing (proposed Article V, sec. 5; current statutory ID rules for in-person, provisional and mail voting; no change to current law but limits on future changes)
+  source: "Ohio Legislative Service Commission, S.J.R. 10 Resolution Analysis, As Adopted by the Senate (2026-06-08)"
+  url: "https://web.archive.org/web/20260808231519/https://www.legislature.ohio.gov/download?key=28697"
+  date: "2026-08-08"
+- what: cost (ballot advertising costs of about $358,000 and $405,000 for recent statewide issues)
+  source: "Ohio Legislative Service Commission, S.J.R. 10 Final Fiscal Note"
+  url: "https://web.archive.org/web/20260808221121/https://www.legislature.ohio.gov/download?key=28678"
+  date: "2026-08-08"
+- what: supporters' and opponents' arguments (official arguments for and against)
+  source: "Ohio Secretary of State, Issue 3 report (ballot language, explanation, arguments and full text)"
+  url: "https://web.archive.org/web/20261031094934/https://www.ohiosos.gov/assets/2026-11-statewide-issue-3-report.pdf"
+  date: "2026-10-31"

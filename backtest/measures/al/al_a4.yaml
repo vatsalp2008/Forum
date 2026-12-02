@@ -1,0 +1,173 @@
+measure_id: al_a4
+title: "Alabama Statewide Amendment 4 — Weekly Star-Spangled Banner in public schools"
+year: 2026
+state: AL
+designation: "Statewide Amendment 4"
+election_date: "2026-11-03"
+topic: education
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the qualified electors voting on the amendment"
+  share: 50
+  source: "Ala. Const. (2022) art. XVIII, secs. 284 and 285; Act 2026-424, sec. 4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Alabama is considering a policy that would amend the state constitution to
+  require every local school board to adopt a policy under which each public
+  K-12 school broadcasts the first stanza of the Star-Spangled Banner at least
+  once a week during school hours, or instead arranges a live performance of
+  it by a school band, choir or singer. Should the policy be enacted?
+briefing: >-
+  The state constitution does not now require public schools to play the
+  national anthem. The proposal would require each local board of education to
+  adopt a policy requiring every public K-12 school under its jurisdiction to
+  broadcast the first stanza of the Star-Spangled Banner during school hours at
+  least once a week, using a recording archived by the Library of Congress and
+  available on its website. As an alternative, a board could allow the first
+  stanza to be performed during school hours, from original sheet music
+  archived by the Library of Congress, by a school-sanctioned band, choral
+  program, vocal group or vocalist. The measure does not require students to
+  sing or take part. Its legislative findings recount how the song was written
+  after the British bombardment of Fort McHenry and say students should be
+  exposed to its history and inspiration. The official explanation lists no
+  costs or taxes, and the requirement would take effect once ratified. The
+  sponsor had introduced similar legislation six times before. Supporters say a
+  weekly anthem would build patriotism, teach students the song's history and
+  help mark the nation's 250th anniversary. Opponents say a weekly song
+  requirement does not belong in the state constitution, which they note is
+  already the nation's longest, and some critics object that the state would
+  require the anthem while discouraging fuller lessons on the history of Black
+  Alabamians.
+briefing_sources:
+- The official plain-language ballot statement prepared by the state's nonpartisan ballot commission, with the ballot question
+- The legislative act proposing the amendment, including its findings
+- Nonpartisan news reports on the legislative debate and pre-election explainers
+pro_arguments:
+- >-
+  Hearing the anthem every week would build patriotism and expose students to
+  the history and inspiration behind it, as the measure's findings state.
+- >-
+  The requirement would help schools mark the nation's 250th anniversary by
+  making sure every student regularly hears the national anthem.
+- >-
+  Schools would keep flexibility: they could play an archived recording or let
+  a school band, choir or vocalist perform, and no student would have to sing.
+con_arguments:
+- >-
+  Alabama's constitution is already the longest in the nation, and a weekly
+  song requirement is a routine school matter that does not belong in it.
+- >-
+  Fixing the requirement in the constitution means any future adjustment,
+  however minor, would need another statewide vote rather than a simple policy
+  change.
+- >-
+  Some critics object that the state would mandate the anthem while
+  discouraging fuller lessons on the history of Black Alabamians, including the
+  song's lesser-known verses.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Proposing an amendment to the Constitution of Alabama of 2022, to require
+    local boards of education to adopt policies requiring each public K-12
+    school to broadcast or sanction the performance of the first stanza of The
+    Star-Spangled Banner at least once per week during school hours. (Proposed
+    by Act 2026-424)
+  summary: >-
+    Currently, the Alabama Constitution does not require local boards of
+    education to adopt policies requiring each public K-12 school to broadcast
+    or allow the performance of the first stanza of The Star-Spangled Banner
+    during school hours. If approved, this amendment would require each local
+    board of education to adopt a policy requiring each public K-12 school to
+    broadcast the first stanza of The Star-Spangled Banner at least once each
+    week during school hours. A local board of education could instead allow the
+    first stanza of The Star-Spangled Banner to be performed during school hours
+    by a school-approved band, choir, vocal group, or vocalist using the version
+    archived by the Library of Congress. If the majority of voters vote “yes” on
+    Amendment 4, the Alabama Constitution will be changed. If the majority of
+    voters vote “no” on Amendment 4, the Alabama Constitution will not be
+    changed. There are no costs or taxes associated with Amendment 4. The
+    Constitutional authority for passage of Amendment 4 is set forth in
+    accordance with Sections 284 and 285 of the Constitution of Alabama of 2022,
+    and the election laws of the State of Alabama.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 22
+    no: 5
+    by_party: null
+  - chamber: House
+    yes: 75
+    no: 27
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question as printed on the ballot face under the heading "STATEWIDE AMENDMENT 4" (Alabama prints no separate ballot title)
+  source: "Alabama Secretary of State, November 3, 2026 general election sample ballot, Autauga County"
+  url: "https://web.archive.org/web/20261016052400/https://www.sos.alabama.gov/sites/default/files/sample-ballots/2026/gen/Autauga-Sample.pdf"
+  date: "2026-10-16"
+- what: official summary - the Fair Ballot Commission's plain-language summary, part (4) of its ballot statement, given in full; the statement also confirms the ballot text, Act No. 2026-424 (Senate Bill 5, 2026 Regular Session) and that there is no implementing legislation
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 4 (Ala. Code sec. 17-6-81), posted by the Secretary of State"
+  url: "https://web.archive.org/web/20261101164711/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-4.pdf"
+  date: "2026-11-01"
+- what: official arguments - none; Alabama's official voter materials are the Fair Ballot Commission ballot statements, which carry no arguments for or against
+  source: "Alabama Secretary of State, Statewide Ballot Measures page (Fair Ballot Commission ballot statements)"
+  url: "https://web.archive.org/web/20261101164711/https://www.sos.alabama.gov/alabama-votes/voter/ballot-measures/statewide"
+  date: "2026-11-01"
+- what: fiscal note - none retrieved; none of the 255 archived Legislative Services Agency fiscal-note files for the 2026 Regular Session is for SB 5, and ALISON lists a bill's fiscal notes only through its interactive data service, which could not be used; the Fair Ballot Commission statement says there are no costs or taxes associated with the amendment
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 4"
+  url: "https://web.archive.org/web/20261101164711/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-4.pdf"
+  date: "2026-11-01"
+- what: legislative vote - Senate passage without amendment on 03-Mar-26, 22-5, as reported by a contemporary news account (an amendment offered on the floor was rejected 6-17 before passage); SB 5 has no engrossed copy carrying the Secretary's tally, and the roll call (Roll Call 692) appears in the record only in ALISON's interactive roll-call viewer, which could not be used under the fetch-only rule; no party breakdown
+  source: "Alabama Reflector, Alabama Senate-passed bill would require weekly national anthem broadcasts in schools (2026-03-04)"
+  url: "https://web.archive.org/web/20260717022839/https://alabamareflector.com/2026/03/04/alabama-senate-passed-bill-would-require-weekly-national-anthem-broadcasts/"
+  date: "2026-07-17"
+- what: legislative vote - Senate roll call number for the 03-Mar-26 passage (Roll Call 692)
+  source: "Alabama Senate, Bill Status Report of Selected Day's Action, March 3, 2026"
+  url: "https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/S-Activity-18.pdf"
+  date: "2026-03-03"
+- what: legislative vote - House passage without amendment on 09-Apr-26, 75-27, as reported by a pre-election explainer, which also gives the Senate vote as 22-5; the House tally (Roll Call 1353) appears in the record only in ALISON's interactive roll-call viewer; no party breakdown
+  source: "Alabama Reflector, Alabamians to vote on four statewide constitutional amendments in November (2026-08-05)"
+  url: "https://web.archive.org/web/20260806224905/https://alabamareflector.com/2026/08/05/alabamians-to-vote-on-four-statewide-constitutional-amendments-in-november/"
+  date: "2026-08-06"
+- what: legislative vote - House roll call number for the 09-Apr-26 passage (Roll Call 1353)
+  source: "Alabama House of Representatives, Bill Status Report of Selected Day's Action, April 9, 2026"
+  url: "https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/H-Activity-30.pdf"
+  date: "2026-04-09"
+- what: pass threshold (art. XVIII, secs. 284 and 285; the act's sec. 4 repeats that it becomes valid when a majority of the qualified electors voting on it are in favor)
+  source: "Legislative Services Agency, Constitution of Alabama of 2022, statewide provisions"
+  url: "https://web.archive.org/web/20260907155728/https://alison.legislature.state.al.us/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf"
+  date: "2026-09-07"
+
+provenance:
+- what: framing and briefing (text of the proposed amendment and its legislative findings; SB 5 passed both chambers without amendment, so the introduced text is the final text)
+  source: "Alabama Legislature (ALISON), SB 5 as introduced, 2026 Regular Session"
+  url: "https://web.archive.org/web/20251210110452/https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB5-int.pdf"
+  date: "2025-12-10"
+- what: official plain-language explanation and cost statement
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 4"
+  url: "https://web.archive.org/web/20261101164711/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-4.pdf"
+  date: "2026-11-01"
+- what: sponsor's argument (250th anniversary), objection that the constitution is too long for the requirement, and a senator's criticism about the anthem and the history of Black Alabamians
+  source: "Alabama Reflector, Alabama Senate-passed bill would require weekly national anthem broadcasts in schools (2026-03-04)"
+  url: "https://web.archive.org/web/20260717022839/https://alabamareflector.com/2026/03/04/alabama-senate-passed-bill-would-require-weekly-national-anthem-broadcasts/"
+  date: "2026-07-17"
+- what: recording or live performance options; seventh time the sponsor introduced the legislation
+  source: "Alabama Daily News, Three school-related amendments on Alabama's November ballot: What they would do (2026-10-19)"
+  url: "https://web.archive.org/web/20261028155653/https://aldailynews.com/three-school-related-amendments-on-alabamas-november-ballot-what-they-would-do/"
+  date: "2026-10-28"
+- what: a constitutional scholar's view that the measure does not require students to participate
+  source: "Alabama Reflector explainer, 2026-10-12"
+  url: "https://web.archive.org/web/20261024030746/https://alabamareflector.com/2026/10/12/alabama-voters-to-consider-pledge-of-allegiance-national-anthem-school-prayer/"
+  date: "2026-10-24"

@@ -1,0 +1,159 @@
+measure_id: ma_q1
+title: "Massachusetts Question 1 — Public records law for the Legislature and Governor's Office"
+year: 2026
+state: MA
+designation: "Question 1"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "majority of votes on the question, with yes votes equal to at least 30% of all ballots cast in the election"
+  share: 50
+  source: "Mass. Const. amend. art. LXXXI, sec. 2 (superseding amend. art. XLVIII, The Initiative, pt. V, sec. 1)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would make most records held by the state
+  legislature and the governor's office subject to the state public records law, which
+  already covers executive agencies, cities and towns. It would exempt documents about
+  developing policy and communications between legislators and constituents seeking help
+  with government benefits, services or agencies. Should the policy be enacted?
+briefing: >-
+  The state public records law lets anyone request records from executive agencies,
+  cities and towns, but it does not currently cover the legislature or the governor's
+  office. The proposal would bring both under the law, so most of their records would
+  become available on request unless an exemption applies. It would add two exemptions:
+  one for communications, memoranda and drafts relating to the development of policy
+  positions of legislators or the governor, and one for communications between
+  legislators and constituents that reasonably relate to a constituent's request for
+  help obtaining government benefits or services or dealing with a state or federal
+  agency. The state's finance office found no discernible material fiscal consequences
+  for state or municipal finances. If enacted, the law would take effect on the first of
+  January after the vote, about two months later. Supporters say the state is among the
+  least transparent in the nation and that the legislature and governor's office should
+  follow the same records law as every city, town and agency. Opponents say the
+  exemptions are poorly defined, leaving most constituent letters open to disclosure and
+  chilling policy discussions, and that the change raises separation-of-powers
+  questions.
+briefing_sources:
+- "The official voter guide's summary, statement of fiscal consequences and arguments for and against"
+- "The legislative committee's majority and minority reports printed in the official voter guide"
+- "The full text of the proposed law, including its effective date"
+pro_arguments:
+- >-
+  Every state agency, city and town already has to follow the public records law;
+  applying it to lawmakers and the governor's office simply holds them to the same
+  standard.
+- >-
+  Massachusetts is one of only two states where both the legislature and the governor's
+  office claim a blanket exemption, and good-government groups rank it among the least
+  transparent states.
+- >-
+  The change protects the privacy of constituents seeking help, and the state's finance
+  office found it would have no material cost to taxpayers.
+con_arguments:
+- >-
+  Because the policy exemption lasts only while a policy is being developed, it could
+  chill candid communication among lawmakers and raise speech and debate concerns.
+- >-
+  Constituent letters and emails that are not about benefits or agency help, such as
+  personal political views or complaints, could become public and deter people from
+  contacting officials.
+- >-
+  Having an executive-branch officer enforce records requests against the legislature
+  may violate the separation of powers, and compliance could require new staff and
+  systems.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints only the header and question below; the guide's heading is not printed
+  ballot_question: |-
+    QUESTION 1 - LAW PROPOSED BY INITIATIVE PETITION
+    Do you approve of a law summarized below, on which no vote was taken by the Senate or the House of Representatives before May 6, 2026?
+    SUMMARY
+    This proposed law would make most records held by the Legislature and the Office of the Governor public records under the Massachusetts Public Records Law. This proposed law would exempt documents related to the development of public policy and communications between legislators and their constituents, if those communications are reasonably related to a constituent's request for assistance in obtaining government-provided benefits or services or interacting with a government agency.
+    A YES VOTE would make most records held by the Legislature and the Office of the Governor public records under the Massachusetts Public Records Law.
+    A NO VOTE would make no change to the Massachusetts Public Records Law.
+  summary: >-
+    This proposed law would make most records held by the Legislature and the Office of
+    the Governor public records under the Massachusetts Public Records Law. This
+    proposed law would exempt documents related to the development of public policy and
+    communications between legislators and their constituents, if those communications
+    are reasonably related to a constituent’s request for assistance in obtaining
+    government-provided benefits or services or interacting with a government agency.
+  fiscal_note: >-
+    The proposed law has no discernible material fiscal consequences for state and
+    municipal government finances.
+  arguments_for:
+  - >-
+    Massachusetts deserves open government. Good government groups rank our state the
+    least transparent in the nation. We’re one of only two states where both the
+    Governor’s office and the Legislature claim a blanket exemption from the public
+    records law. Every city, town, and state agency must follow that law, but the
+    politicians on Beacon Hill exempted themselves.
+
+    Question 1 puts the Legislature and the Governor’s office under the same public
+    records law as everyone else. It protects constituent privacy, and the Secretary of
+    Administration and Finance certified that it has no cost to taxpayers.
+
+    You have a right to see what your government is doing with your hard-earned taxpayer
+    dollars. Please vote YES on Question 1.
+  arguments_against:
+  - >-
+    The proposed law includes overly broad and poorly defined exemptions. It would
+    exempt from public disclosure documents related to the development of public policy,
+    but only during policy development. These records would become public once the
+    policy is developed. This limited and temporary exemption will chill open
+    communications by lawmakers, raising significant constitutional concerns,
+    particularly around legislative speech and debate protections.
+
+    The narrow protection for constituent communications creates serious privacy risks.
+    By only exempting correspondence tied to benefits or agency interaction, the law
+    leaves vulnerable to public disclosure all other general constituent communications,
+    such as emails and letters from citizens expressing personal political views,
+    sharing sensitive local grievances, or criticizing lawmakers.
+
+cues:
+  legislative_vote: null   # initiative petition; the guide states no vote was taken by either chamber before May 6, 2026
+  supporters:
+  - "Committee for Transparency and Democracy (author of the official argument in favor, signed by State Auditor Diana DiZoglio)"
+  opponents: []
+
+packet_provenance:
+- what: "ballot question as printed (header, question, summary, and yes/no statements); no separate title is printed"
+  source: "Massachusetts Secretary of the Commonwealth, State Election ballot sample (Where Do I Vote / View My Ballot)"
+  url: "https://web.archive.org/web/20261005045028/https://www.sec.state.ma.us/WhereDoIVoteMa/ShowBallot/ViewMyBallot/BallotOut/ST/207/8/3"
+  date: "2026-10-05"
+- what: "summary (Attorney General; complete), statement of fiscal consequences (Executive Office for Administration and Finance), argument in favor (its third paragraph, two sentences about an earlier ballot question on auditing the Legislature, omitted to fit 120 words; that paragraph rather than the closing one was cut because it reports another question's vote share, which the source rules keep out of the file), and argument against (the closing paragraph and the last sentence of the second paragraph, 'This lack of comprehensive privacy protection ...', omitted for length; compiled by the Secretary's office, in part from the legislative majority report, because \"As of the printing of this book, there was no organized group urging a 'No' vote on Question 1\")"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: the guide names the Committee for Transparency and Democracy as author of the argument in favor, signed by Diana DiZoglio, whom the sample ballot lists as Auditor and a candidate for re-election; it reports no organized No campaign"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "party positions checked: no position on the 2026 ballot questions found on the Massachusetts Democratic Party's home page (this capture), nor among the Massachusetts Republican Party's 2026 pages listed in the Internet Archive's URL index"
+  source: "Massachusetts Democratic Party home page"
+  url: "https://web.archive.org/web/20261027141817/https://www.massdems.org/"
+  date: "2026-10-27"
+- what: "party resolutions checked: the Massachusetts Democratic Party's resolutions page lists no resolution on the 2026 ballot questions"
+  source: "Massachusetts Democratic Party, Resolutions page"
+  url: "https://web.archive.org/web/20260811045124/https://www.massdems.org/resolutions"
+  date: "2026-08-11"
+- what: "governor checked: no ballot-question statement among the pre-election press releases on the governor's re-election campaign news page; the campaign's home and voting pages (captures of the same date) carry none either"
+  source: "Healey-Driscoll campaign, News page"
+  url: "https://web.archive.org/web/20261029064235/https://maurahealey.com/news/"
+  date: "2026-10-29"
+- what: "pass threshold"
+  source: "Massachusetts Legislature, Constitution of the Commonwealth, amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+
+provenance:
+- what: "framing, briefing and both sides' arguments (Attorney General summary, fiscal statement, arguments for and against, legislative committee reports and the full text of the proposed law); effective date: January 1, 2027 (full text, section 5)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"

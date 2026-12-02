@@ -1,0 +1,278 @@
+measure_id: tn_ca3
+title: "Tennessee Constitutional Amendment 3 — Expanded rights for crime victims"
+year: 2026
+state: TN
+designation: "Constitutional Amendment 3"
+election_date: "2026-11-03"
+topic: criminal-justice
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "if the people shall approve and ratify such amendment or amendments by a majority of all the citizens of the State voting for Governor, voting in their favor (Secretary of State: more yes than no votes, and yes votes must exceed half of all votes cast in the governor's race)"
+  share: null                     # counted against all votes cast for governor, so no fixed share of votes on the measure
+  source: "Tenn. Const. art. XI, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Tennessee is considering a policy that would amend the state constitution to
+  replace its list of eight basic rights for crime victims with a list of
+  thirteen, adding rights to fair treatment, to take part in the parole
+  process, to protection from harassment and abuse, to learn the offender's
+  minimum sentence and release date, and to have safety considered before any
+  release, while keeping rights to notice, to be present, to be heard and to
+  restitution. Should the policy be enacted?
+briefing: >-
+  Tennessee's constitution already lists eight basic rights for crime victims:
+  to confer with the prosecution, to be free from intimidation, harassment and
+  abuse, to be present where the defendant may be present, to be heard at
+  critical stages defined by the legislature, to be informed of proceedings
+  and of any release, transfer or escape, to a speedy trial, to restitution,
+  and to be informed of these rights. The proposal would replace that section
+  with thirteen rights. New ones include fair treatment for the victim's
+  safety and dignity, being heard and taking part in parole proceedings,
+  reasonable protection from the accused, learning the offender's minimum
+  sentence and release date, and having the safety of victims, their families
+  and the public considered before parole or other release. Notice, presence
+  and hearing rights would extend to public juvenile delinquency proceedings.
+  The section would not create grounds to vacate a
+  conviction, limit prosecutors or judges, or allow damage claims against the
+  state. Legislative fiscal staff estimated a one-time cost of about $9,400 for
+  counties to publish longer sample ballots. To take effect, the amendment
+  needs more yes than no votes, and its yes votes must exceed half of all votes
+  cast for governor. Supporters say victims deserve enforceable rights equal to
+  those of the accused and convicted. Opponents say it would weaken the
+  presumption of innocence, especially in juvenile cases, and that victims are
+  better served by funding services.
+briefing_sources:
+- The joint resolutions placing the amendment on the ballot, with the ballot question
+- The secretary of state's amendment page, with the attorney general's summary and the ratification rule
+- The state constitution's current victims' rights section
+- The legislature's fiscal note on the resolution
+- The campaign for the amendment's website
+- A civil liberties group's ballot guide and a nonpartisan news report
+pro_arguments:
+- >-
+  Crime victims deserve rights as clear and enforceable as those guaranteed to
+  people accused or convicted of crimes, and a fuller list in the constitution
+  would make courts and agencies respect them.
+- >-
+  Victims would gain new protections, including fair treatment, a voice in
+  parole decisions, protection from harassment, and notice of an offender's
+  minimum sentence and release date.
+- >-
+  Requiring that the safety of victims, their families and the public be
+  considered before any parole or release would help prevent further harm,
+  while leaving prosecutors' and judges' powers intact.
+con_arguments:
+- >-
+  The constitution already gives victims rights to information, to attend
+  court, to be heard, to restitution and to protection, so rewriting the
+  section adds complexity without a clear need.
+- >-
+  Giving people identified as victims new constitutional rights at every stage
+  of a case can push courts toward treating an accusation as proven, a
+  particular danger in juvenile cases.
+- >-
+  The state could help people harmed by crime more by investing in victim
+  services and making sure they know the rights they already have, rather than
+  changing the constitution.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall Article I, Section 35 of the Constitution of Tennessee be amended by
+    deleting the section in its entirety and substituting the following:
+
+    Section 35. That to preserve and protect the rights of victims of crime to
+    justice and due process throughout the criminal and juvenile justice
+    systems, a victim, as defined by law and which may be expanded by the
+    General Assembly, shall have the following rights, which shall be
+    protected:
+
+    (1) The right to be treated with fairness for the victim's safety and
+    dignity;
+
+    (2) The right, upon request, to reasonable notice of all public criminal
+    proceedings and all public juvenile delinquency proceedings involving the
+    accused;
+
+    (3) The right to be present at all public criminal proceedings and all
+    public juvenile delinquency proceedings involving the accused;
+
+    (4) The right upon request to be heard in any proceeding involving release,
+    plea, sentencing, disposition, and parole, as well as any public proceeding
+    when relevant during which a right of the victim is implicated;
+
+    (5) The right to be heard and informed of all parole procedures, to
+    participate in the parole process, to provide information to the parole
+    authority to be considered before the parole of the offender, and to be
+    notified, upon request, of the parole or other release of the offender;
+
+    (6) The right to be free from harassment, intimidation, and abuse
+    throughout the criminal justice system, including reasonable protection, as
+    defined by the General Assembly, from the accused or any person acting on
+    behalf of the accused;
+
+    (7) The right, upon request, to reasonable notice of any release, transfer,
+    or escape of the accused or convicted person;
+
+    (8) The right to full and timely restitution from the offender;
+
+    (9) The right to a speedy trial or disposition and a prompt and final
+    conclusion of the case after the conviction or sentence;
+
+    (10) The right to be informed of the minimum sentence the offender will
+    serve in custody and the scheduled release date;
+
+    (11) The right to have the safety of the victim, the victim's family, and
+    the general public considered before any parole or other post-judgment
+    release decision is made;
+
+    (12) The right, upon request, to confer with the prosecution; and
+
+    (13) The right to be fully informed of all rights afforded to crime
+    victims.
+
+    A victim may assert the rights enumerated in this section, not as a party,
+    but in the manner further provided by the General Assembly protecting the
+    victim's right to standing. The General Assembly has the authority to enact
+    substantive and procedural laws to further define, implement, preserve, and
+    protect the rights guaranteed to victims by this section. This section must
+    be interpreted to preserve and protect the rights of all persons to due
+    process. This section, or any law enacted under this section, does not
+    create a basis for vacating a conviction. This section does not restrict
+    the powers of the District Attorney General or the inherent authority of
+    the court.
+
+    Other than as provided in the preceding paragraph, this section does not
+    create a cause of action or claim for damages against the state or a
+    political subdivision of the state; an officer, employee, or agent of the
+    state or of any of its political subdivisions; or an officer or employee of
+    the court.
+  summary: >-
+    This amendment changes Article I, section 35 of the Tennessee Constitution
+    by clarifying existing rights for crime victims and adding new rights. The
+    amendment gives victims new rights: to fair treatment; to be informed about
+    and participate in the parole process; to be protected from harassment,
+    intimidation, and abuse; to be informed of the minimum sentence the
+    convicted criminal will serve, as well as their scheduled release date; and
+    to have their safety, their family’s safety, and the public’s safety taken
+    into account before any decision is made to release the convicted criminal.
+    The amendment also maintains or clarifies victims’ existing rights: to be
+    informed about legal proceedings involving the accused or convicted
+    criminal; to be present at public criminal proceedings; to be informed of
+    any release, transfer, or escape of the accused or convicted criminal; to
+    talk to prosecutors; to make statements about conviction, sentencing, or
+    release of the accused person; to a speedy resolution of the case; to
+    restitution from the convicted criminal; and to be informed of their
+    rights. The amendment does not restrict the powers of prosecutors or courts
+    and does not create a cause of action or claim for damages against the
+    State of Tennessee.
+  fiscal_note: >-
+    LOCAL GOVERNMENT EXPENDITURES Mandatory FY26-27 $9,400
+
+    Pursuant to Tenn. Code Ann. § 2-5-211(b), at least five days before the
+    beginning of early voting, the county election commission shall either
+    publish a sample ballot in a newspaper of general circulation or mail the
+    sample ballot to every active registered voter. The requirement to add this
+    constitutional amendment to the 2026 general election ballot will increase
+    the size of the sample ballot to be published and subsequently increase
+    printing costs. The one-time increase in local expenditures in FY26-27 for
+    publishing costs is estimated to be $9,400, based upon the cost of recent
+    publications incurred by the Secretary of State.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: "House (first adoption, 113th General Assembly)"
+    yes: 92
+    no: 0
+    by_party: null
+  - chamber: "Senate (first adoption, 113th General Assembly)"
+    yes: 27
+    no: 3
+    by_party: null
+  - chamber: "Senate (second adoption by two-thirds, 114th General Assembly)"
+    yes: 27
+    no: 5
+    by_party: null
+  - chamber: "House (second adoption by two-thirds, 114th General Assembly)"
+    yes: 93
+    no: 0
+    by_party: null
+  supporters:
+  - "Marsy's Law for Tennessee (campaign for the amendment)"
+  opponents:
+  - "ACLU of Tennessee"
+
+packet_provenance:
+- what: "ballot question (Constitutional Amendment #3, as proposed by House Joint Resolution No. 94 (113th) and Senate Joint Resolution 9 (114th)), the Attorney General's summary, and the Secretary of State's explanation of the two conditions for adoption"
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments (2026 Amendments)"
+  url: "https://web.archive.org/web/20261101171814/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-11-01"
+- what: "ballot question cross-check (SJR 9, 114th General Assembly: the substituted art. I, sec. 35; submission at the November general election in which a governor is chosen)"
+  source: "Tennessee General Assembly, Senate Joint Resolution 9 (114th General Assembly)"
+  url: "https://web.archive.org/web/20261010033057/https://capitol.tn.gov/Bills/114/Bill/SJR0009.pdf"
+  date: "2026-10-10"
+- what: "fiscal note (Fiscal Review Committee, SJR 9, January 16, 2025): the fiscal impact table row and three of the five assumptions, verbatim; the table's note quoting art. II, sec. 24 and the first two assumptions (amendment procedure, first passage) are omitted. The first-passage resolution, HJR 94 (113th), carried the fiscal summary NOT SIGNIFICANT"
+  source: "Tennessee General Assembly, Fiscal Review Committee, Fiscal Note on SJR 9"
+  url: "https://web.archive.org/web/20260513081006/https://capitol.tn.gov/Bills/114/Fiscal/SJR0009.pdf"
+  date: "2026-05-13"
+- what: "official arguments - none; the Secretary of State's page prints only the Attorney General's summary and the question, and Tennessee publishes no official arguments"
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments"
+  url: "https://web.archive.org/web/20261101171814/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-11-01"
+- what: "legislative vote, first adoption by majority (HJR 94, 113th General Assembly): House adopted as amended 4/21/2023, ayes 92, noes 0, present and not voting 1; Senate concurred 2/22/2024, ayes 27, noes 3, present and not voting 3. The record lists members by name with no party breakdown"
+  source: "Tennessee General Assembly, HJR 0094 bill history and floor votes (113th General Assembly)"
+  url: "https://web.archive.org/web/20260513135356/https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HJR0094&ga=113"
+  date: "2026-05-13"
+- what: "legislative vote, second adoption by two-thirds (SJR 9, 114th General Assembly): Senate adopted as amended 3/3/2025, ayes 27, noes 5; House concurred 4/21/2025, ayes 93, noes 0. The record lists members by name with no party breakdown"
+  source: "Tennessee General Assembly, SJR 0009 bill history and floor votes (114th General Assembly)"
+  url: "https://web.archive.org/web/20261031072007/https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SJR0009&ga=114"
+  date: "2026-10-31"
+- what: "supporter (the campaign's website: 'Vote Yes on Amendment 3'; 'PAID FOR BY MARSY'S LAW FOR TENNESSEE, LLC'). The page also shows a campaign video featuring the chief executive of the Tennessee Coalition to End Domestic & Sexual Violence; the coalition itself is not listed because no statement in its own name was found"
+  source: "Marsy's Law for Tennessee, campaign home page"
+  url: "https://web.archive.org/web/20261029045139/https://www.marsyslawfortn.com/"
+  date: "2026-10-29"
+- what: "opponent (ACLU of Tennessee: 'The ACLU of Tennessee opposes Amendment 3'). No governor's statement and no state party statement on this amendment was found in archived pre-election pages"
+  source: "ACLU of Tennessee, What's on the ballot in Tennessee?"
+  url: "https://web.archive.org/web/20261101171825/https://www.aclu-tn.org/news/what-is-on-the-ballot-in-tennessee/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XI, sec. 3, quoted in pass_threshold.rule)"
+  source: "Tennessee Secretary of State, Constitution of the State of Tennessee (2023 compilation)"
+  url: "https://web.archive.org/web/20250416162438/https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf"
+  date: "2025-04-16"
+
+provenance:
+- what: amendment text, the Attorney General's summary, and the ratification rule
+  source: "Tennessee Secretary of State, Proposed Constitutional Amendments"
+  url: "https://web.archive.org/web/20261101171814/https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments"
+  date: "2026-11-01"
+- what: current art. I, sec. 35 (the eight basic rights of crime victims)
+  source: "Tennessee Secretary of State, Constitution of the State of Tennessee (2023 compilation)"
+  url: "https://web.archive.org/web/20250416162438/https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf"
+  date: "2025-04-16"
+- what: the substituted section (thirteen rights, standing, limits on its effect)
+  source: "Tennessee General Assembly, Senate Joint Resolution 9 (114th General Assembly)"
+  url: "https://web.archive.org/web/20261010033057/https://capitol.tn.gov/Bills/114/Bill/SJR0009.pdf"
+  date: "2026-10-10"
+- what: one-time county publishing cost
+  source: "Tennessee General Assembly, Fiscal Review Committee, Fiscal Note on SJR 9"
+  url: "https://web.archive.org/web/20260513081006/https://capitol.tn.gov/Bills/114/Fiscal/SJR0009.pdf"
+  date: "2026-05-13"
+- what: supporters' argument (victims should have the same enforceable rights as the accused and convicted)
+  source: "Marsy's Law for Tennessee, campaign home page"
+  url: "https://web.archive.org/web/20261029045139/https://www.marsyslawfortn.com/"
+  date: "2026-10-29"
+- what: opponents' arguments (existing rights, presumption of innocence, juvenile cases, invest in victim services)
+  source: "ACLU of Tennessee, What's on the ballot in Tennessee? (2026 voter guide)"
+  url: "https://web.archive.org/web/20261101171825/https://www.aclu-tn.org/news/what-is-on-the-ballot-in-tennessee/"
+  date: "2026-11-01"
+- what: description of the rights on the ballot
+  source: "Tennessee Lookout, Voters face three constitutional questions in November election (June 3, 2026)"
+  url: "https://web.archive.org/web/20261021095249/https://tennesseelookout.com/2026/06/03/voters-face-three-constitutional-questions-in-november-election/"
+  date: "2026-10-21"

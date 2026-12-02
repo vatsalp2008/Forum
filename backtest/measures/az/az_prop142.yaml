@@ -1,0 +1,341 @@
+measure_id: az_prop142
+title: "Arizona Proposition 142 — Expanded ban on race-based preferences, compelled DEI statements and related offices"
+year: 2026
+state: AZ
+designation: "Proposition 142"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the qualified electors voting thereon); the sixty percent rule in the same section applies only to amendments that approve a tax"
+  share: 50
+  source: "Ariz. Const. art. XXI, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arizona is considering a policy that would amend the state constitution's ban
+  on race- and sex-based preferential treatment by public bodies so that they
+  also could not require applicants, employees, students or contractors to affirm
+  support for race- or ethnicity-based preferences, could not spend public money
+  on public-education offices that promote such preferences, and could not
+  discipline people differently by race, while narrowing an existing exception
+  for actions needed to keep federal funding. Should the policy be enacted?
+briefing: >-
+  The state constitution already bars the state and its cities, counties, school
+  districts, universities and colleges from granting preferential treatment to
+  or discriminating against anyone based on race, sex, color, ethnicity or
+  national origin in public employment, education and contracting, but allows
+  actions needed to keep federal funding. The
+  proposal would limit that exception to outreach, advertising and communication
+  that do not change how anyone is evaluated. It would bar public bodies from
+  requiring or asking applicants, employees, students or contractors, as a
+  condition of admission, hiring or other opportunities, to state support for
+  race-based diversity, equity and inclusion concepts beyond equal protection of
+  the laws, to confess race-based privilege or discuss their race, or to complete
+  training promoting those ideas; from spending money they control on
+  public-education offices, programs or trainings designed with reference to
+  race, ethnicity, intersectionality, gender identity or sexual orientation; and
+  from race-based discipline. Course instruction, research, student groups,
+  licensed health services, tribal-membership programs and teaching about
+  slavery, the Holocaust and similar history would be exempt, and the
+  legislature could add further prohibited concepts. It would take effect on the
+  governor's proclamation. No official cost estimate was published. Supporters
+  say it
+  guarantees equal treatment regardless of race and stops taxpayer-funded
+  programs that pressure people to adopt views on race. Opponents say
+  discrimination is already banned and that the broad, vague wording would chill
+  lawful programs, speech and teaching and invite costly litigation.
+briefing_sources:
+- The legislative resolution proposing the amendment, with the current and proposed constitutional text
+- The nonpartisan legislative staff analysis and the ballot's descriptive title and yes and no statements, printed in the state's official election guide
+- Arguments for and against printed in the official election guide
+pro_arguments:
+- >-
+  Everyone should be judged as an individual on merit and character; the
+  amendment makes equal treatment regardless of race the unconditional rule in
+  public schools, universities, agencies and government contracting.
+- >-
+  The current constitutional ban carries an exception that lets race-based
+  preferences operate whenever federal programs call for them; narrowing it
+  protects the state from shifting federal policy.
+- >-
+  Taxpayer and tuition money should not fund offices and trainings that pressure
+  students and employees to affirm particular views on race as a condition of
+  admission, hiring, promotion or graduation.
+con_arguments:
+- >-
+  The constitution already prohibits preferential treatment and discrimination,
+  so the amendment adds lengthy, vague wording that would breed confusion,
+  disputes and significant public and private costs.
+- >-
+  Its broad limits on race-related programs, training and outreach would chill
+  lawful efforts to support students, recruit diverse applicants, conduct
+  research and teach honestly, and raise free-speech concerns.
+- >-
+  It lets the legislature add further prohibited concepts and practices without
+  returning to voters, inviting ongoing political fights and costly litigation
+  over what public institutions may teach or fund.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    PROPOSITION 142
+
+    PROPOSED AMENDMENT TO THE CONSTITUTION BY THE LEGISLATURE RELATING TO THE
+    PROHIBITION OF PREFERENTIAL TREATMENT AND DISCRIMINATION
+
+    OFFICIAL TITLE
+
+    AMENDING ARTICLE II, SECTION 36, CONSTITUTION OF ARIZONA.
+  ballot_question: >-
+    DESCRIPTIVE TITLE
+
+    ADDS FURTHER DETAILS TO THE CONSTITUTIONAL PROHIBITION AGAINST PREFERENTIAL
+    TREATMENT OR DISCRIMINATION BY THE STATE BASED ON RACE, ETHNICITY, OR OTHER
+    CLASSES.
+
+    A “yes” vote shall have the effect of amending the Arizona Constitution’s
+    current prohibition against preferential treatment or discrimination by the
+    state based on race, ethnicity, or other classes, to specifically prohibit: (1)
+    compelling individuals to support preferential treatment or discrimination
+    based on race or ethnicity as a condition of education, employment, or contract
+    opportunities; (2) spending public money on positions in public education
+    responsible for promoting preferential treatment or discrimination based on
+    race or ethnicity; and (3) implementing disciplinary practices that treat
+    students or employees differently based on race or ethnicity. Prohibited
+    conduct includes requiring or asking an applicant, employee, student, or
+    contractor to provide a statement in support of race-based diversity, equity,
+    and inclusion beyond upholding the federal Equal Protection Clause or asking
+    such a person to discuss the person’s race or ethnicity or experience with
+    others’ race or ethnicity. The amendment contains certain exceptions for health
+    services, legal, and other reasons.
+
+    A “no” vote shall have the effect of maintaining the current prohibition in the
+    Arizona Constitution against preferential treatment or discrimination by the
+    state based on race, ethnicity, or other classes.
+  summary: >-
+    Proposition 142 would amend the Arizona Constitution to provide that this state
+    and cities, towns, counties, public universities, community colleges, school
+    districts and any other political subdivisions:
+
+    1. Are prohibited from granting preferential treatment to or discriminating
+    against individuals or groups based on race, sex, color, ethnicity or national
+    origin in public employment, education or contracting, even if a part of a
+    federal program.
+
+    2. Are prohibited from requiring applicants, employees, students or contractors
+    to endorse or support giving preferential treatment to or discriminating
+    against individuals based on race or ethnicity as a condition of admission,
+    graduation, hiring, promotion, certification, contracting or other employment
+    or scholarship opportunities.
+
+    3. Are prohibited from spending public monies to operate or contract for any
+    office or position at a public educational institution that is responsible for
+    promoting preferential treatment toward or discrimination against individuals
+    or groups based on race or ethnicity, including prohibiting the use of public
+    monies to influence the composition of the faculty and student body or for
+    trainings, programs, activities and policies designed or implemented with
+    reference to race, ethnicity, intersectionality, gender identity or sexual
+    orientation, except as otherwise provided in the proposition.
+
+    4. Are prohibited from implementing any disciplinary policy or practice that
+    treats students or employees differently on the basis of race or ethnicity.
+
+    Proposition 142 would provide for specified exceptions to these prohibitions.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Most Arizonans believe that all people should be treated equally. No matter
+    who is in power in Washington D.C., Arizona’s schools, universities, and state
+    agencies should never treat a student, staffer, or candidate differently under
+    the guise of racial quotas or “diversity, equity, and inclusion” (DEI). This
+    measure ensures that state taxpayer resources are never used to force students
+    or state employees to endorse race-based discrimination or spend time and
+    tuition dollars supporting programming that divides Arizonans by race.
+
+    We’ve seen the pendulum swing back and forth too many times in Washington D.C.
+  - >-
+    Vote YES on Prop 142 to dismantle DEI and support fairness and opportunity for
+    all.
+
+    Diversity, Equity, and Inclusion (DEI) policies have failed Arizonans. Rather
+    than supporting academic freedom, opportunity and debate, they have led to
+    divisive discriminatory practices and preferential treatment of individuals
+    based on characteristics such as race and sex.
+
+    Unfortunately, examples of DEI in Arizona’s public institutions are well
+    documented. Recent reporting highlighted discriminatory practices at publicly
+    funded Arizona State University. The university is now the subject of an
+    active U.S. Department of Justice investigation and an Arizona Supreme Court
+    case.
+
+    Prop 142 is a necessary measure to uphold fairness and opportunity in Arizona
+    state government, schools, and universities.
+  - >-
+    Arizona Women of Action believes every Arizona family and child deserves real
+    opportunity based on merit, hard work, and character — never race.
+
+    A loophole in our state constitution has let federal mandates create
+    race-based preferences in hiring, university admissions, and government
+    contracting. These discriminatory practices divide our state, undermine
+    excellence, and direct precious taxpayer dollars on quotas and DEI programs.
+
+    This measure closes the loophole. It makes equal treatment under the law the
+    unconditional rule for all Arizonans with no federal overrides.
+
+    As economist Thomas Sowell has noted, “The question is not what anyone
+    deserves, but what can be done to help people develop their own potential.”
+    Merit is the foundation of a fair and thriving society.
+  arguments_against:
+  - >-
+    MEAN-SPIRITED AND MISGUIDED, ATTACKS TRUTH AND FAIRNESS
+
+    This blanket ban on every conceivable type of human difference is corrosive
+    and harmful. We urge Arizonans to vote NO.
+
+    Our Republican-run legislature referred Prop 142 to the ballot because it
+    couldn’t pass muster as a bill. It would amend the Arizona Constitution, which
+    means its wording should be careful and precise — it definitely is not.
+    Embedding racism in our state’s foundational document will have serious,
+    wide-ranging consequences, causing grave injustices that would be difficult to
+    reverse.
+
+    Some politicians would have us believe human differences should be hidden, not
+    welcomed or celebrated.
+  - >-
+    The Arizona Constitution in Article 2, Section 36(A), reads, “This state shall
+    not grant preferential treatment to or discriminate against any individual or
+    group on the basis of race, sex, color, ethnicity, or national origin in the
+    operation of public employment, public education or public contracting.”
+
+    Prop 142, the Preferential Treatment Discrimination Act, which claims to ban
+    preferential treatment and discrimination, is therefore, unnecessary. You
+    should vote “No” on this ground alone.
+
+    Prop 142’s lengthy, gobbledygook wording adds nothing to the Constitution’s
+    clear prohibition. To the contrary, it would result in confusion, disputes, and
+    significant public and private costs.
+  - >-
+    Vote NO on HCR 2044
+
+    The League of Women Voters of Arizona opposes discrimination and supports
+    equal opportunity for all people. We believe public institutions should foster
+    environments that are inclusive, accessible, and welcoming to all members of
+    our communities.
+
+    The constitutional measure is unnecessary:Arizona law already prohibits
+    discrimination and preferential treatment based on race, sex, color,
+    ethnicity, and national origin. HCR 2044 goes far beyond those protections by
+    restricting public schools, colleges, universities, and local governments from
+    educational programs, training, outreach activities, and discussions related
+    to race, ethnicity, diversity, inclusion, and equal opportunity.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 31
+    no: 23
+    by_party: "Republicans 31-0, Democrats 0-23"
+  - chamber: Senate
+    yes: 16
+    no: 13
+    by_party: "Republicans 16-0, Democrats 0-13"
+  supporters:
+  - "The Goldwater Institute"
+  - "Heritage Action for America"
+  - "Arizona Women of Action"
+  - "AZ Free Enterprise Club"
+  opponents:
+  - "Civic Engagement Beyond Voting"
+  - "League of Women Voters of Arizona"
+  - "Our Voice, Our Vote"
+  - "ACLU of Arizona"
+  - "Mi Familia Vota"
+  - "Chispa AZ"
+  - "Will of the People"
+  - "Arizonans for Freedom"
+  - "Arizona Center for Women's Advancement"
+
+packet_provenance:
+- what: >-
+    ballot title (heading and official title) and ballot question (descriptive title and the yes and no
+    statements) from the pamphlet's Ballot Format page (p. 69); official summary = Analysis by Legislative
+    Council (p. 58), trimmed from 322 to 225 words by dropping, at sentence boundaries, the lead-in "This
+    proposition would:" and its four sub-items (a)-(d) under item 2 (compelled statements, confessing
+    privilege, preferable consideration, required trainings), which the ballot question's yes statement also
+    covers; a constitutional amendment, so no Proposition 105 notice is printed
+  source: "Arizona Secretary of State, Arizona's General Election Guide: 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: ballot language cross-check (official title, descriptive title and yes/no statements for HCR 2044 match the pamphlet)
+  source: "Arizona Secretary of State, 2026 ballot language (official titles, descriptive titles and yes/no statements)"
+  url: "https://web.archive.org/web/20261028160156/https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf"
+  date: "2026-10-28"
+- what: >-
+    official arguments (pp. 59-68) - the pamphlet prints 7 arguments for and 16 against; by a fixed rule the
+    first three printed on each side are given, each cut at a sentence boundary to 120 words or fewer:
+    for - Victor Riches, The Goldwater Institute (93 of 191 words), Nathan Duell, Heritage Action for America
+    (112 of 193), Kimberly Miller, Arizona Women of Action (118 of 156); against - Melinda Iyer and Catherine
+    Sigmon, Civic Engagement Beyond Voting (100 of 299, with its printed heading), Marie Sansone (99 of 296),
+    Pinny Sheoran, League of Women Voters of Arizona (94 of 292). Spelling and punctuation as printed
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    fiscal note - none; the pamphlet prints no fiscal impact statement for this referral, and the Joint
+    Legislative Budget Committee posted no fiscal note for HCR 2044 (none at the Legislature's fiscal-note
+    path for the bill and none in the Internet Archive's index of that folder)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    legislative vote on HCR 2044, House third reading 2026-02-26 - 31-23, 6 not voting; by_party tallied from
+    the member-by-member roll call, which lists each member's party (Republicans 31 yes, 2 not voting;
+    Democrats 23 no, 4 not voting). Read from the Legislature's bill status record (no archived copy holds
+    the roll call); only the floor-action fields were read. The transmitted version prints the House
+    passage date as February 23, 2026
+  source: "Arizona Legislature, Bill Status Inquiry, HCR 2044 (57th Legislature, 2nd Regular Session), House third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=84743&billStatusActionId=242253&includeVotes=true"
+  date: "2026-02-26"
+- what: >-
+    legislative vote on HCR 2044, Senate third reading 2026-06-12 - 16-13, 1 not voting; by_party tallied from
+    the member-by-member roll call (Republicans 16 yes, 1 not voting; Democrats 13 no)
+  source: "Arizona Legislature, Bill Status Inquiry, HCR 2044 (57th Legislature, 2nd Regular Session), Senate third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=84743&billStatusActionId=246515&includeVotes=true"
+  date: "2026-06-12"
+- what: passage and filing (HCR 2044 as transmitted - passed the House and the Senate, filed with the Secretary of State 2026-06-12)
+  source: "Arizona Legislature, HCR 2044 (57th Legislature, 2nd Regular Session), transmitted version"
+  url: "https://web.archive.org/web/20260630133318/https://www.azleg.gov/legtext/57leg/2R/laws/hcr2044.pdf"
+  date: "2026-06-30"
+- what: >-
+    supporters and opponents - organizations that signed or sponsored the pamphlet's official arguments
+    (individual signers, officeholders, a bookstore's co-founders and a utility board member writing for
+    herself are not listed). For: The Goldwater Institute, Heritage Action for America, Arizona Women of
+    Action, AZ Free Enterprise Club. Against: Civic Engagement Beyond Voting, League of Women Voters of
+    Arizona, Our Voice, Our Vote, ACLU of Arizona, Mi Familia Vota, Chispa AZ, Will of the People, Arizonans
+    for Freedom, Arizona Center for Women's Advancement. No position by the state Democratic or Republican
+    party or the governor was found: the Internet Archive's index of azdem.org, azgop.com, azgop.org,
+    azgovernor.gov news and katiehobbs.com shows no pre-election page on the 2026 propositions
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    pass threshold (art. XXI, sec. 1 - an amendment becomes part of the constitution if a majority of the
+    qualified electors voting thereon approve and ratify it; sixty percent only for an amendment to approve a
+    tax)
+  source: "Arizona Legislature, Constitution of Arizona, art. XXI, sec. 1"
+  url: "https://web.archive.org/web/20261020191059/https://www.azleg.gov/viewDocument/?docName=https://www.azleg.gov/const/21/1.htm"
+  date: "2026-10-20"
+
+provenance:
+- what: framing and briefing (current art. II, sec. 36 and the proposed changes, exceptions, legislative additions, legislative staff analysis, absence of an official cost estimate)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet (HCR 2044 text, Legislative Council analysis, Ballot Format)"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: supporters' and opponents' arguments (equal treatment, the federal-program loophole, taxpayer-funded programs; already banned, vague wording, chilling effect, free speech, legislative additions, litigation)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, arguments for and against"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"

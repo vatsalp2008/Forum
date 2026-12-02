@@ -1,0 +1,202 @@
+measure_id: co_prop133
+title: "Colorado Proposition 133 — Life without parole for child sex trafficking"
+year: 2026
+state: CO
+designation: "Proposition 133"
+election_date: "2026-11-03"
+topic: criminal-justice
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (initiated statute)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(a); Blue Book: \"Passes with a majority vote\"; Secretary of State: \"Passes with a majority vote.\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would require a sentence of life in
+  prison without parole for anyone convicted of human trafficking of a minor
+  for sexual servitude, and would expand that crime to include knowingly
+  trading anything of value to buy or sell sexual activity with a minor.
+  Should the policy be enacted?
+briefing: >-
+  Under current law, human trafficking of a minor for sexual servitude occurs
+  when an adult forces or makes a minor available for commercial sexual
+  activity in exchange for money or other compensation. It is a class 2 felony
+  punishable by 8 to 48 years in prison plus a mandatory five years of parole.
+  Minors cannot legally consent, and current law protects people charged with
+  this crime who are themselves trafficking victims. The proposal would make
+  the crime a class 1 felony with
+  a mandatory sentence of life in prison without parole, removing judges'
+  discretion in sentencing. It would also cover knowingly exchanging anything
+  of value to buy or sell sexual activity with a minor, so buyers as well as
+  sellers would face a life sentence. Legislative staff estimate that added
+  prison costs would begin in about 14 years, starting at about $180,000 and
+  growing by that amount each year for several years, as offenders
+  serve life terms instead of fixed terms; courts and prosecutors would see a
+  small added workload. It would apply to offenses committed on or after
+  January 1 after the election. Supporters say this grave crime deserves a
+  certain life sentence that protects children, deters traffickers and shows
+  the state takes it seriously. Opponents say harsher sentences are unlikely to
+  deter trafficking, may punish victims coerced by traffickers, could
+  discourage reporting and stop judges from weighing the facts.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed statutory changes and the ballot title
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  Child sex trafficking causes serious and long-lasting harm, and anyone who
+  commits it deserves a life sentence rather than a shorter prison term or
+  probation.
+- >-
+  A clear, definite punishment ensures offenders cannot hurt more children and
+  leaves victims no doubt that offenders are punished to the fullest extent of
+  the law.
+- >-
+  The measure helps deter child sex trafficking and sends a strong message that
+  the state takes these crimes seriously.
+con_arguments:
+- >-
+  Harsher sentences are unlikely to deter trafficking and may instead punish
+  victims, many of whom are pressured or forced by traffickers to help commit
+  crimes.
+- >-
+  Fear of a life sentence may make victims less likely to report these crimes or
+  cooperate with police, and judges could no longer weigh the facts of each
+  case.
+- >-
+  The measure puts punishment ahead of prevention and pulls resources from other
+  strategies that combat child sex trafficking.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only the measure's label and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be a change to the Colorado Revised Statutes modifying existing
+    law concerning human trafficking of a minor for sexual servitude, and, in
+    connection therewith, creating new law expanding human trafficking of a
+    minor for sexual servitude to include knowingly trading anything of monetary
+    value to buy or sell sexual activity with a minor and increasing the penalty
+    to be life in prison without parole or release?
+  summary: >-
+    A “yes” vote on Proposition 133 increases the penalties for child sex
+    trafficking to life in prison without parole, and expands child sex
+    trafficking to include buying sexual activity with a minor. A “no” vote on
+    Proposition 133 keeps the existing felony criminal penalties for child sex
+    trafficking with a sentencing range of 8 to 48 years in prison plus a
+    mandatory parole period. Under Colorado law, human trafficking of a minor for
+    sexual servitude, or child sex trafficking, occurs when an adult forces or
+    makes a minor available for commercial sexual activity in exchange for money
+    or other compensation. Child sex trafficking is one of many sex crimes with
+    which a buyer or seller may be charged. Legally, a minor cannot consent to
+    commercial sexual activity. Current law provides legal defenses and
+    protections for individuals charged with this crime who are victims of sex
+    trafficking. Proposition 133 increases the penalty for child sex trafficking
+    to life in prison without the possibility of parole, and removes judicial
+    discretion in sentencing. It also adds exchanging anything of value to buy or
+    sell sexual activity to the list of acts included in child sex trafficking.
+    If convicted of this crime, buyers and sellers will receive a life sentence.
+
+    Table 1
+    Current and Proposed Penalties for Child Sex Trafficking
+      Policy: Felony Classification, Penalties
+      Current Law: Class 2 felony, 8 to 48 years in prison and mandatory 5 years parole
+      Proposition 133: Class 1 felony, Life in prison without parole
+  fiscal_note: >-
+    The measure increases future state spending in the Colorado Department of
+    Corrections (CDOC). Costs for the measure are estimated to begin in about 14
+    years. Initial costs are estimated at $180,000 in budget year 2041-42, and
+    grow by that amount for several years thereafter. This would be an increase
+    of $360,000 in budget year 2042-43, $540,000 in budget year 2043-44, and so
+    on. These costs are not adjusted for inflation. The cost increase results
+    from persons convicted of child sex trafficking serving a life sentence
+    instead of a fixed term. In addition, workload in the trial courts and
+    agencies that provide representation to indigent offenders in the Judicial
+    Department will minimally increase as cases with enhanced penalties generally
+    take longer to process than cases with lesser penalties. Similar to the
+    state, workload will minimally increase for county-funded district attorneys
+    to prosecute longer cases with enhanced penalties.
+  arguments_for:
+  - >-
+    Child sex trafficking causes serious and long-lasting harm to victims.
+    Someone who commits this terrible crime deserves a life sentence instead of
+    a shorter prison term or probation. The punishment outlined in the measure
+    is clear, definite, and ensures that offenders cannot hurt more children.
+    With this change, victims will have no doubt that child sex trafficking
+    offenders are punished to the fullest extent of the law. The measure helps
+    deter people from engaging in child sex trafficking and sends a strong
+    message that Colorado takes these crimes seriously. Proposition 133 makes
+    certain that justice is served, children are protected, and victims are
+    shielded from punishment and further harm.
+  arguments_against:
+  - >-
+    Harsher sentences are unlikely to deter human trafficking, but may instead
+    result in punishing victims. Many victims of child sex trafficking are
+    pressured or forced to commit crimes to help traffickers. Due to the fear of
+    a life sentence, victims may be less likely to report these crimes or
+    cooperate with police. Additionally, a judge would no longer be able to
+    consider the facts of the case when sentencing someone convicted of child sex
+    trafficking. The measure prioritizes punishment over prevention, and
+    redirects resources from other strategies that combat child sex trafficking.
+    Proposition 133 is unlikely to stop child sex trafficking or protect victims.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Protect Kids Colorado – Issue Committee (registered issue committee in favor)"
+  - "Protect Our Children (registered issue committee in favor)"
+  opponents:
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title), checked against the Quick Ballot Reference Guide and the Title and Text section
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Research Publication No. 842, dated 2026-09-10: Quick Ballot Reference Guide and Title and Text of Proposition 133"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: summary ("What Your Vote Means" and "Summary and Analysis of Proposition 133", trimmed at sentence boundaries to fit 250 words; dropped the two sentences introducing Table 1; Table 1 cells kept verbatim, one row per line; question headings omitted), official arguments for and against (one each, complete), and fiscal note ("Fiscal Impact of Proposition 133", trimmed; dropped the sentences on stabilizing costs, the delay before added costs start, the basis of the estimate and medical costs, and the paragraph on the unspecified funding source and its effect on other programs; subheadings omitted)
+  source: "Blue Book, Proposition 133: Penalties for Human Trafficking of a Minor (analysis, pp. 52-54)"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: effective date (Legislative Council Staff fiscal impact statement for Proposition 133, dated 2026-09-10; it applies to offenses committed on or after that date)
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: ballot question cross-check, pass threshold ("Passes with a majority vote."), supporters and opponents (registered issue committees in favor and opposed; the designated representatives are two individuals with no organization listed, so no group is named for them)
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot (Initiative #108 - Penalties for Human Trafficking of a Minor)"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: Colorado Democratic Party - no position on Proposition 133; its release dated 2026-09-08, which concludes the party's consideration of the 2026 measures, and its ballot measures page (captured 2026-10-29) list neither support nor opposition for it
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: Colorado Democratic Party ballot measures page ("Colorado's 2026 Ballot Measures"), used to confirm that the party lists no position on Proposition 133
+  source: "Colorado Democratic Party, 2026 ballot measures page"
+  url: "https://web.archive.org/web/20261029142126/https://www.coloradodems.org/2026-ballot-initiatives"
+  date: "2026-10-29"
+- what: Colorado Republican Party - no published position on Proposition 133 found in pre-election captures (homepage captures of 2026-10-15 and 2026-10-26; issue petitions page of 2026-07-25; no ballot-measure page captured). Brighter Colorado's voter guide (captured 2026-10-29) makes no recommendation on Proposition 133.
+  source: "Colorado Republican Party website (colorado.gop), homepage capture"
+  url: "https://web.archive.org/web/20261026053244/https://colorado.gop/"
+  date: "2026-10-26"
+- what: governor - no published position found; the governor's news page has no readable pre-election capture (the 2026-09-27 capture is an error page and later captures postdate the election, so they were not opened)
+  source: "Office of the Governor, news page (www.colorado.gov/governor/news), archive capture"
+  url: "https://web.archive.org/web/20260927123525/https://www.colorado.gov/governor/news/"
+  date: "2026-09-27"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis and Table 1; the one argument a side split into three points from its own text)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Proposition 133: Penalties for Human Trafficking of a Minor"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: the text of the measure (section 18-3-504, C.R.S., amended) and its ballot title
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Titles and Text"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: cost estimates and effective date
+  source: "Legislative Council Staff fiscal impact statement, Proposition 133, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"

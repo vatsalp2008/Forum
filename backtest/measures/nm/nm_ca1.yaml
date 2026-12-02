@@ -1,0 +1,252 @@
+measure_id: nm_ca1
+title: "New Mexico Constitutional Amendment 1 — Ending the pocket veto and requiring veto explanations"
+year: 2026
+state: NM
+designation: "Constitutional Amendment 1"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast on the question); the three-fourths rule in the same section covers only amendments affecting the elective-franchise and certain education sections, which this amendment does not"
+  share: 50
+  source: "N.M. Const. art. XIX, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  New Mexico is considering a policy that would amend the state constitution so
+  that a bill delivered to the governor in the last three days of a legislative
+  session becomes law unless the governor vetoes it within twenty days after the
+  session ends, replacing the current rule under which such a bill dies if the
+  governor simply does not sign it, and would require the governor to give a
+  substantive explanation for every veto of a bill in whole or in part. Should
+  the policy be enacted?
+briefing: >-
+  The governor has three days, Sundays excepted, to act on a bill delivered
+  during a legislative session, and a bill not returned in that time becomes law.
+  Bills delivered in the last three days of a session are treated differently:
+  the governor has twenty days after adjournment to sign them, and any such bill
+  left unsigned does not become law. This veto by inaction, called a pocket
+  veto, needs no explanation. Over the past dozen or so years, governors
+  have pocket vetoed 166 bills and formally vetoed 180. The proposal would
+  reverse the default, so that a late bill becomes law unless the governor vetoes
+  it within the twenty days, and it would require every veto, in whole or in
+  part, to include a substantive explanation sent back to the legislature or
+  filed with the secretary of state. The legislature's power to override a veto
+  by a two-thirds vote of each chamber would not change, and the amendment sets
+  no delayed effective date. The legislature's fiscal analysts put the state's
+  cost of printing and publishing the amendment at $35,000 to $50,000, plus an
+  indeterminate but minimal cost to the governor's office for veto messages.
+  Supporters say it would end unexplained vetoes and show lawmakers and the
+  public where the governor stands. Opponents say it is unnecessary, could swamp
+  the governor's office in the weeks after a session, and invites lawsuits over
+  what counts as a substantive explanation.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot title
+- The nonpartisan legislative staff summary, background and arguments for and against in the official voter guide
+- The legislature's fiscal impact report on the joint resolution, including the governor's office's analysis
+pro_arguments:
+- >-
+  A governor can now kill a bill delivered late in the session simply by not
+  signing it, without a word of explanation; requiring a written reason for every
+  veto would tell the public and lawmakers where the governor stands and why.
+- >-
+  Knowing the governor's objections would show legislators how to revise a bill
+  so that it could become law in a later session, instead of leaving them to
+  guess why it died.
+- >-
+  Late bills have cleared both chambers of an elected legislature; letting them
+  become law unless the governor acts restores balance between the branches and
+  makes the governor take a clear, accountable stand on each one.
+con_arguments:
+- >-
+  The change is unnecessary: lawmakers can already force a formal, explained veto
+  by sending bills to the governor before the last three days of a session, and
+  they can override any veto by a two-thirds vote.
+- >-
+  Many bills arrive in the final days of a session, and writing a substantive
+  explanation for every veto within twenty days could swamp the governor's office
+  and let flawed bills become law by default when time runs out.
+- >-
+  The amendment does not define a substantive explanation, inviting costly
+  lawsuits between the branches over whether a veto message is adequate and
+  leaving the status of some bills uncertain while courts decide.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    PROPOSING AN AMENDMENT TO ARTICLE 4, SECTION 22 OF THE CONSTITUTION OF NEW
+    MEXICO TO REQUIRE THE GOVERNOR TO PROVIDE VETO MESSAGES ON ALL BILLS VETOED IN
+    WHOLE OR IN PART AND TO PROVIDE THAT ALL BILLS PASSED BY THE LEGISLATURE AND
+    NOT ACTED ON BY THE GOVERNOR WILL BECOME LAW.
+  summary: >-
+    In 2025, the New Mexico Legislature passed Constitutional Amendment 1, which,
+    if adopted, would amend Article 4, Section 22 of the Constitution of New Mexico
+    to remove what has been referred to as the "pocket veto". The pocket veto
+    occurs when, after the adjournment of the legislature, the governor does not
+    sign a bill that was presented to the governor during the last three days of
+    session. By not acting on the bill, the bill does not become law.
+    Constitutional Amendment 1 proposes to flip this dynamic. If this proposed
+    amendment is approved by voters, a bill presented to the governor during the
+    last three days of the session would by default become law if the governor
+    does not issue a veto message within 20 days after the legislature's
+    adjournment. In order to veto a bill passed by the legislature, the governor
+    would be required to provide a written, substantive explanation for the veto.
+  fiscal_note: >-
+    Under Section 1-16-4 NMSA 1978 and the New Mexico Constitution, the Secretary
+    of State (SOS) is required to print samples of the text of each constitutional
+    amendment in both Spanish and English in an amount equal to 10 percent of the
+    registered voters in the state. SOS is required to publish the samples once a
+    week for four weeks preceding the election in newspapers in every county in
+    the state. Further, the number of constitutional amendments on the ballot may
+    impact the ballot page size or cause the ballot to be more than one page, also
+    increasing costs. The estimated cost per constitutional amendment is $35
+    thousand to $50 thousand, depending on the size and number of ballots and if
+    additional ballot stations are needed.
+  arguments_for:
+  - >-
+    1. Provides greater transparency to the public and the legislature regarding
+    why a governor vetoed a bill. With the ability to pocket veto a bill, the
+    governor can veto a bill passed by both chambers of the legislature without an
+    explanation. This can leave the public and the legislature in the dark about
+    what objections the governor had and does not provide information on how the
+    bill might be reintroduced in the future in a manner that the governor would
+    sign. By using the pocket veto, the governor is able to avoid explaining the
+    governor's position on potentially politically sensitive pieces of
+    legislation.
+  - >-
+    2. Potentially brings greater balance among the branches of government. The
+    governor's ability to pocket veto a bill gives the governor great power over
+    the enactment of laws passed by the legislature. With the elimination of the
+    pocket veto, the legislature would have an increased chance of passed bills
+    becoming law, especially for a politically fraught bill, because to veto a
+    bill, the governor would have to be intentional about the veto and provide a
+    reason. The proposed amendment would also provide an avenue for the judicial
+    branch to weigh in on whether the governor has provided a "substantive
+    explanation" for the veto if the explanation is challenged.
+  arguments_against:
+  - >-
+    1. This proposed amendment is unnecessary and could be overly burdensome. The
+    proposed amendment is unnecessary because the legislature currently can
+    require the governor to provide a reason for vetoing a bill by presenting the
+    bill to the governor before the last three days of a session. The legislature
+    also has the option to override a governor's veto, regardless of the
+    governor's rationale for pocket vetoing a bill.
+  - >-
+    2. The requirement to provide a "substantive explanation" is undefined. To veto
+    a bill, the governor would be required to provide a "substantive explanation"
+    for the veto, but there is nothing in the proposed amendment to indicate what
+    that would entail. This could lead to an increase in litigation between the
+    legislative and executive branches at a cost to the taxpayers. Additionally,
+    the litigation could delay the enactment of a bill, leaving the public in limbo
+    as to whether or when the law will be in effect.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 66
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 38
+    no: 0
+    by_party: null
+  supporters: []
+  opponents:
+  - "Office of Governor Michelle Lujan Grisham"
+
+checker_allow:
+- "If this proposed amendment is approved by voters"
+
+packet_provenance:
+- what: >-
+    ballot question (the joint resolution's title, which the guide says is the only language that appears on the
+    ballot; New Mexico prints no separate ballot title), official summary (Legislative Council Service summary,
+    complete) and official arguments for and against (written by Legislative Council Service staff). Arguments for
+    2 and against 2 are complete. For 1 was cut at a sentence boundary to stay within 120 words (103 of 142 words;
+    the omitted last sentence says eliminating the pocket veto would ensure a substantive explanation is given for
+    the veto, so the public knows the governor's opinion and the legislature understands how to address the
+    governor's concerns). Against 1 was cut at a sentence boundary (68 of 145 words; the omitted last two sentences
+    say that with only 20 days to act after adjournment, writing a substantive explanation for every veto could be
+    overly burdensome and create a logjam in the executive branch, and could result in "bad bills" becoming law
+    because the governor ran out of time before a veto message could be written). The summary's conditional clause
+    "If this proposed amendment is approved by voters" is official text kept verbatim and listed under checker_allow
+  source: "New Mexico Legislative Council Service, Summary of and Arguments For and Against the Constitutional Amendments Proposed by the Legislature in 2025 and 2026"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: cross-check - the Secretary of State's voter guide prints the same ballot question, the same summary (as "Purpose") and the same arguments for and against
+  source: "New Mexico Secretary of State, 2026 General Election Voter Guide"
+  url: "https://web.archive.org/web/20261029063735/https://www.sos.nm.gov/wp-content/uploads/2026/09/2026-Voter-Guide-English.pdf"
+  date: "2026-10-29"
+- what: >-
+    fiscal note - the first paragraph of the Fiscal Implications section of the Legislative Finance Committee's
+    fiscal impact report on HJR 2/aHJC, complete. The section's second paragraph was cut to stay within 150 words
+    (adding even its first sentence would exceed the limit); it says that, should the amendment take effect, an
+    indeterminate but minimal cost may fall on the Office of the Governor for reviewing bills and preparing veto
+    messages, and that the governor's office mentioned possible costly legal challenges over veto explanations. The
+    report's operating-budget table shows $30.0-$50.0 thousand for the Secretary of State (nonrecurring) and an
+    indeterminate but minimal recurring cost for the Office of the Governor
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, House Joint Resolution 2/aHJC (2025 regular session; last updated 3/4/2025)"
+  url: "https://web.archive.org/web/20261010001909/https://www.nmlegis.gov/Sessions/25%20Regular/firs/HJR02.PDF"
+  date: "2026-10-10"
+- what: legislative vote on HJR 2 - House final passage 66-0 (2 excused, 2 absent) on 2025-02-27; the official roll call lists members by name with no party breakdown
+  source: "New Mexico House of Representatives, Official Roll Call, HJR 2/a, Final Passage, RCS# 116"
+  url: "https://web.archive.org/web/20250314051324/https://www.nmlegis.gov/Sessions/25%20Regular/votes/HJR02HVOTE.pdf"
+  date: "2025-03-14"
+- what: >-
+    legislative vote on HJR 2 - Senate passage 38-0 (4 excused) on 2025-03-13; the official roll call lists members
+    by name with no party breakdown; both Senate committees reported the resolution with a plain do-pass
+    recommendation, so the Senate did not amend it and no further House vote was needed
+  source: "New Mexico State Senate, Official Roll Call, House Joint Resolution 2 as amended, RCS# 237"
+  url: "https://web.archive.org/web/20251207192315/https://www.nmlegis.gov/Sessions/25%20Regular/votes/HJR02SVOTE.pdf"
+  date: "2025-12-07"
+- what: bill history (sponsors Rep. Matthew McQueen, Sen. Joseph Cervantes, Rep. Rod Montoya, Sen. Pat Woods and Rep. Reena Szczepanski; passed House 66-0 and Senate 38-0; designated Constitutional Amendment 1)
+  source: "New Mexico Legislature, HJR 2, 2025 Regular Session, legislation page"
+  url: "https://web.archive.org/web/20260519093848/https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=JR&legNo=2&year=25"
+  date: "2026-05-19"
+- what: enrolled text of HJR 2/a, checked against the guide (same title, same amended Article 4, Section 22, submission at the next general election)
+  source: "New Mexico Legislature, HJR 2/a, final version"
+  url: "https://web.archive.org/web/20260921233138/https://www.nmlegis.gov/Sessions/25%20Regular/final/HJR02.pdf"
+  date: "2026-09-21"
+- what: >-
+    opponents - the Office of the Governor: its analysis of the resolution, quoted in the Significant Issues section
+    of the fiscal impact report, says the resolution "infringes upon the Governor's veto power", that this "is ill
+    advised", and that the amendment "is wholly unnecessary". No later statement by the governor was found
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, House Joint Resolution 2/aHJC, quoting the Office of the Governor"
+  url: "https://web.archive.org/web/20261010001909/https://www.nmlegis.gov/Sessions/25%20Regular/firs/HJR02.PDF"
+  date: "2026-10-10"
+- what: >-
+    supporters - none found: no published position by the Democratic or Republican Party of New Mexico or a
+    statewide group or campaign committee was found. The Democratic Party's archived news pages through October 2026
+    carry a statement only on Constitutional Amendment 4; the Republican Party's archived news and voting pages
+    carry none on the ballot questions; the guide's arguments are written by legislative staff, not by advocates
+  source: "Democratic Party of New Mexico, news page"
+  url: "https://web.archive.org/web/20261014021825/https://www.nmdemocrats.org/news/dpnm-backs-constitutional-amendment-four"
+  date: "2026-10-14"
+- what: >-
+    governor - no statement on the ballot questions in the governor's press-release list captured October 29, 2026
+    (releases from September 30 to October 28, 2026) or among the homepage's featured news captured November 1, 2026; the opposition cue rests on the governor's office analysis quoted in the fiscal impact report
+  source: "Office of the Governor, Michelle Lujan Grisham, press releases page"
+  url: "https://web.archive.org/web/20261029173620/https://www.governor.state.nm.us/press-releases/"
+  date: "2026-10-29"
+- what: pass threshold (majority of votes cast on the question; the guide states that none of this year's amendments affects a section requiring a three-fourths majority)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, General Information (citing N.M. Const. art. XIX, sec. 1)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+
+provenance:
+- what: framing and briefing (amendment text, current three-day and twenty-day rules, pocket and formal veto counts, override power)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026 (HJR 2 text, summary, background)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: cost estimate (printing and publication; governor's office cost)
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, HJR 2/aHJC"
+  url: "https://web.archive.org/web/20261010001909/https://www.nmlegis.gov/Sessions/25%20Regular/firs/HJR02.PDF"
+  date: "2026-10-10"
+- what: supporters' and opponents' arguments (transparency, revising bills, balance of powers; unnecessary, workload in the twenty days, undefined substantive explanation and litigation)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, arguments for and against; the governor's office's analysis quoted in the fiscal impact report"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"

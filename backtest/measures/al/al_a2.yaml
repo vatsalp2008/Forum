@@ -1,0 +1,179 @@
+measure_id: al_a2
+title: "Alabama Statewide Amendment 2 — Merging county school systems"
+year: 2026
+state: AL
+designation: "Statewide Amendment 2"
+election_date: "2026-11-03"
+topic: education
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the qualified electors voting on the amendment"
+  share: 50
+  source: "Ala. Const. (2022) art. XVIII, secs. 284 and 285; Act 2026-378, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Alabama is considering a policy that would amend the state constitution to
+  create a process for two or more neighboring county boards of education to
+  merge their school systems under a single multi-county board, after a state
+  impact study, with a local referendum required if enough voters in an
+  affected system file a written protest. Should the policy be enacted?
+briefing: >-
+  Each Alabama county has its own independent board of education. The
+  constitution allows city school systems to merge
+  into county systems but provides no process for two county systems to
+  combine. The proposal would let two or more contiguous county boards
+  consolidate under one multi-county board through a formal resolution adopted
+  by all members of each board, covering debts, governance, board members'
+  roles and a timeline. Before any merger, the State Board of Education would
+  have to study its effects on students, families, educational quality and
+  programs, staff, facilities, transportation, finances and taxes, community
+  identity and governance, and post the study at least 30 days before the final
+  resolution. If, within 30 days of the resolution, 25 percent of the qualified
+  voters in any affected system file a written protest, the merger could go
+  ahead only if a majority of voters in each affected county, and across the
+  combined area, back it at the next general election. Existing debts and
+  contracts would carry over. The official explanation lists no costs or
+  taxes. In the most recent
+  school year, seven county systems enrolled fewer than 1,000 students and four
+  more enrolled 1,000 to 1,500. Supporters say small systems could share
+  administration, gain economies of scale and put more money in classrooms, and
+  that any merger would be voluntary. Opponents worry that rural systems with
+  very different schools would be hard to combine fairly and could lose local
+  control.
+briefing_sources:
+- The official plain-language ballot statement prepared by the state's nonpartisan ballot commission, with the ballot question
+- The legislative act proposing the amendment
+- Nonpartisan news reports on the legislative debate and on county school enrollment
+pro_arguments:
+- >-
+  Small county systems could combine central offices and administration,
+  gaining economies of scale and moving the savings into classrooms.
+- >-
+  Any merger would be voluntary, started only by the boards involved with the
+  agreement of every board member, and preceded by a published state impact
+  study.
+- >-
+  Residents keep a check: a written protest by a quarter of local voters forces
+  a referendum that must carry in each county and across the combined area.
+con_arguments:
+- >-
+  Rural systems with very different numbers and sizes of schools would be hard
+  to combine fairly, and smaller communities could lose control over their
+  schools.
+- >-
+  Unless a quarter of voters organize a written protest within 30 days, a
+  merger would take effect without any public vote.
+- >-
+  Merged systems could close or combine schools to save money, bringing longer
+  bus rides and a loss of community identity that a study can describe but not
+  prevent.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Proposing an amendment to the Constitution of Alabama of 2022, to provide a
+    process for the creation of a consolidated county school system by merging
+    two or more contiguous county boards of education; to require the State
+    Board of Education to conduct an impact study on the potential effects of
+    the consolidation; to require publication of the impact study; to provide a
+    procedure for protesting a proposed consolidation of two or more county
+    school systems; and to require the State Board of Education to adopt rules.
+    (Proposed by Act 2026-378)
+  summary: >-
+    Currently, each county has a board of education that operates
+    independently. A process allowing the merger of two or more county boards of
+    education does not currently exist in the Alabama Constitution. If approved,
+    this amendment would allow two or more neighboring county boards of
+    education to agree to merge their county school systems into one
+    multi-county school system by formal resolution of the affected county
+    school boards. Before a merger could occur, the State Board of Education
+    would be required to conduct a study of the proposed merger, including its
+    potential effects on students, families, educational programs,
+    transportation, finances, taxes, and school operations. The study must be
+    published before the merger could be finalized. If at least 25 percent of
+    the qualified voters in any of the affected county school systems submits a
+    written protest, the proposed merger could not take effect unless it is
+    approved by a majority of the voters in each of the affected counties at the
+    next general election. In addition to a majority of voters in each county,
+    the amendment also requires that the merger be approved by an overall
+    majority of the votes cast in all the affected counties. The amendment would
+    also require the State Board of Education to adopt rules to implement the
+    merger process. The Legislature could pass laws to implement approved
+    mergers. There are no costs or taxes associated with Amendment 2.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 96
+    no: 2
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question as printed on the ballot face under the heading "STATEWIDE AMENDMENT 2" (Alabama prints no separate ballot title); the ballot prints the act number as "2026- 378" with a stray space, written here as 2026-378 as in the act and the ballot statement
+  source: "Alabama Secretary of State, November 3, 2026 general election sample ballot, Autauga County"
+  url: "https://web.archive.org/web/20261016052400/https://www.sos.alabama.gov/sites/default/files/sample-ballots/2026/gen/Autauga-Sample.pdf"
+  date: "2026-10-16"
+- what: official summary - the Fair Ballot Commission's plain-language summary, part (4) of its ballot statement (300 words), trimmed to fit 250 words by removing three whole sentences - the two sentences on what a "yes" and a "no" vote mean (the Constitution will / will not be changed) and the closing sentence on constitutional authority (Sections 284 and 285); nothing reworded. The statement also confirms Act No. 2026-378 (House Bill 380, 2026 Regular Session) and that there is no implementing legislation
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 2 (Ala. Code sec. 17-6-81), posted by the Secretary of State"
+  url: "https://web.archive.org/web/20261101164727/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-2.pdf"
+  date: "2026-11-01"
+- what: official arguments - none; Alabama's official voter materials are the Fair Ballot Commission ballot statements, which carry no arguments for or against
+  source: "Alabama Secretary of State, Statewide Ballot Measures page (Fair Ballot Commission ballot statements)"
+  url: "https://web.archive.org/web/20261101164711/https://www.sos.alabama.gov/alabama-votes/voter/ballot-measures/statewide"
+  date: "2026-11-01"
+- what: fiscal note - none retrieved; none of the 255 archived Legislative Services Agency fiscal-note files for the 2026 Regular Session is for HB 380, and ALISON lists a bill's fiscal notes only through its interactive data service, which could not be used; the Fair Ballot Commission statement says there are no costs or taxes associated with the amendment
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 2"
+  url: "https://web.archive.org/web/20261101164727/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-2.pdf"
+  date: "2026-11-01"
+- what: legislative vote - House third reading, passed as amended on 03-Mar-26, Yeas 96, Nays 2, Abstains 5, as certified on the engrossed bill; the record gives no party breakdown
+  source: "Alabama Legislature (ALISON), HB 380 engrossed, 2026 Regular Session"
+  url: "https://web.archive.org/web/20260304014635/https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB380-eng.pdf"
+  date: "2026-03-04"
+- what: legislative vote - House roll call number for the 03-Mar-26 passage (Roll Call 709)
+  source: "Alabama House of Representatives, Bill Status Report of Selected Day's Action, March 3, 2026"
+  url: "https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/H-Activity-18.pdf"
+  date: "2026-03-03"
+- what: legislative vote not recorded for the Senate - the Senate passed HB 380 without amendment on 08-Apr-26 (Roll Call 1293), but the tally appears only in ALISON's interactive roll-call viewer, which could not be used under the fetch-only rule; a pre-election explainer (Alabama Reflector, 2026-08-05) reports it passed the Senate unanimously, with no count, so the Senate entry is left out rather than guessed
+  source: "Alabama Senate, Bill Status Report of Selected Day's Action, April 8, 2026"
+  url: "https://web.archive.org/web/20260813160158/https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/S-Activity-29.pdf"
+  date: "2026-08-13"
+- what: legislative vote context - pre-election explainer giving the House vote as 96-2 and the Senate vote as unanimous
+  source: "Alabama Reflector, Alabamians to vote on four statewide constitutional amendments in November (2026-08-05)"
+  url: "https://web.archive.org/web/20260806224905/https://alabamareflector.com/2026/08/05/alabamians-to-vote-on-four-statewide-constitutional-amendments-in-november/"
+  date: "2026-08-06"
+- what: pass threshold (art. XVIII, secs. 284 and 285; the act's sec. 3 repeats that it becomes valid when a majority of the qualified electors voting on it are in favor)
+  source: "Legislative Services Agency, Constitution of Alabama of 2022, statewide provisions"
+  url: "https://web.archive.org/web/20260907155728/https://alison.legislature.state.al.us/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf"
+  date: "2026-09-07"
+
+provenance:
+- what: framing and briefing (text of the proposed amendment - board resolution, impact study, protest and referendum, obligations, rules; identical in the engrossed and enrolled versions)
+  source: "Alabama Legislature (ALISON), HB 380 engrossed, 2026 Regular Session"
+  url: "https://web.archive.org/web/20260304014635/https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB380-eng.pdf"
+  date: "2026-03-04"
+- what: official plain-language explanation and cost statement
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 2"
+  url: "https://web.archive.org/web/20261101164727/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-2.pdf"
+  date: "2026-11-01"
+- what: current constitution allows city systems to merge into county systems but not county-county mergers; enrollment of small county systems; sponsor's economies-of-scale argument; merger voluntary
+  source: "Alabama Daily News, Three school-related amendments on Alabama's November ballot: What they would do (2026-10-19)"
+  url: "https://web.archive.org/web/20261028155653/https://aldailynews.com/three-school-related-amendments-on-alabamas-november-ballot-what-they-would-do/"
+  date: "2026-10-28"
+- what: supporters' argument (more money in the classroom) and a legislator's concern about combining rural systems of different sizes
+  source: "Alabama Reflector, Bill allowing consolidation of county school boards passes Alabama House (2026-03-04)"
+  url: "https://web.archive.org/web/20260717022859/https://alabamareflector.com/2026/03/04/bill-allowing-public-county-school-board-consolidation-passes-alabama-house/"
+  date: "2026-07-17"
+- what: protest threshold and referendum, small districts cited as candidates
+  source: "Alabama Daily News, Fair Ballot Commission prepares four constitutional amendments (2026-08-05)"
+  url: "https://web.archive.org/web/20260807173334/https://aldailynews.com/fair-ballot-commission-prepares-four-constitutional-amendments-for-the-november-ballot/"
+  date: "2026-08-07"

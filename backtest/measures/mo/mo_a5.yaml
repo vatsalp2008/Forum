@@ -1,0 +1,192 @@
+measure_id: mo_a5
+title: "Missouri Amendment 5 — Income tax phase-out and sales tax expansion"
+year: 2026
+state: MO
+designation: "Amendment 5"
+election_date: "2026-08-04"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes cast on the amendment (takes effect 30 days after the election)"
+  share: 50
+  source: "Mo. Const. art. XII, sec. 2(b)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would amend the state constitution to
+  require lawmakers to phase out and eventually eliminate the state individual
+  income tax through rate cuts tied to revenue growth, allow them to expand state
+  and local sales taxes to goods and services now exempt to replace the revenue,
+  and require local governments to cut tax rates when local sales tax revenue
+  rises, without reducing school funding. Should the policy be enacted?
+briefing: >-
+  Missouri's individual income tax supplies about 63% of the state's general
+  revenue. The constitution bars extending any sales and use taxes to services
+  and transactions untaxed as of a date about a decade ago. The
+  proposal would require the legislature to enact laws cutting the top income
+  tax rate as revenue grows until the tax is eliminated, and then forbid any
+  state income tax on individuals. To replace the revenue, lawmakers could extend
+  sales and use taxes to any goods and services or raise the state sales tax
+  rate, now 4.225%, if each increase is offset in the same law by an income tax
+  cut at least roughly equal in revenue; such laws enacted within five years
+  would be exempt from the constitutional cap requiring a public vote on large
+  tax increases. A year after any sales tax expansion, local governments
+  would have to cut sales, property or earnings tax rates to return about 97% of
+  the added local revenue without reducing school funding, and the
+  constitution's dedicated sales taxes would be trimmed to match. Officials
+  estimate no direct revenue effect from the amendment itself and an unknown
+  effect from implementing laws. Supporters say ending the
+  income tax would make Missouri more competitive, draw new residents and let
+  workers keep more of their pay. Opponents say it would shift taxes onto
+  everyday purchases, possibly including medicine and haircuts, and could force
+  cuts to schools and services if revenue falls short.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, including the constitutional sections it would replace
+- The official ballot title as revised by a court, the fiscal note summary and the fair ballot language statement
+- The state House's committee summary of the resolution, including public testimony
+- The governor's statements on the plan and nonpartisan news explainers on its revenue effects and arguments
+pro_arguments:
+- >-
+  Eliminating the income tax would make Missouri competitive with the states
+  that have none, encouraging businesses to expand and families to move in.
+- >-
+  Taxing spending instead of earnings lets working people keep more of each
+  paycheck and decide for themselves where their money goes.
+- >-
+  Rate cuts would be tied to revenue growth and every sales tax increase must be
+  offset by an income tax cut, so the phase-out would be gradual and protect the
+  budget.
+con_arguments:
+- >-
+  Replacing the state's largest revenue source would mean new sales taxes on
+  everyday goods and services, possibly including medicine, doctor visits and
+  haircuts.
+- >-
+  If replacement taxes fall short, schools, services for older Missourians and
+  other programs could face deep cuts, as happened in a neighboring state that
+  slashed income taxes.
+- >-
+  Lawmakers can already cut income taxes, so the amendment's real effect is to
+  lift constitutional limits on sales taxes and let them rise without a
+  statewide vote.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: |-
+    Shall the Missouri Constitution be amended to:
+    • Require legislative phase-out of the individual state income tax based on revenue growth, and authorize the expansion of sales and use taxes;
+    • Curtail constitutional limits on taxing goods and services; and
+    • Require local tax rate cuts without reducing school funding if local sales tax revenue increases?
+  summary: |-
+    A “yes” vote will amend the Missouri Constitution to require legislative phase-out and elimination of the individual state income tax based on revenue growth, and authorize the expansion of sales and use taxes; curtail constitutional limits on taxing goods and services; and require local tax rate cuts without reducing school funding if local sales tax revenue increases.
+    A “no” vote will not amend the Missouri Constitution to require legislative phase-out and elimination of the individual state income tax based on revenue growth; and will not authorize the expansion of sales and use taxes.
+    At this time, the impact on taxes is unknown.
+  fiscal_note: >-
+    The proposal has no direct impact on state or local tax revenue. If passed,
+    implementing legislation will have an unknown impact to state and local tax
+    revenue. If implemented, state government entities expect a reduction of
+    $57,000 annually in income tax check-off donations and implementation costs of
+    at least $100,000.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 95
+    no: 59
+    by_party: null
+  - chamber: Senate
+    yes: 18
+    no: 11
+    by_party: null
+  supporters:
+  - "Governor Mike Kehoe"
+  - "Missouri Promise (campaign committee)"
+  - "Americans for Prosperity"
+  - "Associated Industries of Missouri"
+  opponents:
+  - "Missourians for Fair Taxation (campaign committee)"
+  - "No Everything Tax (campaign committee)"
+  - "Parents for Missouri Public Schools (campaign committee)"
+  - "Protect Freedom and Democracy (campaign committee)"
+  - "Missouri Association of Realtors"
+  - "Missouri NEA"
+  - "Missouri Budget Project"
+  - "AARP Missouri"
+
+packet_provenance:
+- what: ballot question (the official ballot title's question, as revised on appeal), fiscal note summary and fair ballot language (summary), verbatim, untrimmed; page lists the measure for the August 4, 2026 primary (the revised certificate PDF has no archive capture before election day, so the page is the source)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: ballot question cross-check - the appeals court's revised wording ('authorize the expansion of sales and use taxes', 'curtail constitutional limits on taxing goods and services') reported as final before the vote
+  source: "Missouri Independent, report on ballot language litigation (2026-06-12)"
+  url: "https://web.archive.org/web/20260613085216/https://missouriindependent.com/2026/06/12/missouri-courts-keep-rewriting-ballot-language-as-fights-over-direct-democracy-intensify/"
+  date: "2026-06-13"
+- what: ballot_title null - Missouri prints no separate caption; its official ballot title is the question (ballot_question) followed by the fiscal note summary (fiscal_note)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: official arguments - none; Missouri publishes no official arguments for or against statewide measures
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: legislative vote on HJRs 173 & 174 - House third reading 98-54 (1 present) on 2026-03-12; Senate adopted its substitute and passed it 18-11 on 2026-04-15; House truly agreed and finally passed it 95-59 on 2026-04-21; the record gives no party breakdown
+  source: "Missouri House of Representatives, HJR 173 (2026) bill actions"
+  url: "https://web.archive.org/web/20260803193833/https://house.mo.gov/BillActions.aspx?bill=HJR173&year=2026&code=R"
+  date: "2026-08-03"
+- what: supporter Governor Mike Kehoe (2026 State of the State release - 'we must begin the work now to phase-out and eliminate Missouri's individual income tax'; called on the legislature to place the plan on the ballot)
+  source: "Office of Governor Mike Kehoe, press release, 'A Foundation for Growth: Governor Kehoe Delivers 2026 State of the State Address'"
+  url: "https://web.archive.org/web/20260114052530/https://governor.mo.gov/press-releases/archive/foundation-growth-governor-kehoe-delivers-2026-state-state-address"
+  date: "2026-01-14"
+- what: supporter Governor Mike Kehoe (release placing the measure on the August ballot - 'Modernizing Missouri's outdated tax code')
+  source: "Office of Governor Mike Kehoe, press release, 'Governor Kehoe Places Four Constitutional Amendments on August Primary Election Ballot'"
+  url: "https://web.archive.org/web/20260522224538/https://governor.mo.gov/press-releases/archive/governor-kehoe-places-four-constitutional-amendments-august-primary-election"
+  date: "2026-05-22"
+- what: campaign committees - Missouri Promise (promoting the amendment); Missourians for Fair Taxation (backed by Missouri Realtors), No Everything Tax, Parents for Missouri Public Schools and Protect Freedom and Democracy (opposing)
+  source: "Missouri Independent, report on August ballot measure committees' fundraising (2026-07-16)"
+  url: "https://web.archive.org/web/20260717093120/https://missouriindependent.com/2026/07/16/missouri-ballot-measure-campaigns-dominate-fundraising-ad-spending-for-primary/"
+  date: "2026-07-17"
+- what: supporters Americans for Prosperity and Associated Industries of Missouri; opponents Missouri NEA, Missouri Association of Realtors and Missouri Budget Project (House committee testimony on the resolution)
+  source: "Missouri House, bill summary for HCS HJRs 173 & 174, committee version"
+  url: "https://web.archive.org/web/20260313094053/https://documents.house.mo.gov/billtracking/bills261/sumpdf/HJR0173C.pdf"
+  date: "2026-03-13"
+- what: opponent AARP Missouri (its advocacy director argued against the amendment)
+  source: "Missouri Independent (KFF Health News), 'Healthcare sales tax isn't off the table in Missouri Amendment 5 proposal' (2026-07-15)"
+  url: "https://web.archive.org/web/20260715155441/https://missouriindependent.com/2026/07/15/healthcare-sales-tax-isnt-off-the-table-in-missouri-amendment-5-proposal/"
+  date: "2026-07-15"
+- what: pass threshold (art. XII, sec. 2(b) - an amendment takes effect if a majority of the votes cast thereon is in favor)
+  source: "Missouri Revisor of Statutes, Constitution art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260530042114/https://revisor.mo.gov/main/OneSection.aspx?section=XII+++2%28b%29"
+  date: "2026-05-30"
+
+provenance:
+- what: framing and briefing (revised art. X, secs. 4(d) and 26 - mandatory phase-out, sales tax expansion with offsets, five-year exemption from the sec. 18(e) cap, 97% local rate adjustment, school-funding protection, adjustment of constitutional sales taxes)
+  source: "SS SCS HCS HJRs 173 & 174, truly agreed and finally passed (6854S.13T)"
+  url: "https://web.archive.org/web/20260601160446/https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/6854S.13T.pdf"
+  date: "2026-06-01"
+- what: income tax share of general revenue (63%) and state sales tax rate (4.225%)
+  source: "Missouri Independent explainer (2026-07-31)"
+  url: "https://web.archive.org/web/20260731121856/https://missouriindependent.com/2026/07/31/missouri-voters-weigh-ending-income-tax-heres-how-other-states-replace-the-revenue/"
+  date: "2026-07-31"
+- what: revenue estimate (official fiscal note summary) and fair ballot language
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: supporters' and opponents' arguments (competitiveness, growth, take-home pay; sales taxes on everyday services, cuts to services for the elderly)
+  source: "Missouri House, bill summary for HCS HJRs 173 & 174, committee version"
+  url: "https://web.archive.org/web/20260313094053/https://documents.house.mo.gov/billtracking/bills261/sumpdf/HJR0173C.pdf"
+  date: "2026-03-13"
+- what: arguments on healthcare taxes, revenue triggers, the neighboring-state precedent, and the claim that lawmakers need no amendment to cut income taxes
+  source: "Missouri Independent (KFF Health News) explainer (2026-07-15)"
+  url: "https://web.archive.org/web/20260715155441/https://missouriindependent.com/2026/07/15/healthcare-sales-tax-isnt-off-the-table-in-missouri-amendment-5-proposal/"
+  date: "2026-07-15"
+- what: supporters' argument on modernizing the tax code
+  source: "Office of Governor Mike Kehoe, 2026 State of the State release"
+  url: "https://web.archive.org/web/20260114052530/https://governor.mo.gov/press-releases/archive/foundation-growth-governor-kehoe-delivers-2026-state-state-address"
+  date: "2026-01-14"

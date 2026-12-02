@@ -1,0 +1,210 @@
+measure_id: la_a1
+title: "Louisiana Amendment No. 1 — One-time transfer of a disabled veteran's property tax exemption by a surviving spouse"
+year: 2026
+state: LA
+designation: "Amendment No. 1"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  let the surviving spouse of a veteran with a service-connected disability,
+  who receives the veteran's added property tax exemption, move that exemption
+  one time to a different home that qualifies for the homestead exemption,
+  instead of giving it up when moving. The transferred exemption could not
+  exceed the amount claimed on the previous home. Should the policy be enacted?
+briefing: >-
+  Louisiana homeowners receive a homestead exemption from most parish property
+  taxes on the first $75,000 of a home's value. Veterans with a
+  service-connected disability rating of 50% or more receive a larger
+  exemption that rises with the rating: up to $100,000 of value at 50-69%, up
+  to $120,000 at 70-99%, and the full value at 100% or an unemployability
+  rating. After the veteran dies, the surviving spouse keeps the added
+  exemption only while continuing to own and live in the same home; it does
+  not follow the spouse to a new home. The proposal would allow a one-time
+  transfer of the added exemption to a different home that qualifies for the
+  homestead exemption, capped at the amount claimed on the prior home in the
+  last year it was claimed, and assessors could require records to verify that
+  amount. The change would take effect at the start of the next calendar year.
+  The legislature's fiscal office counted 229 surviving spouses claiming the
+  exemption, worth about $168,000 a year in local taxes in all, and expects
+  any revenue loss from transfers to be minimal; the state may face minor
+  ballot costs. Supporters say surviving spouses should not be penalized for
+  downsizing to a more affordable home after losing a veteran's income.
+  Opponents say special exemptions shrink local tax bases and shift the burden
+  onto neighbors with similar homes who pay full taxes.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The legislative fiscal office's fiscal note on the resolution
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  The added exemption honors the sacrifice of disabled veterans and their
+  families, and that recognition should not end just because a surviving
+  spouse moves to a different home.
+- >-
+  Surviving spouses often face a sharp drop in household income after a
+  veteran dies, and tying the exemption to the old house penalizes them for
+  downsizing to something more affordable.
+- >-
+  The cost is small: only about 230 surviving spouses statewide claim the
+  exemption, few of them move in any year, and a transfer is capped at the
+  amount already claimed.
+con_arguments:
+- >-
+  Special property tax breaks shrink the tax base that parishes, school
+  systems and other local services depend on, and each new exception makes
+  that erosion harder to reverse.
+- >-
+  Exemptions already leave neighbors with houses of similar value paying very
+  different tax bills, and making this one portable would deepen that
+  unfairness in the tax system.
+- >-
+  When some owners pay less, the cost of local services shifts onto fewer
+  taxpayers, including other homeowners who may be struggling with their own
+  tax bills.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to allow the surviving spouse of a deceased
+    veteran with a service-connected disability, who receives the additional
+    property tax exemption, to make a one-time transfer of the additional
+    property tax exemption to a subsequent qualifying property? (Effective
+    January 1, 2027) (Amends Article VII, Section 21(K)(1))
+  summary: >-
+    Abstract: Allows a one-time transfer of a property tax exemption for the
+    surviving spouse of a disabled veteran
+
+    ...
+
+    Proposed Constitutional Amendment retains the present exemptions.
+
+    Present Constitution provides that the surviving spouse of a deceased
+    disabled veteran with a service-connected disability rating by the U.S.
+    Department of Veterans Affairs shall be eligible for this exemption if the
+    surviving spouse occupies and remains the owner of the property, whether or
+    not the exemption was in effect on the property prior to the death of the
+    veteran.
+
+    Proposed Constitutional Amendment removes the eligibility requirement that
+    the surviving spouse of a deceased disabled veteran occupy and remain the
+    owner of the property in order to qualify for the additional exemption.
+
+    Proposed Constitutional Amendment provides that once the surviving spouse of
+    a deceased disabled veteran with a service-connected disability is eligible
+    for and has taken the additional exemption, if the surviving spouse then
+    acquires a different property that qualifies for the homestead exemption,
+    the surviving spouse shall be entitled to a one-time transfer of the
+    exemption on that subsequent homestead; however, the exemption shall be
+    limited in value to the amount of the additional exemption claimed on the
+    prior homestead in the last year for which it was claimed.
+
+    Proposed Constitutional Amendment permits the assessor the ability to
+    require the submission of certain information concerning the amount of the
+    exemption on the prior homestead for purposes of determining the extent of
+    the exemption available for the subsequent homestead.
+  fiscal_note: >-
+    Proposed constitutional amendment may result in a decrease in tax revenues
+    to the extent that surviving spouses transfer a tax exemption to a new
+    homestead when they would otherwise have lost the tax exemption altogether;
+    however, the aggregate revenue impact is not expected to be significant.
+    According to data received from the Louisiana Tax Commission, there were 229
+    surviving spouses claiming the service-connected disability tax exemption in
+    2025 for a total exempt assessed value of approximately $1.6 M. At the 2025
+    average parish-wide millage of 105 mills, $1.6 M in assessed value equals
+    $168,000 in forgone tax revenue due to the exemption. The portion of these
+    spouses who will purchase a new home and therefore benefit from proposed
+    constitutional amendment in any given year is indeterminable but expected to
+    be low, and therefore any tax impacts in the near future are expected to be
+    minimal.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 38
+    no: 0
+    by_party: null
+  - chamber: House
+    yes: 92
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 1, Act 39 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 1). Trimmed at sentence boundaries to fit 250 words, omission marked '...': the paragraph on the $7,500 homestead exemption and the paragraph listing the veterans' additional exemption amounts by disability rating (with its three bullets) are omitted; the abstract and all other paragraphs are given in full. The proposition and act line are left out because they are in ballot_question"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 39, Senate Bill No. 180, enrolled, Section 4; Section 2 sets the January 1, 2027 effective date; Section 3 sets the November 3, 2026 election)"
+  source: "Louisiana Legislature, Act No. 39 (SB 180), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193632/https://legis.la.gov/legis/ViewDocument.aspx?d=1474006"
+  date: "2026-11-01"
+- what: "fiscal note (Legislative Fiscal Office, SB 180 enrolled, May 12, 2026). Trimmed at a section boundary to fit 150 words: the revenue explanation is given in full; the expenditure explanation (minimal Secretary of State ballot processing costs and budgeting for up to 10 amendments; no other direct material effect on expenditures; minimal administrative workload for transfers) is omitted"
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on SB 180 (Enrolled)"
+  url: "https://web.archive.org/web/20261031024713/https://legis.la.gov/legis/ViewDocument.aspx?d=1471476"
+  date: "2026-10-31"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: Senate final passage 03/24/2026, 38 yeas and 0 nays; House final passage 05/06/2026 (amended), yeas 92, nays 0; Senate concurrence in the House amendments 05/11/2026, 36 yeas and 0 nays (not listed in cues, which give each chamber's final-passage roll call). The roll-call PDFs (Senate #129, House #944, Senate concurrence #688) have no archive capture before the election, so the counts come from the archived bill history; Louisiana roll calls list members by name with no party breakdown"
+  source: "Louisiana Legislature, SB180 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261024174720/https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB180&sbi=y"
+  date: "2026-10-24"
+- what: "supporters and opponents - none found: the nonpartisan guide makes no recommendation, and the archived pre-election pages of the state Republican Party, the state Democratic Party and the governor (next three entries) showed no position"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents check - Republican Party of Louisiana home page (its news page, captured 2026-10-05, and vote.lagop.com, captured 2026-09-04, were also checked): no position on the amendments"
+  source: "Republican Party of Louisiana, lagop.com"
+  url: "https://web.archive.org/web/20261026053435/https://lagop.com/"
+  date: "2026-10-26"
+- what: "supporters and opponents check - Louisiana Democratic Party home page: the only October capture before the election is a bot-verification page and later captures are 404s, so no position could be read"
+  source: "Louisiana Democratic Party, louisianademocrats.org"
+  url: "https://web.archive.org/web/20261017150909/http://louisianademocrats.org/"
+  date: "2026-10-17"
+- what: "supporters and opponents check - Office of the Governor home page and news listing (newsroom listing captured 2026-10-08 also checked): no statement on the amendments"
+  source: "Office of the Governor of Louisiana, gov.louisiana.gov"
+  url: "https://web.archive.org/web/20261101193535/https://gov.louisiana.gov/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: current homestead and disabled-veteran exemptions, the surviving-spouse rule, the proposed transfer, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text and effective date
+  source: "Louisiana Legislature, Act No. 39 (SB 180), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193632/https://legis.la.gov/legis/ViewDocument.aspx?d=1474006"
+  date: "2026-11-01"
+- what: fiscal effects (229 surviving spouses, about $168,000 a year in forgone taxes, minimal expected revenue effect; minor ballot costs)
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on SB 180 (Enrolled)"
+  url: "https://web.archive.org/web/20261031024713/https://legis.la.gov/legis/ViewDocument.aspx?d=1471476"
+  date: "2026-10-31"

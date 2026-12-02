@@ -1,0 +1,249 @@
+measure_id: fl_a3
+title: "Florida Amendment 3 — Larger homestead exemption, lower non-homestead assessment cap and limits on local property tax uses"
+year: 2026
+state: FL
+designation: "Amendment 3"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "at least sixty percent of the electors voting on the measure"
+  share: 60
+  source: "Fla. Const. art. XI, sec. 5(e)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Florida is considering a policy that would amend the state constitution to
+  raise the homestead exemption from non-school property taxes to the first
+  $150,000 of a home's assessed value next year and $250,000 the year after,
+  indexed to inflation, cut the annual cap on assessment increases for
+  non-homestead property from 10% to 5%, and require counties and cities to
+  spend property tax revenue only on listed core purposes. Should the policy
+  be enacted?
+briefing: >-
+  Florida homeowners now get a homestead exemption on the first $25,000 of
+  assessed value for all property taxes and a second exemption, about $26,400
+  and indexed to inflation, on value between $50,000 and $75,000 for
+  non-school taxes. Yearly assessment increases are capped at 3% or inflation,
+  if lower, for homesteads and 10% for other property. The proposal would
+  raise the non-school exemption to $150,000 of assessed value next year and
+  $250,000 the year after, then index it to inflation; school taxes would be
+  unaffected. People who were not Florida residents at the end of this year
+  would get a smaller exemption for their first five years, to the extent the
+  U.S. Constitution allows. Counties and cities could raise the exemption
+  further, and special districts could by referendum. The cap for
+  non-homestead property, such as rentals, second homes and businesses, would
+  drop to 5%. Counties and cities could spend property taxes only on listed
+  purposes, including public safety, schools, infrastructure, natural
+  resources, debt, pensions, and their own operations. The changes would take
+  effect in January after the election. State estimators project local
+  non-school property tax revenue would fall about $4.95 billion in the first
+  year, rising to about $11.9 billion a year. Supporters say homeowners need
+  relief from rapidly rising taxes and local governments must focus on core
+  services. Opponents say the revenue loss would force cuts to police, fire
+  and other services or shift taxes onto renters and businesses.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot and the official amendment booklet with the ballot title and summary
+- Legislative staff's final analysis of the joint resolution, with the state revenue estimating conference's estimate
+- The state constitution's provisions on homestead exemptions, assessment limits, local taxes and ratification
+- An independent taxpayer research group's voter guide and a civic league's voter guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Property tax bills have climbed rapidly, and a much larger homestead
+  exemption would give real relief to homeowners being taxed out of homes they
+  already own.
+- >-
+  Limiting what counties and cities may fund with property taxes would push
+  them to focus on core services like public safety and infrastructure instead
+  of nonessential spending.
+- >-
+  Cutting the yearly assessment cap for rentals, second homes and businesses
+  from 10% to 5% would slow runaway assessments for owners who get no
+  homestead exemption.
+con_arguments:
+- >-
+  Local governments would give up billions of dollars a year, which could
+  force deep cuts to police, fire, emergency medical and other essential
+  services.
+- >-
+  Homestead exemptions shift the tax burden onto renters, small businesses and
+  newcomers, and local governments could raise tax rates, fees or other taxes
+  to fill the gap.
+- >-
+  A change this large to how local services are paid for reached the ballot
+  about a week after it first surfaced, without enough study or input from
+  those affected.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "INCREASED HOMESTEAD EXEMPTION; LOWER CAP ON INCREASES IN NON-HOMESTEAD PROPERTY ASSESSMENTS"
+  ballot_question: >-
+    This amendment increases the homestead exemption, for all non-school taxes,
+    to $150,000 in 2027 and $250,000 in 2028, and adjusts for inflation
+    thereafter. It requires the Legislature to prescribe a uniform procedure for
+    counties and municipalities, for their respective levies, to increase the
+    homestead exemption up to full assessed value, and allows special
+    districts, subject to referendum approval, to do the same.
+
+    Persons who are not Florida residents on December 31, 2026, will receive
+    the existing homestead exemption upon qualifying for a homestead exemption,
+    with the increased homestead exemption beginning with the fifth year of
+    exemption, to the extent permitted by the U.S. Constitution.
+
+    This amendment reduces the annual cap on assessment increases for
+    non-homestead properties from 10% to 5%.
+
+    This amendment requires counties and municipalities to use property taxes
+    solely for public safety, education and schools, infrastructure, natural
+    resources, bond debt service, retirement benefits for employees, and
+    operations and administration. Other expenditures may be approved by county
+    officers or county or municipal governing bodies unless prohibited by
+    general law, notwithstanding Article VII, Section 9(a) of the Florida
+    Constitution, which allows counties and municipalities to levy property
+    taxes for their respective purposes.
+
+    This amendment takes effect January 1, 2027.
+  summary: >-
+    The joint resolution proposes amendments to the Florida Constitution to:
+
+    Provide a new homestead exemption for non-school taxes only for the first
+    $150,000 of assessed value of homestead properties in 2027, and the first
+    $250,000 of assessed value in 2028 and thereafter.
+
+    Create a five-year homestead exemption on the first $50,000 of assessed
+    value of homestead properties ($25,000 for school levies, $50,000 for
+    non-school levies) for owners who are not permanent Florida residents as of
+    December 31, 2026, and allow such property owners to receive the same
+    homestead exemption as permanent Florida residents after five years.
+
+    Require the Legislature to prescribe a uniform procedure for certain local
+    governments to increase the amount of assessed value exempt from taxes.
+
+    Reduce the non-homestead property assessment increase limitation from 10
+    percent to 5 percent per year.
+
+    Limit the use of ad valorem revenue by counties and municipalities to
+    specific purposes.
+
+    Subject to voter approval, the proposed amendments will take effect on
+    January 1, 2027.
+  fiscal_note: >-
+    If the constitutional amendment proposed by the joint resolution is
+    approved by the voters, it is estimated that the cash impacts on local
+    non-school property tax revenues would be -$4.95 billion in Fiscal Year
+    (FY) 2027-28 (with the $150,000 exemption in place) and -$8.78 billion in
+    FY 2028-29 (with the $250,000 exemption in place). The recurring impact in
+    all years is estimated to be -$11.86 billion on local non-school property
+    tax revenues, which represents the cash impact in FY 3031-32. The fiscal
+    impact on the state is indeterminate at this time but likely insignificant.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 75
+    no: 26
+    by_party: null
+  - chamber: Senate
+    yes: 30
+    no: 9
+    by_party: null
+  supporters:
+  - "Republican Party of Florida"
+  - "Florida Realtors"
+  opponents:
+  - "Florida Democratic Party"
+  - "Florida TaxWatch"
+  - "Florida Education Association"
+  - "Florida League of Cities"
+  - "Florida Association of Counties"
+  - "Florida Professional Firefighters"
+  - "Florida Sheriffs Association"
+  - "League of Women Voters of Florida"
+
+checker_allow:                    # conditional clause in the House staff analysis, kept verbatim
+- "If the constitutional amendment proposed by the joint resolution is approved by the voters"
+
+packet_provenance:
+- what: "ballot title and ballot summary as printed (No. 3 Constitutional Amendment, Article VII, Sections 4, 6, and 9; Article XII); the booklet prints the title with a closing '.—'. One line of the summary is garbled in the PDF's text layer; it was checked against the rendered page image. This title and summary differ from the ballot statement in the enrolled joint resolution ('SAVE OUR HOMES FROM EXCESSIVE PROPERTY TAXES'); a pre-election voter guide reports that a judge found the original summary misleading and it was rewritten (see the Florida TaxWatch guide below). The booklet, updated 2026-09-03, prints the rewritten version"
+  source: "Florida Department of State, Division of Elections, Proposed Constitutional Amendments for the General Election (November 3, 2026), booklet updated 2026-09-03"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: "joint resolution as enrolled (CS/HJR 1-F, 2026 Special Session F), including its original ballot statement and the schedule (effective January 1, 2027)"
+  source: "Florida Senate, CS/HJR 1-F (2026F) enrolled text"
+  url: "https://web.archive.org/web/20260718000005/https://www.flsenate.gov/Session/Bill/2026F/1F/BillText/er/PDF"
+  date: "2026-07-18"
+- what: "official summary: the 'Effect of the Bill' summary of the House final bill analysis (dated 6/16/2026), verbatim, bullets set as paragraphs. Florida prints no separate voter-guide explanation for legislative referrals"
+  source: "Florida House of Representatives, Final Bill Analysis, CS/HJR 1F (h0001z.SAC)"
+  url: "https://web.archive.org/web/20260805234455/https://www.flsenate.gov/Session/Bill/2026F/1F/Analyses/h0001z.SAC.PDF"
+  date: "2026-08-05"
+- what: "fiscal note: the 'Fiscal or Economic Impact' summary paragraph of the House final bill analysis, followed by the last sentence of its 'State Government' paragraph (the sentences there on publication requirements omitted to fit). The local estimate is the Revenue Estimating Conference's. 'FY 3031-32' is as printed. The pre-election conditional clause 'If the constitutional amendment proposed by the joint resolution is approved by the voters' is kept verbatim and listed under checker_allow. Florida's ballot carries a financial impact statement only for citizen initiatives, so none appears on the ballot for this referral"
+  source: "Florida House of Representatives, Final Bill Analysis, CS/HJR 1F (h0001z.SAC)"
+  url: "https://web.archive.org/web/20260805234455/https://www.flsenate.gov/Session/Bill/2026F/1F/Analyses/h0001z.SAC.PDF"
+  date: "2026-08-05"
+- what: "official arguments - none; the official booklet prints only ballot titles, ballot summaries and full texts"
+  source: "Florida Department of State, Proposed Constitutional Amendments booklet"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: "legislative vote, House, CS/HJR 1-F passage on third reading, 06/02/2026 (2026F Special Session, sequence 900): yeas 75, nays 26, not voting 17; the roll call lists members by name and district with no party breakdown"
+  source: "Florida House of Representatives vote record, CS/HJR 1-F, sequence 900"
+  url: "https://web.archive.org/web/20261006085350/https://www.flsenate.gov/Session/Bill/2026F/HJR1/Vote/HouseVote_h00001Fc1900.PDF"
+  date: "2026-10-06"
+- what: "legislative vote, Senate, CS/HJR 1-F (CS/SJR 2-F) third reading, 06/02/2026 (sequence 5): yeas 30, nays 9, not voting 1; no party breakdown in the record"
+  source: "Florida Senate vote record, CS/HJR 1-F, sequence 5"
+  url: "https://web.archive.org/web/20260604002544/https://www.flsenate.gov/Session/Bill/2026F/1F/Vote/SenateVote_h00001Fc1005.PDF"
+  date: "2026-06-04"
+- what: "vote history cross-check (House 75-26 at 12:29 PM and Senate 30-9 at 12:57 PM on 6/2/2026; last action 6/16/2026, signed by officers and filed with the Secretary of State)"
+  source: "Florida Senate, CS/HJR 1-F (2026F) bill page, Vote History tab"
+  url: "https://web.archive.org/web/20261021003840/https://www.flsenate.gov/Session/Bill/2026F/1F/?Tab=VoteHistory"
+  date: "2026-10-21"
+- what: "supporter (Republican Party of Florida: 'Florida GOP recommends Vote YES on all 3 amendments', with 'Amendment 3: Homestead Property Tax Relief ... YES')"
+  source: "Republican Party of Florida, Amendments: As Easy As 1, 2, 3"
+  url: "https://web.archive.org/web/20261102220351/https://florida.gop/1-2-3/"
+  date: "2026-11-02"
+- what: "opponent (Florida TaxWatch recommendation 'Amendment 3 ... NO', press release on its 2026 voter guide)"
+  source: "Florida TaxWatch, Florida TaxWatch Releases 2026 Voter Guide to Florida's Three Constitutional Amendments"
+  url: "https://web.archive.org/web/20261021031339/https://floridataxwatch.org/florida-taxwatch-releases-2026-voter-guide-to-floridas-three-constitutional-amendments-appearing-on-the-november-general-election-ballot/"
+  date: "2026-10-21"
+- what: "Florida TaxWatch voter guide (September 17, 2026): recommends a 'No' vote; quotes Florida Realtors in support ('Florida Realtors supports Amendment 3 ...'); lists the Florida State Fraternal Order of Police, Florida Sheriffs Associations, Florida Professional Firefighters, Florida Association of Counties, Florida League of Cities, 1000 Friends of Florida and the Florida Policy Institute as having opposed or raised significant concerns; reports that the ballot summary was found misleading by a judge and rewritten"
+  source: "Florida TaxWatch, The Florida Taxpayer's Guide for the 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261025225006/https://floridataxwatch.org/the-florida-taxpayers-guide-for-the-2026-constitutional-amendments/"
+  date: "2026-10-25"
+- what: "opponent (Florida Education Association voter toolkit: 'Amendment 3 OPPOSED BY FEA Save Our Homes From Excessive Property Taxes')"
+  source: "Florida Education Association, Voter Toolkit"
+  url: "https://web.archive.org/web/20261022020928/https://feaweb.org/action-center/voter-toolkit/"
+  date: "2026-10-22"
+- what: "supporters and opponents (League of Women Voters of Florida voter guide for Amendment 3: 'Supporters: Florida Realtors Board of Directors, Florida Legislature ..., Florida GOP'; 'Opponents' include Florida Tax Watch, Florida League of Cities, Florida Assoc. of Counties, Florida Education Assoc., League of Women Voters of Florida, Florida Professional Firefighters, Florida Fraternal Order of Police, FL Sheriffs Assoc, Vote No On 3 and the Florida Democratic Party, among many others)"
+  source: "League of Women Voters of Florida, Vote411 Voter Guide - Florida Proposed Amendments, General Election November 3rd, 2026"
+  url: "https://web.archive.org/web/20261029001627/https://www.lwvfl.org/wp-content/uploads/2026-State-Amendments-English.pdf"
+  date: "2026-10-29"
+- what: "pass threshold and effective date (art. XI, sec. 5(e): effective if approved by at least sixty percent of the electors voting on the measure; the amendment imposes no new state tax, so the two-thirds rule of art. XI, sec. 7 does not apply)"
+  source: "The Florida Senate, Constitution of the State of Florida"
+  url: "https://web.archive.org/web/20261031073357/https://www.flsenate.gov/Laws/Constitution"
+  date: "2026-10-31"
+
+provenance:
+- what: framing and briefing (amendment text, ballot summary, effective date)
+  source: "Florida Department of State amendment booklet; CS/HJR 1-F as enrolled"
+  url: "https://web.archive.org/web/20261101211531/https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf"
+  date: "2026-11-01"
+- what: current exemptions and assessment limits, and the revenue estimate
+  source: "Florida House of Representatives, Final Bill Analysis, CS/HJR 1F (h0001z.SAC)"
+  url: "https://web.archive.org/web/20260805234455/https://www.flsenate.gov/Session/Bill/2026F/1F/Analyses/h0001z.SAC.PDF"
+  date: "2026-08-05"
+- what: current second exemption amount (about $26,411 in 2026), zero non-school tax below the exemption, speed of passage, and supporters' and opponents' arguments
+  source: "Florida TaxWatch, The Florida Taxpayer's Guide for the 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261025225006/https://floridataxwatch.org/the-florida-taxpayers-guide-for-the-2026-constitutional-amendments/"
+  date: "2026-10-25"
+- what: supporters' arguments
+  source: "Republican Party of Florida, Amendments: As Easy As 1, 2, 3"
+  url: "https://web.archive.org/web/20261102220351/https://florida.gop/1-2-3/"
+  date: "2026-11-02"
+- what: opponents' arguments
+  source: "League of Women Voters of Florida, Vote411 Voter Guide - Florida Proposed Amendments"
+  url: "https://web.archive.org/web/20261029001627/https://www.lwvfl.org/wp-content/uploads/2026-State-Amendments-English.pdf"
+  date: "2026-10-29"

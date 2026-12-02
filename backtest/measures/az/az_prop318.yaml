@@ -1,0 +1,323 @@
+measure_id: az_prop318
+title: "Arizona Proposition 318 — Sex-designated school sports teams and athletic private spaces"
+year: 2026
+state: AZ
+designation: "Proposition 318"
+election_date: "2026-11-03"
+topic: LGBT
+split: test
+type: legislatively referred statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast thereon); the 60% rule in the same paragraph applies only to measures that approve a tax"
+  share: 50
+  source: "Ariz. Const. art. IV, pt. 1, sec. 1(5)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arizona is considering a policy that would require all public and private
+  schools, colleges and athletic associations to designate athletic teams as
+  male, female or coed based on sex as recorded on an athlete's original birth
+  certificate, keep males off female teams, and bar these schools and
+  associations from letting anyone use a restroom, locker room, shower or other
+  athletics-related private space not designated for that person's sex. Should
+  the policy be enacted?
+briefing: >-
+  Current state law requires public schools, and private schools whose teams
+  play them, to designate interscholastic and intramural teams as male, female or
+  coed based on biological sex, bars students of the male sex from female teams,
+  and lets students sue over violations. The proposal would extend the team rules
+  to all public and private schools from kindergarten through college and to
+  athletic associations, defining sex as a person's biological status as
+  recorded at birth on the original birth certificate. Starting the January after
+  the election, these schools and associations could not authorize anyone to use
+  a restroom, locker room, shower room or other athletics-related private space
+  not designated for that person's sex. It would replace current language
+  preserving every student's eligibility for teams designated for males with
+  language preserving eligibility for teams aligned with the athlete's sex or
+  designated coed. Athletes harmed by knowing violations could sue for damages,
+  including for psychological harm, and attorney fees. No official cost estimate
+  was published.
+  Because voters would enact it, lawmakers could later change it only by a
+  three-fourths vote of each chamber and only to further its purpose. Supporters
+  say male physical advantages make it unfair and unsafe for males to compete
+  against girls and that girls deserve privacy in locker rooms and showers.
+  Opponents say it targets a small number of transgender students, invites
+  invasive scrutiny of any girl's sex and exposes schools to costly lawsuits.
+briefing_sources:
+- The legislative resolution placing the statute on the ballot, with the statute's current and proposed text
+- The nonpartisan legislative staff analysis, the voter-protection notice and the ballot's descriptive title and yes and no statements, printed in the state's official election guide
+- Arguments for and against printed in the official election guide
+pro_arguments:
+- >-
+  After puberty, males keep lasting advantages in muscle mass, bone density and
+  speed, so reserving girls' teams for girls protects fair competition for roster
+  spots, records and scholarships.
+- >-
+  Girls deserve privacy and safety in locker rooms, showers and restrooms, and a
+  clear statewide rule prevents confusion and conflict at the school level.
+- >-
+  One consistent standard for all schools and athletic associations, backed by
+  the right to sue and protection against retaliation, ensures the rules are
+  actually followed.
+con_arguments:
+- >-
+  It singles out a very small number of transgender students, denying them the
+  chance to play and belong on a team, which harms their health and teaches
+  exclusion.
+- >-
+  Enforcing it could subject any girl seen as too tall, too strong or not
+  feminine enough to invasive questions about her sex, turning coaches and
+  teachers into gender police.
+- >-
+  New rights to sue for damages and fees expose schools and associations to
+  costly litigation, while participation decisions belong with educators,
+  families and local athletic bodies.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    PROPOSITION 318
+
+    REFERRED TO THE PEOPLE BY THE LEGISLATURE RELATING TO STUDENT ATHLETICS
+
+    OFFICIAL TITLE
+
+    AMENDING SECTION 15-120.02, ARIZONA REVISED STATUTES.
+  ballot_question: >-
+    DESCRIPTIVE TITLE
+
+    REQUIRES ALL SCHOOLS AND ATHLETIC ASSOCIATIONS TO DESIGNATE ATHLETIC TEAMS AS
+    MALE, FEMALE, OR COED BASED ON THE BIOLOGICAL SEX OF THE ATHLETES AS DEFINED AT
+    BIRTH; PROHIBITS THESE ENTITIES FROM AUTHORIZING USE OF PRIVATE SPACES NOT
+    DESIGNATED FOR A PERSON’S SEX.
+
+    A “yes” vote shall have the effect of: (1) requiring private schools, public
+    schools, and athletic associations to designate every athletic team as male,
+    female, or coed/mixed based on sex and to prevent males from joining female
+    teams; existing law imposes this requirement only on public schools and those
+    competing against them; (2) prohibiting schools and athletic associations from
+    authorizing anyone to use private spaces (such as restrooms) not designated for
+    that individual’s sex; (3) defining “sex” as an individual’s biological status
+    as male or female as recorded at birth on an original birth certificate; and
+    (4) authorizing athletes to sue schools and athletic associations that
+    knowingly violate this law.
+
+    A “no” vote shall have the effect of maintaining the current laws relating to
+    student athletics.
+  summary: >-
+    Proposition 318 would prohibit males from playing in female interscholastic and
+    intramural sports based on the biological sex of the participating athletes as
+    recorded at birth on the athletes' original birth certificates.
+
+    Proposition 318 would also:
+
+    1. Prohibit public schools, private schools, higher education institutions and
+    athletic associations that provide and maintain private spaces, including
+    restrooms, locker rooms and shower rooms, that are integral to athletic
+    engagement from authorizing any individual to use a private space that is not
+    designated for that individual's biological sex as recorded at birth on the
+    individual's original birth certificate.
+
+    2. Expand who may sue and be sued for alleged violations of the law.
+
+    3. Provide that this proposition would not restrict any athlete's eligibility
+    to participate on a team or in a sport that is aligned with the athlete's sex
+    or that is designated as "coeducational" or "mixed".
+
+    4. Define the term "athlete" to include students and individuals who
+    participate in any athletic team or sport.
+
+    5. Designate this proposition as the "Protect Girls' Sports in Arizona Act."
+
+    Notice: Pursuant to proposition 105 (1998), these measures cannot be changed in
+    the future if approved on the ballot except by a three-fourths vote of the
+    members of each house of the legislature and if the change furthers the purpose
+    of the original ballot measure, by an initiative petition or by referring the
+    change to the ballot.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    As a father of five daughters, I believe girls deserve the same fair and
+    protected opportunities in sports that generations before them enjoyed. HCR
+    2003 strengthens a simple and widely understood principle: in school athletics,
+    girls’ sports should be reserved for girls. This amendment restores clarity,
+    fairness, and safety in Arizona’s interscholastic and intramural programs by
+    ensuring that participation is based on biological sex as recorded at birth.
+    That standard has governed athletics for decades, and it remains the most
+    consistent and objective way to preserve meaningful competitive categories.
+
+    Girls deserve the opportunity to train, compete, and excel on a level playing
+    field.
+  - >-
+    Playing collegiate volleyball gave me the educational opportunities that set
+    me up for success. It also provided life lessons that shape the grit,
+    confidence, focus, and resilience that continue to anchor my daily life.
+
+    All this was jeopardized when I was forced to compete against a male athlete
+    during my recruiting process.
+
+    In the years since, I have advocated for a simple truth: boys who identify a
+    certain way should not be allowed to bypass the common-sense rules that protect
+    women and girls.
+
+    Now, as a coach, I see young girls learning a very different lesson than the
+    one I learned through sports.
+  - >-
+    Arizona voters have the opportunity to bring sanity back into American culture
+    and right a horrible wrong that has been done to women. In 1972, with the
+    establishment of Title IX in federal law, women achieved equal opportunity in
+    school athletic programs. The current radical “gender-identity” agenda has set
+    women’s rights back over 50 years by forcing girls and women to compete against
+    biological males in sports. It is a fact that there are two human sexes, male
+    and female, and that there are inherent physical differences between them.
+  arguments_against:
+  - >-
+    ONE-SIZE-FITS-ALL BAN IS A BADLY WRITTEN MESS
+
+    Fairness in sports is important, but fairness in the treatment of our fellow
+    humans is more so. The American dream calls all people, regardless of race,
+    gender, or background, to be themselves and realize their chosen path. To
+    ostracize and ban young people outright from their selected teams is to
+    endorse harassment, bullying and worse. This shameful mess of a ballot measure
+    is an attempt to divide us, plain and simple.
+
+    Prop 318 lumps kindergarteners and college athletes into the same
+    one-size-fits-all category, forcing the same rules on toddlers and college
+    track stars.
+  - >-
+    I am writing to oppose HCR 2003!
+
+    Communities thrive when our young people are supported. This is because our
+    children grow up and become active members in our communities. And the
+    healthier the young people are, the healthier our community is. Therefore, I
+    oppose HCR 2003 which harms young kids. I support the participation in sports
+    by all kids who want to participate since sports involvement teaches important
+    values like perseverance, dedication, self-assurance, and teamwork. We should
+    want more young people to play sports, but a blanket ban on transgender kids
+    would invite anyone to call for a "gender check" on any girl who wants to play
+    sports if they think she is "too tall" or "too strong."
+  - >-
+    Proposition 318 is not about sports. At the end of the day, it's about
+    discrimination. Trans girls are girls. Any policy must start there and work
+    towards inclusion. There can be reasonable rules for fairness in sports without
+    banning every transgender girl. Like other considerations in sports, reasonable
+    policies for transgender student athletes should rely on individual
+    assessments rather than blanket bans. In fact, language that would do that was
+    introduced by Senator Ortiz and rejected by Republican politicians who want to
+    score political points off trans people.
+
+    Instead, this proposition chose to build from a discriminatory base and expand
+    on it, creating new bans on how trans girls exist and participate in private
+    associations and spaces.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 32
+    no: 25
+    by_party: "Republicans 32-0, Democrats 0-25"
+  - chamber: Senate
+    yes: 16
+    no: 12
+    by_party: "Republicans 16-0, Democrats 0-12"
+  supporters:
+  - "Center for Arizona Policy"
+  - "Arizona Women of Action"
+  - "Liberty Counsel Action"
+  - "Protect Girls Sports in AZ"
+  opponents:
+  - "Civic Engagement Beyond Voting"
+  - "League of Women Voters of Arizona"
+  - "Will of the People"
+  - "ONE Community"
+  - "ACLU of Arizona"
+  - "Mi Familia Vota"
+  - "Healthcare Rising Arizona"
+  - "Arizonans for Freedom"
+
+packet_provenance:
+- what: >-
+    ballot title (heading and official title) and ballot question (descriptive title and the yes and no
+    statements) from the pamphlet's Ballot Format page (p. 130); official summary = Analysis by Legislative
+    Council with the Proposition 105 notice printed beneath it (p. 107), trimmed from 273 to 231 words by
+    dropping, at a sentence boundary, its second sentence ("This proposition would amend Arizona law to require
+    public and private schools and athletic associations ... to expressly designate such teams and sports as
+    ... "mixed"."), which the ballot question's yes statement item (1) also states
+  source: "Arizona Secretary of State, Arizona's General Election Guide: 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: ballot language cross-check (official title, descriptive title and yes/no statements for HCR 2003 match the pamphlet)
+  source: "Arizona Secretary of State, 2026 ballot language (official titles, descriptive titles and yes/no statements)"
+  url: "https://web.archive.org/web/20261028160156/https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf"
+  date: "2026-10-28"
+- what: >-
+    official arguments (pp. 108-129) - the pamphlet prints 17 arguments for and 37 against; by a fixed rule the
+    first three printed on each side are given, each cut at a sentence boundary to 120 words or fewer: for -
+    Thomas J. Bouman (103 of 300 words), Macy Charles (Petty) (103 of 172), Sydney Hay (89 of 223); against -
+    Melinda Iyer and Catherine Sigmon, Civic Engagement Beyond Voting (100 of 267, with its printed heading),
+    Michel Graffeo (118 of 182), Gaelle Esposito (117 of 300). Spelling and punctuation as printed
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    fiscal note - none; the pamphlet prints no fiscal impact statement for this referral, and the Joint
+    Legislative Budget Committee posted no fiscal note for HCR 2003 (none at the Legislature's fiscal-note
+    path for the bill and none in the Internet Archive's index of that folder)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    legislative vote on HCR 2003 - House third reading 2026-02-23, 32-25 (3 not voting); Senate third reading
+    2026-06-12, 16-12 (2 not voting), after a 12-16 Senate floor motion to amend fell short. Totals from an
+    archived pre-election copy of the Legislature's bill status record
+  source: "Arizona Legislature, Bill Status Inquiry API, HCR 2003 (57th Legislature, 2nd Regular Session), archived 2026-10-29"
+  url: "https://web.archive.org/web/20261029151807/https://apps.azleg.gov/api/Bill/?billNumber=HCR2003&sessionId=130&legislativeBody=H"
+  date: "2026-10-29"
+- what: >-
+    legislative vote by party, House third reading 2026-02-23 - tallied from the member-by-member roll call,
+    which lists each member's party (Republicans 32 yes, 1 not voting; Democrats 25 no, 2 not voting); totals
+    match the archived record. Only the floor-action fields were read
+  source: "Arizona Legislature, Bill Status Inquiry, HCR 2003, House third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=83656&billStatusActionId=241478&includeVotes=true"
+  date: "2026-02-23"
+- what: >-
+    legislative vote by party, Senate third reading 2026-06-12 - tallied from the member-by-member roll call
+    (Republicans 16 yes, 1 not voting; Democrats 12 no, 1 not voting); totals match the archived record
+  source: "Arizona Legislature, Bill Status Inquiry, HCR 2003, Senate third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=83656&billStatusActionId=246498&includeVotes=true"
+  date: "2026-06-12"
+- what: passage and filing dates (HCR 2003 as transmitted - passed the House 2026-02-23 and the Senate 2026-06-12, filed with the Secretary of State 2026-06-12)
+  source: "Arizona Legislature, HCR 2003 (57th Legislature, 2nd Regular Session), transmitted version"
+  url: "https://web.archive.org/web/20260707145341/https://www.azleg.gov/legtext/57leg/2R/laws/hcr2003.pdf"
+  date: "2026-07-07"
+- what: >-
+    supporters and opponents - organizations that signed or sponsored the pamphlet's official arguments
+    (individual signers, officeholders and a candidate committee are not listed). For: Center for Arizona
+    Policy, Arizona Women of Action, Liberty Counsel Action (co-sponsored with Liberty Counsel), Protect Girls
+    Sports in AZ (sponsor of four arguments; its co-chair signs as Protect Girls Sports in Arizona). Against:
+    Civic Engagement Beyond Voting, League of Women Voters of Arizona, Will of the People, ONE Community, ACLU
+    of Arizona, Mi Familia Vota, Healthcare Rising Arizona, Arizonans for Freedom. Individual signers include
+    the state superintendent of public instruction (for) and several legislators (both sides), who are not
+    listed as groups. No position by the state Democratic or Republican
+    party or the governor was found: the Internet Archive's index of azdem.org, azgop.com, azgop.org,
+    azgovernor.gov news and katiehobbs.com shows no pre-election page on the 2026 propositions (arguments that
+    characterize the governor's views are not counted as her published position)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: pass threshold (art. IV, pt. 1, sec. 1(5) - referendums become law when approved by a majority of the votes cast thereon; sixty percent only for a referendum to approve a tax)
+  source: "Arizona Legislature, Constitution of Arizona, art. IV, pt. 1, sec. 1"
+  url: "https://web.archive.org/web/20250206170135/https://www.azleg.gov/viewDocument/?docName=https://www.azleg.gov/const/4/1.p1.htm"
+  date: "2025-02-06"
+
+provenance:
+- what: framing and briefing (current section 15-120.02 and the proposed changes, the private-spaces rule and its start date, the eligibility language, lawsuits and damages, the Proposition 105 notice, absence of an official cost estimate)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet (HCR 2003 text, Legislative Council analysis, Ballot Format)"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: supporters' and opponents' arguments (physical advantages and fairness, privacy, a uniform enforceable standard; exclusion of transgender students, invasive scrutiny of girls, litigation, local decision-making)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, arguments for and against"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"

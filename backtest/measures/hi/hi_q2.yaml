@@ -1,0 +1,166 @@
+measure_id: hi_q2
+title: "Hawaii Question 2 — County RISE bonds for housing infrastructure"
+year: 2026
+state: HI
+designation: "Question 2"
+election_date: "2026-11-03"
+topic: housing
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "effective only if approved at a general election by a majority of all the votes tallied upon the question, this majority constituting at least fifty per cent of the total vote cast at the election"
+  share: null
+  source: "Haw. Const. art. XVII, sec. 3 (ratification requirements of sec. 2 for a general election)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Hawaii is considering a policy that would amend the state constitution to
+  direct the legislature to let counties issue a new kind of bond for
+  housing-related public works in districts they designate, repaid only from
+  future growth in property tax revenue within those districts and excluded from
+  county debt limits. Should the policy be enacted?
+briefing: >-
+  Hawaii's constitution directs the legislature to authorize counties to issue
+  several kinds of bonds and caps each county's funded debt at fifteen percent of
+  the assessed value of its real property, with certain bonds excluded from the
+  cap. State law already allows counties to use tax increment financing. The
+  amendment would create resilient infrastructure for shelter and equity bonds,
+  which a county could issue to pay for public works and improvements needed for
+  housing and community development in a district it designates. The bonds would
+  be repaid solely from property tax revenue in the district above its level
+  before the district was set up, the growth from new development and rising
+  values, and would not create a new tax or raise property tax rates. They would
+  be excluded from county debt limits and subject to accountability and
+  oversight rules set by law; the legislature and counties would still have to
+  pass implementing laws and ordinances. No official cost estimate was
+  published. The legislature cites a severe housing shortage and a state study
+  finding that four transit-oriented pilot areas alone need hundreds of millions
+  of dollars in water, sewer, drainage, road and sea-level-rise projects.
+  Supporters say the bonds would let new development pay for the infrastructure
+  it needs without raising tax rates. Opponents say exempting them from debt
+  limits weakens long-standing safeguards and leaves taxpayers exposed if the
+  promised growth fails to appear.
+briefing_sources:
+- The bill proposing the amendment, with its legislative findings and ballot question
+- The attorney general's explanation in the state's official voter guide
+- The state constitution's provisions on county bonds and debt limits
+- Committee testimony from supporters and from a nonpartisan tax research group
+pro_arguments:
+- >-
+  Counties lack the money to build the water, sewer, drainage and road systems
+  that new homes require, and these bonds would fund that work without raising
+  tax rates.
+- >-
+  Growth in property tax revenue from new development and rising values in a
+  district would repay the bonds, so new development helps pay its own way.
+- >-
+  Keeping the bonds outside county debt limits preserves ordinary borrowing
+  capacity for other needs while speeding housing near transit and in growth
+  areas.
+con_arguments:
+- >-
+  Counties can already use tax increment financing under existing state law, so
+  a constitutional change is not needed to use this tool.
+- >-
+  Exempting these bonds from county debt limits carves an exception into
+  long-standing constitutional safeguards on public borrowing.
+- >-
+  If the promised development and rising values do not materialize, the public
+  could still be left responsible for repaying the bonds.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Directing the Hawaii State Legislature to Establish Procedures for Counties to Issue RISE Bonds, Exempt from County Debt Limits."
+  ballot_question: >-
+    Shall the Hawaii State Constitution be amended to direct the legislature to
+    authorize the counties to issue resilient infrastructure for shelter and
+    equity bonds to fund public improvements in designated districts, repaid
+    solely by future growth in property tax revenues within those districts, not
+    by increasing real property tax rates, where such bonds are excluded from the
+    counties’ debt limit and are subject to accountability and oversight
+    requirements as may be provided by law?
+  summary: >-
+    Article VII, section 12, of the Hawaii State Constitution directs the Hawaii
+    State Legislature to authorize the counties to issue several types of bonds.
+    This amendment to Article VII, section 12, of the Constitution would create a
+    new type of bond called a resilient infrastructure for shelter and equity
+    (RISE) bond and direct the Hawaii State Legislature to establish laws that
+    would allow the counties to issue RISE bonds. Article VII, section 13, of the
+    Hawaii State Constitution excludes certain types of bonds from the maximum
+    amount of debt that a county is allowed to issue. This amendment to Article
+    VII, section 13, of the Hawaii State Constitution would add RISE bonds to the
+    list of bonds that are excluded when calculating a county’s maximum debt
+    level, making RISE bonds exempt from the counties’ debt limits. RISE bonds are
+    a form of financing payable solely from incremental increases in real property
+    tax revenue received by a county from designated districts that result from
+    the natural growth of real property values in those districts. The proposed
+    amendment does not authorize the creation of a new tax nor does it increase
+    property tax rates.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 25
+    no: 0
+    by_party: null
+  - chamber: House
+    yes: 50
+    no: 0
+    by_party: null
+  supporters:
+  - "Hawaii Association of REALTORS"
+  - "Land Use Research Foundation of Hawaii"
+  - "NAIOP Hawaii"
+  - "General Contractors Association of Hawaii"
+  - "Pacific Resource Partnership"
+  - "Hawaii Regional Council of Carpenters"
+  opponents: []
+
+packet_provenance:
+- what: ballot title and ballot question
+  source: "Hawaii Office of Elections, 2026 Proposed Amendments to the Hawaii State Constitution"
+  url: "https://web.archive.org/web/20261101195009/https://elections.hawaii.gov/voting/2026-proposed-amendments-to-the-hawaii-state-constitution/"
+  date: "2026-11-01"
+- what: summary (the explanation, a statement provided by the Department of the Attorney General, in full), trimmed to the 250-word limit at paragraph boundaries - the "Explanation" heading and the closing paragraphs are omitted, namely the meaning of a "yes" vote ("A 'yes' vote would direct the Legislature to establish laws allowing the counties to issue RISE Bonds, which would be excluded from county debt limits, and authorize their repayment only from the future real property tax growth in the areas they help develop."), the meaning of a "no" vote ("A 'no' vote would make no change to the Hawaii State Constitution, which currently does not allow the issuance of RISE Bonds."), the meaning of a blank vote or overvote, and the ratification requirement
+  source: "Hawaii Office of Elections, 2026 General Election Voter Guide (English), Proposed Amendments to the Hawaii State Constitution, pp. 73-74"
+  url: "https://web.archive.org/web/20261101195043/https://elections.hawaii.gov/wp-content/uploads/VoterGuide_2026_General_English.pdf"
+  date: "2026-11-01"
+- what: ballot question cross-check and amendment text (S.B. No. 3219, H.D. 3, C.D. 1, section 4), with the legislature's findings on housing infrastructure needs
+  source: "Hawaii State Legislature, Notice of Proposed Constitutional Amendments to the Constitution of the State of Hawaii (English)"
+  url: "https://web.archive.org/web/20261031200318/https://www.capitol.hawaii.gov/docs/conam/2026%20Constitutional%20Amendment%20Web_ENG.pdf"
+  date: "2026-10-31"
+- what: legislative vote on S.B. No. 3219, H.D. 3, C.D. 1 (2026), adopted by the two-thirds route of art. XVII, sec. 3 (notice of final form to the Governor April 24, 2026). Senate - passed Final Reading as amended (CD 1) May 6, 2026, Ayes 25, Noes 0, Excused 0. House - passed Final Reading as amended in CD 1 May 6, 2026, with none voting no, 1 aye with reservations and 1 excused; the status page names only the noes and excused members, so the 50 ayes are derived from the House's 51 seats. The status page gives no party breakdown
+  source: "Hawaii State Legislature, SB3219 (2026) measure status"
+  url: "https://web.archive.org/web/20260509025757/https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3219"
+  date: "2026-05-09"
+- what: fiscal note and official arguments - none; the voter guide prints only the question, the explanation and the meaning of each vote
+  source: "Hawaii Office of Elections, 2026 General Election Voter Guide (English)"
+  url: "https://web.archive.org/web/20261101195043/https://elections.hawaii.gov/wp-content/uploads/VoterGuide_2026_General_English.pdf"
+  date: "2026-11-01"
+- what: supporters (written testimony in support or strong support from the Hawaii Association of REALTORS, Land Use Research Foundation of Hawaii, NAIOP Hawaii, General Contractors Association of Hawaii, Pacific Resource Partnership and Hawaii Regional Council of Carpenters, among others; no organization testified in opposition, and the Tax Foundation of Hawaii filed critical comments without stating a position)
+  source: "Hawaii State Legislature, testimony on SB3219 HD2 to the House Committee on Finance, April 2, 2026"
+  url: "https://web.archive.org/web/20260425025210/https://www.capitol.hawaii.gov/sessions/session2026/Testimony/SB3219_HD2_TESTIMONY_FIN_04-02-26_.PDF"
+  date: "2026-04-25"
+- what: pass threshold (art. XVII, sec. 3 applies the general-election ratification requirements of sec. 2, quoted in the rule; the official voter guide explains that the total vote cast includes blank votes and overvotes, so share is null)
+  source: "Hawaii Legislative Reference Bureau, Constitution of the State of Hawaii"
+  url: "https://web.archive.org/web/20261101054520/https://lrb.hawaii.gov/constitution/"
+  date: "2026-11-01"
+
+provenance:
+- what: framing and briefing (amendment text, county debt limit of fifteen percent of assessed value, exclusions, findings on the housing shortage and infrastructure study)
+  source: "Hawaii State Legislature, Notice of Proposed Constitutional Amendments (S.B. No. 3219, H.D. 3, C.D. 1 text and findings)"
+  url: "https://web.archive.org/web/20261031200318/https://www.capitol.hawaii.gov/docs/conam/2026%20Constitutional%20Amendment%20Web_ENG.pdf"
+  date: "2026-10-31"
+- what: explanation of current law and the amendment's effect
+  source: "Hawaii Office of Elections, 2026 General Election Voter Guide (attorney general's statements)"
+  url: "https://web.archive.org/web/20261101195043/https://elections.hawaii.gov/wp-content/uploads/VoterGuide_2026_General_English.pdf"
+  date: "2026-11-01"
+- what: supporters' arguments (infrastructure for housing without tax-rate increases, development paying its own way, preserved borrowing capacity) and critics' arguments (tax increment financing already authorized by state law, debt-limit safeguards, risk if growth does not occur)
+  source: "Hawaii State Legislature, testimony on SB3219 HD2 to the House Committee on Finance, including the Tax Foundation of Hawaii's comments"
+  url: "https://web.archive.org/web/20260425025210/https://www.capitol.hawaii.gov/sessions/session2026/Testimony/SB3219_HD2_TESTIMONY_FIN_04-02-26_.PDF"
+  date: "2026-04-25"

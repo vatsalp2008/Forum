@@ -1,0 +1,225 @@
+measure_id: va_q2
+title: "Virginia Question 2 — Repeal of the marriage definition and right to marry"
+year: 2026
+state: VA
+designation: "Question 2"
+election_date: "2026-11-03"
+topic: LGBT
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "If a majority of those voting vote in favor of any amendment, it shall become part of the Constitution on the date prescribed by the General Assembly in submitting the amendment to the voters."
+  share: 50
+  source: "Va. Const. art. XII, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Virginia is considering a policy that would amend the state constitution to
+  repeal its definition of marriage as only a union between one man and one
+  woman, along with its ban on recognizing civil unions and similar legal
+  statuses, and to replace them with provisions barring the state from denying
+  a marriage license to two adults because of their sex, gender or race and
+  requiring equal treatment of all lawful marriages between two adults. Should
+  the policy be enacted?
+briefing: >-
+  Virginia's constitution says that only a union between one man and one woman
+  may be a marriage valid in or recognized by the state, and it bars
+  recognizing civil unions or other legal statuses that approximate marriage.
+  That language has been unenforceable since a United States Supreme Court
+  decision required states to license and recognize same-sex marriages, but it
+  remains in the constitution and would become enforceable again if the Court
+  reversed that decision. The proposal would delete the language and state
+  instead that marriage is one of the vital personal rights essential to the
+  orderly pursuit of happiness. The state could not deny a marriage license to
+  two adults seeking a lawful marriage because of their sex, gender or race,
+  and it would have to recognize any lawful marriage between two adults and
+  treat such marriages equally under the law. The state budget office put the
+  elections department's cost of referendum notices at about $205,000. A
+  majority of those voting decides it. Supporters say it would protect
+  existing marriages and couples' freedom to marry even if federal protections
+  were withdrawn, and would remove discriminatory language from the
+  constitution. Opponents say that naming both sex and gender would write
+  gender ideology into the constitution, with effects on women's sports and
+  spaces, that it lacks a religious exemption, and that it drops the
+  traditional understanding of marriage.
+briefing_sources:
+- The department of elections' list of statewide questions and its explanation for voters
+- The state constitution's current marriage provision and its amendment procedure
+- The state budget office's fiscal impact statement on the referendum bill
+- Nonpartisan news reports on the legislative debate
+- The websites of advocacy groups on both sides
+pro_arguments:
+- >-
+  If the Supreme Court revisited its marriage ruling, the dormant ban in the
+  state constitution would take effect again, so repealing it protects
+  existing marriages and the freedom to marry.
+- >-
+  Language that singles out same-sex couples has no place in the constitution,
+  and replacing it with an affirmative right to marry reflects the state's
+  values of fairness and equal dignity.
+- >-
+  The amendment simply requires the state to treat all lawful marriages
+  between two adults equally, regardless of sex, gender or race, giving
+  families certainty about their legal status.
+con_arguments:
+- >-
+  Naming sex and gender as separate terms would write gender ideology into the
+  constitution, pressuring schools, businesses and government to adopt
+  policies that many residents reject.
+- >-
+  The amendment contains no exemption for clergy, religious organizations or
+  businesses with moral or religious objections, putting religious liberty at
+  risk.
+- >-
+  The replacement reduces marriage to a source of personal happiness and drops
+  language about the benefits and obligations of marriage for children,
+  families and communities.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Should the Constitution of Virginia be amended to (i) remove the ban on
+    same-sex marriage; (ii) affirm that two adults may marry regardless of sex,
+    gender, or race; and (iii) require all legally valid marriages to be treated
+    equally under the law?
+  summary: >-
+    Present Law
+
+    Marriages, civil unions, and other legal relationships with the same
+    rights, benefits, and effects of marriage between persons of the same sex or
+    gender are prohibited under Virginia’s Constitution. This prohibition is no
+    longer enforceable as a result of the United States Supreme Court decision
+    in Obergefell v. Hodges in 2015, but the prohibition on marriages between
+    persons of the same sex or gender remains in the state’s Constitution. If
+    the Supreme Court were to overturn its previous decision, that prohibition
+    would be enforceable again.
+
+    Proposed Amendment
+
+    The proposed amendment removes the prohibition on marriages between persons
+    of the same sex or gender from the Virginia Constitution's Bill of Rights.
+    It is replaced with the fundamental right to marry, requiring the state to
+    recognize and treat equally under the law any lawful marriage between two
+    adult persons, regardless of the sex, gender, or race of either person. The
+    proposed amendment prohibits the state from denying a marriage license to
+    two adult persons because of their sex, gender, or race.
+  fiscal_note: >-
+    Fiscal Summary: There is an anticipated fiscal impact to the Department of
+    Elections due to the provisions of this bill.
+
+    General Fund Expenditure Impact: The Department of Elections FY2027 $205,000
+
+    Fiscal Analysis: The Department of Elections (ELECT) estimates the cost to
+    meet the requirements of section 30-19.9 of the Code of Virginia is
+    $205,000. ELECT is required to run advertisements in state newspapers and
+    prepare posters and pamphlets providing public notice about statewide
+    referendums.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: "House of Delegates (first reference, 2025 session, HJ 9)"
+    yes: 58
+    no: 35
+    by_party: null
+  - chamber: "Senate (first reference, 2025 session, HJ 9)"
+    yes: 24
+    no: 15
+    by_party: null
+  - chamber: "House of Delegates (second reference, 2026 session, HJ 3)"
+    yes: 67
+    no: 31
+    by_party: null
+  - chamber: "Senate (second reference, 2026 session, HJ 3)"
+    yes: 26
+    no: 13
+    by_party: null
+  supporters:
+  - "Governor Abigail Spanberger"
+  - "Equality Virginia"
+  opponents:
+  - "The Family Foundation"
+
+packet_provenance:
+- what: "ballot question (Proposed Constitutional Amendment Question 2, statewide, ballot order 28), verbatim"
+  source: "Virginia Department of Elections, November 2026 Proposed Constitutional Amendments and Local Referenda"
+  url: "https://web.archive.org/web/20261031064224/https://www.elections.virginia.gov/casting-a-ballot/candidate-list/november-2026-proposed-constitutional-amendments/"
+  date: "2026-10-31"
+- what: "ballot question cross-check and the official explanation ('EXPLANATION FOR VOTERS - QUESTION 2': Present Law and Proposed Amendment, verbatim and complete)"
+  source: "Virginia Department of Elections, Proposed Constitutional Amendments to be voted on at the November 3, 2026 Election (voter brochure, English)"
+  url: "https://web.archive.org/web/20260918142840/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-09-18"
+- what: "fiscal note (Department of Planning and Budget, State Fiscal Impact Statement on HB612ER, the bill providing for the referendum, published 2/11/2026): the fiscal summary, the expenditure table row (FY2027 $205,000; all other years blank) and the fiscal analysis, verbatim; the header fields, bill summary, 'Budget Amendment Necessary: Yes, Item 77' line and 'Other: Similar legislation includes SB311' are omitted"
+  source: "Virginia Department of Planning and Budget, 2026 State Fiscal Impact Statement, HB612ER"
+  url: "https://web.archive.org/web/20260217081242/https://lis.blob.core.windows.net/files/1141202.PDF"
+  date: "2026-02-17"
+- what: "official arguments - none; the Department of Elections publishes only the question and the neutral explanation, with no arguments for or against"
+  source: "Virginia Department of Elections, voter brochure (English)"
+  url: "https://web.archive.org/web/20260918142840/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-09-18"
+- what: "legislative vote, first reference (2025 session, HJ 9): 'H Agreed to by House (58-Y 35-N 2-A)' 1/14/2025 (roll call 2518184); 'S Agreed to by Senate (24-Y 15-N)' 1/31/2025 (roll call SV245). The identical companion SJ 249 was agreed to by the Senate 24-15 on 1/21/2025 and by the House 58-34 on 2/13/2025 (after reconsideration of a 56-35 vote). The legislature's bill pages load their data by script and were not archived with it, so the Legislative Information System's published session data files are used; their roll calls list members by ID with no party, so by_party is null"
+  source: "Virginia Legislative Information System, 2025 session data file HISTORY.CSV"
+  url: "https://web.archive.org/web/20250705203133/https://lis.blob.core.windows.net/lisfiles/20251/HISTORY.CSV"
+  date: "2025-07-05"
+- what: "legislative vote, first reference, roll-call check: member-by-member votes 2518184 (58 Y, 35 N, 2 abstaining, 5 not voting) and SV245 (24 Y, 15 N, 1 not voting)"
+  source: "Virginia Legislative Information System, 2025 session data file VOTE.CSV"
+  url: "https://web.archive.org/web/20250705203134/https://lis.blob.core.windows.net/lisfiles/20251/VOTE.CSV"
+  date: "2025-07-05"
+- what: "legislative vote, second reference (2026 session, HJ 3): 'H Agreed to by House (67-Y 31-N 0-A)' 1/14/2026 (roll call 2619794); Senate 'Passed Senate' and 'Agreed to by Senate' 1/16/2026 (roll call SV28; the history line gives no tally). The identical companion SJ 3 was agreed to by the Senate 26-12 on 1/16/2026 (after a 23-16 vote) and by the House 61-32 on 2/2/2026"
+  source: "Virginia Legislative Information System, 2026 session data file HISTORY.CSV"
+  url: "https://web.archive.org/web/20260618133605/https://lis.blob.core.windows.net/lisfiles/20261/HISTORY.CSV"
+  date: "2026-06-18"
+- what: "legislative vote, second reference, roll calls: the Senate count 26-13 is tallied from roll call SV28 (26 Y, 13 N, 1 not voting); the House count 67-31 is the history line's tally (the member-by-member row 2619794 lists 66 Y, 31 N and 2 not voting, one yes fewer than the stated tally). No party is given"
+  source: "Virginia Legislative Information System, 2026 session data file VOTE.CSV"
+  url: "https://web.archive.org/web/20260424151547/https://lis.blob.core.windows.net/lisfiles/20261/VOTE.CSV"
+  date: "2026-04-24"
+- what: "supporter (Governor Abigail Spanberger: said she would stump for the voting rights, marriage equality and reproductive rights amendments, February 6, 2026)"
+  source: "Virginia Mercury, Spanberger signs bills to send constitutional amendments to voters this year (Charlotte Rene Woods, February 6, 2026)"
+  url: "https://web.archive.org/web/20261012165017/https://virginiamercury.com/2026/02/06/spanberger-signs-bills-to-send-constitutional-amendments-to-voters-this-year/"
+  date: "2026-10-12"
+- what: "supporter (Equality Virginia's executive director on the Governor's signing of HB 612: 'It's up to all of us to vote on November 3, 2026 to safeguard marriage for all Virginians')"
+  source: "Equality Virginia, Equality Virginia on Governor Signing Marriage Equality Referendum, Sending Measure to 2026 Ballot"
+  url: "https://web.archive.org/web/20261029072506/https://equalityvirginia.org/equality-virginia-on-governor-signing-marriage-equality-referendum-sending-measure-to-2026-ballot/"
+  date: "2026-10-29"
+- what: "opponent (The Family Foundation's 'Stop Redefine-Marriage Amendment' page on Question 2: 'Join the movement to help stop the Amendment!'). The Virginia Catholic Conference's ballot-question voter guide is published only as an image and was not read, so it is not listed"
+  source: "The Family Foundation, Virginia Question 2 (2026): The Marriage Amendment"
+  url: "https://web.archive.org/web/20261031055332/https://www.familyfoundation.org/protectmarriage"
+  date: "2026-10-31"
+- what: "state parties - no position found: the Democratic Party of Virginia's 2026 elections page (October 19, 2026 capture) lists dates and candidates but takes no position on the November questions, and the archive's index of the Republican Party of Virginia site was unavailable (offline) when checked, so it was not searched further"
+  source: "Democratic Party of Virginia, 2026 Upcoming Elections"
+  url: "https://web.archive.org/web/20261019182230/https://vademocrats.org/2026-upcoming-elections/"
+  date: "2026-10-19"
+- what: "pass threshold (art. XII, sec. 1, quoted in pass_threshold.rule)"
+  source: "Code of Virginia (Legislative Information System), Constitution of Virginia, Article XII, Section 1"
+  url: "https://web.archive.org/web/20261030013301/https://law.lis.virginia.gov/constitution/article12/section1/"
+  date: "2026-10-30"
+
+provenance:
+- what: the ballot question, the official explanation, and the amendment's full text
+  source: "Virginia Department of Elections, voter brochure on the proposed constitutional amendments"
+  url: "https://web.archive.org/web/20260918142840/https://www.elections.virginia.gov/media/formswarehouse/print-ready-materials-artwork/november-2026-proposed-constitutional-amendments/2026-Nov-Proposed-Constitution-Amendments-Brochure---EN.pdf"
+  date: "2026-09-18"
+- what: current art. I, sec. 15-A (marriage definition and ban on similar legal statuses)
+  source: "Constitution of Virginia, Article I, Section 15-A"
+  url: "https://web.archive.org/web/20261015073435/https://law.lis.virginia.gov/constitution/article1/section15-A/"
+  date: "2026-10-15"
+- what: referendum notice cost
+  source: "Virginia Department of Planning and Budget, State Fiscal Impact Statement, HB612ER"
+  url: "https://web.archive.org/web/20260217081242/https://lis.blob.core.windows.net/files/1141202.PDF"
+  date: "2026-02-17"
+- what: majority rule
+  source: "Constitution of Virginia, Article XII, Section 1"
+  url: "https://web.archive.org/web/20261030013301/https://law.lis.virginia.gov/constitution/article12/section1/"
+  date: "2026-10-30"
+- what: supporters' arguments (safeguard if the Supreme Court revisits marriage; remove the ban from the constitution; fairness)
+  source: "Equality Virginia statement; Virginia Mercury, Spanberger signs bills to send constitutional amendments to voters this year (February 6, 2026)"
+  url: "https://web.archive.org/web/20261029072506/https://equalityvirginia.org/equality-virginia-on-governor-signing-marriage-equality-referendum-sending-measure-to-2026-ballot/"
+  date: "2026-10-29"
+- what: opponents' arguments (sex and gender terms, women's sports and spaces, no religious exemption, marriage reduced to personal happiness)
+  source: "The Family Foundation, Question 2 page"
+  url: "https://web.archive.org/web/20261031055332/https://www.familyfoundation.org/protectmarriage"
+  date: "2026-10-31"

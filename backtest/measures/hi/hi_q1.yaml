@@ -1,0 +1,164 @@
+measure_id: hi_q1
+title: "Hawaii Question 1 — More time for Senate action on judicial appointments"
+year: 2026
+state: HI
+designation: "Question 1"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "effective only if approved at a general election by a majority of all the votes tallied upon the question, this majority constituting at least fifty per cent of the total vote cast at the election"
+  share: null
+  source: "Haw. Const. art. XVII, sec. 3 (ratification requirements of sec. 2 for a general election)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Hawaii is considering a policy that would amend the state constitution to give
+  the state senate 60 days, instead of 30, to confirm or reject the appointment
+  of a justice or judge when the appointment is made between April 1 and
+  December 31, after which the senate is deemed to have consented. Should the
+  policy be enacted?
+briefing: >-
+  Hawaii's governor fills vacancies on the supreme court, intermediate appellate
+  court and circuit courts, and the chief justice fills district court
+  vacancies, by choosing from a list of four to six nominees from the judicial
+  selection commission. Each appointment needs the state senate's consent, and
+  if the senate does not reject it within 30 days, it is deemed to have
+  consented. Because the legislature is part-time and meets in regular session
+  only part of the year, the senate sometimes must call itself into special
+  session just to act on appointments; according to the legislature, this has
+  meant two special sessions in recent years and three in one year, some for
+  only one or two appointments, and each costs about $5,000 in airfare and per
+  diem for neighbor-island senators plus senator and staff time. The amendment
+  would allow 60 days for appointments made between April 1 and December 31,
+  when the legislature is typically nearing adjournment or out of session, and
+  keep 30 days for appointments made earlier in the year. It would take effect
+  under the constitution's amendment procedure, and no official cost estimate
+  was published. Supporters say the change would allow more flexible scheduling
+  and fewer special sessions. Opponents say it could leave judgeships vacant
+  longer, in a selection process that can already take more than a year after a
+  vacancy occurs.
+briefing_sources:
+- The bill proposing the amendment, with its legislative findings and ballot question
+- The attorney general's explanation in the state's official voter guide
+- The state constitution's provision on appointing justices and judges
+- Committee testimony from the state judiciary on the proposal
+pro_arguments:
+- >-
+  A longer window would let the senate group appointments together instead of
+  convening special sessions for just one or two nominees at a time.
+- >-
+  Each special session costs travel and per diem for neighbor-island senators
+  plus staff time, so holding fewer of them would save public money.
+- >-
+  More time would let senators consider nominees carefully during the months
+  when the legislature is wrapping up its session or is out of session.
+con_arguments:
+- >-
+  Doubling the deadline could leave courts short of judges for longer, with
+  cases waiting while seats sit empty and are not yet filled.
+- >-
+  Filling a judgeship already takes many months, sometimes more than a year, and
+  this change would add weeks more to that wait.
+- >-
+  Longer vacancies would delay bringing new justices and judges onto the bench,
+  straining courts that must still handle their full caseloads.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Increasing the Timeframe for the Hawaii Senate to Consider and Act on Judicial Appointments."
+  ballot_question: >-
+    Shall the Constitution of the State of Hawaii be amended to allow the Senate
+    more time to consider and act on the appointments of justices and judges, by
+    increasing the timeframe from thirty days to sixty days for appointments made
+    between April 1 and December 31 when the senate is not in regular session or
+    is about to adjourn the regular session?
+  summary: >-
+    The proposed amendment would amend article VI, section 3, of the Hawaii State
+    Constitution to extend from thirty days to sixty days the timeframe for Senate
+    consideration of a judicial appointment if the appointment is made between
+    April 1 and December 31, which is typically when the Legislature is nearing
+    adjournment of a regular session or is not in regular session. The Senate
+    confirmation process for justices and judges of the Hawaii Supreme Court,
+    Intermediate Court of appeals, and Circuit Courts, currently provides that the
+    Governor shall make an appointment within thirty days of receiving a list of
+    nominees from the Judicial Selection Commission. The Senate is then required
+    to consent to or reject the Governor’s appointment within thirty days or be
+    deemed to have consented to the appointment. Because the Hawaii State
+    Legislature is a part-time legislature and only meets in regular session part
+    of the year, the Senate may need to convene in a special session for the sole
+    purpose of acting on a judicial appointment. The purpose of the amendment is
+    to allow greater flexibility in scheduling special sessions and thus limit the
+    number of special sessions that may be needed to consider judicial
+    appointments.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 25
+    no: 0
+    by_party: null
+  - chamber: House
+    yes: 43
+    no: 6
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot title and ballot question
+  source: "Hawaii Office of Elections, 2026 Proposed Amendments to the Hawaii State Constitution"
+  url: "https://web.archive.org/web/20261101195009/https://elections.hawaii.gov/voting/2026-proposed-amendments-to-the-hawaii-state-constitution/"
+  date: "2026-11-01"
+- what: summary (the explanation, a statement provided by the Department of the Attorney General, in full), trimmed to the 250-word limit at paragraph boundaries - the "Explanation" heading and the closing paragraphs are omitted, namely the meaning of a "yes" vote ("A 'yes' vote would extend from thirty days to sixty days the time allowed for the Senate to consider judicial appointments made between April 1 and December 31."), the meaning of a "no" vote ("A 'no' vote would make no change to the Hawaii State Constitution and leave in place the requirement that the Senate consider a judicial appointment within thirty days or be deemed to have consented to the appointment."), the meaning of a blank vote or overvote, and the ratification requirement
+  source: "Hawaii Office of Elections, 2026 General Election Voter Guide (English), Proposed Amendments to the Hawaii State Constitution, pp. 72-73"
+  url: "https://web.archive.org/web/20261101195043/https://elections.hawaii.gov/wp-content/uploads/VoterGuide_2026_General_English.pdf"
+  date: "2026-11-01"
+- what: ballot question cross-check and amendment text (S.B. No. 121, section 3), with the legislature's findings on special sessions and their cost
+  source: "Hawaii State Legislature, Notice of Proposed Constitutional Amendments to the Constitution of the State of Hawaii (English)"
+  url: "https://web.archive.org/web/20261031200318/https://www.capitol.hawaii.gov/docs/conam/2026%20Constitutional%20Amendment%20Web_ENG.pdf"
+  date: "2026-10-31"
+- what: legislative vote on S.B. No. 121 (2025), adopted by the two-thirds route of art. XVII, sec. 3 (notice to the Governor March 10, 2025). Senate - passed Third Reading March 4, 2025, Ayes 25, Noes 0, Excused 0. House - passed Third Reading unamended April 4, 2025, with 6 voting no (Alcos, Garcia, Matsumoto, Muraoka, Pierick, Shimizu), 1 aye with reservations and 2 excused; the status page names only the noes and excused members, so the 43 ayes are derived from the House's 51 seats. The status page gives no party breakdown
+  source: "Hawaii State Legislature, SB121 (2025) measure status"
+  url: "https://web.archive.org/web/20261030204754/https://www.capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=121&year=2025"
+  date: "2026-10-30"
+- what: fiscal note and official arguments - none; the voter guide prints only the question, the explanation and the meaning of each vote
+  source: "Hawaii Office of Elections, 2026 General Election Voter Guide (English)"
+  url: "https://web.archive.org/web/20261101195043/https://elections.hawaii.gov/wp-content/uploads/VoterGuide_2026_General_English.pdf"
+  date: "2026-11-01"
+- what: supporters and opponents - none found; the Senate committee reports record comments only from the Judiciary, and the Judiciary's House testimony takes no position
+  source: "Hawaii State Legislature, Senate Standing Committee Report No. 852 on SB121 (2025)"
+  url: "https://web.archive.org/web/20260115234159/https://www.capitol.hawaii.gov/sessions/session2025/CommReports/SB121_SSCR852_.htm"
+  date: "2026-01-15"
+- what: the Judiciary's comments (no position; the change could leave judicial vacancies unfilled longer, in a process that can take more than a year)
+  source: "The Judiciary, State of Hawaii, testimony on SB121 to the House Committee on Judiciary and Hawaiian Affairs, March 11, 2025"
+  url: "https://web.archive.org/web/20260106164241/https://www.capitol.hawaii.gov/sessions/Session2025/Testimony/SB121_TESTIMONY_JHA_03-11-25_.PDF"
+  date: "2026-01-06"
+- what: pass threshold (art. XVII, sec. 3 applies the general-election ratification requirements of sec. 2, quoted in the rule; the official voter guide explains that the total vote cast includes blank votes and overvotes, so share is null)
+  source: "Hawaii Legislative Reference Bureau, Constitution of the State of Hawaii"
+  url: "https://web.archive.org/web/20261101054520/https://lrb.hawaii.gov/constitution/"
+  date: "2026-11-01"
+
+provenance:
+- what: framing and briefing (appointment and consent procedure, amendment text, special sessions and their cost)
+  source: "Hawaii State Legislature, Notice of Proposed Constitutional Amendments (S.B. No. 121 text and findings)"
+  url: "https://web.archive.org/web/20261031200318/https://www.capitol.hawaii.gov/docs/conam/2026%20Constitutional%20Amendment%20Web_ENG.pdf"
+  date: "2026-10-31"
+- what: explanation of current law and the amendment's purpose
+  source: "Hawaii Office of Elections, 2026 General Election Voter Guide (attorney general's statements)"
+  url: "https://web.archive.org/web/20261101195043/https://elections.hawaii.gov/wp-content/uploads/VoterGuide_2026_General_English.pdf"
+  date: "2026-11-01"
+- what: current constitutional text on appointing justices and judges
+  source: "Hawaii Legislative Reference Bureau, Constitution of the State of Hawaii, art. VI, sec. 3"
+  url: "https://web.archive.org/web/20261101054520/https://lrb.hawaii.gov/constitution/"
+  date: "2026-11-01"
+- what: opponents' arguments (longer vacancies, an already lengthy selection process, delayed onboarding of judges)
+  source: "The Judiciary, State of Hawaii, testimony on SB121, March 11, 2025"
+  url: "https://web.archive.org/web/20260106164241/https://www.capitol.hawaii.gov/sessions/Session2025/Testimony/SB121_TESTIMONY_JHA_03-11-25_.PDF"
+  date: "2026-01-06"

@@ -1,0 +1,181 @@
+measure_id: mo_a4
+title: "Missouri Amendment 4 — District-by-district majorities for initiated amendments"
+year: 2026
+state: MO
+designation: "Amendment 4"
+election_date: "2026-08-04"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes cast on the amendment (takes effect 30 days after the election); as a legislative referral it would not itself be subject to the district-by-district rule it proposes"
+  share: 50
+  source: "Mo. Const. art. XII, sec. 2(b)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would amend the state constitution so
+  that constitutional amendments proposed by citizen petition take effect only
+  if they receive a majority of the vote in each of the state's congressional
+  districts as well as statewide, and that every voter can see the full text of
+  such measures with the ballot; it would also ban foreign money in ballot
+  measure campaigns and make petition signature fraud a crime. Should the policy
+  be enacted?
+briefing: >-
+  Missouri citizens can propose constitutional amendments by petition, and like
+  amendments the legislature refers, they take effect if a majority of votes cast
+  statewide is in favor. The proposal would also require amendments proposed by
+  citizen petition to receive a majority in each of the state's eight
+  congressional districts; amendments referred by the legislature would still
+  need only a statewide majority. It would make the full text of
+  citizen-proposed measures available to every voter, on paper or digitally,
+  with the ballot; require the secretary of state to hold public hearings on
+  petitions before they reach the ballot; bar foreign nationals and foreign
+  adversaries from giving to or spending on statewide ballot campaigns, with up
+  to a year in jail or a $1,000 fine plus three times the illegal contributions;
+  and make petition signature fraud a crime. The Department of Corrections
+  estimates costs of up to $21,817 a year; the public defender's costs are
+  unknown. A judge removed the foreign-money, fraud and hearing provisions from
+  the ballot summary, finding they largely restated current law. Supporters say
+  costly campaigns backed by out-of-state money have rewritten the constitution
+  over the objections of much of rural Missouri, and that amendments should need
+  broad support across the state. Opponents say a single district could block an
+  amendment most Missourians favor, weakening a century-old tool citizens use
+  when lawmakers will not act.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot
+- The official ballot title as revised by a court, the fiscal note summary and the fair ballot language statement
+- The governor's statement calling the legislature into special session on the proposal
+- Nonpartisan news explainers on the ballot summary litigation and on supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Expensive campaigns funded largely from outside the state have used statewide
+  majorities built in a few big metro areas to change the constitution over the
+  objections of much of rural Missouri.
+- >-
+  Requiring a majority in every congressional district forces campaigns that
+  want to change the constitution to persuade voters across the whole state, not
+  just in its largest cities.
+- >-
+  Banning foreign money, punishing petition fraud and giving every voter the
+  full text with the ballot would make the initiative process more honest and
+  transparent.
+con_arguments:
+- >-
+  A citizen-proposed amendment could carry the state and seven of eight
+  districts and still be blocked because voters in a single district said no.
+- >-
+  Citizens in small towns and big cities alike have used the initiative for more
+  than a century when the legislature refuses to act, and this would make it
+  far harder to use.
+- >-
+  The higher bar applies only to measures proposed by citizens, while amendments
+  written by the legislature would still need just a simple statewide majority.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: |-
+    Shall the Missouri Constitution be amended to:
+    • Modify current requirements that a statewide majority of voters may approve initiative petitions to amend the constitution;
+    • Require a majority of voters in each congressional district to approve initiative petitions to amend the constitution; and
+    • Make available to each voter the full text of initiative petitions with their ballot?
+  summary: |-
+    A “yes” vote will amend the Missouri Constitution to:
+    • modify current requirements of Article III and Article XII that a simple statewide majority of voters may approve initiative petitions to amend the constitution;
+    • require a majority of voters in each congressional district to approve initiative petitions to amend the constitution; and
+    • make available to each voter the full text of initiative petitions with their ballot.
+    A “no” vote will not amend the Missouri Constitution to require majority approval in each congressional district for initiative petitions to amend the constitution or make available the full text of initiative petitions with the ballot.
+    If passed, this measure will not increase or decrease taxes.
+  fiscal_note: >-
+    The Department of Corrections estimates increased annual costs of up to
+    $21,817. The Office of State Public Defender estimates an unknown fiscal
+    impact. Other state governmental entities estimate no costs or savings. Local
+    governmental entities estimate no costs or savings.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 98
+    no: 58
+    by_party: null
+  - chamber: Senate
+    yes: 21
+    no: 11
+    by_party: null
+  supporters:
+  - "Governor Mike Kehoe"
+  - "Protect Election Integrity (campaign committee)"
+  - "Missouri Farm Bureau"
+  opponents:
+  - "Missourians for Fair Governance (campaign committee)"
+  - "Protect Majority Rule Missouri (campaign committee)"
+  - "Missouri Association of Realtors"
+
+packet_provenance:
+- what: ballot question (the official ballot title's question) and fiscal note summary - the revised official ballot title, certified by the Secretary of State on 2026-03-17 pursuant to the order and final judgment of the Circuit Court of Cole County
+  source: "Missouri Secretary of State, Certification of Official Ballot Title (revised), HCS HJR No. 3 (2025)"
+  url: "https://web.archive.org/web/20260421005141/https://www.sos.mo.gov/CMSImages/Elections/Petitions/REVISEDHCSHJR3WebCert.pdf"
+  date: "2026-04-21"
+- what: ballot question, fiscal note summary and fair ballot language (summary), verbatim, untrimmed; page lists the measure for the August 4, 2026 primary
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: ballot_title null - Missouri prints no separate caption; its official ballot title is the question (ballot_question) followed by the fiscal note summary (fiscal_note)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: official arguments - none; Missouri publishes no official arguments for or against statewide measures
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: legislative vote, House - HCS HJR 3 read the third time and passed 98-58 (0 present, 3 absent with leave, 4 vacancies) on 2025-09-09; the journal lists names only, no party breakdown
+  source: "Journal of the House, Second Extraordinary Session, 103rd General Assembly, Sixth Day (2025-09-09)"
+  url: "https://web.archive.org/web/20251109142534/https://documents.house.mo.gov/billtracking/bills254/jrnpdf/jrn006.pdf"
+  date: "2025-11-09"
+- what: legislative vote, Senate - HCS for HJR 3 read the third time and finally passed 21-11 (2 absent with leave) on 2025-09-12, without amendment; the journal lists names only, no party breakdown
+  source: "Journal of the Senate, First Regular Session, Second Extra Session, Third Day (2025-09-12)"
+  url: "https://web.archive.org/web/20251001163431/https://www.senate.mo.gov/25info/Journals/T2Day03091223-31.pdf"
+  date: "2025-10-01"
+- what: supporter Governor Mike Kehoe (statement of 2025-08-29 calling the special session - 'critically needed IP reform', 'It's time we give voters a chance to protect our Constitution')
+  source: "Office of Governor Mike Kehoe, press release, 'Governor Kehoe Announces Special Session on Congressional Redistricting and Initiative Petition Reform'"
+  url: "https://web.archive.org/web/20250829212849/https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-special-session-congressional-redistricting-and"
+  date: "2025-08-29"
+- what: campaign committees - Protect Election Integrity (promoting the amendment); Missourians for Fair Governance (backed by Missouri Realtors) and Protect Majority Rule Missouri (opposing)
+  source: "Missouri Independent, report on August ballot measure committees' fundraising (2026-07-16)"
+  url: "https://web.archive.org/web/20260717093120/https://missouriindependent.com/2026/07/16/missouri-ballot-measure-campaigns-dominate-fundraising-ad-spending-for-primary/"
+  date: "2026-07-17"
+- what: supporter Missouri Farm Bureau (has endorsed the amendment); opponent Missouri Association of Realtors (bankrolling the campaign against it)
+  source: "Missouri Independent, 'Amendment 4 puts rural Missouri at center of fight over ballot power' (2026-07-13)"
+  url: "https://web.archive.org/web/20260713145047/https://missouriindependent.com/2026/07/13/amendment-4-puts-rural-missouri-at-center-of-fight-over-ballot-power/"
+  date: "2026-07-13"
+- what: pass threshold (art. XII, sec. 2(b) - an amendment takes effect if a majority of the votes cast thereon is in favor; the proposed district rule covers only amendments proposed by initiative petition)
+  source: "Missouri Revisor of Statutes, Constitution art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260530042114/https://revisor.mo.gov/main/OneSection.aspx?section=XII+++2%28b%29"
+  date: "2026-05-30"
+
+provenance:
+- what: framing and briefing (proposed art. III, sec. 54 - foreign contributions, petition signature fraud, public hearings, district majorities, full text with the ballot)
+  source: "HCS HJR 3, Second Extraordinary Session, truly agreed and finally passed (3353H.03T)"
+  url: "https://web.archive.org/web/20260103211538/https://documents.house.mo.gov/billtracking/bills254/hlrbillspdf/3353H.03T.pdf"
+  date: "2026-01-03"
+- what: cost estimates (official ballot title) and fair ballot language
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: court removal of the foreign-money, fraud and hearing provisions from the ballot summary
+  source: "Missouri Independent, report on ballot language litigation (2026-06-12)"
+  url: "https://web.archive.org/web/20260613085216/https://missouriindependent.com/2026/06/12/missouri-courts-keep-rewriting-ballot-language-as-fights-over-direct-democracy-intensify/"
+  date: "2026-06-13"
+- what: supporters' and opponents' arguments (rural voice, out-of-state money, single-district veto, century-old citizen check, higher bar for citizens only)
+  source: "Missouri Independent explainer (2026-07-13)"
+  url: "https://web.archive.org/web/20260713145047/https://missouriindependent.com/2026/07/13/amendment-4-puts-rural-missouri-at-center-of-fight-over-ballot-power/"
+  date: "2026-07-13"
+- what: supporters' argument on out-of-state special interests
+  source: "Office of Governor Mike Kehoe, special session press release (2025-08-29)"
+  url: "https://web.archive.org/web/20250829212849/https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-special-session-congressional-redistricting-and"
+  date: "2025-08-29"

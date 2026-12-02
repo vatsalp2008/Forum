@@ -1,0 +1,171 @@
+measure_id: id_hjr6
+title: "Idaho HJR 6 — English as the official state language"
+year: 2026
+state: ID
+designation: "HJR 6"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (the amendment becomes part of the constitution 'if a majority of the electors shall ratify the same')"
+  share: 50
+  source: "Idaho Const. art. XX, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Idaho is considering a policy that would amend the state constitution to make
+  English the official language of the state and to require that, except where
+  federal law requires otherwise, English be used in all public proceedings,
+  public documents, public instruction and other public acts of any public
+  institution in the state. Should the policy be enacted?
+briefing: >-
+  Idaho's constitution does not name an official language, but a state law
+  already designates English as the official language of the state. That law is
+  more detailed than the proposal; for example, it allows public schools to teach
+  foreign languages to interested students. The proposal would add a new section
+  to the constitution declaring English the official language and requiring that,
+  except as federal law requires, English be used in all public proceedings,
+  documents, instruction and other public acts of any public institution. Under
+  the official explanation, meetings and proceedings of state and local
+  governments, such as city council meetings and jury trials, would be conducted
+  in English, public schools would teach in English, and government documents
+  would be published in English, while other languages could still be used where
+  federal law requires them. The fiscal note attached to the resolution lists only an estimated
+  cost of up to $300,000 for publishing the voter pamphlet, a cost that arises
+  whenever any measure is on the ballot. The section would become part of the
+  constitution if a majority of voters ratify it. Supporters say it would
+  encourage non-English speakers to learn English, promote unity and a shared
+  identity, and save money spent on communications in other languages. Opponents
+  say it is unnecessary because state law already makes English official, could
+  stop schools from teaching foreign languages, and would signal to non-English
+  speakers that they are unwelcome.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot question, statement of purpose and fiscal note
+- The official voter pamphlet's statement of meaning and the legislative council's statements for and against
+pro_arguments:
+- >-
+  Making English the official language in the constitution could encourage
+  non-English speakers to learn English so they can take part more fully in
+  public life.
+- >-
+  A common official language could promote unity, social cohesion and a stronger
+  sense of shared identity, while federal law still guarantees language help for
+  critical services.
+- >-
+  State and local governments could save money by limiting the resources they
+  spend on communications in languages other than English.
+con_arguments:
+- >-
+  The change is unnecessary because a state law already makes English the
+  official language, and that law is more detailed and better suited to the job.
+- >-
+  Requiring all public instruction to be in English could stop public schools
+  from offering foreign-language classes to interested students, which current
+  law allows.
+- >-
+  Writing the rule into the constitution could divide communities by signaling to
+  people who do not speak English that they are unwelcome in the state.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall Article X of the Constitution of the State of Idaho be amended by the
+    addition of a new Section 8, to provide that the English language shall be the
+    official language for the state of Idaho, and to further provide that, except
+    as required by federal law, English shall be used in all public proceedings,
+    public documents, public instruction, and any other public acts of any public
+    institution in the state of Idaho?
+  summary: >-
+    This proposed constitutional amendment would designate English as the official
+    state language. All official speeches, meetings, and other proceedings of state
+    and local governments, such as city council meetings and jury trials, would be
+    conducted in English, and instruction in public schools would be provided in
+    English. All documents of state and local government entities would be
+    published in English. However, the amendment would allow languages other than
+    English to be used when required by federal law. A YES vote would designate
+    English the official state language of Idaho. A NO vote would make no change to
+    Idaho’s Constitution, which currently does not designate an official state
+    language.
+  fiscal_note: >-
+    There is an estimated cost of up to $300,000 for the Secretary of State to
+    publish proposed constitutional amendments and arguments in a voter's pamphlet
+    as required by law. The costs will occur anyway if any other amendments or
+    ballot initiatives qualify for the November 2026 general election ballot. The
+    pamphlet with initiatives and constitutional amendments will be published and
+    mailed to every household in the state by late September of 2026.
+  arguments_for:
+  - >-
+    The amendment could encourage non-English speakers to learn English to be able
+    to better participate in public life. This could promote unity and create a
+    stronger sense of community and shared identity. Non-English speakers would
+    still have language assistance for critical government services, because that
+    is required by federal law. The amendment could promote social cohesion without
+    endangering anyone. The amendment could promote cost-efficient government by
+    limiting the resources spent on communications in languages other than
+    English.
+  arguments_against:
+  - >-
+    The amendment is unnecessary because state law already makes English the
+    official state language. The existing law is better than the amendment because
+    the existing law is much more detailed. For example, the law allows public
+    schools to teach foreign languages to interested students. The amendment, by
+    requiring that all public instruction be conducted in English, might not allow
+    this. The amendment could create social division by signaling to non-English
+    speakers that they are unwelcome in the state and their communities.
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 59
+    no: 8
+    by_party: null
+  - chamber: Senate
+    yes: 30
+    no: 5
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question, the Legislative Council's statement of meaning, purpose and result to be accomplished, "What Your Vote Will Do", and the statements for and against the amendment (each side's two paragraphs printed in full, in the pamphlet's order); the pamphlet prints no fiscal note for this amendment and no separate ballot title
+  source: "Idaho Secretary of State, Idaho Voter Pamphlet, 2026 General Election, Amendment to Idaho Constitution - House Joint Resolution 6 (page 5)"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: ballot question cross-check (HJR 6, Section 2, the question to be submitted to the electors) and the text of the proposed Section 8
+  source: "Idaho Legislature, House Joint Resolution No. 6 (2025), text"
+  url: "https://web.archive.org/web/20261022063455/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR006.pdf"
+  date: "2026-10-22"
+- what: fiscal note (the fiscal note attached to HJR 6, printed in full; the document's disclaimer says the statement of purpose and fiscal note were prepared by a proponent of the bill)
+  source: "Idaho Legislature, Revised Statement of Purpose and Fiscal Note, RS32593 / HJR006 (revised 2025-03-17)"
+  url: "https://web.archive.org/web/20261022063448/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR006SOP.pdf"
+  date: "2026-10-22"
+- what: legislative vote on HJR 6 (House adopted 59-8 with 3 absent on 2025-03-13, after suspending rules 62-4; Senate adopted 30-5 with none absent on 2025-03-25); the bill history lists members by name without party, so no party breakdown is given
+  source: "Idaho Legislature, House Joint Resolution 6 (2025 session), bill history"
+  url: "https://web.archive.org/web/20261028195719/https://legislature.idaho.gov/sessioninfo/2025/legislation/HJR006/"
+  date: "2026-10-28"
+- what: supporters and opponents - none found; the pamphlet's statements for and against are written by the Legislative Council, not by named groups, and no state party, governor or registered committee statement on the amendment was found in the official sources consulted (archived Idaho party-site addresses were checked through the archive's URL index; none concerned this amendment)
+  source: "Idaho Secretary of State, Idaho Voter Pamphlet, 2026 General Election"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: pass threshold (art. XX, sec. 1, ratification by a majority of the electors)
+  source: "Idaho Legislature, Idaho Constitution, Article XX, Section 1"
+  url: "https://web.archive.org/web/20261022065546/https://legislature.idaho.gov/statutesrules/idconst/ArtXX/Sect1/"
+  date: "2026-10-22"
+
+provenance:
+- what: framing and briefing (amendment text, statement of meaning, ratification rule)
+  source: "Idaho Voter Pamphlet 2026; HJR 6 text"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"
+- what: cost (fiscal note on the voter pamphlet)
+  source: "Idaho Legislature, HJR 6 statement of purpose and fiscal note"
+  url: "https://web.archive.org/web/20261022063448/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR006SOP.pdf"
+  date: "2026-10-22"
+- what: existing state law on English, supporters' and opponents' arguments (Legislative Council statements for and against)
+  source: "Idaho Voter Pamphlet 2026, statements for and against HJR 6"
+  url: "https://web.archive.org/web/20261029092542/https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf"
+  date: "2026-10-29"

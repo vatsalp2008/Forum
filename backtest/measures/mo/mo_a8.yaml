@@ -1,0 +1,173 @@
+measure_id: mo_a8
+title: "Missouri Amendment 8 — Elected county sheriffs in the constitution"
+year: 2026
+state: MO
+designation: "Amendment 8"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (constitutional amendment proposed by the General Assembly)"
+  share: 50
+  source: "Mo. Const. art. XII, sec. 2(b): \"If a majority of the votes cast thereon is in favor of any amendment, the same shall take effect at the end of thirty days after the election.\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would amend the state constitution to
+  require each county, except St. Louis City, St. Louis County and St. Charles
+  County, to elect a sheriff every four years, make the elected sheriff the
+  county's chief law enforcement officer with core duties written into the
+  constitution, and allow a sheriff to be removed from office only through a
+  court action brought by the state attorney general. Should the policy be
+  enacted?
+briefing: >-
+  State statutes now require each Missouri county to elect a sheriff to a
+  four-year term and set sheriffs' duties and how they may be removed; the
+  constitution does not address the office. The proposal would add a
+  constitutional requirement that each county elect a sheriff every four years,
+  except St. Louis City, St. Louis County and St. Charles County. It would make
+  the elected sheriff the county's chief law enforcement officer and write into
+  the constitution duties now set by statute, including suppressing riots and
+  other violence, jailing felons, attending circuit court when directed and
+  serving court papers. Lawmakers could add duties but could not remove those
+  in the constitution. Sheriffs could hire deputies and staff who serve at
+  their pleasure and set their pay within the budget the county provides. An
+  elected sheriff could be removed from office only through a quo warranto
+  lawsuit brought by the state attorney general. State and local agencies
+  estimate no costs or savings; the state auditor set aside one county's
+  warning of higher payroll costs, finding that county commissions would still
+  set the sheriff's budget. It would take effect 30 days after the election.
+  Supporters say it keeps sheriffs elected and locally accountable and protects
+  the office from a state takeover. Opponents say it would elevate sheriffs'
+  power and make it extremely difficult to remove a bad sheriff.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its official ballot title and the secretary of state's fair ballot language
+- The state auditor's fiscal note on the resolution
+- The legislative research summary of the resolution
+- The state political parties' published ballot guides
+pro_arguments:
+- >-
+  Putting the elected sheriff in the constitution keeps local law enforcement
+  answerable to county voters rather than to state officials or appointed
+  bureaucrats.
+- >-
+  Without it, lawmakers could abolish elected sheriffs and hand policing to
+  appointees or the state, a real loss in rural areas where the sheriff is often
+  the only law enforcement for miles.
+- >-
+  Allowing removal only through a court case brought by the attorney general
+  guarantees due process instead of exposing sheriffs to political campaigns or
+  administrative decrees.
+con_arguments:
+- >-
+  It would elevate the already elected sheriff of nearly every county to a
+  position akin to chief law enforcement officer, concentrating power in one
+  office.
+- >-
+  Limiting removal to a quo warranto case brought by the attorney general would
+  make it extremely difficult for voters to remove a bad sheriff.
+- >-
+  Locking sheriffs' duties and hiring powers into the constitution would keep
+  future legislatures from adjusting them by ordinary law as needs change.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Missouri prints "Constitutional Amendment No. 8", the proposing General Assembly and resolution, then the official ballot title: the question below followed by the fiscal note summary
+  ballot_question: >-
+    Shall the Missouri Constitution be amended to support law enforcement by
+    preserving the right of citizens to elect a county sheriff, prohibiting the
+    removal of a county sheriff except by a writ of quo warranto, and
+    recognizing the office of sheriff as part of the administration of justice?
+  summary: >-
+    A “yes” vote will amend the Missouri Constitution to require counties to:
+    elect a sheriff every four years, which is currently required by statute;
+    place in the Constitution provisions regarding sheriffs’ duties that are
+    currently provided by statute; and provide that an elected sheriff may be
+    removed from office only through a writ of quo warranto initiated by the
+    Attorney General. A “no” vote will not amend the Missouri Constitution.
+    Current Missouri statutes providing for the election of county sheriffs to
+    four-year terms and governing their duties and removal will remain in effect
+    unless changed by law. If passed, this measure will not increase or decrease
+    taxes.
+  fiscal_note: >-
+    State and local governmental entities estimate no costs or savings.
+  arguments_for: null      # Missouri publishes no official arguments
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 24
+    no: 9
+    by_party: null       # the journal's roll call lists senators by name only
+  - chamber: House
+    yes: 95
+    no: 46
+    by_party: null       # the journal's roll call lists members by name only
+  supporters:
+  - "Missouri Republican Party (November 2026 ballot guide: \"Yes on A, 3, 7 & 8\")"
+  opponents:
+  - "Missouri Democratic Party (2026 general election page: \"NO on Amendment 8\")"
+
+packet_provenance:
+- what: "ballot question (official ballot title question), fiscal note summary as printed after it, and summary (the secretary of state's fair ballot language, complete)"
+  source: "Missouri Secretary of State, 2026 Ballot Measures (Amendment 8, proposed by the 103rd General Assembly, Second Regular Session, CCS HCS SS SJR 87)"
+  url: "https://web.archive.org/web/20260927153202/https://www.sos.mo.gov/elections/petitions/2026BallotMeasures"
+  date: "2026-09-27"
+- what: "fiscal note (the State Auditor's fiscal note summary, complete; the fiscal note, dated 2026-06-18, excludes a Lawrence County response projecting higher payroll costs because the resolution does not change county commissions' authority over the sheriff's budget)"
+  source: "Missouri State Auditor's Office, Fiscal Note 26-CCS HCS SS SJR 87"
+  url: "https://web.archive.org/web/20261029114517/https://auditor.mo.gov/FiscalNote/ViewFiscalNoteFile/1710"
+  date: "2026-10-29"
+- what: "legislative vote, Senate (CCS for HCS for SS for SJR 87 read the third time and passed, May 15, 2026: yeas 24, nays 9, absent 1; names only, no party labels; no archive capture exists, so the journal is cited at its publication date)"
+  source: "Journal of the Senate, Second Regular Session, Sixty-Eighth Day, Friday, May 15, 2026, pp. 1865-1866"
+  url: "https://www.senate.mo.gov/26info/pdf-jrnl/DAY68.pdf"
+  date: "2026-05-15"
+- what: "legislative vote, House (CCS HCS SS SJR 87 truly agreed to and finally passed, May 15, 2026: ayes 95, noes 46, present 0, absent with leave 17, vacancies 5; names only, no party labels)"
+  source: "Journal of the House, Second Regular Session, Seventy-First Day, Friday, May 15, 2026, pp. 2645-2646"
+  url: "https://web.archive.org/web/20260814173630/https://documents.house.mo.gov/BillTracking/bills261/jrnpdf/jrn071.pdf"
+  date: "2026-08-14"
+- what: "pass threshold (constitutional text as in force before the August 2026 primary; capture chosen to predate it)"
+  source: "Missouri Revisor of Statutes, Constitution of Missouri, art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260727035921/https://revisor.mo.gov/main/OneSection.aspx?section=XII++++2%28b%29"
+  date: "2026-07-27"
+- what: "supporter (Missouri Republican Party November Ballot Guide page, which links its ballot guide)"
+  source: "Missouri Republican Party, November 2026 Election Info"
+  url: "https://web.archive.org/web/20261003090715/https://missouri.gop/november-election-info/"
+  date: "2026-10-03"
+- what: "supporter (Missouri Republican Party ballot guide PDF: \"YES ON A, 3, 7 & 8 — NO ON 6\"; Amendment 8 page \"VOTE YES TO PROTECT YOUR ELECTED SHERIFF\"; no archive capture exists, the server reports the file last modified 2026-10-02)"
+  source: "Missouri Republican Party, Ballot Guide: Know the Amendments & Propositions on Your Ballot"
+  url: "https://missouri.gop/wp-content/uploads/sites/26/2026/10/Ballot_Guide_Full-2.pdf"
+  date: "2026-10-02"
+- what: "opponent (Missouri Democratic Party, \"The Missouri Democratic Party unanimously endorsed the following position on each question appearing on this November's ballot\": \"NO on Amendment 8\")"
+  source: "Missouri Democratic Party, 2026 General Election page"
+  url: "https://web.archive.org/web/20261002071655/https://www.missouridemocrats.org/2026-general-election"
+  date: "2026-10-02"
+- what: "governor - no published position on Amendment 8 found (homepage capture of 2026-11-01 lists only unrelated releases; archived press-release addresses from August 2025 to November 2, 2026 include none on this measure)"
+  source: "Office of Missouri Governor Mike Kehoe, homepage"
+  url: "https://web.archive.org/web/20261101190949/https://governor.mo.gov/"
+  date: "2026-11-01"
+
+provenance:
+- what: "framing and briefing (resolution text: the exempted jurisdictions are defined as any city not within a county, a charter county adjacent to it, and a charter county over 400,000 adjacent to a county over 900,000, which the Senate summary names as St. Louis City, St. Louis County and St. Charles County)"
+  source: "Missouri Senate, CCS HCS SS SJR 87 truly agreed text"
+  url: "https://web.archive.org/web/20261026202653/https://www.senate.mo.gov/26info/pdf-bill/tat/SJR87.pdf"
+  date: "2026-10-26"
+- what: summary of the resolution by legislative research staff (bill information page)
+  source: "Missouri Senate, SJR 87 bill information page"
+  url: "https://web.archive.org/web/20261028004333/https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=104"
+  date: "2026-10-28"
+- what: fiscal note and the auditor's reason for excluding one county's response
+  source: "Missouri State Auditor's Office, Fiscal Note 26-CCS HCS SS SJR 87"
+  url: "https://web.archive.org/web/20261029114517/https://auditor.mo.gov/FiscalNote/ViewFiscalNoteFile/1710"
+  date: "2026-10-29"
+- what: "supporters' arguments (the state Republican party's ballot guide: local accountability, blocking a state takeover, due process, rural law enforcement)"
+  source: "Missouri Republican Party ballot guide PDF (file last modified 2026-10-02)"
+  url: "https://missouri.gop/wp-content/uploads/sites/26/2026/10/Ballot_Guide_Full-2.pdf"
+  date: "2026-10-02"
+- what: "opponents' arguments (the state Democratic party's stated reasons, elevating the sheriff and making removal extremely difficult; the third con point is drawn from the resolution's own terms, because only one published opposing rationale was found)"
+  source: "Missouri Democratic Party, 2026 General Election page"
+  url: "https://web.archive.org/web/20261002071655/https://www.missouridemocrats.org/2026-general-election"
+  date: "2026-10-02"

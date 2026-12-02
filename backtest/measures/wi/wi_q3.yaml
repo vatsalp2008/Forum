@@ -1,0 +1,188 @@
+measure_id: wi_q3
+title: "Wisconsin Question 3 — Ban on government discrimination and preferential treatment"
+year: 2026
+state: WI
+designation: "Question 3"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if the people shall approve and ratify such amendment or amendments by a majority of the electors voting thereon, such amendment or amendments shall become part of the constitution)"
+  share: 50
+  source: "Wis. Const. art. XII, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Wisconsin is considering a policy that would amend the state constitution to
+  prohibit the state, local governments, public schools and universities, and
+  other public bodies from discriminating against, or granting preferential
+  treatment to, any individual or group on the basis of race, sex, color,
+  ethnicity or national origin in public employment, education, contracting or
+  administration. Should the policy be enacted?
+briefing: >-
+  Under the state constitution and the federal equal protection clause,
+  governments may not discriminate based on race, ethnicity, color, national
+  origin or sex except in specific circumstances: distinctions by race, color,
+  ethnicity or national origin are allowed only for a compelling interest with a
+  narrowly tailored remedy, and distinctions by sex only if they serve an
+  important government interest. The amendment would add a new section barring
+  any governmental entity, defined to include the state, municipalities, school
+  districts, public colleges and universities, the legislature and the courts,
+  from discriminating against or granting preferential treatment to any
+  individual or group on those bases in public employment, education,
+  contracting or administration. The official explanation says this appears to
+  set stricter standards than current state and federal law. It would not apply
+  where needed to keep eligibility for federal programs or where it would
+  violate federal law, and it allows sex-based qualifications reasonably
+  necessary to normal operations. No fiscal estimate was published. Supporters
+  say government should hire, admit and contract on merit, and point to
+  contracting set-asides, price preferences for minority-owned businesses and
+  race-restricted scholarships that persist despite existing law. Opponents say
+  federal and state laws already ban discrimination, and that the broad wording
+  would end programs such as minority and women-owned business recruitment and
+  targeted health and education efforts, locking in limits future lawmakers
+  could not change.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot question and the legislative reference bureau's analysis
+- The official explanatory statement in the state's referendum notice
+- Legislative committee testimony from supporters of the resolution
+- A nonpartisan news explainer presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Government should hire, promote, admit and award contracts on merit,
+  character and ability, never on immutable characteristics such as race or
+  sex.
+- >-
+  Despite existing equality guarantees, contracting set-asides, price
+  preferences and race-restricted scholarships persist in state and local
+  programs.
+- >-
+  One clear constitutional rule would treat every person the same and end
+  preferences that breed distrust and resentment between groups.
+con_arguments:
+- >-
+  Federal and state laws already strictly ban discrimination, so the real effect
+  would be to end programs that widen opportunity for people facing disparities.
+- >-
+  The broad wording could eliminate outreach to minority and women-owned
+  businesses, targeted job training and health programs aimed at closing gaps.
+- >-
+  Writing rigid limits into the constitution would stop future lawmakers and
+  communities from responding, even if data show a deep need.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Governmental entity discrimination prohibited."
+  ballot_question: >-
+    Shall section 27 of article I of the constitution be created to prohibit
+    governmental entities in the state from discriminating against, or granting
+    preferential treatment to, any individual or group on the basis of race, sex,
+    color, ethnicity, or national origin in public employment, public education,
+    public contracting, or public administration?
+  summary: >-
+    Under current law, both under Article I, section 1 of the Wisconsin
+    Constitution and the Equal Protection Clause of the Fourteenth Amendment to
+    the U.S. Constitution, states and local governments may not discriminate
+    based on race, ethnicity, color, national origin, or sex except under specific
+    circumstances. For race, color, ethnicity, or national origin, discrimination
+    in favor of or against a group is permissible only if the government has a
+    compelling interest and a narrowly tailored remedy. For sex, discrimination is
+    permissible if it serves an important government interest and is
+    substantially related to that interest. The proposed amendment would create a
+    new provision, Article I, section 27, which would prohibit state and local
+    governmental entities from discriminating or granting preferential treatment
+    based on race, sex, color, ethnicity, or national origin in public employment,
+    public education, public contracting, or public administration. This language
+    appears to impose stricter standards against discrimination than the
+    standards under current state and federal law. The amendment contains three
+    exceptions. It does not apply if it would cause the governmental entity (1) to
+    lose eligibility for a federal program or (2) to violate federal law. And the
+    amendment’s prohibition on treating people differently based on sex does not
+    apply to measures that are “reasonably necessary” to the “normal operation” of
+    public employment, education, contracting, or administration.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Assembly
+    yes: 54
+    no: 45
+    by_party: "Republicans 54-0, Democrats 0-45"
+  - chamber: Senate
+    yes: 18
+    no: 15
+    by_party: null
+  supporters:
+  - "Wisconsin Institute for Law & Liberty"
+  opponents:
+  - "ACLU of Wisconsin"
+  - "League of Women Voters of Wisconsin"
+
+packet_provenance:
+- what: ballot title and ballot question (Question 3 as numbered on the statewide notice; the title opens the quoted question)
+  source: "Wisconsin Elections Commission, Type A Notice of Referendum Election, November 3, 2026"
+  url: "https://web.archive.org/web/20261027144404/https://elections.wi.gov/sites/default/files/documents/Type%20A%20Notice%20of%20Referendum_November%202026%20General%20Election.pdf"
+  date: "2026-10-27"
+- what: summary (the explanatory statement regarding Question 3), trimmed to the 250-word limit at sentence boundaries - omitted the sentence after the third ("Current law also makes distinctions depending on whether discrimination is overt and intentional, or merely a disparate impact of a neutral policy.") and the closing "yes" and "no" vote sentences (which as printed refer to "Wis. Const. art. I, § 18")
+  source: "Wisconsin Elections Commission, Notice of Referendum Election (Type C notice), November 3, 2026, Explanatory Statements as to the Questions"
+  url: "https://web.archive.org/web/20261028222318/https://elections.wi.gov/sites/default/files/documents/Type%20C%20Notice%20for%20Ref%20for%20November%202026%20General%20Election_Final.pdf"
+  date: "2026-10-28"
+- what: ballot question and amendment text cross-check (2025 Assembly Joint Resolution 102 as enrolled, which labels it QUESTION 1; the statewide notice numbers it Question 3)
+  source: "Wisconsin Legislature, 2025 Assembly Joint Resolution 102, enrolled (Enrolled Joint Resolution 11)"
+  url: "https://web.archive.org/web/20260212075158/https://docs.legis.wisconsin.gov/2025/related/enrolled/ajr102.pdf"
+  date: "2026-02-12"
+- what: legislative history (second consideration; Assembly adopted 54-45 on January 13, 2026; Senate concurred 18-15 on January 21, 2026, after ruling two Democratic substitute amendments not germane). First consideration was 2023 Assembly Joint Resolution 109 (2023 Enrolled Joint Resolution 15). The history lists no fiscal estimate
+  source: "Wisconsin Legislature, 2025 Assembly Joint Resolution 102 history"
+  url: "https://web.archive.org/web/20260919090333/https://docs.legis.wisconsin.gov/2025/proposals/ajr102"
+  date: "2026-09-19"
+- what: legislative vote, Assembly adoption, 54-45; the roll call lists each member's party, tallied as Republicans 54-0 and Democrats 0-45
+  source: "Wisconsin Legislature, 2025 Assembly Vote 137"
+  url: "https://web.archive.org/web/20260213000051/https://docs.legis.wisconsin.gov/2025/related/votes/assembly/av0137"
+  date: "2026-02-13"
+- what: legislative vote, Senate concurrence, 18-15, January 21, 2026; the roll call lists names only, with no party; fetched live on 2026-12-01 because no archive copy exists (a fixed roll call record showing only that pre-election vote)
+  source: "Wisconsin Legislature, 2025 Senate Vote 140"
+  url: "https://docs.legis.wisconsin.gov/2025/related/votes/senate/sv0140"
+  date: "2026-01-21"
+- what: fiscal note and official arguments - none; Wisconsin's referendum notices print only the questions, the resolution texts and the explanatory statements, and the resolution history lists no fiscal estimate
+  source: "Wisconsin Elections Commission, Notice of Referendum Election (Type C notice), November 3, 2026"
+  url: "https://web.archive.org/web/20261028222318/https://elections.wi.gov/sites/default/files/documents/Type%20C%20Notice%20for%20Ref%20for%20November%202026%20General%20Election_Final.pdf"
+  date: "2026-10-28"
+- what: supporter (appearance for - Wisconsin Institute for Law & Liberty; no appearances or registrations against; public hearing November 5, 2025); fetched live on 2026-12-01 because no archive copy exists (a fixed committee record showing only pre-election committee actions, the last on January 8, 2026)
+  source: "Wisconsin Assembly Committee on Judiciary, Record of Committee Proceedings, 2025 Assembly Joint Resolution 102"
+  url: "https://docs.legis.wisconsin.gov/2025/related/records/assembly/judiciary/1953325.pdf"
+  date: "2026-01-08"
+- what: supporter's testimony (Wisconsin Institute for Law & Liberty, in support); hearing materials fetched live on 2026-12-01 because no archive copy exists (fixed testimony from the November 5, 2025 hearing only)
+  source: "Wisconsin Legislative Council, hearing testimony and materials for 2025 Assembly Joint Resolution 102, November 5, 2025"
+  url: "https://docs.legis.wisconsin.gov/misc/lc/hearing_testimony_and_materials/2025/ajr102/ajr0102_2025_11_05.pdf"
+  date: "2025-11-05"
+- what: opponents (ACLU of Wisconsin, whose policy director called the question misleading; League of Women Voters of Wisconsin, described as advocating against the amendment)
+  source: "Wisconsin Examiner, Three constitutional amendments on Wisconsin ballots this fall (September 28, 2026)"
+  url: "https://web.archive.org/web/20260928151852/https://wisconsinexaminer.com/2026/09/28/three-constitutional-amendments-on-wisconsin-ballots-this-fall/"
+  date: "2026-09-28"
+- what: pass threshold (art. XII, sec. 1)
+  source: "Wisconsin Legislature, Wisconsin Constitution (PDF)"
+  url: "https://web.archive.org/web/20261020085037/https://docs.legis.wisconsin.gov/constitution/wi.pdf"
+  date: "2026-10-20"
+
+provenance:
+- what: framing and briefing (current constitutional standards, the amendment's definition of governmental entity, exceptions, and the official explanation's view that it sets stricter standards)
+  source: "Wisconsin Elections Commission, Type C notice explanatory statement regarding Question 3 and the text of 2025 Assembly Joint Resolution 102"
+  url: "https://web.archive.org/web/20261028222318/https://elections.wi.gov/sites/default/files/documents/Type%20C%20Notice%20for%20Ref%20for%20November%202026%20General%20Election_Final.pdf"
+  date: "2026-10-28"
+- what: LRB analysis of the amendment
+  source: "Wisconsin Legislature, 2025 Assembly Joint Resolution 102 as introduced (fetched live; introduced October 9, 2025)"
+  url: "https://docs.legis.wisconsin.gov/2025/related/proposals/ajr102.pdf"
+  date: "2025-10-09"
+- what: supporters' arguments (merit, existing race-based contracting set-asides, price preferences and scholarships, distrust)
+  source: "Wisconsin Legislative Council, hearing testimony for 2025 Assembly Joint Resolution 102 (Wisconsin Institute for Law & Liberty and others), fetched live"
+  url: "https://docs.legis.wisconsin.gov/misc/lc/hearing_testimony_and_materials/2025/ajr102/ajr0102_2025_11_05.pdf"
+  date: "2025-11-05"
+- what: opponents' arguments (existing anti-discrimination law, programs at risk, rigid limits on future lawmakers) and supporters' merit argument
+  source: "Wisconsin Examiner explainer, 2026-09-28"
+  url: "https://web.archive.org/web/20260928151852/https://wisconsinexaminer.com/2026/09/28/three-constitutional-amendments-on-wisconsin-ballots-this-fall/"
+  date: "2026-09-28"

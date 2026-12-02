@@ -1,0 +1,180 @@
+measure_id: ca_prop1
+title: "California Proposition 1 — Housing affordability bond"
+year: 2026
+state: CA
+designation: "Proposition 1"
+election_date: "2026-11-03"
+topic: housing
+split: test
+type: bond issue
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a state bond act takes effect only after it has passed each house of the Legislature by a two-thirds vote and has received a majority of all the votes cast for and against it at the election)"
+  share: 50
+  source: "Cal. Const. art. XVI, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would let the state borrow $11.25 billion by selling
+  general obligation bonds for housing programs, including affordable rental and supportive
+  housing, home loans for veterans, homebuyer assistance, and farmworker, tribal and student
+  housing. Should the policy be enacted?
+briefing: >-
+  Most homes in California are built entirely with private money, but state, federal and local
+  governments help fund some housing, usually through grants or low-cost loans for units that
+  must be rented or sold to low-income households. The state often pays for such programs by
+  selling general obligation bonds, which it repays with interest from its General Fund, and it
+  runs a veterans home loan program financed by bonds that participating veterans repay through
+  their loan payments. The proposal would authorize $11.25 billion in new bonds. Of that, $10
+  billion would be repaid from the General Fund and spent over several years on affordable rental
+  and supportive housing ($7.2 billion), homeownership assistance ($1.1 billion), housing
+  infrastructure ($500 million), farmworker housing ($450 million), university student housing
+  ($350 million), tribal housing ($200 million) and local pilot programs ($200 million). The other
+  $1.25 billion would fund home loans for veterans, repaid by the borrowers. The state's
+  nonpartisan fiscal analyst estimates repayment costs of $500 million to $600 million a year for
+  about 25 years, roughly a quarter of 1 percent of the General Fund budget, with no direct state
+  cost for the veterans loans. It would take effect after the vote is certified. Supporters say it
+  would build affordable homes for veterans,
+  seniors, people with disabilities and working families without raising taxes. Critics of new
+  borrowing say it adds decades of interest costs and does little to address what drives housing
+  costs.
+briefing_sources:
+- The official voter guide's summary of the bond and the nonpartisan fiscal analyst's analysis
+- The text of the bond act
+- The official argument in favor printed in the voter guide (no argument against was printed)
+pro_arguments:
+- >-
+  It would help build tens of thousands of affordable homes for veterans, seniors, people with
+  disabilities and low- and middle-income families, including teachers, firefighters and nurses.
+- >-
+  It speeds up shovel-ready projects, keeps people who are one crisis away from homelessness in
+  their homes, and brings federal matching funds back to the state.
+- >-
+  It raises no taxes, sets aside $1.25 billion for a veterans loan program that has always repaid
+  itself, and requires public reporting on how many homes are built and at what cost.
+con_arguments:
+- >-
+  Repaying the bonds would cost $500 million to $600 million a year for about 25 years, money
+  that could otherwise go to schools, health care or other services.
+- >-
+  Borrowing costs more than paying as you go; with interest, the bond would cost about 15
+  percent more than paying for the same housing up front.
+- >-
+  Subsidizing individual projects is an expensive way to add homes and does little to fix the
+  zoning, permitting and construction costs that drive prices up.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "AUTHORIZES BONDS FOR HOUSING AFFORDABILITY PROGRAMS. LEGISLATIVE STATUTE."
+  ballot_question: >-
+    Authorizes $11.25 billion in state general obligation bonds for housing affordability
+    programs, including multifamily rental housing, mortgages for veterans, supportive housing,
+    preservation of existing affordable housing, and downpayment assistance. Fiscal Impact:
+    Increased state cost of $500 million to $600 million annually for about 25 years to repay the
+    housing bond. Supporters: US Vets; CA Federation of Teachers; Self-Help for the Elderly;
+    Habitat for Humanity CA; CA Alliance of Child & Family Services Opponents: None submitted
+  summary: >-
+    • Authorizes $11.25 billion in state general obligation bonds for housing affordability
+    programs, including for California veterans, and to finance housing development projects
+    seeking federal tax credits. • Allocates funds: • $5.1 billion to build and rehabilitate
+    multifamily rental housing; • $2.1 billion to acquire, rehabilitate, or preserve affordable
+    housing units, and provide supportive housing for those experiencing homelessness; • $1.25
+    billion for state-funded mortgages for California veterans; • $1.1 billion for homeownership
+    and downpayment assistance; • $1 billion for farmworker, tribal, and student housing; • $500
+    million for housing infrastructure; and • $200 million to support local housing programs.
+  fiscal_note: >-
+    • Increased state cost of $500 million to $600 million annually for about 25 years to repay
+    the housing bond. State Bond Cost Estimate: Authorized new borrowing: $11.25 billion; Annual
+    cost to pay off bond: $500 million to $600 million [a]; Likely repayment period: 25 years;
+    Source of repayment: General tax revenue. [a] Proposition 1 includes $1.25 billion for a
+    veterans housing program. This borrowing would not result in estimated state cost.
+  arguments_for:
+  - >-
+    YES ON PROP. 1: AFFORDABLE HOMES FOR VETERANS, SENIORS, PEOPLE WITH DISABILITIES AND WORKING
+    FAMILIES—WITHOUT RAISING TAXES All Californians deserve a safe and affordable place to call
+    home, but California has a housing shortage that is driving the nation’s worst housing
+    affordability crisis. More than half of renters spend over 30% of their income on rent and only
+    22% of households can afford a median-priced home, yet only 1% of California’s state budget
+    goes to housing.
+  arguments_against:
+  - "NO ARGUMENT AGAINST PROPOSITION 1 WAS SUBMITTED."
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 29
+    no: 2
+    by_party: null
+  - chamber: Assembly
+    yes: 61
+    no: 7
+    by_party: null
+  supporters:
+  - "California Democratic Party"
+  - "Governor Gavin Newsom"
+  - "US Vets"
+  - "California Federation of Teachers"
+  - "Self-Help for the Elderly"
+  - "Habitat for Humanity California"
+  - "California Alliance of Child and Family Services"
+  - "Californians for Affordable Homes, Yes on Proposition 1, sponsored by NPH Action Fund"
+  - "Yes on Prop 1 Californians for Homes, Jobs and Affordability 2026, sponsored by Affordable Housing Organizations"
+  - "Yes on Prop 1, California Homeless and Housing Coalition Action Fund"
+  opponents: []
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 5: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists as printed); the PDF text layer drops fi/ff ligatures on that page, restored as printed in 'affordability' and 'affordable'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official title and summary prepared by the Attorney General (summary), and the summary of the Legislative Analyst's estimate of net state and local government fiscal impact with its State Bond Cost Estimate table and footnote (fiscal_note; the table is rendered as one line of label: value pairs and the footnote marker as [a]), p. 14"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "legislative vote: final votes cast by the Legislature on SB 417 (Chapter 16, Statutes of 2026): Senate Ayes 29, Noes 2; Assembly Ayes 61, Noes 7, p. 14; the record gives totals only, with no party breakdown, so by_party is null"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 18-19): argument in favor, opening 76 words, cut at the last sentence boundary before the 120-word limit (the next sentence, a bulleted list, would end past 120 words); heading kept as printed. No argument against was submitted, so no rebuttals were printed; arguments_against carries the guide's printed notice verbatim"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters: signers of the argument in favor (Self-Help for the Elderly, California Federation of Teachers, US Vets) and the ballot label list (adds Habitat for Humanity California and California Alliance of Child and Family Services, names as spelled in the argument), pp. 5 and 18; opponents: ballot label 'None submitted'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "registered committees: three committees formed to support (names shown in capitals on the page, capitalization normalized here); in opposition, 'No committees identified as of 10/06/2026'"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: Proposition 1 - SB 417 (Limón) The Veterans and Affordable Housing Bond Act of 2026 (data through October 6, 2026)"
+  url: "https://web.archive.org/web/20261016021836/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-1-sb-417-limon-veterans-and-affordable-housing-bond-act-2026-ch-16-2026"
+  date: "2026-10-16"
+- what: "supporter (California Democratic Party: Proposition 1, Support)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (dated August 2, 2026)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "supporter, cross-check (California Democratic Party: 1 YES)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "California Republican Party position: Prop 1 – Neutral (not listed as supporter or opponent)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "supporter (Governor Gavin Newsom), part 1: his statement on signing SB 417: 'This bond is about building communities, expanding access and affordability in California, where every family has a fair shot at a place to call home.'"
+  source: "Office of the Governor, \"Governor Newsom signs historic housing bond set for voters on the November ballot\" (June 25, 2026)"
+  url: "https://web.archive.org/web/20260627091238/https://www.gov.ca.gov/2026/06/25/governor-newsom-signs-historic-housing-bond-set-for-voters-on-the-november-ballot/"
+  date: "2026-06-27"
+- what: "supporter (Governor Gavin Newsom), part 2: reports that on October 9, 2026 he announced positions on most of the 14 measures and endorsed most of them, naming as exceptions his opposition to Propositions 39, 43 and 44 (and 40) and no position yet on 41 and 45"
+  source: "CalMatters, \"Gavin Newsom backs measure to kill the billionaire tax and ban future wealth taxes\" (October 9, 2026, updated October 13, 2026)"
+  url: "https://web.archive.org/web/20261029032157/https://calmatters.org/politics/2026/10/newsom-tax-propositions-november-election/"
+  date: "2026-10-29"
+- what: "pass threshold (art. XVI, sec. 1: a bond act needs a two-thirds vote of each house and a majority of all the votes cast for and against it at a general election or direct primary)"
+  source: "California Constitution, article XVI (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20261004233848/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XVI&sectionNum=SEC.%2017."
+  date: "2026-10-04"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (background on public housing funding and bonds, proposed uses in Figure 1, fiscal effects), and the official argument in favor (pp. 14-19); with no argument against printed, the opposing points summarize the analyst's cost findings (annual repayment cost; about 15 percent more than paying up front) and the usual criticism of bond-funded housing subsidies"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

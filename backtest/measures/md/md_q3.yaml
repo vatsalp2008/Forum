@@ -1,0 +1,241 @@
+measure_id: md_q3
+title: "Maryland Question 3 — Congressional districting standards and court review"
+year: 2026
+state: MD
+designation: "Question 3"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast at the election on the amendment cast in favor)"
+  share: 50
+  source: "Md. Const. art. XIV, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Maryland is considering a policy that would amend the state constitution so
+  that its districting standards, which require districts to be contiguous,
+  compact and of substantially equal population, apply only to state
+  legislative districts and not to congressional districts; state that nothing
+  in the constitution sets criteria for congressional district boundaries; and
+  let the legislature give the state's highest court original jurisdiction to
+  review congressional maps. Should the policy be enacted?
+briefing: >-
+  Maryland's constitution requires each legislative district to consist of
+  adjoining territory, be compact in form and have substantially equal
+  population, with due regard for natural and political boundaries. Several
+  years ago a state circuit court held that these standards also apply to
+  congressional districts. Seven of the state's eight U.S. House seats are held
+  by one party. The proposal would limit the standards to state Senate and House
+  of Delegates districts, declare that nothing in the state constitution,
+  including its Declaration of Rights, provides criteria for congressional
+  district boundaries, and let the legislature give the Supreme Court of
+  Maryland original jurisdiction to review congressional maps; challenges now
+  must start in a circuit court. The legislature placed the amendment on the
+  ballot in a two-day special session called in response to mid-decade
+  congressional redistricting in other states, and the state's highest court
+  rewrote the ballot wording after finding the original question misleading.
+  Legislative analysts expect no material effect on state or local finances. A
+  new map drawn under the change would not affect congressional races until two
+  years after the election at the earliest. Supporters say other states are
+  redrawing maps mid-decade for partisan advantage, so Maryland should be able
+  to respond until national redistricting reform exists, with voters keeping
+  the final say. Opponents say the change would invite extreme partisan
+  gerrymandering that could erase the state's lone minority-party seat and
+  silence rural voters, and that the ballot wording is confusing.
+briefing_sources:
+- The bill proposing the amendment, the official ballot question as rewritten by the state's highest court, and the legislature's official summary of the question
+- The legislature's fiscal and policy note on the bill, describing current districting law and the court ruling on congressional districts
+- The state constitution's districting provision
+- A state party's campaign statement, the governor's statement, and nonpartisan news reports quoting supporters and opponents
+pro_arguments:
+- >-
+  Other states have redrawn their congressional maps mid-decade to gain
+  partisan seats, and Maryland should not hold itself to stricter rules than the
+  states it competes with in Congress.
+- >-
+  Until the country adopts national redistricting reform, doing nothing is not
+  an option, and the amendment lets the state respond while leaving the final
+  decision with its voters.
+- >-
+  The amendment protects representation and voting rights that are being
+  weakened elsewhere, keeping the state's voice in the U.S. House strong.
+con_arguments:
+- >-
+  Removing compactness and contiguity rules for congressional districts invites
+  extreme partisan gerrymandering that could carve up rural regions and fold
+  them into safe districts.
+- >-
+  The change aims to eliminate the state's only seat held by the minority party,
+  leaving more than a million voters who back that party without a voice in
+  Congress.
+- >-
+  The ballot wording is so confusing that even experts struggle with it, and the
+  state's highest court found the legislature's original question misleading.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    Constitutional Amendment (Ch. 881 of the 2026 Legislative Session) Election
+    Districts – General Assembly and Representatives in Congress
+  ballot_question: >-
+    FOR the purpose of clarifying that certain requirements apply only to
+    districts for the election of members of the Senate of Maryland and the House
+    of Delegates; authorizing the General Assembly to grant original jurisdiction
+    to the Supreme Court of Maryland to review the congressional districting plan
+    of the State; and providing that nothing in the Maryland Constitution
+    provides applicable criteria for the boundaries of a congressional
+    districting plan. (Amending Article III of the Maryland Constitution) For the
+    Constitutional Amendment / Against the Constitutional Amendment
+  summary: >-
+    This constitutional amendment would clarify that the districting standards
+    in Article III, § 4 of the Maryland Constitution apply only for the election
+    of members of the Senate of Maryland and House of Delegates. Currently, under
+    Article III, § 4 of the Maryland Constitution, each legislative district must
+    consist of adjoining territory, be compact in form, and of substantially
+    equal population. Additionally, due regard is to be given to natural
+    boundaries and the boundaries of political subdivisions. In a 2022 ruling,
+    the Circuit Court for Anne Arundel County held that those districting
+    standards apply to congressional districts as well as districts for the
+    election of members of the General Assembly. Additionally, the
+    constitutional amendment would establish that nothing in the Maryland
+    Constitution, including the Declaration of Rights, provides applicable
+    criteria for the boundaries of a congressional districting plan. Finally,
+    the constitutional amendment would grant the General Assembly the power to
+    grant original jurisdiction to the Supreme Court of Maryland to review the
+    congressional districting plans of the State. Under current law, a legal
+    challenge brought in State court to a congressional districting plan must
+    be made in a Maryland circuit court.
+  fiscal_note: >-
+    State Effect: The proposed constitutional amendment is not anticipated to
+    materially affect State operations or finances. Local Effect: None. Small
+    Business Effect: None.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 96
+    no: 38
+    by_party: null
+  - chamber: Senate
+    yes: 32
+    no: 13
+    by_party: null
+  supporters:
+  - "Governor Wes Moore"
+  - "Fight Back Maryland"
+  opponents:
+  - "Maryland Republican Party"
+  - "Protect Maryland Votes"
+
+packet_provenance:
+- what: >-
+    ballot title (the "Constitutional Amendment (Ch. 881 ...)" and title lines) and ballot question (the
+    question text, the "(Amending Article III ...)" line and the two choices, joined here with " / "), as
+    printed on the official specimen ballot; identical in every county. Unlike Questions 1 and 2, the printed
+    question carries no FOR/AGAINST explanation. Checked against the page image
+  source: "Maryland State Board of Elections, Official Ballot, Gubernatorial General Election, November 3, 2026, Kent County (specimen ballot PDF)"
+  url: "https://web.archive.org/web/20261008195412/https://elections.maryland.gov/elections/2026/general_ballots/Kent.pdf"
+  date: "2026-10-08"
+- what: >-
+    cross-check of the ballot question: the State Board of Elections notes that "Pursuant to the Supreme Court
+    Order dated September 3, 2026, in Maryland State Board of Elections, et al. v. Lindsay Wheatley, et al. and
+    Maryland State Board of Elections, et al. v. Michael L. Howell, et al., the language of Constitutional
+    Amendment Question 3 now reads" as given here; the page links the bill (HB 2100, Ch. 881)
+  source: "Maryland State Board of Elections, Ballot Questions for the November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261102215039/https://elections.maryland.gov/elections/2026/ballot_questions.html"
+  date: "2026-11-02"
+- what: >-
+    summary: the Department of Legislative Services' summary of Question 3 (Chapter 881 of the Special Session
+    of 2026, House Bill 2100) under Election Law sec. 7-105(b), approved by the Attorney General on 2026-08-07
+    and sent to the State Administrator of Elections on 2026-08-11, in full (scanned pages; the text was read
+    from the page images)
+  source: "Maryland Department of Legislative Services, letter to the State Administrator of Elections enclosing the 2026 statewide ballot question summaries"
+  url: "https://web.archive.org/web/20261101163705/https://elections.maryland.gov/elections/2026/2026_Ballot_Question_SBE_Letter.pdf"
+  date: "2026-11-01"
+- what: >-
+    fiscal note: the Fiscal Summary section (State Effect, Local Effect, Small Business Effect) of the
+    Department of Legislative Services' Fiscal and Policy Note, Third Reader - Revised (August 4, 2026), verbatim
+  source: "Maryland Department of Legislative Services, Fiscal and Policy Note, HB 2100 (2026 Session), Third Reader - Revised"
+  url: "https://web.archive.org/web/20261101163653/https://mgaleg.maryland.gov/2026RS/fnotes/bil_0000/hb2100.pdf"
+  date: "2026-11-01"
+- what: >-
+    legislative vote, House (HB 2100 on third reading, 2026 Special Session, calendar date August 4, 2026; 96
+    yeas, 38 nays, 4 not voting, 0 excused, 3 absent); the roll call lists members by name only, with no party
+    breakdown. The bill's legislation page has no archive capture; the roll call was found through the archive's
+    URL index
+  source: "Maryland House of Delegates, 2026 Special Session, roll call SEQ NO. 1753"
+  url: "https://web.archive.org/web/20260810152617/https://mgaleg.maryland.gov/2026RS/votes/house/1753.pdf"
+  date: "2026-08-10"
+- what: >-
+    legislative vote, Senate (HB 2100 on third reading for final passage, 2026 Special Session, calendar date
+    August 4, 2026; 32 yeas, 13 nays, 1 not voting, 0 excused, 1 absent); names only, no party breakdown. The
+    only Senate floor amendment recorded that day (roll call 1418) was not adopted, and no later House vote on
+    the bill appears in the archived roll calls, so these are taken as the final passage votes
+  source: "Senate of Maryland, 2026 Special Session, roll call SEQ NO. 1419"
+  url: "https://web.archive.org/web/20260807170108/https://mgaleg.maryland.gov/2026RS/votes/senate/1419.pdf"
+  date: "2026-08-07"
+- what: >-
+    official arguments - none; Maryland publishes no official arguments for or against statewide ballot
+    questions. The State Board of Elections posts only the question text, the Department of Legislative
+    Services summaries and the amendment text
+  source: "Maryland State Board of Elections, Ballot Questions for the November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261102215039/https://elections.maryland.gov/elections/2026/ballot_questions.html"
+  date: "2026-11-02"
+- what: >-
+    supporter (Governor Wes Moore, statement dated August 4, 2026 on the General Assembly's passage of the
+    amendment: "I look forward to working together to pass the amendment with a strong YES vote in November.")
+  source: "Office of Governor Wes Moore, press release, Governor Moore Statement on Maryland's Passage of Redistricting Amendment Ensuring Elections Remain in the Hands of Marylanders"
+  url: "https://web.archive.org/web/20261023032926/https://governor.maryland.gov/news/press-releases/governor-moore-statement-marylands-passage-redistricting-amendment-ensuring-elections-remain"
+  date: "2026-10-23"
+- what: >-
+    opponent (Maryland Republican Party, statement dated August 17, 2026 launching its "Save Our Voice" campaign
+    "to defeat Question 3" and "encouraging all Marylanders to vote NO on Question 3")
+  source: "Maryland Republican Party, MDGOP Launches Save Our Voice Campaign to Defeat Democrats' Gerrymandering Amendment"
+  url: "https://web.archive.org/web/20261023021336/https://mdgop.org/2026/08/17/mdgop-launches-save-our-voice-campaign-to-defeat-democrats-gerrymandering-amendment/"
+  date: "2026-10-23"
+- what: >-
+    supporter (Fight Back Maryland, "a group working to pass Question 3") and opponent (Protect Maryland Votes,
+    "a group that opposes the change"), the two campaign groups named in a pre-election report dated 2026-09-25.
+    The report also describes the groups' own surveys; nothing from them is recorded here. No published position
+    of the Maryland Democratic Party as an organization was found
+  source: "Maryland Matters, Democrats, unions, advocates push for support on Question 3 on redistricting"
+  url: "https://web.archive.org/web/20260926044952/https://marylandmatters.org/2026/09/25/democrats-unions-advocates-push-for-support-on-question-3-on-redistricting/"
+  date: "2026-09-26"
+- what: >-
+    pass threshold (Md. Const. art. XIV, sec. 1: an amendment becomes part of the Constitution if "a majority of
+    the votes cast at said election on said amendment" were cast in favor)
+  source: "Maryland Manual On-Line (Maryland State Archives), Constitution of Maryland, Article XIV"
+  url: "https://web.archive.org/web/20261029040751/https://msa.maryland.gov/msa/mdmanual/43const/html/14art14.html"
+  date: "2026-10-29"
+
+provenance:
+- what: >-
+    framing and briefing (current Article III, sec. 4 standards, the circuit court ruling on congressional
+    districts, original jurisdiction, no material fiscal effect)
+  source: "Maryland Department of Legislative Services, Fiscal and Policy Note, HB 2100 (2026 Session)"
+  url: "https://web.archive.org/web/20261101163653/https://mgaleg.maryland.gov/2026RS/fnotes/bil_0000/hb2100.pdf"
+  date: "2026-11-01"
+- what: amendment text (Article III, sec. 4 and new sec. 62 as they would read)
+  source: "Maryland State Board of Elections, text of proposed constitutional amendments"
+  url: "https://web.archive.org/web/20261101163526/https://elections.maryland.gov/elections/2026/SBE_Proposed_Constitutional_Amendment_Text.pdf"
+  date: "2026-11-01"
+- what: >-
+    the two-day special session, the court's rewrite of the misleading question, the current delegation, timing
+    for congressional races, and supporters' and opponents' statements
+  source: "Maryland Matters pre-election reports, 2026-09-25 and 2026-10-30"
+  url: "https://web.archive.org/web/20261031064922/https://marylandmatters.org/2026/10/30/voters-have-questions-on-question-3-the-congressional-redistricting-amendment/"
+  date: "2026-10-31"
+- what: supporters' argument that national redistricting reform is needed and that until then inaction is not an option
+  source: "Office of Governor Wes Moore, statement of August 4, 2026"
+  url: "https://web.archive.org/web/20261023032926/https://governor.maryland.gov/news/press-releases/governor-moore-statement-marylands-passage-redistricting-amendment-ensuring-elections-remain"
+  date: "2026-10-23"
+- what: opponents' arguments (partisan gerrymandering, the single minority-party seat, over a million voters silenced)
+  source: "Maryland Republican Party statement of August 17, 2026"
+  url: "https://web.archive.org/web/20261023021336/https://mdgop.org/2026/08/17/mdgop-launches-save-our-voice-campaign-to-defeat-democrats-gerrymandering-amendment/"
+  date: "2026-10-23"

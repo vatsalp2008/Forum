@@ -1,0 +1,179 @@
+measure_id: ky_ca1
+title: "Kentucky Constitutional Amendment 1 — No pardons or commutations around elections for governor"
+year: 2026
+state: KY
+designation: "Constitutional Amendment 1"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "majority of the votes cast on the amendment ('If it shall appear that a majority of the votes cast for and against an amendment at said election was for the amendment, then the same shall become a part of the Constitution')"
+  share: 50
+  source: "Ky. Const. sec. 256"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Kentucky is considering a policy that would amend the state constitution to bar
+  the governor from granting pardons, reprieves or commutations of sentences
+  during a period that begins 60 days before each election for governor and ends
+  on the fifth Tuesday after that election, when the governor elected for the new
+  term is sworn in. Should the policy be enacted?
+briefing: >-
+  Kentucky's constitution lets the governor remit fines and forfeitures, commute
+  sentences and grant reprieves and pardons at any time, except in cases of
+  impeachment, and requires the governor to file a public statement of reasons
+  with each application. The proposal would add a second exception: from 60 days
+  before each election for governor until the fifth Tuesday after it, when the
+  governor elected for the new term is sworn in, no governor could commute
+  sentences or grant reprieves or pardons. The power to remit fines and
+  forfeitures, the public statement of reasons and the rules for treason cases
+  would not change. The legislature's staff estimated that the cost to counties
+  of adding the question to the ballot would be minimal, with programming costs
+  of a few thousand dollars in larger counties. The amendment would become part of
+  the constitution if a majority of the votes cast on it are in favor. Supporters
+  say it would bring accountability and reasonable limits to an otherwise
+  unchecked power and prevent a repeat of the heinous late-hour pardons of the
+  past. The main argument against is that the pardon power is a safeguard for
+  mercy and for correcting injustice, and that a freeze of about three months
+  around every election for governor could delay relief for people who deserve
+  it, while governors must already publish their reasons.
+briefing_sources:
+- The act proposing the amendment, with its ballot question and the full amendment text
+- The state constitution's current pardon and amendment provisions
+- The legislature's staff summary and local government cost statement
+- A legislative sponsor's statement presenting supporters' views
+pro_arguments:
+- >-
+  Governors could no longer grant last-minute pardons in the weeks around an
+  election for governor, when an outgoing governor faces little accountability.
+- >-
+  Limiting the window protects the work of police, prosecutors, judges and juries
+  from being undone by sudden clemency decisions as a term ends.
+- >-
+  Governors would keep the full pardon power for most of their term, so mercy and
+  the correction of mistakes would still be available.
+con_arguments:
+- >-
+  The pardon power is a constitutional safeguard for mercy and for correcting
+  injustice, and it should not be switched off because of an election calendar.
+- >-
+  A freeze of about three months could delay relief for deserving people,
+  including those who are gravely ill or were wrongly convicted.
+- >-
+  Governors already must publicly file their reasons for every clemency decision,
+  so a constitutional ban adds little real accountability.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Are you in favor of limiting a Governor's ability to grant pardons or commute
+    sentences by prohibiting him or her from granting pardons or commuting sentences
+    during the time period beginning 60 days prior to the general election at which
+    the Governor is elected, and ending when the Governor is sworn in for that term
+    by amending the Constitution of Kentucky as stated below? It is proposed that
+    Section 77 of the Constitution of Kentucky be amended to read as follows: (1)
+    The Governor shall have power to: (a) Remit fines and forfeitures; and (b)
+    Commute sentences and grant reprieves and pardons, except: 1. In case of
+    impeachment; or 2. For the period beginning sixty days prior to the date of the
+    gubernatorial election and ending the fifth Tuesday succeeding the election. (2)
+    The Governor shall file with each application therefor a statement of the
+    reasons for his or her decision thereon, which application and statement shall
+    always be open to public inspection. (3) In cases of treason, the Governor shall
+    have power to grant reprieves until the end of the next session of the General
+    Assembly, in which the power of pardoning shall be vested; but he or she shall
+    have no power to remit the fees of the Clerk, Sheriff or Commonwealth's Attorney
+    in penal or criminal cases.
+  summary: >-
+    Proposes to amend Section 77 of the Constitution of Kentucky to prohibit the
+    Governor's ability to grant pardons or commute sentences beginning 60 days prior
+    to a gubernatorial election and ending at that gubernatorial inauguration; and
+    provides ballot language and submission to voters for their ratification or
+    rejection.
+  fiscal_note: >-
+    The costs of SB 10 GA to local governments due to adding a constitutional
+    amendment to a ballot would be minimal. Balloting and publishing proposed
+    constitutional amendments is a regular duty of county clerks, paid for by the
+    county fiscal court. According to information received in early 2020 from Harp
+    Enterprises, a vendor which provides electronic voting machines to almost 100
+    Kentucky counties, there are additional programming costs associated with
+    adding a new category (local option question or constitutional amendment) to the
+    ballot on an already scheduled statewide election. For example, the cost to add
+    a new category to the ballot for Lexington-Fayette Urban County Government, with
+    286 precincts, has recently been estimated at between $3,500 and $4,500, and for
+    Franklin County, with 44 precincts, the cost has been estimated at between
+    $1,700 and $2,500.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 82
+    no: 12
+    by_party: null
+  - chamber: Senate
+    yes: 36
+    no: 1
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question and the full text of the proposed Section 77, as certified for the ballot (Kentucky prints the question and the whole amendment under the heading "CONSTITUTIONAL AMENDMENT 1", with no separate ballot title); the page says the Office of the Secretary of State cannot interpret or give guidance on the amendment
+  source: "Kentucky Secretary of State, 2026 Constitutional Amendments page"
+  url: "https://web.archive.org/web/20261029034330/https://www.sos.ky.gov/elections/Pages/Constitutional-Amendments.aspx"
+  date: "2026-10-29"
+- what: ballot cross-check (the question and amendment text as printed on a county sample ballot under "CONSTITUTIONAL AMENDMENT 1"; it differs only by a comma after "Sheriff")
+  source: "Kentucky Secretary of State, Franklin County sample ballot, General Election November 3, 2026"
+  url: "https://web.archive.org/web/20261016100217/https://web.sos.ky.gov/ballots/FRANKLIN%202026G.pdf"
+  date: "2026-10-16"
+- what: summary (the Legislative Research Commission's "Summary of Enacted Version" of SB 10, verbatim; Kentucky publishes no voter-guide explanation)
+  source: "Kentucky General Assembly, 26RS SB 10 bill record"
+  url: "https://web.archive.org/web/20261029034330/https://apps.legislature.ky.gov/record/26rs/sb10.html"
+  date: "2026-10-29"
+- what: fiscal note (Local Government Mandate Statement for SB 10 GA, dated 2026-02-02, before the House amendment removed the Section 240 change; Part II's sentence on minimal costs and the paragraph on county balloting costs, trimmed at sentence boundaries - omitted are the first two sentences describing the bill, the paragraph on Section 256 ballot timing, and the closing two sentences on ballot printing costs)
+  source: "Kentucky Legislative Research Commission, Local Government Mandate Statement, SB 10 (2026 Regular Session)"
+  url: "https://web.archive.org/web/20260415033648/https://apps.legislature.ky.gov/recorddocuments/note/26RS/sb10/LM.pdf"
+  date: "2026-04-15"
+- what: legislative vote (final passage - House 82-12 with 6 not voting on 2026-04-01, as amended; Senate concurrence and final passage 36-1 with 1 not voting on 2026-04-01; the Senate first passed the bill 36-0 with 1 pass and 1 not voting on 2026-01-20); the vote records list names without party, so no party breakdown is given
+  source: "Kentucky General Assembly, SB 10 vote history (2026 Regular Session)"
+  url: "https://web.archive.org/web/20260415154024/https://apps.legislature.ky.gov/record/26rs/sb10/vote_history.pdf"
+  date: "2026-04-15"
+- what: amendment text cross-check (Acts Chapter 12, Sections 1-2, showing the current Section 77 wording in brackets)
+  source: "Kentucky General Assembly, 2026 Acts Chapter 12 (SB 10)"
+  url: "https://web.archive.org/web/20261029034330/https://apps.legislature.ky.gov/law/acts/26RS/documents/0012.pdf"
+  date: "2026-10-29"
+- what: official arguments - none; Kentucky publishes no official arguments for or against constitutional amendments
+  source: "Kentucky Secretary of State, 2026 Constitutional Amendments page"
+  url: "https://web.archive.org/web/20261029034330/https://www.sos.ky.gov/elections/Pages/Constitutional-Amendments.aspx"
+  date: "2026-10-29"
+- what: supporters and opponents - none found; the only published statement found is the sponsor's (Sen. Christian McDaniel) Senate Republican caucus press release, and no state party, governor or statewide group statement was found
+  source: "Kentucky Senate Republican Majority Caucus, press release on SB 10 (2026-04-01)"
+  url: "https://web.archive.org/web/20261029034332/https://kysenaterepublicans.com/press-releases/2026/4/6/constitutional-amendment-offering-reasonable-restrictions-and-transparency-related-to-gubernatorial-pardons-to-go-before-the-voters"
+  date: "2026-10-29"
+- what: pass threshold (sec. 256, a majority of the votes cast for and against the amendment)
+  source: "Kentucky General Assembly, Constitution of Kentucky, Section 256"
+  url: "https://web.archive.org/web/20250630010103/https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=294"
+  date: "2025-06-30"
+
+provenance:
+- what: framing and briefing (current and proposed Section 77; election-to-inauguration window)
+  source: "2026 Acts Chapter 12 (SB 10); Kentucky Secretary of State amendment page"
+  url: "https://web.archive.org/web/20261029034330/https://apps.legislature.ky.gov/law/acts/26RS/documents/0012.pdf"
+  date: "2026-10-29"
+- what: cost to counties
+  source: "LRC Local Government Mandate Statement, SB 10"
+  url: "https://web.archive.org/web/20260415033648/https://apps.legislature.ky.gov/recorddocuments/note/26RS/sb10/LM.pdf"
+  date: "2026-04-15"
+- what: supporters' arguments (accountability and reasonable parameters for an unchecked power; the late-hour pardons of the past)
+  source: "Kentucky Senate Republican Majority Caucus, press release on SB 10 (2026-04-01)"
+  url: "https://web.archive.org/web/20261029034332/https://kysenaterepublicans.com/press-releases/2026/4/6/constitutional-amendment-offering-reasonable-restrictions-and-transparency-related-to-gubernatorial-pardons-to-go-before-the-voters"
+  date: "2026-10-29"
+- what: opponents' arguments - no published opposition statement was found; the con arguments are the curator's statement of the main case against, grounded in the existing constitutional duty to publish reasons and the minority votes recorded in each chamber
+  source: "Kentucky General Assembly, SB 10 vote history"
+  url: "https://web.archive.org/web/20260415154024/https://apps.legislature.ky.gov/record/26rs/sb10/vote_history.pdf"
+  date: "2026-04-15"

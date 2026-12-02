@@ -1,0 +1,158 @@
+measure_id: mo_prop_a
+title: "Missouri Proposition A — Approve the new congressional district map"
+year: 2026
+state: MO
+designation: "Proposition A"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: veto referendum
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (law referred to the people by referendum petition; it takes effect only with a majority yes vote)"
+  share: 50
+  source: "Mo. Const. art. III, sec. 52(b): \"Any measure referred to the people shall take effect when approved by a majority of the votes cast thereon, and not otherwise.\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would approve a law enacted by the
+  state legislature that repeals the state's congressional district map and
+  replaces it with new boundaries for its eight U.S. House districts. The law is
+  on the ballot because of a citizen referendum petition: on the printed
+  ballot, a "yes" vote approves the law and its new map, while a "no" vote
+  rejects it and leaves in place the boundaries drawn after the last census.
+  Should the policy be enacted?
+briefing: >-
+  Missouri's eight U.S. House districts are set by state law, and the
+  legislature last drew them after the most recent census. In a later special
+  session called by the governor, the legislature enacted a law repealing that
+  map and replacing it with new boundaries, which the governor's office says it
+  drew, and the governor signed it. Citizens then filed a referendum petition,
+  putting the law to a statewide vote; under the state constitution, a referred
+  law takes effect only with a majority yes vote. On the ballot, a yes vote
+  approves the law and its new map; a no vote leaves in place the boundaries
+  drawn after the census. The official ballot title says the new map keeps more
+  counties intact. According to the governor, it splits fewer counties and
+  municipalities than the old map, keeps two districts as they were drawn and
+  keeps every sitting member of Congress in his or her district. The state
+  auditor's fiscal note finds no costs or savings for state or local
+  governments. Supporters say the map keeps communities whole, strengthens
+  rural voices and better reflects the state's voters, and that the state
+  should not hold back while other states draw maps for partisan gain.
+  Opponents call it a gerrymander drawn in the middle of the decade for purely
+  partisan outcomes that weakens local control and representation.
+briefing_sources:
+- The referred law, with its official ballot title and the secretary of state's fair ballot language
+- The state auditor's fiscal note on the referendum petition
+- The governor's statement on signing the law
+- The state political parties' published ballot guides
+- The state constitution's provision on measures referred to the people
+pro_arguments:
+- >-
+  The new map keeps more counties and communities whole, so neighbors share a
+  representative instead of being carved up among districts.
+- >-
+  It limits map-drawing that dilutes rural voices and gives the state a
+  congressional delegation that better reflects how its voters lean.
+- >-
+  Other states draw their maps to maximize the other party's seats, so the
+  state should not disarm; the legislature did its job and its map should
+  stand.
+con_arguments:
+- >-
+  The new map is a gerrymander, redrawn in the middle of the decade to produce
+  purely partisan outcomes rather than fair representation.
+- >-
+  Replacing the districts drawn after the census weakens local control and
+  representation, dividing communities to serve party goals.
+- >-
+  Districts should stay as drawn until the next census instead of being
+  redrawn whenever the party in power sees an advantage.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Missouri prints "Proposition A", "Proposed by Referendum Petition", then the official ballot title: the question below followed by the fiscal note summary
+  ballot_question: >-
+    Do the people of the state of Missouri approve the act of the General
+    Assembly entitled “House Bill No. 1 (2025 Second Extraordinary Session),”
+    which repeals Missouri’s existing congressional plan, and replaces it with
+    new congressional boundaries that keep more counties intact?
+  summary: >-
+    A “yes” vote will approve the act of the General Assembly entitled “House
+    Bill No. 1 (2025 Extraordinary Session),” which redraws the congressional
+    district boundaries. A “no” vote will leave in place the congressional
+    district boundaries enacted in 2022. If passed, this measure will have no
+    impact on taxes.
+  fiscal_note: >-
+    State and local governmental entities estimate no costs or savings.
+  arguments_for: null      # Missouri publishes no official arguments
+  arguments_against: null
+
+cues:
+  legislative_vote: null   # veto referendum: a citizen measure under the schema and checker; House Bill 1's own passage votes are recorded in packet_provenance
+  supporters:
+  - "Missouri Republican Party (November 2026 ballot guide: \"VOTE YES ON PROP A\")"
+  - "Governor Mike Kehoe (signed House Bill 1, calling it the \"Missouri First Map\" and saying \"We believe this map best represents Missourians\"; no 2026 statement on Proposition A itself found)"
+  opponents:
+  - "Missouri Democratic Party (2026 general election page: \"NO on PROPOSITION A\")"
+
+packet_provenance:
+- what: "ballot question (official ballot title question), fiscal note summary as printed after it, and summary (the secretary of state's fair ballot language, complete; it states what a yes and a no vote do)"
+  source: "Missouri Secretary of State, 2026 Ballot Measures (Proposition A, proposed by referendum petition)"
+  url: "https://web.archive.org/web/20260927153202/https://www.sos.mo.gov/elections/petitions/2026BallotMeasures"
+  date: "2026-09-27"
+- what: "fiscal note (the State Auditor's fiscal note summary, complete; fiscal note dated 2025-10-17 on the referendum petition received 2025-09-29)"
+  source: "Missouri State Auditor's Office, Fiscal Note 26-R004"
+  url: "https://web.archive.org/web/20261029114743/https://auditor.mo.gov/FiscalNote/ViewFiscalNoteFile/1702"
+  date: "2026-10-29"
+- what: "legislative vote on the referred law, House (HB 1 third reading, September 9, 2025: yes 90, no 65, present 0, absent 4, vacancies 4; names only, no party labels; recorded for reference, since cues.legislative_vote is null for this citizen measure)"
+  source: "Missouri House of Representatives, 2025 Second Extraordinary Session, Roll Call 006.004 (HBs for Third Reading, HB 1)"
+  url: "https://web.archive.org/web/20250914153916/https://documents.house.mo.gov/billtracking/bills254/rollcalls/006.004.pdf"
+  date: "2025-09-14"
+- what: "legislative vote on the referred law, Senate (HB 1 read the third time and finally passed, September 12, 2025: yeas 21, nays 11, absent with leave 2; names only, no party labels; recorded for reference)"
+  source: "Journal of the Senate, First Regular Session, Second Extra Session, Third Day, Friday, September 12, 2025"
+  url: "https://web.archive.org/web/20261030181247/https://www.senate.mo.gov/25info/pdf-jrnl/E2DAY03.pdf"
+  date: "2026-10-30"
+- what: "pass threshold (constitutional provision on measures referred to the people)"
+  source: "Missouri Revisor of Statutes, Constitution of Missouri, art. III, sec. 52(b)"
+  url: "https://web.archive.org/web/20260210161800/https://revisor.mo.gov/main/OneSection.aspx?section=III+++52%28b%29"
+  date: "2026-02-10"
+- what: "supporter (Missouri Republican Party November Ballot Guide page, which links its ballot guide)"
+  source: "Missouri Republican Party, November 2026 Election Info"
+  url: "https://web.archive.org/web/20261003090715/https://missouri.gop/november-election-info/"
+  date: "2026-10-03"
+- what: "supporter (Missouri Republican Party ballot guide PDF: \"YES ON A, 3, 7 & 8 — NO ON 6\"; Proposition A page \"MISSOURI FIRST MAP\", \"BOTTOM LINE VOTE YES ON PROP A\"; no archive capture exists, the server reports the file last modified 2026-10-02)"
+  source: "Missouri Republican Party, Ballot Guide: Know the Amendments & Propositions on Your Ballot"
+  url: "https://missouri.gop/wp-content/uploads/sites/26/2026/10/Ballot_Guide_Full-2.pdf"
+  date: "2026-10-02"
+- what: "supporter (Governor Mike Kehoe's release on signing HB 1, 2025-09-28: \"I was proud to officially sign the Missouri First Map into law\" and \"We believe this map best represents Missourians\"; the release says the map was created by the governor's team. It concerns the law, not the referendum; no later statement on Proposition A was found on the governor's homepage capture of 2026-11-01 or among archived press-release addresses)"
+  source: "Office of Missouri Governor Mike Kehoe, press release, Governor Kehoe Signs Missouri First Map into Law"
+  url: "https://web.archive.org/web/20250928232145/https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-missouri-first-map-law"
+  date: "2025-09-28"
+- what: "opponent (Missouri Democratic Party, \"The Missouri Democratic Party unanimously endorsed the following position on each question appearing on this November's ballot\": \"NO on PROPOSITION A\", \"A 'NO' vote on Proposition A would prevent the gerrymandered HB1 map from taking effect\")"
+  source: "Missouri Democratic Party, 2026 General Election page"
+  url: "https://web.archive.org/web/20261002071655/https://www.missouridemocrats.org/2026-general-election"
+  date: "2026-10-02"
+
+provenance:
+- what: "framing and briefing (the referred law repeals the existing plan and sets new boundaries for the eight districts; House bill summary: boundaries for the eight Missouri congressional districts)"
+  source: "Missouri House of Representatives, HB 1 (2025 Second Extraordinary Session), truly agreed text"
+  url: "https://web.archive.org/web/20260408124808/https://documents.house.mo.gov/billtracking/bills254/hlrbillspdf/3344H.01T.pdf"
+  date: "2026-04-08"
+- what: "the governor's account of the map (special session call, map drawn by his team, fewer county and municipal splits, two districts preserved, every incumbent kept in his or her district)"
+  source: "Office of Missouri Governor Mike Kehoe, press release, Governor Kehoe Signs Missouri First Map into Law"
+  url: "https://web.archive.org/web/20250928232145/https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-missouri-first-map-law"
+  date: "2025-09-28"
+- what: "what yes and no votes do, and when a referred law takes effect"
+  source: "Missouri Secretary of State fair ballot language; Mo. Const. art. III, sec. 52(b)"
+  url: "https://web.archive.org/web/20260927153202/https://www.sos.mo.gov/elections/petitions/2026BallotMeasures"
+  date: "2026-09-27"
+- what: "supporters' arguments (the state Republican party's ballot guide: whole counties, rural voices, not disarming while other states draw partisan maps, letting the legislature's map stand)"
+  source: "Missouri Republican Party ballot guide PDF (file last modified 2026-10-02)"
+  url: "https://missouri.gop/wp-content/uploads/sites/26/2026/10/Ballot_Guide_Full-2.pdf"
+  date: "2026-10-02"
+- what: "opponents' arguments (the state Democratic party's stated reasons: a gerrymandered map, weaker local control and representation, purely partisan outcomes; the third con point restates the mid-decade objection implied by those reasons, because only one published opposing rationale was found)"
+  source: "Missouri Democratic Party, 2026 General Election page"
+  url: "https://web.archive.org/web/20261002071655/https://www.missouridemocrats.org/2026-general-election"
+  date: "2026-10-02"

@@ -1,0 +1,175 @@
+measure_id: ma_q8
+title: "Massachusetts Question 8 — Repeal of licensed retail sale of recreational marijuana"
+year: 2026
+state: MA
+designation: "Question 8"
+election_date: "2026-11-03"
+topic: drug-policy
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "majority of votes on the question, with yes votes equal to at least 30% of all ballots cast in the election"
+  share: 50
+  source: "Mass. Const. amend. art. LXXXI, sec. 2 (superseding amend. art. XLVIII, The Initiative, pt. V, sec. 1)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would repeal the laws that allow, regulate
+  and tax the licensed retail sale of marijuana for adult recreational use, closing
+  those stores and ending legal home growing for non-medical use, while still letting
+  adults 21 and older possess and give away up to one ounce and keeping medical
+  marijuana legal. Should the policy be enacted?
+briefing: >-
+  State law now lets adults 21 and older possess and grow limited amounts of marijuana
+  and lets licensed businesses sell it, under the oversight of a state commission and
+  subject to state and local taxes. The proposal would repeal the laws that legalize,
+  regulate and tax retail sales for adult recreational use, including the provisions on
+  growing it at home for non-medical use. Adults 21 and older could still possess up to
+  one ounce, with no more than 5 grams of concentrate, and give that amount to another
+  adult; possessing between one and two ounces would bring a $100 civil fine and
+  forfeiture. For people under 21, possessing up to two ounces would be a civil
+  infraction carrying a $100 fine, a drug awareness program, community service and
+  notice to parents. Licensed recreational businesses could apply on an expedited basis
+  to become medical dispensaries and sell remaining inventory to them, and the
+  commission would oversee only medical marijuana. The state's finance office says
+  governments would give up the taxes on retail sales, which raised about $280 million
+  for the state and $50 million for municipalities in a recent fiscal year. The law
+  would take effect about fourteen months after the vote. Supporters say commercial
+  sales have increased impaired driving, workplace injuries and mental health harms,
+  costing more than they raise. Opponents say repeal would revive an unregulated illicit
+  market, cost thousands of jobs and bring back arrests.
+briefing_sources:
+- "The official voter guide's summary, statement of fiscal consequences and arguments for and against"
+- "The legislative committee report on the proposal printed in the official voter guide"
+- "The full text of the proposed law and the state marijuana statutes it repeals or amends"
+pro_arguments:
+- >-
+  It would keep personal possession and medical marijuana legal while shutting the
+  commercial stores that have spread high-potency products.
+- >-
+  Marijuana is now the most common drug found in fatal crashes in the state, and most
+  users admit to driving after using it.
+- >-
+  Taxpayers spend far more on health care, productivity losses and crime tied to
+  commercial sales than the taxes those sales bring in.
+con_arguments:
+- >-
+  Repeal would undo years of regulation that ensures marijuana is tested, labeled and
+  sold only to adults in licensed businesses.
+- >-
+  Sales would shift back to the illicit market with no safeguards, and police would
+  again spend time on marijuana arrests that fall hardest on communities of color.
+- >-
+  Hundreds of small businesses would close, thousands of jobs would disappear, and
+  governments would give up hundreds of millions in annual tax revenue.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints only the header and question below; the guide's heading is not printed
+  ballot_question: |-
+    QUESTION 8 - LAW PROPOSED BY INITIATIVE PETITION
+    Do you approve of a law summarized below, on which no vote was taken by the Senate or the House of Representatives before May 6, 2026?
+    SUMMARY
+    The proposed law would change the type and amount of marijuana that may legally be possessed in Massachusetts by repealing the laws that legalize, regulate, and tax the retail sale of adult recreational use marijuana in Massachusetts. The proposed law would also permit persons 21 years of age and older to possess 1 ounce or less of marijuana including no more than 5 grams in the form of concentrate, and to gift or transfer to another person 21 years of age and older 1 ounce or less of marijuana including no more than 5 grams in the form of concentrate. The proposed law would also impose a civil penalty of $100 and forfeiture of the marijuana for the possession of marijuana between the weight of 1 and 2 ounces. For persons 21 years of age and younger, the proposed law would make the possession of 2 ounces or less of marijuana a civil infraction subject to a $100 fine, forfeiture of the marijuana, completion of a drug awareness program and community service, and notification to their parents or legal guardian of the offense and penalties. The proposed law would allow currently licensed adult recreational marijuana businesses to apply on an expedited basis to become a licensed medical marijuana dispensary and to sell their remaining inventory of adult recreational marijuana to medical marijuana dispensaries. The proposed law would retain the Cannabis Control Commission but modify its authority so it would regulate only the medical marijuana market. The proposed law states that, if any of its parts were declared invalid, the other parts would stay in effect. The proposed law would take effect on January 1, 2028.
+    A YES VOTE would prohibit the legalization, regulation, and taxation of the retail sale of adult recreational use marijuana, and change the penalties for possession of marijuana.
+    A NO VOTE would make no change to the law relative to marijuana.
+  summary: >-
+    The proposed law would change the type and amount of marijuana that may legally be
+    possessed in Massachusetts by repealing the laws that legalize, regulate, and tax
+    the retail sale of adult recreational use marijuana in Massachusetts. The proposed
+    law would also permit persons 21 years of age and older to possess 1 ounce or less
+    of marijuana including no more than 5 grams in the form of concentrate, and to gift
+    or transfer to another person 21 years of age and older 1 ounce or less of marijuana
+    including no more than 5 grams in the form of concentrate. The proposed law would
+    also impose a civil penalty of $100 and forfeiture of the marijuana for the
+    possession of marijuana between the weight of 1 and 2 ounces.
+
+    For persons 21 years of age and younger, the proposed law would make the possession
+    of 2 ounces or less of marijuana a civil infraction subject to a $100 fine,
+    forfeiture of the marijuana, completion of a drug awareness program and community
+    service, and notification to their parents or legal guardian of the offense and
+    penalties.
+
+    The proposed law would allow currently licensed adult recreational marijuana
+    businesses to apply on an expedited basis to become a licensed medical marijuana
+    dispensary and to sell their remaining inventory of adult recreational marijuana to
+    medical marijuana dispensaries.
+
+    The proposed law would take effect on January 1, 2028.
+  fiscal_note: >-
+    By repealing the laws that legalize and tax the retail sale of adult recreational
+    use marijuana, the proposed law would reduce the amount that state and municipal
+    governments receive from the taxation of those sales. In fiscal year 2025, taxation
+    of the retail sale of adult recreational use marijuana raised approximately $280
+    million in state revenue and $50 million in local revenue. The state budget, which
+    is supported by tax revenue, funds local aid for schools and municipal budgets.
+  arguments_for:
+  - |-
+    MEDICAL AND MENTAL HEALTH PROFESSIONALS, PARENTS, AND BUSINESS OWNERS URGE YES ON QUESTION 8
+    • Question 8 would keep personal possession of marijuana legal, keep medical marijuana legal, and stop commercial marijuana stores
+    • Since commercial legalization, marijuana is now the most common drug found in fatal car accidents in Massachusetts
+    • 85% of marijuana users admit to driving after and over 50% drive within an hour or less
+    • Business owners have increased costs from higher rates of workplace injuries, increased healthcare costs, and higher turnover
+    • For every $1 gained in tax revenue, taxpayers spend $4.50 to mitigate the effects of legalization from societal expenses including increased healthcare, lost productivity, and crime (like DUI’s)
+  arguments_against:
+  - >-
+    VOTE NO ON QUESTION 8
+
+    Question 8 would create serious public health and safety problems by repealing the
+    rules and regulations that currently control the production and sale of marijuana in
+    Massachusetts.
+
+    For ten years, Massachusetts has regulated marijuana, ensuring that products are
+    tested for safety, packaged and labelled properly, and sold in licensed businesses
+    to adults 21 and over.
+
+    Question 8 would undo that progress, returning marijuana to the illicit market where
+    there are no safeguards in place. Law enforcement would be forced to waste time and
+    resources on marijuana arrests instead of fighting serious crime. Historically,
+    marijuana arrests have disproportionately impacted communities of color.
+    Recriminalizing marijuana would make Massachusetts less safe.
+
+cues:
+  legislative_vote: null   # initiative petition; the guide states no vote was taken by either chamber before May 6, 2026
+  supporters:
+  - "Coalition For a Healthy Massachusetts (author of the official argument in favor)"
+  opponents:
+  - "Massachusetts Cannabis Coalition (author of the official argument against)"
+
+packet_provenance:
+- what: "ballot question as printed (header, question, summary, and yes/no statements); no separate title is printed"
+  source: "Massachusetts Secretary of the Commonwealth, State Election ballot sample (Where Do I Vote / View My Ballot)"
+  url: "https://web.archive.org/web/20261005045028/https://www.sec.state.ma.us/WhereDoIVoteMa/ShowBallot/ViewMyBallot/BallotOut/ST/207/8/3"
+  date: "2026-10-05"
+- what: "summary (Attorney General; the sentence on retaining the Cannabis Control Commission for the medical market and the severability sentence omitted for length), statement of fiscal consequences (Executive Office for Administration and Finance), argument in favor (the last two list items, on concentrates and edibles and on ER visits, omitted for length), and argument against (the last three paragraphs, 'Question 8 would shut down hundreds of small businesses ...', 'We must not go backwards ...' and 'Vote NO on Question 8.', omitted for length)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: the guide names the Coalition For a Healthy Massachusetts as author of the argument in favor and the Massachusetts Cannabis Coalition as author of the argument against"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "party positions checked: no position on the 2026 ballot questions found on the Massachusetts Democratic Party's home page (this capture), nor among the Massachusetts Republican Party's 2026 pages listed in the Internet Archive's URL index"
+  source: "Massachusetts Democratic Party home page"
+  url: "https://web.archive.org/web/20261027141817/https://www.massdems.org/"
+  date: "2026-10-27"
+- what: "party resolutions checked: the Massachusetts Democratic Party's resolutions page lists no resolution on the 2026 ballot questions"
+  source: "Massachusetts Democratic Party, Resolutions page"
+  url: "https://web.archive.org/web/20260811045124/https://www.massdems.org/resolutions"
+  date: "2026-08-11"
+- what: "governor checked: no ballot-question statement among the pre-election press releases on the governor's re-election campaign news page; the campaign's home and voting pages (captures of the same date) carry none either"
+  source: "Healey-Driscoll campaign, News page"
+  url: "https://web.archive.org/web/20261029064235/https://maurahealey.com/news/"
+  date: "2026-10-29"
+- what: "pass threshold"
+  source: "Massachusetts Legislature, Constitution of the Commonwealth, amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+
+provenance:
+- what: "framing, briefing and both sides' arguments (Attorney General summary, fiscal statement, arguments for and against, legislative committee reports and the full text of the proposed law); effective date: January 1, 2028 (summary; full text, section 10)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"

@@ -1,0 +1,189 @@
+measure_id: mo_a3
+title: "Missouri Amendment 3 — Abortion limits and ban on gender transition procedures for minors"
+year: 2026
+state: MO
+designation: "Amendment 3"
+election_date: "2026-11-03"
+topic: abortion
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes cast on the amendment (takes effect 30 days after the election)"
+  share: 50
+  source: "Mo. Const. art. XII, sec. 2(b)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would amend the state constitution to
+  repeal its current guarantee of a right to reproductive freedom, including
+  abortion until fetal viability, and replace it with a provision allowing
+  abortion only for medical emergencies, fatal fetal anomalies, and rape or
+  incest up to 12 weeks of pregnancy, permitting abortion regulation, requiring
+  parental consent for minors, and banning gender transition procedures for
+  anyone under 18. Should the policy be enacted?
+briefing: >-
+  Missouri's constitution, through a citizen-initiated provision adopted at the
+  last general election, makes reproductive freedom a fundamental right and bars
+  the government from restricting abortion before fetal viability unless it
+  meets a strict health-based test; after viability, abortion may be regulated
+  but not denied when needed to protect the patient's life or health. Earlier
+  this year a state trial court struck down most of Missouri's challenged
+  abortion regulations under that provision, and the attorney general said the
+  state would appeal. The constitution does not address gender transition
+  treatment for minors. The proposal would repeal the provision and allow
+  abortion only in medical emergencies, for fetal anomalies that make life
+  outside the womb impossible, and for rape or incest no later than 12 weeks of
+  gestation. It would let lawmakers regulate abortion providers and facilities,
+  require informed consent and a parent's consent for minors, bar public funding
+  except in emergencies, rape or incest, guarantee access to care for
+  miscarriages and ectopic pregnancies, and ban gender transition surgeries,
+  cross-sex hormones and puberty blockers for anyone under 18, with exceptions
+  for certain medical conditions. State agencies estimate no costs or savings.
+  Supporters say voters were misled about how far the current provision reaches
+  and that the change protects women's safety, parents' rights and children.
+  Opponents say lawmakers are overriding a right voters recently chose and
+  imposing a near-total ban that gives rape and incest survivors too little
+  time.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, including the text of the provision it would repeal
+- The official ballot title, fiscal note summary and fair ballot language statement
+- The state House's committee summary of the resolution, including public testimony
+- Nonpartisan news reports on a court ruling on abortion regulations and on the campaigns for and against the amendment
+pro_arguments:
+- >-
+  Voters were not told the full reach of the current provision, which allows
+  abortion for nearly any reason until viability and has been used to strike
+  down basic clinic safety rules.
+- >-
+  It would require a parent's consent for a minor's abortion, informed consent
+  and inspected clinics, while still allowing abortion for emergencies, fetal
+  anomalies, rape and incest.
+- >-
+  Children are too young to consent to irreversible gender transition surgeries
+  or hormone treatments, so the constitution should protect them until they turn
+  18.
+con_arguments:
+- >-
+  Voters recently put reproductive freedom in the constitution, and sending a
+  near-total ban back to the ballot disregards a decision the people already
+  made.
+- >-
+  Twelve weeks is too little time for a survivor of rape or incest to recognize
+  a pregnancy, report the crime and find a doctor willing to provide care.
+- >-
+  Abortion is health care, and decisions about a pregnancy belong to patients
+  and their doctors, not to politicians writing new restrictions into the state
+  constitution.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: |-
+    Shall the Missouri Constitution be amended to:
+    • Repeal the 2024 voter-approved Amendment providing reproductive healthcare rights, including abortion through fetal viability;
+    • Allow abortions for rape and incest (under twelve-weeks’ gestation), emergencies, and fetal anomalies;
+    • Allow legislation regulating abortion;
+    • Ensure parental consent for minors’ abortions;
+    • Prohibit gender transition procedures for minors?
+  summary: |-
+    A “yes” vote will repeal Article I, Section 36, of the Missouri Constitution approved by the voters in 2024 which provided reproductive healthcare rights, including abortion through fetal viability; continue to ensure women’s ability to access medical care for medical emergencies, ectopic pregnancies, and miscarriages; allow legislation to regulate abortion providers and facilities to ensure health and safety; require informed and voluntary consent for an abortion, including parental or judicial consent for minors; allow restriction of abortions to cases of medical emergency, rape and incest under twelve weeks gestation, and fetal anomalies; prohibit public funding of abortions except in limited circumstances; and prohibit gender transition procedures for minors including gender transition surgeries, cross-sex hormones or puberty-blocking drugs, with exceptions for specific medical conditions.
+    A “no” vote will leave Article I, Section 36, of the Missouri Constitution approved by voters in 2024 in place; will not limit abortion to cases of medical emergency, rape and incest under twelve weeks gestation, and fetal anomalies, but leave access to abortion available through fetal viability; will not prohibit gender transition procedures for minors.
+    If passed, this measure will not increase or decrease taxes.
+  fiscal_note: >-
+    State governmental entities estimate no costs or savings. Greene County
+    estimates it may experience an unknown increase in tax revenue. Other local
+    governmental entities estimate no costs or savings.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 103
+    no: 51
+    by_party: null
+  - chamber: Senate
+    yes: 21
+    no: 11
+    by_party: null
+  supporters:
+  - "Her Health, Her Future (campaign committee)"
+  - "Missouri Right to Life"
+  - "Missouri Catholic Conference"
+  - "Campaign Life Missouri"
+  opponents:
+  - "Stop the Ban (campaign committee)"
+  - "Missouri Democratic Party"
+  - "Planned Parenthood Great Rivers Action"
+  - "ACLU of Missouri"
+  - "Abortion Action Missouri"
+
+packet_provenance:
+- what: ballot question (the official ballot title's question) and fiscal note summary - the second revised official ballot title, certified by the Secretary of State on 2025-12-19 pursuant to the opinion of the Missouri Court of Appeals, Western District (the same file was captured unchanged on 2026-01-21 and 2026-09-27)
+  source: "Missouri Secretary of State, Certification of Official Ballot Title (second revised), HCS HJR No. 73 (2025)"
+  url: "https://web.archive.org/web/20260927153302/https://www.sos.mo.gov/CMSImages/Elections/Petitions/SECONDREVISEDHCSHJR73WebCert.pdf"
+  date: "2026-09-27"
+- what: ballot question, fiscal note summary and fair ballot language (summary), verbatim, untrimmed; page lists the measure for the November 3, 2026 general election
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: confirmation that the ballot question, fiscal note summary and fair ballot language were unchanged shortly before the election (only the Amendment 3 and Amendment 6 sections of this capture were read)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20261031204808/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-10-31"
+- what: ballot_title null - Missouri prints no separate caption; its official ballot title is the question (ballot_question) followed by the fiscal note summary (fiscal_note)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: official arguments - none; Missouri publishes no official arguments for or against statewide measures
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: legislative vote on HCS HJR 73 - House third reading 103-51 (0 present) on 2025-04-17; Senate truly agreed and finally passed it 21-11 on 2025-05-14 without changes (a Senate substitute was withdrawn); the record gives no party breakdown
+  source: "Missouri House of Representatives, HJR 73 (2025) bill actions"
+  url: "https://web.archive.org/web/20250915224834/https://house.mo.gov/BillActions.aspx?bill=HJR73&year=2025&code=R"
+  date: "2025-09-15"
+- what: supporter campaign committee Her Health, Her Future and opponent campaign committee Stop the Ban (fundraising for the November vote)
+  source: "Missouri Independent, report on ballot measure committees' fundraising (2026-07-16)"
+  url: "https://web.archive.org/web/20260717093120/https://missouriindependent.com/2026/07/16/missouri-ballot-measure-campaigns-dominate-fundraising-ad-spending-for-primary/"
+  date: "2026-07-17"
+- what: supporters Her Health, Her Future and Missouri Right to Life (partnership announcement and repeal-and-replace advocacy); Stop the Ban described as including Planned Parenthood, the ACLU of Missouri and Abortion Action Missouri
+  source: "Missouri Independent, report on the 2026 campaign for the abortion amendment (2026-03-30)"
+  url: "https://web.archive.org/web/20260330114639/https://missouriindependent.com/2026/03/30/missouri-abortion-amendment-3-campaign-effort-2026/"
+  date: "2026-03-30"
+- what: supporters Missouri Catholic Conference and Campaign Life Missouri; opponents Planned Parenthood Great Rivers Action, Abortion Action Missouri and ACLU of Missouri (House committee testimony on the resolution)
+  source: "Missouri House, bill summary for HCS HJR 73, committee version"
+  url: "https://web.archive.org/web/20250601120703/https://documents.house.mo.gov/billtracking/bills251/sumpdf/HJR0073C.pdf"
+  date: "2025-06-01"
+- what: opponent Missouri Democratic Party (statement of 2025-05-14 against the legislature's effort to repeal the 2024 reproductive-rights amendment)
+  source: "Missouri Democratic Party, 'Missouri Democrats Slam Republicans on Extreme Measures Taken To Overturn Will of Voters'"
+  url: "https://web.archive.org/web/20250514230048/https://www.missouridemocrats.org/missouri-democrats-slam-republicans-on-extreme-measures-taken-to-overturn-will-of-voters"
+  date: "2025-05-14"
+- what: pass threshold (art. XII, sec. 2(b) - an amendment takes effect if a majority of the votes cast thereon is in favor)
+  source: "Missouri Revisor of Statutes, Constitution art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260530042114/https://revisor.mo.gov/main/OneSection.aspx?section=XII+++2%28b%29"
+  date: "2026-05-30"
+
+provenance:
+- what: framing and briefing (text of the current art. I, sec. 36 and of the replacement sec. 36(a))
+  source: "HCS HJR 73, truly agreed and finally passed (2454H.05T)"
+  url: "https://web.archive.org/web/20250922023827/https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/2454H.05T.pdf"
+  date: "2025-09-22"
+- what: cost estimate (official ballot title) and fair ballot language
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: trial court ruling striking down most challenged abortion regulations, and the attorney general's planned appeal
+  source: "Missouri Independent, report on a Jackson County circuit court ruling (2026-06-18)"
+  url: "https://web.archive.org/web/20260620011416/https://missouriindependent.com/2026/06/18/missouri-judge-strikes-down-nearly-all-state-abortion-regulations/"
+  date: "2026-06-20"
+- what: supporters' and opponents' arguments (House committee testimony)
+  source: "Missouri House, bill summary for HCS HJR 73, committee version"
+  url: "https://web.archive.org/web/20250601120703/https://documents.house.mo.gov/billtracking/bills251/sumpdf/HJR0073C.pdf"
+  date: "2025-06-01"
+- what: opponents' argument that the legislature is overriding voters
+  source: "Missouri Democratic Party statement (2025-05-14)"
+  url: "https://web.archive.org/web/20250514230048/https://www.missouridemocrats.org/missouri-democrats-slam-republicans-on-extreme-measures-taken-to-overturn-will-of-voters"
+  date: "2025-05-14"

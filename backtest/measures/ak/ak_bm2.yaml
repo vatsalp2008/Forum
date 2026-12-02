@@ -1,0 +1,178 @@
+measure_id: ak_bm2
+title: "Alaska Ballot Measure No. 2 (24ESEG) — Repeal of open primaries, ranked-choice voting and recent campaign finance rules"
+year: 2026
+state: AK
+designation: "Ballot Measure No. 2 (24ESEG)"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if a majority of the votes cast on the proposition favor its adoption, the initiated measure is enacted)"
+  share: 50
+  source: "Alaska Const. art. XI, sec. 6"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Alaska is considering a policy that would repeal its top-four open primary and ranked-choice
+  general elections, bring back political party primaries and single-choice general elections, and
+  repeal campaign finance rules enacted alongside that system, including the requirement to
+  disclose the true source of political contributions over $2,000. Should the policy be enacted?
+briefing: >-
+  Alaska now holds a single open primary in which all candidates for state and federal office
+  appear on one ballot, and the top four advance to a general election decided
+  by ranked-choice voting: voters rank candidates, and the last-place candidate is eliminated in
+  rounds until one has a majority. The same voter-initiated law added campaign finance rules,
+  including a requirement that donors of more than $2,000 disclose the true source of the money and
+  disclaimers on certain ads. The proposal would restore the earlier system. Each party would hold
+  its own primary and decide who may run and vote in it, and its winner would be the nominee; other
+  candidates could petition onto the general election ballot. General elections would be
+  single-choice, with the most votes winning. It would also remove limits on contributions to joint campaigns for governor and lieutenant governor, end
+  the true-source rule and some disclaimer requirements, and reenact provisions that courts have
+  held unconstitutional, such as requiring candidates to be party members. State agencies estimate
+  costs of about $2.6 million, mostly a $2.5 million public education campaign. As an initiated
+  law, it would take effect 90 days after certification. Supporters say ranked ballots are
+  confusing and slow and lead to discarded ballots, and that the old primaries were open to all.
+  Opponents say it would unleash untraceable campaign cash, let parties shut unaffiliated voters out
+  of primaries and let winners take office without majority support.
+briefing_sources:
+- The official ballot language and the legislative agency's neutral summary in the state's official election pamphlet
+- The official statement of costs and the full text of the proposed law
+- The statements in support and in opposition printed in the pamphlet
+pro_arguments:
+- >-
+  Ranked-choice ballots are complicated, and thousands of ballots go uncounted when voters fill them
+  out incorrectly; one person, one vote is simple.
+- >-
+  Ranked counting delays final tallies for weeks and cannot easily be checked by hand, leaving
+  voters to trust a computer algorithm.
+- >-
+  Primaries would return to the earlier system that was open to all voters, ending a jungle primary
+  that out-of-state dark money has spent millions to defend.
+con_arguments:
+- >-
+  Repealing the disclosure rules would let outside spenders pour untraceable money into Alaska
+  elections without revealing who is really paying.
+- >-
+  Party primaries would let party bosses shut out the majority of Alaskans who are unaffiliated,
+  taking away their freedom to vote for any candidate.
+- >-
+  Without ranked choices, politicians could take office without majority support, and voters are
+  being asked once more to undo a system they chose.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "An Act Restoring Political Party Primaries, Ending Ranked-Choice General Elections, and Repealing Recent Campaign Finance Laws"
+  ballot_question: >-
+    This act would get rid of open primary elections, where all candidates appear on one ballot. It
+    would also get rid of ranked-choice general elections. It would bring back political party
+    primaries and single-choice general elections. It would also repeal certain campaign finance
+    rules that were added by a 2020 ballot measure. Elections would occur as they did before open
+    primaries and ranked choice voting. In the primary election, voters would choose a party’s
+    ballot, unless prohibited by the party’s bylaws. They would only vote for candidates on that
+    ballot. The winning candidate from each primary would be the party’s nominee. In the general
+    election, voters would vote for only one candidate in each race. The candidate with the most
+    votes would win. Party petitions, special runoff elections, and other processes would return.
+    Candidates for governor and lieutenant governor would run separately in political party
+    primaries and then together in the general election. This act would also repeal campaign
+    finance rules that were passed in 2020. It would remove the limits on donations to joint
+    campaigns for governor and lieutenant governor. It would remove limits and disclosure rules
+    under current law, including for digital ads, out-of-state donations, undisclosed donations, and
+    the true source of donations. It would change the meaning of a campaign expenditure and remove
+    some fines. Should this initiative become law?
+  summary: >-
+    This Act will reverse changes made by voters in 2020 to state elections. The Act changes the
+    rules for primary elections. The Act ends the top four open primary. The primary will be a party
+    primary. The director of elections will make a ballot for each party. Each party ballot will list
+    the candidates running for that party’s nomination. The Act changes the campaign finance rules.
+    The Act removes limits on contributions to a joint campaign for governor and lieutenant governor.
+    The Act allows entities to accept more than $2,000 in dark money. The Act lets people contribute
+    money through a third party without disclosing the true source. The Act ends a requirement that a
+    “paid for by” message appear during the entirety of a communication. The Act ends a requirement
+    that a disclaimer appear on ads paid for by an outside source. A party will choose who may run and
+    vote in its primary. In the primary a voter may vote only one party’s ballot. The person who gets
+    the most votes in a party primary is the party’s nominee. The party nominees will move on to the
+    general election. Other candidates may petition to be on the general election ballot. Reenacts
+    unconstitutional law that a candidate must register as a member of a political party to run in
+    that party’s primary. Reenacts unconstitutional laws requiring a separate ballot for each
+    political party.
+  fiscal_note: >-
+    Multi Agency Cost Summary: Alaska Public Offices Commission: $6,975; Office of the Lieutenant
+    Governor: $15,000; Office of the Lieutenant Governor – Division of Elections: $2,608,983; TOTAL:
+    $2,630,958. As required by AS 15.45.090(a)(4), the Alaska Public Offices Commission (APOC) has
+    prepared the following statement of costs to implement the proposed ballot initiative. The
+    proposed initiative seeks to repeal provisions of Ballot Measure 2 passed by voters in the 2020
+    state general election. If passed the initiative would repeal certain reporting requirements for
+    persons engaged in independent expenditure activities and their contributors; and certain
+    identifier requirements for political communications. Public Education Campaign A public
+    education campaign will need to take place to inform candidates, voters, and election workers of
+    the changes to the primary and general election processes. Estimated cost: $2,500,000
+  arguments_for:
+  - >-
+    Voting Yes on Ballot Measure 2 restores Alaska’s elections to how they were before 2020: 1. End
+    Ranked Choice Voting 2. Bring Back Open Primaries 3. Restore Pre-2020 Campaign Disclosure Laws (1)
+    Yes on 2 Ends Ranked Choice Voting • Dark Money: Out-of-state dark money groups have spent tens of
+    millions of dollars trying to sell Alaskans on ranked choice voting. • Banned in 19 States: Dark
+    money billionaires from the lower 48 are losing the fight for ranked choice voting all over the
+    country. They hope that, if they spend enough dark money here, Alaskans will keep their failed
+    system. • Complicated Ballots: Ranked choice ballots are a complicated mess.
+  arguments_against:
+  - >-
+    Measure 2 would flood Alaska with untraceable campaign cash, take away our freedom to vote for any
+    candidate we choose, and allow politicians to win without a majority of the vote. To stop Dark
+    Money and to stop political insiders from taking away your right to vote for who you want, VOTE
+    NO. Alaska’s election system has three parts that together make us unique from any other state in
+    the country: • Dark Money disclosure laws give us the right to know who is spending in our
+    elections and require outside spenders to publicly disclose the true source of their funding.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Mead Treadwell, former Lt. Governor of Alaska"
+  - "Craig Campbell, former Lt. Governor of Alaska"
+  - "Loren Leman, former Lt. Governor of Alaska"
+  opponents:
+  - "ANCSA Regional Association"
+  - "Alaska AFL-CIO"
+  - "Senate Majority Leader Cathy Giessel"
+
+checker_allow:
+- "passed by voters in the 2020 state general election"
+
+packet_provenance:
+- what: "ballot title and ballot question (Ballot Language, as printed, with its closing question), p. 66; the Region I edition was used, and each of the five regional editions carries the statewide ballot measures"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "official summary: the Legislative Affairs Agency Summary, pp. 66-67, trimmed to its first four paragraphs (235 of 499 words), ending at a paragraph boundary; omitted the paragraphs on filling vacancies and special runoffs, on general election ballots and ending ranked-choice voting, and on the definition of 'political party'"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "fiscal note: the Statement of Costs, pp. 67-69, trimmed to fit 150 words: the Multi Agency Cost Summary table (rendered as label: amount pairs), the Alaska Public Offices Commission paragraph, and the Division of Elections' Public Education Campaign item (its heading run inline as printed); omitted APOC's itemized hours, the Lieutenant Governor's public-hearing paragraph, and the Division's personal services, printing and language assistance items. The APOC sentence about the 2020 measure refers to that earlier measure's history; its phrase is listed under checker_allow so the official text stays verbatim"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "official arguments: Statement in Support (p. 98), opening 111 words, cut at the sentence boundary before the 120-word limit; Statement in Opposition (p. 99), opening 101 words, cut at the sentence boundary before the limit; typographic fl/fi ligature characters in the opposition text written as plain letters; the pamphlet prints no rebuttals"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents: signers of the Statement in Support (former Lt. Governors Mead Treadwell, Craig Campbell, Loren Leman) and of the Statement in Opposition (Nicole Borromeo, President, ANCSA Regional Association; Sen. Cathy Giessel, Senate Majority Leader (R); Joelle Hall, President, Alaska AFL-CIO), pp. 98-99. The pamphlet's political party pages (pp. 143-145) take no position on ballot measures, and no other pre-election position of the state parties or the governor was found in archived official or party pages; legislative_vote is null because this is a citizen initiative"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "pass threshold (art. XI, sec. 6: if a majority of the votes cast on the proposition favor its adoption, the initiated measure is enacted; an initiated law becomes effective ninety days after certification)"
+  source: "Constitution of the State of Alaska, article XI (Office of the Lieutenant Governor)"
+  url: "https://web.archive.org/web/20240102230308/https://ltgov.alaska.gov/information/alaskas-constitution/"
+  date: "2024-01-02"
+
+provenance:
+- what: "framing and briefing: ballot language, Legislative Affairs Agency Summary, Statement of Costs, full text of the proposed law, and the statements in support and opposition (pp. 66-99)"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "effective date of initiated laws (ninety days after certification)"
+  source: "Constitution of the State of Alaska, article XI, sec. 6 (Office of the Lieutenant Governor)"
+  url: "https://web.archive.org/web/20240102230308/https://ltgov.alaska.gov/information/alaskas-constitution/"
+  date: "2024-01-02"

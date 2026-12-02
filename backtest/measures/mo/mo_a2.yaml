@@ -1,0 +1,153 @@
+measure_id: mo_a2
+title: "Missouri Amendment 2 — Elected assessors in all charter counties"
+year: 2026
+state: MO
+designation: "Amendment 2"
+election_date: "2026-08-04"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes cast on the amendment (takes effect 30 days after the election)"
+  share: 50
+  source: "Mo. Const. art. XII, sec. 2(b)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would amend the state constitution to
+  require every charter county, including Jackson County, which is now exempt,
+  to elect its county assessor, the official who values property for taxation,
+  and to require assessors in all charter counties to follow the training
+  requirements set by state law. Should the policy be enacted?
+briefing: >-
+  Missouri's constitution lets larger counties adopt home-rule charters that set
+  the form of county government and how county officers are chosen. It requires
+  those charters to make the county assessor, the official who values property
+  for taxation, an elected office, with one exception: a charter county with
+  between 600,000 and 700,000 residents, which the official ballot language
+  identifies as Jackson County, need not elect its assessor. The constitution
+  also does not require charter county assessors to meet the training
+  requirements that state law sets for assessors. The proposal would remove the
+  exception, so Jackson County's charter would have to provide for an elected
+  assessor, and would require assessors in every charter county to comply with
+  training requirements established by state law. State and local governments
+  estimate no costs or savings, and the official ballot language says it would
+  have no impact on taxes. Like other constitutional amendments, it would take
+  effect 30 days after the election. Supporters say widespread dissatisfaction
+  with Jackson County's assessment department is eroding public trust, and that
+  an assessor accountable to voters would restore confidence in property
+  valuations. No organized opposition has been reported; the case against is
+  that each charter county's voters should decide how their own officers are
+  chosen, and that valuing property is technical work some prefer to leave to a
+  professional appointee.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot and the constitutional provision on charter county officers
+- The official ballot title, fiscal note summary and fair ballot language statement
+- The state House's committee summary of the resolution, including public testimony
+pro_arguments:
+- >-
+  Widespread dissatisfaction with how Jackson County's assessment office has
+  valued homes has eroded public trust, and an elected assessor would answer
+  directly to the property owners affected.
+- >-
+  Other charter counties already must elect their assessors, so ending the
+  single exception would give Jackson County residents the same say over
+  property valuations as their neighbors.
+- >-
+  Requiring all charter county assessors to meet state training standards would
+  help make property valuations more accurate and consistent across the state.
+con_arguments:
+- >-
+  Home-rule charters exist so that county voters, not state lawmakers, decide
+  how their own officers are chosen, and this change overrides a local choice.
+- >-
+  Valuing property is technical work, and an appointed professional may be
+  better insulated from campaign pressures than an elected assessor seeking
+  votes.
+- >-
+  Changing how the assessor is selected does not by itself fix valuation
+  problems, and a switch to an elected office could disrupt the assessment
+  department during the transition.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: |-
+    Shall the Missouri Constitution be amended to:
+    • require all charter counties, including Jackson County, to provide for the election of a county assessor; and
+    • require assessors in all charter counties to comply with any training requirements established by general law?
+  summary: |-
+    A “yes” vote will amend the Missouri Constitution to require that all charter counties, including Jackson County, elect a county assessor and that such assessors comply with training requirements established by state law.
+    A “no” vote will not change the current constitutional provisions, which exempt Jackson County from the requirement to elect its assessor and do not require charter county assessors to follow training requirements under general law.
+    If passed, this measure will have no impact on taxes.
+  fiscal_note: >-
+    State and local governmental entities estimate no costs or savings.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 129
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 33
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question (the official ballot title's question) and fiscal note summary, as certified by the Secretary of State on 2025-06-27 for HCS HJR 23 & 3
+  source: "Missouri Secretary of State, Certification of Official Ballot Title, HCS HJR Nos. 23 & 3 (2025)"
+  url: "https://web.archive.org/web/20260422061812/https://www.sos.mo.gov/CMSImages/Elections/Petitions/HCSHJR23and3WebCert.pdf"
+  date: "2026-04-22"
+- what: ballot question, fiscal note summary and fair ballot language (summary), verbatim, untrimmed; page lists the measure for the August 4, 2026 primary
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: ballot_title null - Missouri prints no separate caption; its official ballot title is the question (ballot_question) followed by the fiscal note summary (fiscal_note)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: official arguments - none; Missouri publishes no official arguments for or against statewide measures
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: legislative vote on HCS HJR 23 & 3 - House third reading 125-7 (22 present) on 2025-02-27; Senate third reading with SA 1, 33-0, on 2025-04-29; House concurred 130-0 and truly agreed and finally passed it 129-0 (18 present) on 2025-05-01; the record gives no party breakdown
+  source: "Missouri House of Representatives, HJR 23 (2025) bill actions"
+  url: "https://web.archive.org/web/20250930010122/https://house.mo.gov/BillActions.aspx?bill=HJR23&year=2025&code=R"
+  date: "2025-09-30"
+- what: supporters and opponents - none found; no campaign committee for this measure was reported among the August ballot committees, and no group testified against the final version (the City of St. Louis objected only to the introduced version's coverage of the City)
+  source: "Missouri Independent, report on August ballot measure committees' fundraising (2026-07-16)"
+  url: "https://web.archive.org/web/20260717093120/https://missouriindependent.com/2026/07/16/missouri-ballot-measure-campaigns-dominate-fundraising-ad-spending-for-primary/"
+  date: "2026-07-17"
+- what: committee testimony on HJRs 23 & 3 (supporters' argument; City of St. Louis testimony on the introduced version)
+  source: "Missouri House, bill summary for HCS HJRs 23 & 3, committee version"
+  url: "https://web.archive.org/web/20250219191313/https://documents.house.mo.gov/billtracking/bills251/sumpdf/HJR0023C.pdf"
+  date: "2025-02-19"
+- what: pass threshold (art. XII, sec. 2(b) - an amendment takes effect if a majority of the votes cast thereon is in favor)
+  source: "Missouri Revisor of Statutes, Constitution art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260530042114/https://revisor.mo.gov/main/OneSection.aspx?section=XII+++2%28b%29"
+  date: "2026-05-30"
+
+provenance:
+- what: framing and briefing (current art. VI, sec. 18(b) text, population bracket, the change, training requirement)
+  source: "HCS HJRs 23 & 3, truly agreed and finally passed (1465H.02T)"
+  url: "https://web.archive.org/web/20260421030351/https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/1465H.02T.pdf"
+  date: "2026-04-21"
+- what: Jackson County exemption, cost estimate and tax effect (official ballot title and fair ballot language)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: effective date (30 days after the election)
+  source: "Missouri Revisor of Statutes, Constitution art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260530042114/https://revisor.mo.gov/main/OneSection.aspx?section=XII+++2%28b%29"
+  date: "2026-05-30"
+- what: supporters' arguments (public trust in Jackson County assessment, accountability to voters)
+  source: "Missouri House, bill summary for HCS HJRs 23 & 3, committee version"
+  url: "https://web.archive.org/web/20250219191313/https://documents.house.mo.gov/billtracking/bills251/sumpdf/HJR0023C.pdf"
+  date: "2025-02-19"

@@ -1,0 +1,243 @@
+measure_id: ok_sq847
+title: "Oklahoma State Question 847 (Legislative Referendum 381) — Lower caps on taxable property value growth"
+year: 2026
+state: OK
+designation: "State Question 847 (Legislative Referendum 381)"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of all the electors voting on the proposed amendment)"
+  share: 50
+  source: "Okla. Const. art. XXIV, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Oklahoma is considering a policy that would amend the state constitution to
+  lower the annual caps on increases in the taxable fair cash value of real
+  property, from 5% to 4% for most property and from 3% to 1.75% for homesteads
+  and agricultural land, starting with the next tax year, and to replace the
+  income limit on the property value freeze for homeowners aged 65 or older with
+  income-based annual caps ranging from no increase to 1.75%. Should the policy
+  be enacted?
+briefing: >-
+  Oklahoma's constitution limits how fast the fair cash value used for property
+  taxes can rise each year: 5% for most real property and 3% for homesteads and
+  agricultural land, except when property is sold or improved. It also freezes
+  the value of homesteads owned by people 65 or older whose household income is
+  within a limit tied to the federal housing department's estimate of local
+  median income. Starting with the next tax year, the proposal would lower the
+  caps to 4% for most property and 1.75% for homesteads and farmland. For older
+  homeowners it would drop the income limit: those at or below the local median
+  would still see no increase, while those above it would face caps rising from
+  0.35% to 1.75% as income rises. Property taxes stay local and fund schools,
+  career-technology centers, counties and other local services. Analysts for the
+  state tax agency estimated that local taxing jurisdictions would collect about
+  $45.8 million less in the first fiscal year affected, which could indirectly
+  affect state school aid; the official ballot title says the state's fiscal
+  impact is unknown. Supporters say property taxes have become unaffordable and
+  the plan slows future increases without cutting current local revenue.
+  Opponents say it would not lower current bills, would squeeze schools and
+  local services, could lead to higher tax rates to cover bond payments, and
+  would mostly help corporations and long-time owners.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot and the attorney general's rewritten ballot title
+- The legislative fiscal staff's analysis of the final version, including the state tax agency's revenue estimate
+- A policy-group fact sheet describing current law and presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Property taxes have become unaffordable for many owners, and smaller annual
+  caps would give lasting relief by slowing how fast taxable values, and the
+  bills based on them, can climb.
+- >-
+  Current local revenue is not cut; only its future growth slows, giving
+  schools, counties and cities time to adjust budgets and control costs without
+  cutting services.
+- >-
+  Older homeowners on fixed incomes who earn too much for the current freeze
+  could get relief, with smaller caps at lower incomes in a fairer, tiered
+  structure.
+con_arguments:
+- >-
+  It is not a tax cut: current bills will not go down, and because bond payments
+  must still be made, local governments may raise tax rates, which could raise
+  bills for all owners.
+- >-
+  Holding growth below inflation would erode funding for schools, sheriffs,
+  ambulances and roads, push more rural schools onto state aid and reduce local
+  borrowing capacity.
+- >-
+  Large corporations and long-time owners would gain the most, while costs shift
+  to new buyers and young families, whose taxable values reset to the sale
+  price.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    This measure amends article 10, sections 8B and 8C of the Oklahoma
+    Constitution. Currently, section 8B limits annual growth in fair cash value
+    to 5% for most real property or 3% for homesteads and agricultural land. If
+    approved, the measure would limit annual growth in fair cash value for tax
+    year 2027 and after to 4% for most real property or 1.75% for homesteads and
+    agricultural land. Currently, section 8C prohibits any increase in fair cash
+    value of homestead property for persons age sixty-five (65) or older whose
+    income does not exceed certain limits, sometimes referred to as the “senior
+    freeze.” Instead of prohibiting any increase in fair cash value for these
+    homesteads, there would be an annual limit of 1.75%. The measure eliminates
+    the income cap on gross household income to qualify for the senior freeze.
+    If approved, the annual limit on an increase in fair cash value would be tied
+    to how much gross household income the homestead owner had in the preceding
+    year. If a homeowner’s gross household income from the previous year was at
+    or below the median income for their county or area (as determined by the
+    U.S. Department of Housing and Urban Development’s estimated median income
+    amount for the county or metropolitan statistical area), a homeowner’s
+    homestead fair cash value cannot be increased. If the income amount was in
+    excess of certain thresholds, the limit on increases in fair cash value for
+    homesteads owned by persons age 65 or older could be 0.35% (income over 100%
+    up to 120%); 0.7% (income over 120% up to 140%); 1.05% (income over 140% up
+    to 160%); 1.4% (income over 160% up to 180%); or 1.75% (income over 180%).
+    If passed, this measure would have a fiscal impact on the state, but the
+    exact impact is unknown.
+
+    Shall the proposal be approved?
+
+    For the proposal – YES
+
+    Against the proposal – NO
+  summary: >-
+    [...] Currently, section 8B limits annual growth in fair cash value to 5% for
+    most real property or 3% for homesteads and agricultural land. If approved,
+    the measure would limit annual growth in fair cash value for tax year 2027
+    and after to 4% for most real property or 1.75% for homesteads and
+    agricultural land. Currently, section 8C prohibits any increase in fair cash
+    value of homestead property for persons age sixty-five (65) or older whose
+    income does not exceed certain limits, sometimes referred to as the “senior
+    freeze.” Instead of prohibiting any increase in fair cash value for these
+    homesteads, there would be an annual limit of 1.75%. [...] If a homeowner’s
+    gross household income from the previous year was at or below the median
+    income for their county or area (as determined by the U.S. Department of
+    Housing and Urban Development’s estimated median income amount for the
+    county or metropolitan statistical area), a homeowner’s homestead fair cash
+    value cannot be increased. If the income amount was in excess of certain
+    thresholds, the limit on increases in fair cash value for homesteads owned by
+    persons age 65 or older could be 0.35% (income over 100% up to 120%); 0.7%
+    (income over 120% up to 140%); 1.05% (income over 140% up to 160%); 1.4%
+    (income over 160% up to 180%); or 1.75% (income over 180%). If passed, this
+    measure would have a fiscal impact on the state, but the exact impact is
+    unknown.
+  fiscal_note: >-
+    [...] ESTIMATED REVENUE IMPACT: FY28: $45.78 million in lost revenue to local
+    tax jurisdictions. TY 2027, FY 2028: New Senior Homesteads -$5M, Homesteads
+    -$11.95M, Non-Homesteads -$16.39M, Commercial -$11.46M, Ag Producing Land
+    -$983K, FY Total -$45.78M. ANALYSIS: SJR 39 proposes a constitutional
+    amendment to reduce the annual limitation on increases in the fair cash value
+    of locally assessed real property beginning in Tax Year 2027, with the impact
+    to collections occurring in FY 28. [...] The existing senior freeze
+    population is assumed to remain unchanged. The estimate is based on 2025
+    county-level valuation data. [...] This estimate does not account for changes
+    in the underlying property base, including new construction, property
+    improvements, or shifts in homestead status. The estimated revenue impacts
+    directly affect local taxing jurisdictions and may indirectly affect state
+    funding through the school funding formula.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 85
+    no: 9
+    by_party: null
+  - chamber: Senate
+    yes: 40
+    no: 8
+    by_party: null
+  supporters: []
+  opponents:
+  - "Oklahoma Policy Institute"
+
+packet_provenance:
+- what: >-
+    ballot question and official summary - the Attorney General's Final Ballot Title (2026-06-03, certified by the
+    Secretary of State to the State Election Board 2026-06-04), which replaced the legislature's proposed title
+    and is printed on the ballot; it is the only official explanation (no voter pamphlet is published). The
+    summary repeats its explanatory text without the question, trimmed at sentence boundaries to fit 250 words:
+    the first sentence (which sections are amended) is cut at the first [...], and the sixth and seventh sentences
+    (the income cap is eliminated; the limit would be tied to the prior year's income) at the second [...]; both
+    remain in the ballot question
+  source: "Oklahoma Secretary of State, State Question 847 file (enrolled SJR 39, Attorney General's review letter and Final Ballot Title, certification letters)"
+  url: "https://web.archive.org/web/20261101204322/https://www.sos.ok.gov/documents/questions/847.pdf"
+  date: "2026-11-01"
+- what: >-
+    ballot title cross-check - the State Election Board's posted SQ 847, LR 381 Final Ballot Title (a scanned page;
+    its text, read by OCR, is word-for-word identical to the Attorney General's final ballot title)
+  source: "Oklahoma State Election Board, SQ 847 final ballot title"
+  url: "https://web.archive.org/web/20261027155306/https://oklahoma.gov/content/dam/ok/en/elections/state-questions/sq2026/sq847-final-ballot-title.pdf"
+  date: "2026-10-27"
+- what: >-
+    fiscal note - the House Fiscal Director's fiscal analysis of the floor substitute (revised 2026-04-15), the
+    version later enacted, which reproduces the Oklahoma Tax Commission's revenue estimate. The opening paragraph
+    and lead-in sentence (printing costs if the question appeared on the August 25 ballot, a special-election
+    provision the Senate did not adopt by the required two-thirds) are cut at the first [...]; the estimate's
+    one-row table is set out in one line; the analysis's second sentence with its footnote (the cap reductions;
+    the engrossed version's figures) and the first three sentences of its second paragraph (the senior income
+    tiers), all described in the ballot question, are cut at the second [...]; the third paragraph's second and
+    third sentences (estimation method) are cut at the third [...]. The Tax
+    Commission's separate revenue impact statement on the engrossed version ($85.4 million) describes earlier caps
+    of 3% and 1% and is not used
+  source: "Oklahoma House of Representatives, Bill Summary, SJR 39, Floor Amendment 1 (2026-04-15)"
+  url: "https://web.archive.org/web/20260420205428/https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/BILLSUM/House/SJR39%20FA1%20BILLSUM.PDF"
+  date: "2026-04-20"
+- what: official arguments - none; Oklahoma publishes no official voter pamphlet or arguments for state questions, and the Secretary of State's file holds only the resolution, ballot titles and correspondence
+  source: "Oklahoma Secretary of State, State Question 847 file"
+  url: "https://web.archive.org/web/20261101204322/https://www.sos.ok.gov/documents/questions/847.pdf"
+  date: "2026-11-01"
+- what: >-
+    legislative vote on SJR 39 - Senate first passage 38-8 on 2026-03-26; House third reading of the floor
+    substitute 85-9 on 2026-04-15; Senate adopted the House amendments 27-19 and gave final passage 40-8 on
+    2026-04-27, when its special-election vote fell short of two-thirds, so the question goes to the general
+    election. The record gives no party breakdown
+  source: "Oklahoma Legislature, SJR 39 bill information and history (2026 regular session)"
+  url: "https://web.archive.org/web/20261029015928/https://www.oklegislature.gov/BillInfo.aspx?Bill=SJR39&Session=2600"
+  date: "2026-10-29"
+- what: House roll call on SJR 39 (third reading RCS# 1578, 85 yeas, 9 nays, 2026-04-15; members listed by name only, so by_party is null)
+  source: "Oklahoma House of Representatives, House Votes, SJR 39"
+  url: "https://web.archive.org/web/20261011071658/https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/SJR39_VOTES.HTM"
+  date: "2026-10-11"
+- what: Senate roll call on SJR 39 (house amendments RCS# 511, 27-19; fourth reading RCS# 512, 40 ayes, 8 nays, 2026-04-27; earlier third reading RCS# 355, 38-8; members listed by name only)
+  source: "Oklahoma State Senate, Senate Votes, SJR 39"
+  url: "https://web.archive.org/web/20260509093921/https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/SJR39_VOTES.HTM"
+  date: "2026-05-09"
+- what: >-
+    opponent (Oklahoma Policy Institute, a statewide policy group: "after carefully reviewing both proposals, OK
+    Policy is urging voters to vote NO on both state questions", i.e. this question and the judicial nominating
+    commission question on the same ballot). No published position by the Oklahoma Democratic or Republican
+    party, the governor, or a registered campaign committee was found before the election (the governor's
+    archived newsroom and the Democratic Party's archived site show none; gap: the Republican Party's archived
+    site could not be searched, because the Internet Archive's URL index repeatedly timed out on it). The policy
+    group's companion page collects commentaries against the question by individual Oklahomans, who are not listed
+  source: "Oklahoma Policy Institute, Vote NO on SQ 845 and SQ 847"
+  url: "https://web.archive.org/web/20261029111536/https://okpolicy.org/noinnov/"
+  date: "2026-10-29"
+- what: pass threshold (art. XXIV, sec. 1 - an amendment becomes part of the constitution if a majority of all the electors voting on it vote in favor; it is referred at the next regular general election unless both houses order a special election by two-thirds)
+  source: "Oklahoma State Senate, Oklahoma Constitution, Article XXIV"
+  url: "https://web.archive.org/web/20250701233733/https://oksenate.gov/sites/default/files/2022-05/oc24.pdf"
+  date: "2025-07-01"
+
+provenance:
+- what: framing and briefing (current and amended text of art. X, secs. 8B and 8C - caps, exceptions for sale and improvements, senior freeze income test and new income tiers; ballot title's fiscal statement)
+  source: "Oklahoma Legislature, Enrolled Senate Joint Resolution No. 39"
+  url: "https://web.archive.org/web/20261030195804/https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SRES/SJR39%20ENR.PDF"
+  date: "2026-10-30"
+- what: local revenue estimate for the first fiscal year affected and possible indirect effect on state school funding
+  source: "Oklahoma House of Representatives, Bill Summary, SJR 39, Floor Amendment 1 (fiscal analysis with the Tax Commission's estimate)"
+  url: "https://web.archive.org/web/20260420205428/https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/BILLSUM/House/SJR39%20FA1%20BILLSUM.PDF"
+  date: "2026-04-20"
+- what: property taxes as local revenue for schools, career-technology centers and counties; supporters' and opponents' arguments
+  source: "Oklahoma Policy Institute, SQ 847 fact sheet"
+  url: "https://web.archive.org/web/20261029103259/https://okpolicy.org/state-question-847-changing-assessment-caps-for-property-tax/"
+  date: "2026-10-29"

@@ -1,0 +1,206 @@
+measure_id: nd_cm1
+title: "North Dakota Constitutional Measure No. 1 (HCR 3003) — Sixty percent vote to amend the constitution"
+year: 2026
+state: ND
+designation: "Constitutional Measure No. 1 (HCR 3003)"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if a majority of the votes cast upon the question are in the affirmative, the amendment is a part of this constitution); the measure's 60% rule would govern only later amendments"
+  share: 50
+  source: "N.D. Const. art. IV, sec. 16"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  North Dakota is considering a policy that would amend the state constitution
+  so that any future constitutional amendment, whether proposed by the
+  legislature or by citizen petition, would take effect only if at least 60
+  percent of those voting on it vote yes, instead of a simple majority. Should
+  the policy be enacted?
+briefing: >-
+  North Dakota's constitution can be changed only by a statewide vote.
+  Lawmakers can place an amendment on the ballot with a majority of the members
+  of each chamber, and citizens can do so with petition signatures equal to
+  four percent of the state's population, now 31,164 signatures. Today an
+  amendment takes effect if a simple majority of those voting on it say yes.
+  The proposal would raise that requirement to at least 60 percent of the votes
+  cast on the question, for amendments from either source. It would not apply
+  to proposed statutes, which would still need a simple majority, and it would
+  apply to amendments on future ballots, not to this vote, which itself needs
+  only a majority. The official estimate is that it has no fiscal impact.
+  Supporters say the constitution holds the state's core principles and should
+  be hard to change, so that amendments reflect broad agreement rather than
+  narrow majorities assembled by well-funded out-of-state campaigns. Opponents
+  say it would let a minority of 40 percent plus one block changes most voters
+  want and would weaken a check that citizens use when the legislature will not
+  act.
+briefing_sources:
+- The official ballot language and the secretary of state's voter information guide on the measure
+- The legislative resolution placing the amendment on the ballot and the state constitution's amendment provisions
+- Nonpartisan news reporting on the campaigns and debates for and against the measure
+pro_arguments:
+- >-
+  The constitution holds the state's most basic rules, and requiring 60 percent
+  support makes sure any change reflects broad agreement rather than a narrow,
+  temporary majority.
+- >-
+  A higher bar protects the state from well-funded out-of-state groups that see
+  a small, inexpensive media market as an easy place to write their agendas
+  into the constitution.
+- >-
+  Good ideas would still clear the bar, the rule applies equally to amendments
+  from lawmakers and from citizens, and ordinary laws could still be changed by
+  a simple majority.
+con_arguments:
+- >-
+  A 60 percent rule lets a minority of 40 percent plus one block changes that
+  most voters want, turning majority rule on its head for the state's most
+  important decisions.
+- >-
+  Citizens usually turn to constitutional amendments only after lawmakers have
+  ignored an issue for years, and a higher bar would weaken that long-standing
+  check on the legislature.
+- >-
+  It would also make it harder to fix or undo provisions already in the
+  constitution, locking in past decisions even when a clear majority wants to
+  change them.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    This constitutional measure would amend and reenact section 9 of article III
+    and section 16 of article IV of the Constitution of North Dakota. The
+    proposed amendment would require constitutional amendments submitted to the
+    electors, by resolution adopted by the legislative assembly proposing a
+    constitutional amendment and each initiative petition and measure proposing
+    a constitutional amendment, to receive an affirmative vote of at least sixty
+    percent of those voting on the question for enactment. The estimated fiscal
+    impact of this measure is none. Yes – Means you approve the measure as
+    summarized above. No – Means you reject the measure as summarized above.
+  summary: |-
+    • Placed on the ballot by the North Dakota Legislature
+    • To be voted on in the Nov. 3, 2026, General Election where a majority vote would result in passage
+    The 2025 North Dakota Legislature passed House Concurrent Resolution 3003 which placed Constitutional Measure No. 1 on the ballot for a vote of the people.
+    The measure seeks to amend two articles of the North Dakota Constitution (Article III, Section 9; and Article IV, Section 16) related to the percentage of YES votes needed to pass a ballot measure to change the state constitution.
+    This measure seeks to increase the percentage of YES votes needed to change the state constitution from more than 50 percent to at least 60 percent:
+    • Current Law – Constitutional measures need “YES” votes that equal greater than 50 percent to change the North Dakota Constitution.
+    • Proposed Law – Constitutional measures would need “YES” votes that equal at least 60 percent to change the North Dakota Constitution.
+    A “YES” vote on Constitutional Measure No. 1 means that future ballot measures to change the North Dakota Constitution would require at least 60 percent of the vote to pass. It increases the current vote threshold of greater than 50 percent to at least 60 percent for changes to the Constitution.
+    A “NO” vote on Constitutional Measure No. 1 means there would be no change and future ballot measures to alter the North Dakota Constitution would remain at greater than 50 percent of the vote to pass.
+  fiscal_note: >-
+    The estimated fiscal impact of this measure is none.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 65
+    no: 28
+    by_party: null
+  - chamber: Senate
+    yes: 33
+    no: 13
+    by_party: null
+  supporters:
+  - "Governor Kelly Armstrong"
+  - "StrongND Fund (campaign group aligned with the governor)"
+  - "North Dakota Right to Life"
+  - "North Dakota's Catholic bishops, John Folda of Fargo and David Kagan of Bismarck"
+  opponents:
+  - "Protect the North Dakota Constitution (campaign committee)"
+  - "The Fairness Project (Washington, D.C.-based group funding the opposition committee)"
+  - "Prairie Action North Dakota"
+  - "North Dakota AFL-CIO"
+  - "North Dakota United"
+  - "American Cancer Society Cancer Action Network of North Dakota"
+  - "North Dakota Watchdog Network"
+  - "League of Women Voters of North Dakota"
+
+packet_provenance:
+- what: >-
+    ballot question - the explanation, fiscal impact sentence and Yes/No lines exactly as on the official
+    ballot language sheet; the sheet's general voting instruction and its heading line ("Constitutional Measure
+    No. 1 (House Concurrent Resolution No. 3003, 2025 Session Laws, Ch. 614)") are not repeated. The statutory
+    analysis published under NDCC 16.1-01-07 (archived 2026-11-01) repeats the same explanation
+  source: "North Dakota Secretary of State, Official Ballot Language for Measures Appearing on the Ballot, November 3, 2026, Constitutional Measure No. 1"
+  url: "https://web.archive.org/web/20261101021704/https://www.sos.nd.gov/sites/default/files/documents/elections/measures/ballot-language-2026-general-measure1.pdf"
+  date: "2026-11-01"
+- what: >-
+    summary - the Secretary of State's voter information guide mailed under NDCC 16.1-01-18, Constitutional
+    Measure No. 1 pages, verbatim: the two bullets under the heading, the two overview paragraphs, the
+    current-law/proposed-law box and the "What your vote means" YES and NO paragraphs, in that order (the guide's
+    headline, its short YES/NO sidebar, its reprint of the ballot and its "view full text" notices are left out).
+    Fiscal note - the guide's Fiscal Impact box, which repeats the ballot's sentence; the Secretary of State's
+    measures page also lists "Fiscal Impact: None", and the Legislative Council's fiscal report under NDCC
+    16.1-01-17 applies only to initiated measures. Official arguments - North Dakota publishes none
+  source: "North Dakota Secretary of State, North Dakota Statewide Ballot Measure Information, 2026 General Election"
+  url: "https://web.archive.org/web/20261101211828/https://www.sos.nd.gov/sites/default/files/documents/elections/2026-general-measure-guide.pdf"
+  date: "2026-11-01"
+- what: >-
+    measures-on-ballot listing (Constitutional Measure 1 - HCR 3003, "Fiscal Impact: None", links to the ballot
+    language, analysis and full text)
+  source: "North Dakota Secretary of State, Measures on Ballot page"
+  url: "https://web.archive.org/web/20261101211826/https://www.sos.nd.gov/elections/voter/ballot-measures/measures-ballot"
+  date: "2026-11-01"
+- what: >-
+    legislative vote on HCR 3003 (2025): House, second reading, adopted yeas 65 nays 28 (2025-01-29, one member
+    absent); Senate, second reading, adopted yeas 33 nays 13 (2025-04-09, one member absent), unamended; filed with
+    the Secretary of State 2025-04-15. by_party is null because the roll calls list members by name only, without party
+  source: "North Dakota Legislative Branch, HCR 3003 Actions (69th Legislative Assembly)"
+  url: "https://web.archive.org/web/20260511145406/https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba3003.html"
+  date: "2026-05-11"
+- what: >-
+    supporters - Gov. Kelly Armstrong ("That's a good thing. Changing the constitution should be harder no matter
+    who is proposing the change. It should take broad support from North Dakotans," in an interview, and in a
+    StrongND ad); North Dakota Right to Life and Catholic Bishops John Folda and David Kagan, who urged yes votes.
+    Also the bill sponsor's reasoning
+  source: "North Dakota Monitor, Some Measure 1 backers see it as a roadblock to potential abortion rights initiatives in ND (2026-10-23)"
+  url: "https://web.archive.org/web/20261027212336/https://northdakotamonitor.com/2026/10/23/some-measure-1-backers-see-it-as-a-roadblock-to-potential-abortion-rights-initiatives-in-nd/"
+  date: "2026-10-27"
+- what: >-
+    campaign committees from finance reports - StrongND Fund (spending in support) and Protect the North Dakota
+    Constitution (opposing; nearly all funds from the Fairness Project, which also spent against the measure
+    directly); no state party position was found in archived pre-election party pages (ndgop.org resolutions page,
+    demnpl.com home and platform pages; the ndgop.org home page capture is an error page)
+  source: "North Dakota Monitor, North Dakota measure campaigns pull in large group donations (2026-10-08)"
+  url: "https://web.archive.org/web/20261027145058/https://northdakotamonitor.com/2026/10/08/north-dakota-measure-campaigns-pull-in-large-group-donations/"
+  date: "2026-10-27"
+- what: >-
+    opponents - the coalition formed against the measure: Prairie Action North Dakota, the American Cancer Society
+    Cancer Action Network of North Dakota, North Dakota AFL-CIO, North Dakota United and North Dakota Watchdog
+    Network; the League of Women Voters of North Dakota "has spoken against Measure 1" (not a coalition member)
+  source: "North Dakota Monitor, Advocates make case against measure to raise constitutional amendment threshold (2026-10-21)"
+  url: "https://web.archive.org/web/20261025055506/https://northdakotamonitor.com/2026/10/21/advocates-make-case-against-measure-to-raise-constitutional-amendment-threshold/"
+  date: "2026-10-25"
+- what: >-
+    pass threshold - N.D. Const. art. IV, sec. 16 as in force before the election ("if a majority of the votes cast
+    upon the question are in the affirmative, the amendment is a part of this constitution"); the guide also says
+    the measure is "To be voted on in the Nov. 3, 2026, General Election where a majority vote would result in
+    passage"
+  source: "North Dakota Legislative Branch, Constitution of North Dakota, Article IV"
+  url: "https://web.archive.org/web/20261028053435/https://ndlegis.gov/constit/a04.pdf"
+  date: "2026-10-28"
+
+provenance:
+- what: framing and briefing (current amendment rule, how amendments reach the ballot, signature requirement, the change, scope, fiscal impact)
+  source: "North Dakota Secretary of State, 2026 statewide ballot measure information guide and official ballot language"
+  url: "https://web.archive.org/web/20261101211828/https://www.sos.nd.gov/sites/default/files/documents/elections/2026-general-measure-guide.pdf"
+  date: "2026-11-01"
+- what: text of the resolution and current constitutional wording
+  source: "House Concurrent Resolution 3003 as filed with the Secretary of State"
+  url: "https://web.archive.org/web/20261028063138/https://www.sos.nd.gov/sites/www/files/documents/services/leg-bills/2025-69/house-res/3003.pdf"
+  date: "2026-10-28"
+- what: supporters' and opponents' arguments (broad agreement, out-of-state money, minority veto, check on the legislature, harder to fix existing provisions); that the rule does not reach statutes
+  source: "North Dakota Monitor, 60% threshold for changing North Dakota's constitution debated as a protection or a barrier (2026-10-19)"
+  url: "https://web.archive.org/web/20261021053720/https://northdakotamonitor.com/2026/10/19/60-threshold-for-changing-north-dakotas-constitution-debated-as-a-protection-or-a-barrier/"
+  date: "2026-10-21"
+- what: opponents' arguments on the citizen check on the legislature
+  source: "North Dakota Monitor, 2026-10-21"
+  url: "https://web.archive.org/web/20261025055506/https://northdakotamonitor.com/2026/10/21/advocates-make-case-against-measure-to-raise-constitutional-amendment-threshold/"
+  date: "2026-10-25"

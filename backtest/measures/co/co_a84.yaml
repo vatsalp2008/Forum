@@ -1,0 +1,201 @@
+measure_id: co_a84
+title: "Colorado Amendment 84 — Identification numbers on mail ballots"
+year: 2026
+state: CO
+designation: "Amendment 84"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "55% of votes on the measure (initiated constitutional amendment that adds language)"
+  share: 55
+  source: "Colo. Const. art. V, sec. 1(4)(b); Blue Book: \"Passes with 55 percent of the vote\"; Secretary of State: \"Requires 55% approval because it adds language to the state constitution.\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would amend the state constitution to
+  require voters returning a mail ballot in federal and statewide elections to
+  include, along with their signature, the last four digits of a Social
+  Security number or of a Colorado driver's license or identification card
+  number, and to bar counting a ballot until missing or mismatched information
+  is corrected. Should the policy be enacted?
+briefing: >-
+  Every voter receives a mail ballot for federal and statewide elections, and
+  92 percent of ballots cast in a recent general election were mail ballots. Now,
+  voters sign the return envelope and county staff compare the signature with
+  those on file; if two election judges of different parties agree it likely
+  is not the voter's, the county contacts the voter, who has eight days after
+  election day to confirm their identity or the ballot is not counted. The
+  proposal would also require the last four digits of a Social Security
+  number, or of a Real ID-compliant driver's license or state ID card number.
+  If the number is missing or does not match voter records, the county must
+  tell the voter how to fix it, and the ballot is not counted unless the voter
+  provides a copy of an accepted ID, a passport, a military ID or a tribal
+  photo ID within eight days after election day. Rules for in-person voting
+  would not change. Legislative staff estimate costs of up to $2.7 million in
+  the first year and $1.2 million a year after, shared by counties and the
+  state. It would take effect when the governor proclaims the vote, within 30
+  days of the official count.
+  Supporters say it strengthens election security and public confidence while
+  keeping voting convenient. Opponents say it burdens voters and could leave
+  eligible ballots uncounted over minor mistakes, when the signature check
+  already works.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed constitutional change and its ballot title
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  Requiring an identification number on top of a signature strengthens
+  election security while preserving convenient access to voting by mail.
+- >-
+  Government-issued identification numbers are more consistent and less
+  subjective than signature matching, and most voters already have one.
+- >-
+  An easy extra check builds public confidence that ineligible ballots will not
+  be counted, and voters without the numbers can still vote in person.
+con_arguments:
+- >-
+  The requirement adds an unnecessary burden to voting without meaningfully
+  improving election security.
+- >-
+  Eligible voters' ballots could go uncounted over minor mistakes, and people
+  with privacy concerns or without the required identification may stop voting
+  by mail.
+- >-
+  The current signature verification process is effective, secure and
+  convenient, and it already catches the rare cases of ineligible ballots.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only the measure's label and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be an amendment to the Colorado Constitution requiring a voter
+    to sign and include the last four digits of their social security number or
+    their Colorado driver’s license or identification card number on the outside
+    of their mail ballot for any federal or state election, and, in connection
+    therewith, allowing the voter to correct missing or incorrect information,
+    including with alternative forms of identification; and prohibiting a county
+    clerk and recorder from counting the mail ballot unless the problem is
+    fixed?
+  summary: >-
+    A “yes” vote on Amendment 84 requires voters to provide identification
+    information with their mail ballot, in addition to their signature. A “no”
+    vote on Amendment 84 continues the current signature-only verification
+    system for mail ballots. For federal and statewide elections, the measure
+    requires voters to include the last four digits of a government-issued
+    identification number when submitting their mail ballot. Acceptable forms of
+    identification are a social security number, a Colorado driver’s license
+    number, or a Colorado identification card number. Any form of Colorado
+    identification provided must be compliant with the federal Real ID law. If a
+    voter’s identification information is missing or cannot be matched to the
+    state voter registration database, the county election office must contact
+    the voter to tell them how to correct the discrepancy. Consistent with the
+    existing signature verification process, the ballot will not be counted
+    unless the voter takes steps within eight days of election day to confirm
+    their identify. Specifically, a voter may submit a copy of one of the forms
+    of identification allowed under the measure. Alternately, a voter may provide
+    a copy of a U.S. passport, a U.S. military identification card, or a tribal
+    photo identification card. In 2024, 92 percent of all ballots cast in
+    Colorado were mail ballots, most of which were returned to a drop box. The
+    measure does not change the forms of identification that may be presented
+    when voting in person at a voter service and polling center.
+  fiscal_note: >-
+    The measure will increase state and local spending by up to $2.7 million in
+    the initial budget year 2026-27, and $1.2 million annually in future years
+    for voter outreach, printing, and election staff to verify voter
+    information. The new verification process under the measure will increase
+    county spending by up to $2.5 million in the 2026-27 budget year and up to
+    $1.2 million in future years. About 45 percent of these county costs will be
+    reimbursed by the state government. The Department of State will have
+    increased costs to inform voters of the changes to mail voting across the
+    state and to reimburse counties. To cover the costs in the Department of
+    State discussed above, business filing fees may need to be raised to cover
+    all or some of the costs of this measure.
+  arguments_for:
+  - >-
+    Additional voter verification for mail ballots strengthens election security
+    while preserving convenient access to voting. Government-issued
+    identification documents are more consistent and less subjective than the
+    current signature verification process. Most voters already have an eligible
+    identification card, or know their social security number. If a voter does
+    not have one of the required forms of identification to complete their mail
+    ballot, they can choose to vote in person using several identification
+    options. Adding a convenient form of additional verification for mail
+    ballots promotes public confidence that ineligible ballots will not be
+    counted.
+  arguments_against:
+  - >-
+    The measure adds an unnecessary burden to voting, without meaningfully
+    improving election security. The measure could result in eligible voters’
+    ballots not being counted due to minor mistakes when submitting their mail
+    ballot. Further, voters who have privacy concerns about providing sensitive
+    information when submitting their ballot or who are unable to produce the
+    required identification will be discouraged from using mail ballots, which
+    is Colorado's most commonly used and convenient method of voting. The
+    current signature verification process is effective, secure, and convenient
+    for voters and it successfully identifies the rare cases when ineligible
+    individuals attempt to submit a mail ballot.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Colorado Voter Trust Initiative (registered issue committee in favor)"
+  opponents:
+  - "Colorado Democratic Party"
+  - "Defend our Ballots Issue Committee (registered issue committee opposed)"
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+  - "Watchdog for the People (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title), checked against the Quick Ballot Reference Guide and the Title and Text section
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Research Publication No. 842, dated 2026-09-10: Quick Ballot Reference Guide and Title and Text of Amendment 84"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: summary ("What Your Vote Means" and "Summary and Analysis of Amendment 84", trimmed at sentence boundaries to fit 250 words; from "What does this measure do?" dropped "This new verification process created by the measure is in addition to the current signature verification process for mail ballots.", "During this process, identification may be provided in-person or digitally." and the last sentence, on voters with disabilities and elderly voters; dropped the first sentence on the role of mail ballots and the paragraph on how mail ballots are verified under current law; kept the in-person answer without its heading and "No."; question headings omitted; "confirm their identify" is as printed), official arguments for and against (one each, complete), and fiscal note ("Fiscal Impact of Amendment 84", trimmed to its first paragraph's first sentence, the first two sentences of "Local Government Spending", the first sentence of "State Spending" and the first sentence of "State Revenue")
+  source: "Blue Book, Amendment 84: Mail Ballot Voter Identification (analysis, pp. 24-26)"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: effective date (Legislative Council Staff fiscal impact statement for Amendment 84, dated 2026-09-10)
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: ballot question cross-check, pass threshold ("Requires 55% approval because it adds language to the state constitution"), supporters and opponents (registered issue committees in favor and opposed; the designated representatives are two individuals listed at West Group, a firm, so no group is named for them)
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot (Initiative #362 - Mail Ballot Voter Identification)"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists Amendment 84 under "opposes"; the party's ballot measures page, captured 2026-10-29, lists it the same way)
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: Colorado Democratic Party ballot measures page ("Colorado's 2026 Ballot Measures"), used to confirm the release's lists
+  source: "Colorado Democratic Party, 2026 ballot measures page"
+  url: "https://web.archive.org/web/20261029142126/https://www.coloradodems.org/2026-ballot-initiatives"
+  date: "2026-10-29"
+- what: Colorado Republican Party - no published position on Amendment 84 found in pre-election captures (homepage captures of 2026-10-15 and 2026-10-26; issue petitions page of 2026-07-25; no ballot-measure page captured). Brighter Colorado's voter guide (captured 2026-10-29) makes no recommendation on Amendment 84.
+  source: "Colorado Republican Party website (colorado.gop), homepage capture"
+  url: "https://web.archive.org/web/20261026053244/https://colorado.gop/"
+  date: "2026-10-26"
+- what: governor - no published position found; the governor's news page has no readable pre-election capture (the 2026-09-27 capture is an error page and later captures postdate the election, so they were not opened)
+  source: "Office of the Governor, news page (www.colorado.gov/governor/news), archive capture"
+  url: "https://web.archive.org/web/20260927123525/https://www.colorado.gov/governor/news/"
+  date: "2026-09-27"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis, including current-law signature verification; the one argument a side split into three points from its own text)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Amendment 84: Mail Ballot Voter Identification"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: the text of the measure (new art. VII, sec. 13) and its ballot title
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Titles and Text"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: cost estimates and effective date
+  source: "Legislative Council Staff fiscal impact statement, Amendment 84, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"

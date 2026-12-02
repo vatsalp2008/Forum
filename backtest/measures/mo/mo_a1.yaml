@@ -1,0 +1,141 @@
+measure_id: mo_a1
+title: "Missouri Amendment 1 — Parks, soil and water sales tax renewal"
+year: 2026
+state: MO
+designation: "Amendment 1"
+election_date: "2026-08-04"
+topic: taxes
+split: test
+type: other
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes cast on the question (the tax terminates if a majority of the voters fail to approve its continuance)"
+  share: 50
+  source: "Mo. Const. art. IV, sec. 47(c)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would continue for ten more years the
+  state's sales and use tax of one-tenth of one percent that pays for soil and
+  water conservation and for state parks and historic sites, and would send the
+  tax back to voters again at the end of that period. Should the policy be
+  enacted?
+briefing: >-
+  For more than 40 years Missouri has levied a sales and use tax of one-tenth of
+  one percent, about 10 cents on a $100 purchase, dedicated to state parks and
+  historic sites and to soil and water conservation. It raises about $140
+  million a year, split evenly between the state park system, which uses it to
+  run and repair parks and historic sites, and county soil and water
+  conservation districts, which give landowners cost-share grants for terraces,
+  streambank stabilization and other erosion control. Admission to Missouri
+  state parks is free, and the legislature now provides little general revenue
+  for parks. The constitution requires the tax to go back to voters every ten
+  years; if it is not continued, it ends at the close of the second fiscal year
+  after the election, and parks and soil programs would depend on whatever
+  general revenue lawmakers chose to provide. The proposal would keep the tax at
+  the same rate for another ten years and then resubmit it. The official ballot
+  language says it would not increase or decrease taxes. Supporters say the
+  dedicated tax keeps parks free and well maintained and has cut cropland soil
+  erosion by more than half. No organized opposition has been reported; the case
+  against renewal is that it extends a sales tax that weighs most on
+  lower-income households and keeps the money outside the regular budget
+  process.
+briefing_sources:
+- The constitutional provisions that levy the tax, divide its revenue and require its periodic resubmission to voters
+- The official ballot title, fiscal note summary and fair ballot language statement
+- A nonpartisan news explainer on the tax's uses, the state parks budget and the renewal campaign
+pro_arguments:
+- >-
+  The tax costs about 10 cents on a $100 purchase and pays for free admission,
+  trails, campgrounds and repairs at state parks and historic sites across
+  Missouri.
+- >-
+  Soil and water grants help farmers pay for terraces, cover crops and
+  streambank work that have cut cropland erosion by more than half and keep
+  sediment out of rivers and lakes.
+- >-
+  A dedicated tax that voters renew gives parks and conservation districts
+  predictable funding that the legislature cannot divert when budgets get tight.
+con_arguments:
+- >-
+  Renewal keeps a sales tax in place for another decade at a time when many
+  households are squeezed by rising prices and want every cost they can avoid.
+- >-
+  Locking the money into the constitution keeps parks and soil programs from
+  ever competing in the regular budget against schools, health care and public
+  safety.
+- >-
+  Sales taxes take a larger share of income from lower-income families than from
+  wealthier ones, so parks should be paid for from general revenue or user fees.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall Missouri continue for 10 years the one-tenth of one percent sales/use
+    tax that is used for soil and water conservation and for state parks and
+    historic sites, and resubmit this tax to the voters for approval in 10 years?
+  summary: |-
+    A “yes” vote will continue for 10 years the one-tenth of one percent sales/use tax that is used for soil and water conservation and for state parks and historic sites. This will be resubmitted to the voters for approval in 10 years.
+    A “no” vote will not continue this sales/use tax.
+    If passed, this measure will not increase or decrease taxes.
+  fiscal_note: >-
+    The measure allows continued collection of the existing sales and use tax,
+    which generates revenue of approximately $140 million annually.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Citizens for State Parks, Soil and Water (campaign committee)"
+  - "Missouri Soybean Association"
+  - "Missouri Corn Growers"
+  - "Missouri Cattlemen"
+  - "Missouri Parks Association"
+  opponents: []
+
+packet_provenance:
+- what: ballot question (the official ballot title's question) and fiscal note summary, as certified by the Secretary of State on 2025-09-15 under sec. 116.180 RSMo
+  source: "Missouri Secretary of State, Certification of Official Ballot Title, Article IV, Section 47(c) (SJR 1, 2005)"
+  url: "https://web.archive.org/web/20260421012948/https://www.sos.mo.gov/CMSImages/Elections/Petitions/SJR1(2005)WebCert(2026).pdf"
+  date: "2026-04-21"
+- what: ballot question, fiscal note summary and fair ballot language (summary), verbatim, untrimmed; page lists the measure for the August 4, 2026 primary
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: ballot_title null - Missouri prints no separate caption; its official ballot title is the question (ballot_question) followed by the fiscal note summary (fiscal_note)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: official arguments - none; Missouri publishes no official arguments for or against statewide measures, only the ballot title, fair ballot language and full text
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: legislative vote - none for this ballot; the question is placed by the constitution itself (art. IV, sec. 47(c), as amended by SJR 1 of 2005, requires the tax to be resubmitted to voters every ten years), not by a new joint resolution
+  source: "Missouri Secretary of State, full text: Mo. Const. art. IV, secs. 47(a)-(c)"
+  url: "https://web.archive.org/web/20260529071311/https://www.sos.mo.gov/CMSImages/Elections/Petitions/SJR12005.pdf"
+  date: "2026-05-29"
+- what: supporters (campaign committee Citizens for State Parks, Soil and Water and its contributors the Missouri Soybean Association, Missouri Corn Growers, Missouri Cattlemen and Missouri Parks Association); no opposition committee reported
+  source: "Missouri Independent, explainer on the parks and soils tax renewal campaign (2026-06-23)"
+  url: "https://web.archive.org/web/20260623232012/https://missouriindependent.com/2026/06/23/missouri-parks-tax-won-every-county-in-2016-backers-worry-about-crowded-primary-this-year/"
+  date: "2026-06-23"
+- what: pass threshold (art. IV, sec. 47(c) - the tax and its provisions terminate if a majority of the voters fail to approve its continuance)
+  source: "Missouri Secretary of State, full text: Mo. Const. art. IV, secs. 47(a)-(c)"
+  url: "https://web.archive.org/web/20260529071311/https://www.sos.mo.gov/CMSImages/Elections/Petitions/SJR12005.pdf"
+  date: "2026-05-29"
+
+provenance:
+- what: framing and briefing (tax rate, purposes, even revenue split, ten-year resubmission and expiry rule)
+  source: "Mo. Const. art. IV, secs. 47(a)-(c), Secretary of State full-text PDF"
+  url: "https://web.archive.org/web/20260529071311/https://www.sos.mo.gov/CMSImages/Elections/Petitions/SJR12005.pdf"
+  date: "2026-05-29"
+- what: revenue estimate and tax effect (official ballot title and fair ballot language)
+  source: "Missouri Secretary of State, 2026 Ballot Measures page"
+  url: "https://web.archive.org/web/20260717143451/https://www.sos.mo.gov/petitions/2026ballotmeasures"
+  date: "2026-07-17"
+- what: uses of the money, free park admission, general revenue for parks, erosion reduction, household-cost concern, and supporters' arguments
+  source: "Missouri Independent explainer (2026-06-23)"
+  url: "https://web.archive.org/web/20260623232012/https://missouriindependent.com/2026/06/23/missouri-parks-tax-won-every-county-in-2016-backers-worry-about-crowded-primary-this-year/"
+  date: "2026-06-23"

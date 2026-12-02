@@ -1,0 +1,220 @@
+measure_id: wa_ip26_645
+title: "Washington Initiative Measure IP26-645 — Repeal of the tax on income over $1 million and ban on income taxes"
+year: 2026
+state: WA
+designation: "Initiative Measure IP26-645"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "majority of the votes cast thereon, provided the votes cast on the measure equal one-third of the total votes cast at the election"
+  share: 50
+  source: "Wash. Const. art. II, sec. 1(d)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Washington is considering a policy that would repeal the state's new 9.9% tax
+  on individual income above $1 million before it begins, prohibit the state
+  and local governments from taxing individual income or the receipt of
+  income, and define "income" for tax purposes as any gain or benefit measured
+  in money. Should the policy be enacted?
+briefing: >-
+  Washington does not now collect a personal income tax; the state relies on
+  sales, business and occupation, property and capital gains taxes. This year
+  the legislature enacted a 9.9% tax on an individual's income above $1
+  million, with the $1 million deduction shared by married couples, later
+  indexed to inflation, and up to $100,000 deductible for charitable gifts.
+  The tax is set to begin applying to income in just over a year, with the
+  first payments due the spring after that. Five percent of the money would go
+  to child care and early learning and the rest to the general fund. The same
+  law removed sales tax from diapers, over-the-counter drugs and hygiene
+  products, cut business taxes for small firms and widened a tax credit for
+  low-income workers; those changes would stay in place. The proposal would
+  repeal the new tax, bar state and local taxes on individual income, and
+  define income for tax purposes. The state budget office estimates it would
+  reduce state revenue by $11.4 billion over five fiscal years, mainly
+  reducing funds for public schools, colleges and health care, with no effect
+  on local revenue. It would take effect 30 days after
+  the election. Supporters say income taxes always expand beyond their first
+  targets and that lawmakers should keep past promises before asking for
+  more. Opponents say repeal would hand the wealthiest a tax break while
+  cutting schools, health care and child care.
+briefing_sources:
+- The official voters' pamphlet, with the ballot title, the attorney general's explanatory statement and the official arguments for and against
+- The state budget office's fiscal impact statement printed in the pamphlet
+- The state constitution's provision on initiatives and the vote they need
+pro_arguments:
+- >-
+  An income tax that starts with the highest earners can later be extended to
+  everyone; lawmakers declined to limit its reach, so repealing it now and
+  banning income taxes protects every household.
+- >-
+  Lawmakers have repeatedly moved money out of dedicated accounts to cover
+  general spending, so promises about where new tax money will go cannot be
+  trusted.
+- >-
+  Repeal stops the tax before it begins while keeping the sales tax
+  exemptions, small-business tax relief and working-family tax credit enacted
+  alongside it.
+con_arguments:
+- >-
+  Working and middle-class families already pay a far larger share of their
+  income in state and local taxes than the wealthiest, and repeal would deepen
+  that imbalance.
+- >-
+  Giving up about $11 billion over five years would mean deeper cuts to public
+  schools, health care, child care and free school meals.
+- >-
+  The tax reaches only income above $1 million, and the tax cuts enacted with
+  it cannot be sustained without the revenue that pays for them.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Initiative Measure No. IP26-645 concerns state and local taxes."
+  ballot_question: >-
+    Initiative Measure No. IP26-645 concerns state and local taxes. This
+    measure would repeal a 9.9% tax on annual individual income over
+    $1,000,000; prohibit taxes measured by individual income and taxes on
+    individual income or the receipt of individual income; and define
+    “income.” This measure would decrease funding for public K-12 education,
+    higher education (including universities and community colleges), and
+    human services (primarily healthcare). Should this measure be enacted into
+    law?
+  summary: >-
+    In 2026, the Legislature passed a law imposing a 9.9 percent tax on an
+    individual’s receipt of income over $1,000,000, beginning in calendar year
+    2028. Beginning in 2029, the $1,000,000 standard deduction is increased to
+    account for inflation.
+
+    Five percent of the money collected from this tax is deposited into an
+    account that can only be used for childcare and early learning purposes.
+    The remaining 95 percent of money collected from the tax and any interest
+    and penalties is deposited into the state’s general fund.
+
+    If approved, the proposed measure would repeal the annual tax on individual
+    income over $1,000,000. This would also eliminate the funding collected
+    from the tax that would go to the general fund (which funds public K-12
+    education, higher education such as universities and community colleges,
+    health care, and other human services) and childcare and early learning.
+    The non-income tax credits, exemptions, and deductions that accompanied
+    this tax would not be repealed and would remain in place.
+
+    The measure would also prohibit state and local governments from imposing
+    taxes on individual income or the receipt of individual income and taxes
+    measured by an individual’s income. The only tax explicitly listed and
+    repealed by the measure is the tax on income over $1,000,000.
+
+    The measure would also provide definitions for some terms used in the
+    measure. It would define “income” for purposes of excise taxes as “any gain
+    or benefit measured in money derived from an individual’s capital, labor,
+    property, or other source.”
+  fiscal_note: >-
+    If approved by voters, Initiative Measure No. IP26-645 will result in an
+    estimated loss to state revenue of $11.4 billion over state fiscal years
+    2027-2031. This would reduce funding to the state general fund to support
+    core government services, particularly public K-12 education, higher
+    education (including universities and community colleges), and human
+    services (primarily healthcare). The Legislature expressed an intent to use
+    the additional revenue created by Engrossed Substitute Senate Bill 6346
+    (2026) (ESSB 6346) towards providing free school meals, transferring funds
+    for childcare and early learning, and transferring funds to local
+    governments to mitigate sales tax loss.
+  arguments_for:
+  - >-
+    Trust isn’t built by passing another tax, it’s earned by keeping promises.
+    Over the last 90 years, Washingtonians have rejected an income tax ten
+    times because they knew it would threaten economic growth, discourage
+    investment, and reach beyond the people originally targeted. This year, the
+    Legislature enacted a new income tax anyway. I-645 restores your right to
+    decide. Supporters insist the tax is narrow, applying only to income above
+    $1 million. But lawmakers rejected opportunities to permanently limit its
+    reach, giving Olympia the ability to expand the income tax to everyone.
+    Before asking taxpayers for more, they should demonstrate they can keep the
+    commitments they’ve already made.
+  - >-
+    The No campaign's claims are false. I-645 repeals the income tax. Without
+    I-645, Olympia can expand the income tax to reach into your paycheck with
+    the simple stroke of a pen. No public vote and no permission required, any
+    time they want. This was never about schools or diapers, that's a scare
+    tactic. Washington has record revenues. An income tax on anyone will become
+    an income tax on everyone. Vote Yes.
+  arguments_against:
+  - >-
+    Washington has one of the nation’s most upside-down tax systems, where
+    working and middle class families pay a far higher tax rate than the
+    wealthiest. I-645 would make that worse. I-645 is fiscally irresponsible,
+    slashing billions in funding for education and healthcare, increasing taxes
+    on 460,000 hard-working families, and jeopardizing tax cuts for thousands
+    of small businesses. This measure cuts funding for K-12 public schools,
+    healthcare, childcare, and other important public services by $13 billion
+    over four years. That means larger class sizes, higher costs for healthcare
+    and childcare, and the elimination of free school lunches for many
+    children.
+  - >-
+    The Millionaires Tax only applies to those making above one million dollars
+    per year. Any attempt to expand it to those of us making under a million
+    would be decided on the ballot - voters always have the final say. I-645
+    blows a $13 billion hole in the budget - don’t believe lies that we can keep
+    tax cuts for working families and small businesses but eliminate the tax on
+    the wealthy few that pays for them.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "State Sen. Chris Gildon (R-Puyallup) and five other signers of the official argument for"
+  opponents:
+  - "Washington Education Association"
+  - "Washington State Labor Council"
+  - "Planned Parenthood Advocates of Greater Washington"
+  - "No on 645 campaign (no645.com)"
+
+packet_provenance:
+- what: "ballot title as printed (statement of subject, concise description and question). In Washington the statement of subject, concise description and question together form the ballot title; ballot_title gives the statement of subject and ballot_question the full text as printed"
+  source: "Washington Secretary of State, 2026 General Election Voters' Pamphlet, Edition 09 (Pierce County), state measures section, p. 9"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"
+- what: "ballot title cross-check (Secretary of State's certification of the measures and their official ballot titles to county auditors, August 21, 2026); it certifies three statewide measures (IP26-645, IL26-001, IL26-638) and no legislative alternatives"
+  source: "Washington Secretary of State, 2026 Certification of Measures to General Election"
+  url: "https://web.archive.org/web/20260821233134/https://www.sos.wa.gov/sites/default/files/2026-08/2026%20Certification%20of%20Measures%20to%20General%20Election.pdf"
+  date: "2026-08-21"
+- what: "official summary: the Office of the Attorney General's explanatory statement, p. 10. Trimmed at sentence boundaries to fit 250 words: kept the third and fourth sentences of 'The Law As It Presently Exists' (the new tax and the inflation adjustment), the paragraph on where the money goes, and 'The Effect of the Proposed Measure if Approved' except its last sentence (the definition of 'individual'); omitted the sentences on the state's other taxes, how taxable income, deductions and credits are computed, nonresidents, and the exemptions and credits enacted with the tax"
+  source: "Washington Secretary of State, 2026 General Election Voters' Pamphlet, Edition 09, Explanatory Statement for Initiative Measure IP26-645"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"
+- what: "fiscal note: the 'Summary' paragraph of the Office of Financial Management's fiscal impact statement as printed in the pamphlet, p. 10 (assumptions and detail omitted). The conditional 'If approved by voters' is pre-election wording"
+  source: "Washington Secretary of State, 2026 General Election Voters' Pamphlet, Edition 09, Fiscal Impact Statement written by the Office of Financial Management"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"
+- what: "official arguments, p. 14. arguments_for: excerpt of the argument for (first two paragraphs; subheadings 'Vote Yes: Repeal the Income Tax, Make Olympia Keep Its Word' and 'Taxes Always Expand' omitted; paragraphs 'A History of Broken Promises' and the closing paragraph cut to fit 120 words) and the full rebuttal of the argument against. arguments_against: excerpt of the argument against (opening paragraph and the paragraph under 'Vote No: Stop Cuts to Schools, Healthcare, and Childcare'; the paragraphs under 'Vote No: Stop a Tax Break for the Wealthiest' and 'Vote No: Stop Higher Costs for Working Families' and all subheadings omitted to fit 120 words) and the full rebuttal of the argument for. Text otherwise verbatim"
+  source: "Washington Secretary of State, 2026 General Election Voters' Pamphlet, Edition 09, Arguments For and Against Initiative Measure IP26-645"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"
+- what: "legislative vote: none; this is a citizen initiative to the people, not a legislative referral"
+  source: "Washington Secretary of State, 2026 Certification of Measures to General Election (listed under 'Initiative to the People')"
+  url: "https://web.archive.org/web/20260821233134/https://www.sos.wa.gov/sites/default/files/2026-08/2026%20Certification%20of%20Measures%20to%20General%20Election.pdf"
+  date: "2026-08-21"
+- what: "supporters and opponents: the signers of the official arguments. For: Chris Gildon (State Senator, Republican, Puyallup), Jesse Proudman, Patti Mann (retired firefighter/paramedic, Seattle Fire Department), Viet Nguyen, Semmelle Abraham, Julie H. Olds. Against: Janie White (President, Washington Education Association), April Sims (President, Washington State Labor Council), Lindsay Johnson (Planned Parenthood Advocates of Greater Washington), Matt Hipp, Rosa Potts, Thom Garrard; the argument against gives the campaign contact info@no645.com / no645.com. No pre-election statement of position by the state parties or the governor was found in the sources checked"
+  source: "Washington Secretary of State, 2026 General Election Voters' Pamphlet, Edition 09, p. 14"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"
+- what: "pass threshold and effective date (art. II, sec. 1(d): a measure initiated by the people takes effect if approved by a majority of the votes cast thereon, provided the vote on it equals one-third of the total votes cast at the election; in operation on the thirtieth day after the election). The pamphlet (p. 8) also states that initiatives become law with more than 50% of the vote"
+  source: "Washington State Legislature, Washington State Constitution, Article II"
+  url: "https://web.archive.org/web/20261030005740/https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?section=13c8f0de-58d7-4cee-b367-4478b3be34fb"
+  date: "2026-10-30"
+
+provenance:
+- what: framing and briefing (current taxes, the new tax's rate, deductions, start date and use of revenue, the related tax changes, what the measure repeals, prohibits and defines)
+  source: "Washington Secretary of State, 2026 General Election Voters' Pamphlet, Edition 09, ballot title and Attorney General's explanatory statement"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"
+- what: revenue estimate, first payment timing, effective date 30 days after the election, and the legislature's intended uses of the revenue
+  source: "Office of Financial Management fiscal impact statement, as printed in the 2026 General Election Voters' Pamphlet, Edition 09"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"
+- what: supporters' and opponents' arguments
+  source: "Official arguments for and against and rebuttals, 2026 General Election Voters' Pamphlet, Edition 09"
+  url: "https://web.archive.org/web/20261002182338/https://www.sos.wa.gov/sites/default/files/2026-10/Voters%20Pamphlet%202026%20-%20Edition%2009%20-%20Pierce.pdf"
+  date: "2026-10-02"

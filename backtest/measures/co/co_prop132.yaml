@@ -1,0 +1,208 @@
+measure_id: co_prop132
+title: "Colorado Proposition 132 — Tougher penalties for fentanyl crimes"
+year: 2026
+state: CO
+designation: "Proposition 132"
+election_date: "2026-11-03"
+topic: drug-policy
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (initiated statute)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(a); Blue Book: \"Passes with a majority vote\"; Secretary of State: \"Passes with a majority vote.\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would make possession of any amount of
+  fentanyl and related synthetic opioids a felony, require prison sentences of
+  8 to 32 years for distributing any amount, require court-ordered treatment
+  for people charged with possessing under one gram, and remove several ways
+  to reduce penalties for possession and distribution. Should the policy be
+  enacted?
+briefing: >-
+  Fentanyl, a potent synthetic opioid, is the leading cause of overdose deaths
+  in the state because tiny amounts can kill and it is often mixed into other
+  drugs unknowingly. Current penalties depend on the weight of any mixture
+  containing fentanyl and on whether it was for personal use or distribution.
+  The most serious distribution crimes carry a
+  mandatory 8 to 32 years in prison, possessing under 1 gram is usually a
+  misdemeanor with no prison time, and judges have discretion in many other
+  cases. The proposal would require 8 to 32 years in prison for distributing
+  any amount, with no reduction for people who report an overdose, make
+  possession of any amount a felony, and require treatment for possession of
+  under 1 gram, after which the charge could be reduced to a misdemeanor.
+  Judges could not consider mitigating factors such as a reasonable belief that
+  a drug contained no fentanyl, and an exemption that keeps low-level fentanyl
+  possession felonies out of habitual-offender sentencing would end.
+  Legislative staff estimate state costs rising from $0.9 million in the first
+  year to $68.2 million by the fifth, mostly for prisons. It would take effect
+  on January 1 after the election. Supporters say mandatory sentences target
+  dealers of a uniquely deadly drug, keep them off the street and may deter use.
+  Opponents say it would not reduce overdoses, would deter people from seeking
+  treatment or calling for help, and would shift money to prisons.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed statutory changes and the ballot title
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  Fentanyl is highly potent and deadly, so it warrants stronger penalties than
+  other drugs, including when it is mixed into other substances.
+- >-
+  Mandatory prison sentences target drug traffickers, keep dealers off the
+  street, and give victims and their families a greater sense of justice.
+- >-
+  Holding drug users more accountable may deter fentanyl use, which could help
+  reduce overdose deaths.
+con_arguments:
+- >-
+  Tougher penalties are unlikely to reduce fentanyl use or overdose deaths, and
+  fear of prison may keep people from seeking treatment or calling for help.
+- >-
+  The measure treats people who distribute trace amounts of fentanyl as if they
+  were major drug dealers.
+- >-
+  Longer prison sentences are expensive and would shift money from underfunded
+  treatment programs and other services to an overcrowded prison system.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only the measure's label and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be a change to the Colorado Revised Statutes concerning criminal
+    penalties for fentanyl and certain synthetic opioids, and, in connection
+    therewith, increasing the felony classifications of drug-related crimes for
+    distribution, manufacturing, dispensing, sale, or possession of fentanyl and
+    certain synthetic opioids; creating mandated treatment for certain drug
+    felony violations based on possession amount; and changing sentencing
+    provisions to narrow or eliminate exemptions for crimes related to fentanyl
+    and certain synthetic opioids and drug-related deaths?
+  summary: >-
+    A “yes” vote on Proposition 132 makes possession of any amount of fentanyl a
+    felony, requires a mandatory minimum 8-year prison sentence for any quantity
+    of fentanyl distribution, and eliminates options to reduce penalties for
+    certain possession and distribution offenses. A “no” vote on Proposition 132
+    keeps minor possession charges of fentanyl a misdemeanor, maintains tiered
+    felony penalties for fentanyl distribution based on drug quantity, and keeps
+    options to reduce penalties for certain possession and distribution
+    offenses. Proposition 132 increases criminal penalties for fentanyl offenses
+    by expanding felony charges for possession and distribution, imposing longer
+    prison sentences, and limiting judicial discretion. For those convicted of
+    distributing any amount of fentanyl, the measure requires a prison sentence
+    of between 8 and 32 years. It eliminates the possibility for reduced
+    penalties in “Good Samaritan” cases involving distribution. The measure also
+    makes possession of any amount of fentanyl a felony. However, if a person
+    possesses less than one gram and successfully completes court-ordered drug
+    rehabilitation treatment, the felony charge may be reduced to a misdemeanor.
+    Individuals charged with a felony for possessing more than one gram are no
+    longer eligible for this reduction, but the measure keeps "Good Samaritan"
+    penalty reductions for other low-level possession offenses. Additionally,
+    courts must order treatment for individuals charged with possessing less than
+    one gram of a substance containing fentanyl, regardless of the
+    circumstances. Finally, judges may not consider mitigating factors, such as
+    whether an offender reasonably believed the substance did not contain
+    fentanyl.
+  fiscal_note: >-
+    Proposition 132 increases state spending to cover increased criminal justice
+    system costs for the courts, public defenders, and prisons. These costs are
+    paid from the state General Fund. Specifically, the measure increases state
+    spending in the first budget year by $0.9 million to pay for costs in the
+    courts and for public defenders. In the second year, state spending under the
+    measure is estimated to increase to $8.9 million as more individuals are sent
+    to prison for distributing or possessing. Prison costs will continue to
+    increase as individuals are incarcerated for longer periods of time. By year
+    five, total state spending is estimated to increase by $68.2 million. In
+    addition, due to the estimated increase in the future prison population, the
+    state may need to construct or contract for additional prison space. Similar
+    to the state, costs will increase for county-funded district attorneys to
+    prosecute longer cases with enhanced penalties.
+  arguments_for:
+  - >-
+    Fentanyl is highly potent and deadly, and it warrants stronger penalties
+    than other drugs. The measure targets drug traffickers with harsher
+    sentences and disrupts the distribution of fentanyl, including when it is
+    mixed into other substances. Mandated prison sentences for drug dealers are
+    likely to enhance public safety by keeping them off the street, as well as
+    provide victims and their families with a greater sense of justice. The
+    measure also increases accountability for drug users and may deter fentanyl
+    use, which could help reduce overdose deaths. Proposition 132 demonstrates
+    Colorado’s commitment to addressing fentanyl-related crime.
+  arguments_against:
+  - >-
+    Proposition 132 is unlikely to reduce fentanyl use, lower crime rates, or
+    prevent overdose deaths. Individuals may be discouraged from seeking
+    addiction treatment, or calling for emergency assistance during overdoses,
+    due to fear of criminal prosecution and prison time. The measure treats
+    people who distribute trace amounts of fentanyl as major drug dealers. In
+    addition, longer prison sentences are expensive and would shift resources
+    away from underfunded treatment programs, education, and other public
+    services and toward an already overcrowded and understaffed prison system.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Brighter Colorado (registered issue committee in favor)"
+  - "Eagle County Republican Women Club (registered issue committee in favor)"
+  opponents:
+  - "Colorado Democratic Party"
+  - "The People’s No (registered issue committee opposed)"
+  - "Coloradans For Real Safety Solutions (registered issue committee opposed)"
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+  - "Watchdog for the People (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title), checked against the Quick Ballot Reference Guide and the Title and Text section
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Research Publication No. 842, dated 2026-09-10: Quick Ballot Reference Guide and Title and Text of Proposition 132"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: summary ("What Your Vote Means" and the section "How will penalties change under Proposition 132?", trimmed at sentence boundaries to fit 250 words; dropped the sections on what fentanyl is, current penalties and who can go to prison under current law, the sentences "Although not mandated, the measure permits varying lengths of imprisonment for possession." and "Judicial discretion is limited by imposing mandatory minimum prison sentences for fentanyl distribution cases.", and Table 1; question headings omitted), official arguments for and against (one each, complete), and fiscal note ("Fiscal Impact of Proposition 132", trimmed; dropped the "State Revenue" paragraph on added fines of $23,000 and $73,000 a year and the paragraph on the unspecified funding source and its effect on other programs; subheadings omitted)
+  source: "Blue Book, Proposition 132: Increase Penalties for Fentanyl Crimes (analysis, pp. 48-51)"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: effective date (Legislative Council Staff fiscal impact statement for Proposition 132, dated 2026-09-10; also section 8 of the measure text)
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: ballot question cross-check, pass threshold ("Passes with a majority vote."), supporters and opponents (registered issue committees in favor and opposed; the designated representatives are two individuals listed in care of West Group, a firm, so no group is named for them)
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot (Initiative #85 - Penalties for Fentanyl Crimes)"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists Proposition 132 under "opposes"; the party's ballot measures page, captured 2026-10-29, lists it the same way)
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: Colorado Democratic Party ballot measures page ("Colorado's 2026 Ballot Measures"), used to confirm the release's lists
+  source: "Colorado Democratic Party, 2026 ballot measures page"
+  url: "https://web.archive.org/web/20261029142126/https://www.coloradodems.org/2026-ballot-initiatives"
+  date: "2026-10-29"
+- what: supporter (Brighter Colorado 2026 voter guide, "Yes on 81, 82, 85, 86, 132 and 136"), corroborating its committee registration
+  source: "Brighter Colorado, 2026 Conservative Voter Guide"
+  url: "https://web.archive.org/web/20261029203111/https://brightercolorado.org/voterguide/"
+  date: "2026-10-29"
+- what: Colorado Republican Party - no published position on Proposition 132 found in pre-election captures (homepage captures of 2026-10-15 and 2026-10-26; issue petitions page of 2026-07-25; no ballot-measure page captured)
+  source: "Colorado Republican Party website (colorado.gop), homepage capture"
+  url: "https://web.archive.org/web/20261026053244/https://colorado.gop/"
+  date: "2026-10-26"
+- what: governor - no published position found; the governor's news page has no readable pre-election capture (the 2026-09-27 capture is an error page and later captures postdate the election, so they were not opened)
+  source: "Office of the Governor, news page (www.colorado.gov/governor/news), archive capture"
+  url: "https://web.archive.org/web/20260927123525/https://www.colorado.gov/governor/news/"
+  date: "2026-09-27"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis, including current penalties and Table 1; the one argument a side split into three points from its own text)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Proposition 132: Increase Penalties for Fentanyl Crimes"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: the text of the measure (including section 7, which repeals the habitual-criminal exemption in section 18-1.3-801(2)(c), C.R.S., for level 4 fentanyl possession felonies) and its ballot title
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Titles and Text"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: cost estimates and effective date
+  source: "Legislative Council Staff fiscal impact statement, Proposition 132, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"

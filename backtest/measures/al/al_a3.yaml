@@ -1,0 +1,181 @@
+measure_id: al_a3
+title: "Alabama Statewide Amendment 3 — Daily Pledge of Allegiance and student-led prayer in public schools"
+year: 2026
+state: AL
+designation: "Statewide Amendment 3"
+election_date: "2026-11-03"
+topic: education
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the qualified electors voting on the amendment"
+  share: 50
+  source: "Ala. Const. (2022) art. XVIII, secs. 284 and 285; Act 2026-379, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Alabama is considering a policy that would amend the state constitution to
+  require every local school board to adopt policies under which each public
+  K-12 school conducts the Pledge of Allegiance at the start of each school
+  day and allows prayers initiated and led by students, with participation in
+  both voluntary and students free to opt out based on their own beliefs.
+  Should the policy be enacted?
+briefing: >-
+  State law already requires public schools to conduct the Pledge of
+  Allegiance each day, and students cannot be compelled to recite it. Under
+  federal guidance, students may already pray at school on their own so long
+  as it does not disrupt school activities. The state constitution contains no
+  such requirements. The proposal would require each local board of
+  education to adopt a policy requiring every public K-12 school to conduct the
+  Pledge at the beginning of each school day, giving all students the chance to
+  recite it voluntarily, and a policy requiring schools to allow a prayer to be
+  conducted, provided it is initiated and led by a student and no student is
+  required to take part. The policies would have to let students opt out of
+  the Pledge or the prayer based on their own beliefs, and violations could be
+  reported to the local superintendent, who would review them; no other
+  penalty is set. The official explanation lists no costs or taxes, and the
+  requirement would take effect once ratified. Supporters say placing the
+  Pledge and student-led prayer in the constitution would shield them from
+  lawsuits and give students who lack the chance elsewhere an opportunity to
+  pray. Opponents say it intrudes on students' and families' choices, and some
+  constitutional scholars warn it could conflict with U.S. Supreme Court
+  rulings on compelled pledges and school prayer.
+briefing_sources:
+- The official plain-language ballot statement prepared by the state's nonpartisan ballot commission, with the ballot question
+- The legislative act proposing the amendment
+- Nonpartisan news explainers presenting supporters' and opponents' arguments, including a constitutional scholar's analysis
+pro_arguments:
+- >-
+  Writing the daily Pledge and student-led prayer into the constitution would
+  protect both practices from future legal challenges.
+- >-
+  Many students have no chance to pray at home or at church, and the policy
+  would give them that opportunity at school.
+- >-
+  Participation stays voluntary: no student must pray or recite the Pledge, and
+  students may opt out based on their own beliefs.
+con_arguments:
+- >-
+  Constitutional scholars warn it could conflict with U.S. Supreme Court rulings
+  against compelled pledges and school-sponsored prayer, inviting lawsuits.
+- >-
+  Students who do not share the majority's faith may feel pressured or singled
+  out when classmates lead prayers at school.
+- >-
+  State law already requires a daily Pledge and students may already pray
+  voluntarily, so the change adds little beyond clutter in the constitution.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Proposing an amendment to the Constitution of Alabama of 2022, to require
+    local boards of education to adopt policies requiring each public K-12
+    school to recite The Pledge of Allegiance to the United States flag at the
+    beginning of each school day; and to require local boards of education to
+    adopt a policy authorizing student-initiated and student-led prayer.
+    (Proposed by Act 2026-379)
+  summary: >-
+    Currently, the Alabama Constitution does not require local boards of
+    education to adopt policies requiring each public K-12 school to conduct the
+    Pledge of Allegiance each school day or to adopt policies allowing
+    student-initiated and student-led prayer. If approved, this amendment would
+    require each local board of education to adopt a policy requiring each
+    public K-12 school to conduct the Pledge of Allegiance to the United States
+    flag at the beginning of each school day and give students the opportunity
+    to voluntarily recite the Pledge of Allegiance. The amendment would also
+    require each local board of education to adopt a policy allowing
+    student-initiated and student-led prayer in public K-12 schools. No student
+    could be required to participate in the prayer, and students would have the
+    right to opt out of participating in the Pledge of Allegiance or the prayer
+    based on their own beliefs. Reported violations would be reviewed by the
+    local superintendent of education. If the majority of voters vote “yes” on
+    Amendment 3, the Alabama Constitution will be changed. If the majority of
+    voters vote “no” on Amendment 3, the Alabama Constitution will not be
+    changed. There are no costs or taxes associated with Amendment 3. The
+    Constitutional authority for passage of Amendment 3 is set forth in
+    accordance with Sections 284 and 285 of the Constitution of Alabama of 2022,
+    and the election laws of the State of Alabama.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 94
+    no: 3
+    by_party: null
+  - chamber: Senate
+    yes: 30
+    no: 0
+    by_party: null
+  supporters: []
+  opponents:
+  - "League of Women Voters of Alabama"
+
+packet_provenance:
+- what: ballot question as printed on the ballot face under the heading "STATEWIDE AMENDMENT 3" (Alabama prints no separate ballot title)
+  source: "Alabama Secretary of State, November 3, 2026 general election sample ballot, Autauga County"
+  url: "https://web.archive.org/web/20261016052400/https://www.sos.alabama.gov/sites/default/files/sample-ballots/2026/gen/Autauga-Sample.pdf"
+  date: "2026-10-16"
+- what: official summary - the Fair Ballot Commission's plain-language summary, part (4) of its ballot statement, given in full; the statement also confirms the ballot text, Act No. 2026-379 (House Bill 511, 2026 Regular Session) and that there is no implementing legislation
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 3 (Ala. Code sec. 17-6-81), posted by the Secretary of State"
+  url: "https://web.archive.org/web/20261101164733/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-3.pdf"
+  date: "2026-11-01"
+- what: official arguments - none; Alabama's official voter materials are the Fair Ballot Commission ballot statements, which carry no arguments for or against
+  source: "Alabama Secretary of State, Statewide Ballot Measures page (Fair Ballot Commission ballot statements)"
+  url: "https://web.archive.org/web/20261101164711/https://www.sos.alabama.gov/alabama-votes/voter/ballot-measures/statewide"
+  date: "2026-11-01"
+- what: fiscal note - none retrieved; none of the 255 archived Legislative Services Agency fiscal-note files for the 2026 Regular Session is for HB 511 (one is for HB 43, an earlier version of the proposal with a funding penalty that never reached the ballot, so it is not used), and ALISON lists a bill's fiscal notes only through its interactive data service, which could not be used; the Fair Ballot Commission statement says there are no costs or taxes associated with the amendment
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 3"
+  url: "https://web.archive.org/web/20261101164733/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-3.pdf"
+  date: "2026-11-01"
+- what: legislative vote - House third reading, passed as amended on 10-Mar-26, Yeas 94, Nays 3, Abstains 6, as certified on the engrossed bill (contemporary news reports gave 94-4; the certified count is used); the record gives no party breakdown
+  source: "Alabama Legislature (ALISON), HB 511 engrossed, 2026 Regular Session"
+  url: "https://web.archive.org/web/20260311005827/https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB511-eng.pdf"
+  date: "2026-03-11"
+- what: legislative vote - House roll call number for the 10-Mar-26 passage (Roll Call 817; the report notes one member intended to vote "Abstain")
+  source: "Alabama House of Representatives, Bill Status Report of Selected Day's Action, March 10, 2026"
+  url: "https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/H-Activity-20.pdf"
+  date: "2026-03-10"
+- what: legislative vote - Senate passage without amendment on 08-Apr-26, 30-0, as reported by a contemporary news account; the Senate tally (Roll Call 1294) appears in the record only in ALISON's interactive roll-call viewer, which could not be used under the fetch-only rule; no party breakdown
+  source: "Alabama Reflector, Amendment requiring Pledge of Allegiance and prayer in schools headed to Alabama voters (2026-04-08)"
+  url: "https://web.archive.org/web/20260717031010/https://alabamareflector.com/2026/04/08/amendment-requiring-pledge-of-allegiance-and-prayer-in-schools-headed-to-alabama-voters/"
+  date: "2026-07-17"
+- what: legislative vote - Senate roll call number for the 08-Apr-26 passage (Roll Call 1294)
+  source: "Alabama Senate, Bill Status Report of Selected Day's Action, April 8, 2026"
+  url: "https://web.archive.org/web/20260813160158/https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/S-Activity-29.pdf"
+  date: "2026-08-13"
+- what: opponent (League of Women Voters of Alabama - "The League of Women Voters of Alabama opposes the amendment," with a statement by its president) in a pre-election explainer dated 2026-10-12, which also gives the votes as House 94-3 and Senate 30-0
+  source: "Alabama Reflector, Alabama voters to consider Pledge of Allegiance, National Anthem, school prayer"
+  url: "https://web.archive.org/web/20261024030746/https://alabamareflector.com/2026/10/12/alabama-voters-to-consider-pledge-of-allegiance-national-anthem-school-prayer/"
+  date: "2026-10-24"
+- what: pass threshold (art. XVIII, secs. 284 and 285; the act's sec. 3 repeats that it becomes valid when a majority of the qualified electors voting on it are in favor)
+  source: "Legislative Services Agency, Constitution of Alabama of 2022, statewide provisions"
+  url: "https://web.archive.org/web/20260907155728/https://alison.legislature.state.al.us/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf"
+  date: "2026-09-07"
+
+provenance:
+- what: framing and briefing (text of the proposed amendment - Pledge policy, student-initiated and student-led prayer, opt-out, review of violations; identical in the engrossed and enrolled versions)
+  source: "Alabama Legislature (ALISON), HB 511 engrossed, 2026 Regular Session"
+  url: "https://web.archive.org/web/20260311005827/https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB511-eng.pdf"
+  date: "2026-03-11"
+- what: official plain-language explanation and cost statement
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 3"
+  url: "https://web.archive.org/web/20261101164733/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-3.pdf"
+  date: "2026-11-01"
+- what: existing state law on the daily Pledge, students not compelled to recite it, voluntary student prayer allowed, sponsor's arguments (protection from litigation, opportunity to pray), a constitutional scholar's concerns, and an opponent's argument about people's choices
+  source: "Alabama Reflector explainer, 2026-10-12"
+  url: "https://web.archive.org/web/20261024030746/https://alabamareflector.com/2026/10/12/alabama-voters-to-consider-pledge-of-allegiance-national-anthem-school-prayer/"
+  date: "2026-10-24"
+- what: legislative debate (removed funding penalty, concern that children could be made uncomfortable, unclear change from existing law, federal guidance on student prayer)
+  source: "Alabama Reflector, Alabama House approves school prayer, Pledge of Allegiance amendment (2026-03-11)"
+  url: "https://web.archive.org/web/20260717024029/https://alabamareflector.com/2026/03/11/bill-requiring-pledge-of-allegiance-prayer-passes-alabama-house-of-representatives/"
+  date: "2026-07-17"
+- what: Pledge already required by state law; participation voluntary
+  source: "Alabama Daily News, Three school-related amendments on Alabama's November ballot: What they would do (2026-10-19)"
+  url: "https://web.archive.org/web/20261028155653/https://aldailynews.com/three-school-related-amendments-on-alabamas-november-ballot-what-they-would-do/"
+  date: "2026-10-28"

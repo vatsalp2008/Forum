@@ -1,0 +1,249 @@
+measure_id: md_q1
+title: "Maryland Question 1 — Funding state employee contracts and binding arbitration"
+year: 2026
+state: MD
+designation: "Question 1"
+election_date: "2026-11-03"
+topic: labor-wages
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast at the election on the amendment cast in favor)"
+  share: 50
+  source: "Md. Const. art. XIV, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Maryland is considering a policy that would amend the state constitution to
+  require the governor's annual budget to include the money needed to carry out
+  every term of collective bargaining agreements with state employees,
+  including those at state universities and a state environmental services
+  agency, whether the terms were agreed to or set by binding arbitration. A
+  linked law would then take effect creating binding arbitration with a neutral
+  arbitrator when contract talks for most state employees reach an impasse.
+  Should the policy be enacted?
+briefing: >-
+  Maryland law lets most state employees bargain collectively through unions,
+  but when contract talks reach an impasse the only remedy is fact-finding,
+  whose recommendations are not binding. The governor proposes a budget each
+  January, which the legislature may cut and, within limits, add to. The
+  proposal would require each budget to include the
+  money needed to fund all terms of every memorandum of understanding with
+  unions representing state employees, state university employees and a state
+  environmental services agency, whether reached by agreement or binding
+  arbitration. A companion law, effective only if the amendment is ratified,
+  would have a neutral arbitrator oversee talks that run past deadlines and,
+  after an impasse, adopt one side's last, best and final offer in full.
+  Changes needing new laws or appropriations would still require legislative
+  action, and wage awards would be subject to budget limits. Arbitration would
+  first apply to talks starting the July after the election; analysts estimate
+  state costs of at least $150,000 a year for arbitration and staff, with
+  potentially significant later effects on personnel spending; the state faces
+  a projected $1.5 billion budget gap in the current fiscal year. Supporters say
+  binding arbitration would level the playing field for about 40,000 state
+  workers, as in 26 other states. Critics point to the
+  analysts' warning of potentially significant costs and to the budget gap,
+  arguing that arbitrators who answer to no voter could set pay terms the
+  governor must then fund.
+briefing_sources:
+- The bill proposing the amendment, the official ballot question and the legislature's official summary of the question
+- The legislature's fiscal and policy note on the bill, including its description of current collective bargaining law
+- The state constitution's budget provisions
+- A public employee union's campaign page and a nonpartisan news report on the state budget and contract talks
+pro_arguments:
+- >-
+  Binding arbitration levels the playing field for about 40,000 state employees
+  in contract talks, so the state can no longer simply ignore workers' concerns
+  when negotiations stall.
+- >-
+  Fact-finding does not work because its findings are not binding; an impartial
+  arbitrator who weighs both sides and issues a final decision resolves
+  disputes fairly and efficiently.
+- >-
+  The state would join 26 other states and the District of Columbia, and
+  respected, fairly paid state workers mean stronger public services for the
+  residents who rely on them.
+con_arguments:
+- >-
+  Legislative analysts warn the change could raise state personnel costs
+  significantly, at a time when the state already faces large budget gaps in
+  coming years.
+- >-
+  Arbitrators who answer to no voter could decide pay and benefit terms that the
+  governor would then be constitutionally required to put in the budget.
+- >-
+  Writing contract funding into the constitution reduces flexibility to balance
+  competing needs, such as schools and health care, when revenues fall short.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    Constitutional Amendment (Ch. 155 of the 2026 Legislative Session)
+    Arbitration Reform for State Employees Act of 2026
+  ballot_question: >-
+    Providing that each budget submitted by the Governor shall include proposed
+    expenditures necessary to implement wages, hours, fringe benefits, health
+    benefits, and other terms and conditions of employment in each collective
+    bargaining memorandum of understanding with State employees, whether the
+    State and State employees reached those terms and conditions by mutual
+    agreement or through a neutral decider's order. A vote FOR this amendment
+    means that the Governor has to include money in the proposed State budget to
+    pay for agreements between the State and its employees. Agreements might
+    include changes to wages, hours, fringe benefits, health benefits, and other
+    terms and conditions of employment. The Governor must put enough money in the
+    State budget to cover the agreed upon pay and benefits for employees, whether
+    those terms were negotiated or decided by a neutral decision-maker. A vote
+    AGAINST the amendment means that the law about funding agreements between the
+    State and State employees stays the same. (Amending Article III of the
+    Maryland Constitution) For the Constitutional Amendment / Against the
+    Constitutional Amendment
+  summary: >-
+    This constitutional amendment would amend the Maryland Constitution to
+    require that the annual budget submitted by the Governor to the General
+    Assembly include the proposed appropriations necessary to implement and fund
+    all terms and conditions of employment in each collective bargaining
+    memorandum of understanding involving the State, a State institution of
+    higher education, or the Maryland Environmental Service, and the exclusive
+    representatives of their respective employees. The requirement applies
+    whether the memorandum of understanding was reached through mutual agreement
+    or binding arbitration. ... Also, contingent on passage of the proposed
+    constitutional amendment, and its ratification by the voters, the bill
+    establishes binding arbitration in the event of an impasse in collective
+    bargaining negotiations for State employees (except for employees of State
+    institutions of higher education). If the constitutional amendment passes,
+    the legislation requires the selection of a neutral arbitrator to oversee
+    all aspects of collective bargaining when a bargaining impasse is declared
+    and clarifies the matters subject to negotiation. The legislation further
+    clarifies that under collective bargaining (1) matters requiring a change in
+    law are contingent on the enactment of legislation making the change; (2)
+    matters requiring an appropriation are contingent on the General Assembly’s
+    approval of the appropriation; and (3) an arbitrator’s decision related to
+    wages is subject to limitations of the State budget.
+  fiscal_note: >-
+    State Effect: If the proposed constitutional amendment is approved by the
+    voters, State expenditures (all funds) increase annually, likely by at least
+    $150,000, if not significantly more, beginning in FY 2028 for arbitration
+    services and additional labor relations/human resources personnel, as
+    discussed below. State personnel and other expenditures (all funds) are
+    affected, potentially significantly, as early as FY 2029, as discussed
+    below. Revenues are not directly affected. This assessment does not reflect
+    any potential alteration in MES’s nonbudgeted status as a result of the
+    bill, as discussed below. Local Effect: Local government finances are not
+    directly affected. Small Business Effect: None.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 93
+    no: 35
+    by_party: null
+  - chamber: Senate
+    yes: 35
+    no: 11
+    by_party: null
+  supporters:
+  - "AFSCME Maryland Council 3"
+  opponents: []
+
+checker_allow:
+- "If the proposed constitutional amendment is approved by the voters"
+
+packet_provenance:
+- what: >-
+    ballot title (the "Constitutional Amendment (Ch. 155 ...)" and title lines) and ballot question (the
+    question text, the FOR and AGAINST explanations, the "(Amending Article III ...)" line and the two choices,
+    joined here with " / "), as printed on the official specimen ballot; identical in every county. Checked
+    against the page image
+  source: "Maryland State Board of Elections, Official Ballot, Gubernatorial General Election, November 3, 2026, Kent County (specimen ballot PDF)"
+  url: "https://web.archive.org/web/20261008195412/https://elections.maryland.gov/elections/2026/general_ballots/Kent.pdf"
+  date: "2026-10-08"
+- what: >-
+    cross-check of the ballot question text as certified by the Secretary of State and posted by the State Board
+    of Elections, with links to the bill (HB 604, Ch. 155), the Department of Legislative Services summaries
+    and the amendment text
+  source: "Maryland State Board of Elections, Ballot Questions for the November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261102215039/https://elections.maryland.gov/elections/2026/ballot_questions.html"
+  date: "2026-11-02"
+- what: >-
+    summary: the Department of Legislative Services' summary of Question 1 under Election Law sec. 7-105(b),
+    approved by the Attorney General on 2026-08-07 and sent to the State Administrator of Elections on
+    2026-08-11 (scanned pages; the text was read from the page images). Trimmed to 250 words by cutting one
+    sentence ("Further, each annual budget must contain a statement showing changes in wages, hours, fringe
+    benefits, health benefits, and other terms and conditions of employment for State employees included in
+    each memorandum of understanding covering State employees for the next fiscal year."); '...' marks the cut
+  source: "Maryland Department of Legislative Services, letter to the State Administrator of Elections enclosing the 2026 statewide ballot question summaries"
+  url: "https://web.archive.org/web/20261101163705/https://elections.maryland.gov/elections/2026/2026_Ballot_Question_SBE_Letter.pdf"
+  date: "2026-11-01"
+- what: >-
+    fiscal note: the Fiscal Summary section (State Effect, Local Effect, Small Business Effect) of the
+    Department of Legislative Services' Fiscal and Policy Note, Third Reader - Revised (March 26, 2026), verbatim.
+    Its conditional phrase "If the proposed constitutional amendment is approved by the voters" is listed under
+    checker_allow because the outcome check reads it as an outcome
+  source: "Maryland Department of Legislative Services, Fiscal and Policy Note, HB 604 (2026 Session), Third Reader - Revised"
+  url: "https://web.archive.org/web/20261101163526/https://mgaleg.maryland.gov/2026RS/fnotes/bil_0004/hb0604.pdf"
+  date: "2026-11-01"
+- what: >-
+    legislative vote, House (HB 604 on third reading, calendar date March 20, 2026; 93 yeas, 35 nays, 7 not
+    voting, 0 excused, 6 absent); the roll call lists members by name only, with no party breakdown
+  source: "Maryland House of Delegates, 2026 Regular Session, roll call SEQ NO. 616"
+  url: "https://web.archive.org/web/20260418210310/https://mgaleg.maryland.gov/2026RS/votes/house/0616.pdf"
+  date: "2026-04-18"
+- what: >-
+    legislative vote, Senate (HB 604 on third reading for final passage, calendar date April 10, 2026; 35 yeas,
+    11 nays, 0 not voting, 0 excused, 1 absent); names only, no party breakdown. The Senate passed the House
+    bill without amendment, so no further House vote was needed
+  source: "Senate of Maryland, 2026 Regular Session, roll call SEQ NO. 1077"
+  url: "https://web.archive.org/web/20260418022426/https://mgaleg.maryland.gov/2026RS/votes/senate/1077.pdf"
+  date: "2026-04-18"
+- what: >-
+    bill history (House third reading 93-35 on 2026-03-20; Senate third reading 35-11 on 2026-04-10; returned
+    passed; Chapter 155, "enactment subject to constitutional referendum", 2026-04-28) and the roll call links.
+    The Governor's approval of the bill is a procedural step and is not treated as a position
+  source: "Maryland General Assembly, HB0604 (2026 Regular Session) legislation page"
+  url: "https://web.archive.org/web/20261102011506/https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0604?ys=2026RS"
+  date: "2026-11-02"
+- what: >-
+    official arguments - none; Maryland publishes no official arguments for or against statewide ballot
+    questions. The State Board of Elections posts only the question text, the Department of Legislative
+    Services summaries and the amendment text
+  source: "Maryland State Board of Elections, Ballot Questions for the November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261102215039/https://elections.maryland.gov/elections/2026/ballot_questions.html"
+  date: "2026-11-02"
+- what: >-
+    supporter (AFSCME Maryland Council 3, the largest state employee union, campaign page "Vote FOR Question 1:
+    Respect State Employees", paid for by AFSCME Council 3). No published position of the state Democratic or
+    Republican party, the governor or another statewide group was found
+  source: "AFSCME Maryland Council 3, Vote FOR Question 1"
+  url: "https://web.archive.org/web/20261022232621/https://afscmemd.org/vote/about-question-1"
+  date: "2026-10-22"
+- what: >-
+    pass threshold (Md. Const. art. XIV, sec. 1: an amendment becomes part of the Constitution if "a majority of
+    the votes cast at said election on said amendment" were cast in favor; proposals need three-fifths of the
+    members of each house)
+  source: "Maryland Manual On-Line (Maryland State Archives), Constitution of Maryland, Article XIV"
+  url: "https://web.archive.org/web/20261029040751/https://msa.maryland.gov/msa/mdmanual/43const/html/14art14.html"
+  date: "2026-10-29"
+
+provenance:
+- what: >-
+    framing and briefing (budget requirement, the companion arbitration law and its limits, current
+    fact-finding procedure, budget powers, cost estimates)
+  source: "Maryland Department of Legislative Services, Fiscal and Policy Note, HB 604 (2026 Session)"
+  url: "https://web.archive.org/web/20261101163526/https://mgaleg.maryland.gov/2026RS/fnotes/bil_0004/hb0604.pdf"
+  date: "2026-11-01"
+- what: amendment text (Article III, sec. 52 as it would read)
+  source: "Maryland State Board of Elections, text of proposed constitutional amendments"
+  url: "https://web.archive.org/web/20261101163526/https://elections.maryland.gov/elections/2026/SBE_Proposed_Constitutional_Amendment_Text.pdf"
+  date: "2026-11-01"
+- what: supporters' arguments (40,000 state employees, fact-finding not binding, 26 other states, public services)
+  source: "AFSCME Maryland Council 3 campaign page"
+  url: "https://web.archive.org/web/20261022232621/https://afscmemd.org/vote/about-question-1"
+  date: "2026-10-22"
+- what: the state's projected $1.5 billion budget gap and the contract-talks context, used for the critics' cost argument
+  source: "Maryland Matters, Moore, AFSCME miss deadline and fail to reach contract agreement (2026-01-05)"
+  url: "https://web.archive.org/web/20260106033740/https://marylandmatters.org/2026/01/05/moore-afscme-miss-deadline-and-fail-to-reach-agreement/"
+  date: "2026-01-06"

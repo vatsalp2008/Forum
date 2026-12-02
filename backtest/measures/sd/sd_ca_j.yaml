@@ -1,0 +1,198 @@
+measure_id: sd_ca_j
+title: "South Dakota Constitutional Amendment J — Noncitizens disqualified from voting"
+year: 2026
+state: SD
+designation: "Constitutional Amendment J"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (becomes a part of the Constitution only when approved by a majority of the votes cast thereon)"
+  share: 50
+  source: "S.D. Const. art. XXIII, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  South Dakota is considering a policy that would amend the state constitution
+  to state expressly that a person who is not a United States citizen is
+  disqualified from voting in any election or on any question submitted to the
+  state's voters. Should the policy be enacted?
+briefing: >-
+  South Dakota's constitution says every United States citizen who is at least
+  18 and meets residency and registration requirements is entitled to vote,
+  and it lets the law disqualify people for mental incompetence or a felony
+  conviction. It does not expressly bar noncitizens from voting. State law
+  already makes voting by a noncitizen a crime, a new law requires documentary
+  proof of citizenship from new registrants, and another lets any registered
+  voter challenge another voter's citizenship through a sworn statement with
+  documented evidence filed at least 90 days before an election. Officials
+  recently found that 273 noncitizens had been registered by mistake through
+  driver's license forms; one had voted years earlier, and all of those
+  registrations were canceled. The proposal would add a sentence disqualifying
+  anyone who is not a United States citizen from voting in any election or on
+  any question. No fiscal note was published. If adopted, it would take effect
+  on the July 1 after the official canvass. Supporters say it closes a
+  loophole by making explicit that only citizens may vote, without changing
+  any eligible citizen's rights or registration rules. Opponents say
+  citizenship is already required, and that together with the new challenge
+  law it could force citizens, especially naturalized citizens, to prove their
+  status before they can vote.
+briefing_sources:
+- The state's official ballot pamphlet, with the attorney general's title and explanation and the proponent's and opponent's statements
+- The legislative resolution placing the amendment on the ballot
+- Nonpartisan news coverage of recent voter citizenship laws and of the arguments on each side
+pro_arguments:
+- >-
+  The constitution guarantees citizens the vote but never says noncitizens
+  cannot vote, and this amendment closes that gap before anyone tries to
+  exploit it.
+- >-
+  Acting before a problem arises is better than reacting afterward; stating the
+  rule plainly in the constitution protects confidence in the integrity of
+  state elections.
+- >-
+  It changes nothing for eligible citizens: registration, residency and
+  election procedures stay the same, and it simply makes the existing
+  citizenship requirement explicit.
+con_arguments:
+- >-
+  Only citizens can vote under the constitution already, so the amendment
+  solves no real problem and stokes fear about a group of people who are not
+  voting.
+- >-
+  Combined with the new challenge law, it could let anyone question a voter's
+  citizenship and shift the burden onto that citizen to prove it, delaying or
+  blocking a ballot.
+- >-
+  Naturalized citizens and people questioned over their name or background
+  would bear the brunt, though the few mistaken registrations found were
+  already removed.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "An Amendment to the South Dakota Constitution Clarifying that an Individual Must Be a Citizen of the United States to be Eligible to Vote."
+  ballot_question: >-
+    Vote “Yes” to adopt the amendment. Vote “No” to leave the Constitution as it
+    is.
+  summary: >-
+    Article VII, § 2 of the South Dakota Constitution defines who is qualified
+    to vote in state elections. Among these qualifications are age, residency,
+    and United States citizenship requirements. Article VII, § 2 also
+    establishes that individuals may be disqualified from voting because of
+    mental incompetence or a felony conviction. This constitutional amendment
+    adds people who are not United States citizens to the list of individuals
+    disqualified from voting, clarifying the existing requirement that only
+    citizens may vote in state elections.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Amendment G protects the integrity of South Dakota elections by making it
+    clear that only United States citizens may vote in elections in South
+    Dakota. Vote YES if you agree. The South Dakota Constitution currently
+    states that every United States citizen who is eighteen years of age or
+    older and has met all residency requirements is entitled to vote in all
+    elections, unless disqualified by law for mental incompetence or conviction
+    of a felony. However, our Constitution does not explicitly state that
+    individuals who are not United States citizens are prohibited from voting.
+    As long as United States citizens who meet the requirements are allowed to
+    vote, nothing currently prohibits non-citizens also being allowed to vote.
+  arguments_against:
+  - >-
+    Today, under South Dakota's Constitution, only United States citizens can
+    vote. Non-citizens cannot. Amendment J does not solve any problems. Instead,
+    it creates one: you, a citizen, could be denied the right to vote over a
+    challenge to your citizenship. The first line of Amendment J restates what
+    our state's Constitution already says: "Every individual who is a citizen of
+    the United States" is entitled to vote. The problem is what Amendment J
+    adds—"an individual who is not a citizen of the United States is
+    disqualified from voting"— paired with a recently enacted law. Effective
+    July 1, 2026, any registered voter may challenge your registration by
+    claiming you are not a citizen.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 33
+    no: 2
+    by_party: null
+  - chamber: House
+    yes: 58
+    no: 11
+    by_party: null
+  supporters:
+  - "South Dakota Republican Party"
+  - "Sen. Taffy Howard, Rapid City (prime sponsor; author of the official statement in favor)"
+  opponents:
+  - "South Dakota Democratic Party"
+  - "Rep. Erik Muckey, Sioux Falls (author of the official statement against)"
+
+packet_provenance:
+- what: >-
+    ballot title, the Attorney General's explanation (given as summary, verbatim) and the "Yes"/"No" statements
+    printed on the ballot (given as ballot_question), and the official statements. The statement in favor, by Sen.
+    Taffy Howard, refers to the measure as "Amendment G" throughout; that is kept verbatim. It is cut after its fifth
+    sentence ("... nothing currently prohibits non-citizens also being allowed to vote."), dropping the rest,
+    which begins "Amendment G closes that constitutional loophole." The statement against, by Rep. Erik Muckey, is
+    cut after its seventh sentence ("... by claiming you are not a citizen."), dropping the rest, which begins
+    "There is no simple document to prove a person is not a citizen."
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet, Constitutional Amendment J (PDF created 2026-09-02, modified 2026-10-22)"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: >-
+    fiscal note - none; the pamphlet, which by SDCL 12-13-23 includes a fiscal note "if applicable", prints none
+    for Amendment J, and the Legislature's fiscal note list for SJR 503 is empty
+    (https://sdlegislature.gov/api/Bills/FiscalNotes/25856). Official arguments - the pamphlet statements, by the
+    proponent and opponent authors it names
+  source: "South Dakota Secretary of State, 2026 Ballot Question Pamphlet"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: >-
+    legislative vote on SJR 503 (2025), Senate - do pass, 33 yeas, 2 nays, 0 excused, 0 absent (2025-02-03, Senate
+    Journal p. 156). Official roll call record from the Legislature's data service (fetched live; a fixed record of
+    the 2025 vote that carries no election information). by_party is null because the roll call lists members by
+    name only, without party
+  source: "South Dakota Legislature, roll call vote 80823, SJR 503"
+  url: "https://sdlegislature.gov/api/Votes/80823"
+  date: "2025-02-03"
+- what: >-
+    legislative vote on SJR 503 (2025), House - do pass, 58 yeas, 11 nays, 1 excused (2025-03-06, House Journal p.
+    484); the House did not amend it, and it went to the Secretary of State on 2025-03-12. Same record type as
+    above; by_party null for the same reason
+  source: "South Dakota Legislature, roll call vote 82396, SJR 503"
+  url: "https://sdlegislature.gov/api/Votes/82396"
+  date: "2025-03-06"
+- what: supporter (South Dakota Republican Party, "Ballot Question J - Citizenship Voting Requirement ... SDGOP POSITION - VOTE YES")
+  source: "South Dakota Republican Party, 2026 Ballot Questions"
+  url: "https://web.archive.org/web/20261029044643/https://www.sdgop.com/2026-ballot-questions/"
+  date: "2026-10-29"
+- what: opponent (South Dakota Democratic Party, "SDDP Stances on Ballot Questions ... Constitutional Amendment J ... VOTE NO")
+  source: "South Dakota Democratic Party, 2026 Midterm Elections guide"
+  url: "https://web.archive.org/web/20261021073547/https://www.sddp.org/2026-midterm-elections"
+  date: "2026-10-21"
+- what: >-
+    pass threshold - S.D. Const. art. XXIII, sec. 3 as in force before the election ("Any constitutional amendment
+    or revision must be submitted to the voters and shall become a part of the Constitution only when approved by a
+    majority of the votes cast thereon"), shown as the struck current text in HJR 5003 as introduced; the pamphlet's
+    Attorney General explanation of Amendment L also says a proposed amendment "currently" becomes part of the
+    Constitution if approved by a majority. Amendment L, on the same ballot, would raise the rule for later
+    amendments only; effective date - the pamphlet (SDCL 2-1-12, the first day of July after the official canvass)
+  source: "South Dakota Legislature, 2025 House Joint Resolution 5003, introduced version (document 274747)"
+  url: "https://mylrc.sdlegislature.gov/api/Documents/274747.html"
+  date: "2025-01-12"
+
+provenance:
+- what: framing and briefing (current voter qualifications, the added sentence, effective date)
+  source: "South Dakota 2026 Ballot Question Pamphlet, Constitutional Amendment J; enrolled SJR 503 (2025)"
+  url: "https://web.archive.org/web/20261029045956/https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf"
+  date: "2026-10-29"
+- what: enrolled resolution text
+  source: "South Dakota Legislature, 2025 Senate Joint Resolution 503, enrolled (document 284225)"
+  url: "https://mylrc.sdlegislature.gov/api/Documents/284225.html"
+  date: "2025-03-10"
+- what: recent citizenship laws (noncitizen voting a crime, proof of citizenship for registration, citizenship challenges with sworn statement and documented evidence 90 days before an election), the 273 mistaken registrations, and both sides' arguments
+  source: "South Dakota Searchlight, Closing a 'loophole' or 'fearmongering' about noncitizens voting: South Dakota's Amendment J (2026-10-16)"
+  url: "https://web.archive.org/web/20261021055723/https://southdakotasearchlight.com/2026/10/16/closing-a-loophole-or-fearmongering-about-noncitizens-voting-south-dakotas-amendment-j/"
+  date: "2026-10-21"

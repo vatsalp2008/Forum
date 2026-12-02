@@ -1,0 +1,183 @@
+measure_id: co_prop136
+title: "Colorado Proposition 136 — Cap income tax rates at 4.4%"
+year: 2026
+state: CO
+designation: "Proposition 136"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (initiated statute)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(a); Blue Book: \"Passes with a majority vote\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would write the state's current flat
+  income tax rate of 4.4 percent into state law as the maximum rate for both
+  individuals and corporations, starting with the next tax year. Should the
+  policy be enacted?
+briefing: >-
+  Colorado taxes individual and corporate income at a single flat rate,
+  currently 4.4 percent of federal taxable income, and the state constitution
+  already requires a statewide vote for any tax rate increase. The proposal
+  would write the current 4.4 percent rate into state law as the maximum rate
+  for individuals and corporations, beginning with the next tax year. It would
+  not change today's rate or the process for changing it: the legislature or a
+  citizen initiative could still cut the rate, and any increase would still
+  need voter consent. A separate measure on the same ballot would replace the
+  flat tax with graduated rates, including a rate above 4.4 percent on income
+  over $500,000. If both measures pass, their provisions would conflict;
+  generally the measure receiving more votes controls, but legislative staff
+  say the exact result is unclear and the legislature or a court would decide.
+  Legislative staff estimate no fiscal impact, since state revenue and spending
+  would not change. The law would take effect when the governor proclaims the
+  official vote, within 30 days after the canvass. Supporters say it reinforces
+  support for keeping the current rate, which they call fair and among the
+  lowest in the country. Opponents say it is designed to put the competing
+  graduated-tax measure in legal jeopardy and would have no lasting effect.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed statute and its ballot title
+- The legislative staff fiscal impact statement for the measure
+- A supporting committee's published voter guide
+pro_arguments:
+- >-
+  Writing the current rate into law as a ceiling reinforces voters' support for
+  keeping the state income tax rate at 4.4 percent.
+- >-
+  The current flat rate is fair and keeps the state's income tax among the
+  lowest in the country, which a firm cap helps protect.
+- >-
+  If a competing proposal for graduated rates also passes, the cap acts as a
+  backstop for the flat rate, since conflicting provisions are generally
+  settled in favor of the measure with more votes.
+con_arguments:
+- >-
+  It is designed to put a competing graduated income tax proposal on the same
+  ballot into legal jeopardy.
+- >-
+  A clash between the two measures could cause confusion and a potentially
+  costly legal battle to resolve.
+- >-
+  After this election it would have no effect, because any tax rate increase
+  already needs a statewide vote and a future vote for higher rates would
+  override the cap.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only "Proposition 136 (STATUTORY)" and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be a change to the Colorado Revised Statutes capping the state
+    income tax rate at 4.4% of federal taxable income for individuals and
+    corporations?
+  summary: >-
+    A “yes” vote on Proposition 136 establishes the current state income tax
+    rate of 4.4 percent as the maximum rate. A “no” vote on Proposition 136
+    keeps the current state income tax rate of 4.4 percent without establishing
+    a new limit in statute. Does Proposition 136 change the current income tax
+    rate? No, the measure does not alter the current 4.4 percent state income
+    tax rate. It creates a state law setting this rate as the maximum beginning
+    on January 1, 2027. Does Proposition 136 prevent any future changes to the
+    state income tax rate? No, Proposition 136 will not change the process for
+    adjusting Colorado’s income tax rate. The state legislature or a citizen
+    initiative may reduce the state income tax rate. The Colorado Constitution
+    already requires that any tax rate increases be approved by voters.
+    Amendment 87 creates a graduated income tax, where higher tax rates are
+    applied to higher incomes and lower tax rates are applied to lower incomes
+    earned by a household or business. If both Amendment 87 and Proposition 136
+    are approved by voters, the proposed rate for incomes over $500,000 in
+    Amendment 87 would be higher than the 4.4 percent limit in Proposition 136.
+    Generally, when parts of voter-approved measures conflict, the policy
+    outcome is determined by the measure that receives more votes. However, if
+    both measures are approved by voters, the exact outcome is unclear. The
+    state legislature or a court will determine how to resolve any conflicts.
+  fiscal_note: >-
+    The measure limits the state income tax rate to no higher than the current
+    rate of 4.4 percent. This results in no change to state or local government
+    revenue or spending. For this reason, the measure has no fiscal impact.
+  arguments_for:
+  - >-
+    Proposition 136 reinforces voter support for maintaining the current state
+    income tax rate. The current rate, overwhelmingly approved by voters in
+    2022, is fair and keeps Colorado’s tax rate among the lowest in the country.
+  arguments_against:
+  - >-
+    This initiative is designed to put Amendment 87 into legal jeopardy, causing
+    confusion and a potentially costly legal battle to resolve. After the 2026
+    election, Proposition 136 has no effect, since raising tax rates already
+    requires voter approval and any future approval would override this
+    measure.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Advance Colorado (its staff are the initiative's designated representatives)"
+  - "Brighter Colorado (registered issue committee in favor; its voter guide recommends a yes vote)"
+  - "No on 87, Yes on 136 (registered issue committee in favor)"
+  - "Colorado Union of Taxpayers (registered issue committee in favor)"
+  opponents:
+  - "Colorado Democratic Party"
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Protect Colorado’s Future Coalition (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+  - "Watchdog for the People (registered issue committee opposed)"
+
+# Two official sentences are statements of a requirement and a condition, not outcomes; the
+# checker's short look-back window misreads them, so the exact phrases are listed here and the
+# official text stays verbatim.
+checker_allow:
+- "any tax rate increases be approved by voters"
+- "Amendment 87 and Proposition 136 are approved by voters"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title), from the Quick Ballot Reference Guide and Title and Text of Proposition 136
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), full accessible booklet"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: "summary (\"What Your Vote Means\" plus the analysis Q&A; trimmed for length: the section headings \"Summary and Analysis of Proposition 136\", \"What does Proposition 136 do?\" and \"What happens if Proposition 136 and Amendment 87 both pass?\", and the answer to \"What does Proposition 136 do?\", which repeats the next answer; the other questions are kept because their answers begin \"No,\"), official argument for and argument against (one each; numbering dropped, text complete), and fiscal note (\"Fiscal Impact of Proposition 136\", complete)"
+  source: "Blue Book, Proposition 136: Income Tax Rate Limit, pp. 62-63"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: "fiscal note cross-check and effective date (Legislative Council Staff fiscal impact statement for Proposition 136, dated 2026-09-10: no fiscal impact; takes effect on the governor's proclamation, no later than 30 days after the official canvass)"
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: "ballot question cross-check, pass threshold (\"Passes with a majority vote.\"), and supporters and opponents (designated representatives from Advance Colorado; registered issue committees in favor and opposed)"
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: "opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists \"Proposition 136: Income Tax Rate Cap\" under \"opposes\")"
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: "supporter (Brighter Colorado 2026 voter guide, \"Yes on 81, 82, 85, 86, 132 and 136\"; also the source of the third pro point, the backstop reasoning)"
+  source: "Brighter Colorado, 2026 Conservative Voter Guide"
+  url: "https://web.archive.org/web/20261029203111/https://brightercolorado.org/voterguide/"
+  date: "2026-10-29"
+- what: "Colorado Republican Party - no published position on Proposition 136 found (its 2026 state assembly resolutions support lowering taxes and oppose a graduated income tax but do not mention this initiative; the Colorado Compact and homepage captures list no ballot measures)"
+  source: "Colorado Republican Party website, Resolutions page"
+  url: "https://web.archive.org/web/20260517212752/https://colorado.gop/resolutions/"
+  date: "2026-05-17"
+- what: "governor - no published position on Proposition 136 found; the governor's website has no pre-election archive captures for August-November 2026, and no other official statement was found"
+  source: "Colorado Republican Party website (colorado.gop), homepage capture checked for a later ballot-measure guide (none posted)"
+  url: "https://web.archive.org/web/20261015103355/https://colorado.gop/?guid=1d5d0c90-cfb8-48eb-b7b2-b24ee79bfc13"
+  date: "2026-10-15"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis and its one argument a side, split into points from its own text; the third pro point restates a supporting committee's voter guide)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Proposition 136: Income Tax Rate Limit"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: fiscal assessment and effective date
+  source: "Legislative Council Staff fiscal impact statement, Proposition 136, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: supporters' backstop argument
+  source: "Brighter Colorado, 2026 Conservative Voter Guide"
+  url: "https://web.archive.org/web/20261029203111/https://brightercolorado.org/voterguide/"
+  date: "2026-10-29"

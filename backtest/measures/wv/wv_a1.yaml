@@ -1,0 +1,233 @@
+measure_id: wv_a1
+title: "West Virginia Amendment No. 1 — Citizenship requirement to vote"
+year: 2026
+state: WV
+designation: "Amendment No. 1"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if a majority of the qualified voters, voting on the question at the polls held pursuant to such law, ratify the proposed amendment, it shall be in force from the time of such ratification)"
+  share: 50
+  source: "W. Va. Const. art. XIV, sec. 2"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  West Virginia is considering a policy that would amend the state constitution
+  to provide that only citizens of the United States who are also citizens of
+  the state are entitled to vote in elections held in the state, writing an
+  express national citizenship requirement into the constitution's
+  voter-qualification clause, which now refers only to citizens of the state.
+  Should the policy be enacted?
+briefing: >-
+  The state constitution now says that "the citizens of the state" are entitled
+  to vote in the counties where they live, subject to limits for minors, people
+  found mentally incompetent by a court, people convicted of treason, felony or
+  election bribery, and people without 30 days' residence; it does not
+  expressly mention United States citizenship. A state statute already bars
+  anyone who is not a U.S. citizen from voting in federal, state, county,
+  municipal or special elections, and federal law also prohibits noncitizen
+  voting. The proposal would rewrite the constitutional clause to say that only
+  citizens of the United States who are citizens of the state are entitled to
+  vote, and would update some wording while keeping the other qualifications.
+  It would not require documents proving citizenship at registration; voters
+  would still swear to their citizenship on the registration form. No official
+  cost estimate was published, and the change would take effect upon
+  ratification. Supporters say a statute can be changed by any future
+  legislature with an ordinary bill, and that clear constitutional language
+  would close a possible loophole that could let cities allow noncitizens to
+  vote in local elections. Opponents say the change is unnecessary because
+  noncitizen voting is already illegal and extremely rare, and that it feeds
+  false claims about voter fraud and suspicion of immigrants.
+briefing_sources:
+- The legislative resolution placing the amendment on the ballot, with its title and summary of purpose
+- The state constitution's voter-qualification and amendment provisions, and the election code's voter-qualification statute
+- The secretary of state's official public notice of the proposed amendment
+- Nonpartisan news explainers and a news commentary presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  The rule that only U.S. citizens may vote now exists only in statute, which a
+  future legislature could change with an ordinary bill; putting it in the
+  constitution would mean only the state's voters could ever change it.
+- >-
+  The constitution's current wording says only that citizens of the state may
+  vote, without mentioning national citizenship, which could leave a loophole
+  for cities to let noncitizens vote in local elections, as some cities in
+  other states have done.
+- >-
+  Clear constitutional language would strengthen enforcement of the existing
+  ban without adding paperwork, since voters would still simply swear to their
+  citizenship when they register, and some noncitizens have registered by
+  mistake.
+con_arguments:
+- >-
+  Noncitizens are already barred from voting by state and federal law, and
+  registering requires swearing to citizenship under penalty of prosecution and
+  deportation, so the change would not alter who is eligible to vote.
+- >-
+  Noncitizen voting is extremely rare nationally and in the state, and the
+  proposal lends weight to false and exaggerated claims that it is widespread,
+  undermining public trust in elections.
+- >-
+  Such claims are used to justify restrictive voting laws that make it harder
+  for eligible citizens to vote, and they breed suspicion and hostility toward
+  immigrant neighbors and sow division in communities.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Amendment 1: Citizenship Requirement to Vote in West Virginia Elections Amendment"
+  ballot_question: >-
+    This amendment provides that in all elections held in West Virginia only
+    citizens of the United States who are citizens of this state are qualified
+    to vote.
+  summary: >-
+    Summary of Purpose: “This amendment provides that in all elections held in
+    West Virginia only citizens of the United States who are citizens of this
+    state are qualified to vote.”
+
+    Full Text of the Amendment: §4-1. Only citizens of the United States who
+    are citizens of this state shall be entitled to vote at all elections held
+    within the counties in which they respectively reside; but a person who is
+    a minor, or who has been declared mentally incompetent by a court of
+    competent jurisdiction, or who is under conviction of treason, felony or
+    bribery in an election, or who has not been a resident of the state and of
+    the county in which he or she offers to vote, for 30 days next preceding
+    such offer, shall not be permitted to vote while such disability continues;
+    and, a person in the military, naval, or marine service of the United States
+    shall not be deemed a resident of this state by reason of being stationed
+    therein.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 97
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 34
+    no: 0
+    by_party: null
+  supporters:
+  - "West Virginia Republican Party"
+  opponents:
+  - "League of Women Voters of West Virginia"
+  - "West Virginia Citizen Action Group"
+
+packet_provenance:
+- what: >-
+    ballot title (the "Title of Amendment" as printed in the Secretary of State's public notice), ballot question
+    (the "Summary of Purpose", which W. Va. Code 3-11-2 and 3-11-4 require on the ballot beneath the amendment's
+    number and title, followed by "For" and "Against" boxes), and official summary (the notice's Summary of Purpose
+    and Full Text of the Amendment, complete; the notice's introductory paragraphs and title line are not repeated in
+    summary). No printed sample ballot was consulted; the state's sample-ballot lookup is an interactive application
+  source: "West Virginia Secretary of State, Secretary Warner issues a Public Notice of a proposed Amendment to the West Virginia Constitution that will appear on the November 3rd General Election Ballot (July 23, 2026)"
+  url: "https://web.archive.org/web/20261101165304/https://sos.wv.gov/article/secretary-warner-issues-public-notice-proposed-amendment-west-virginia-constitution-will"
+  date: "2026-11-01"
+- what: >-
+    title and summary cross-check - SJR 9 as enrolled (adopted March 14, 2026) numbers the amendment "Amendment 1",
+    designates it the "Citizenship Requirement to Vote in West Virginia Elections Amendment" and states the same
+    summary of purpose; amended text of art. IV, sec. 1 matches the notice
+  source: "West Virginia Legislature, Enrolled Committee Substitute for Senate Joint Resolution 9, 2026 Regular Session"
+  url: "https://web.archive.org/web/20261102091638/https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sjr9%20sub1%20enr.htm&yr=2026&sesstype=RS&i=9&houseorig=s&billtype=jr"
+  date: "2026-11-02"
+- what: ballot form - W. Va. Code 3-11-4 (amendments printed under the heading "Ballot on Constitutional Amendments" as number, title of amendment, summary of purpose, then "For" and "Against")
+  source: "West Virginia Legislature, West Virginia Code 3-11-4"
+  url: "https://web.archive.org/web/20251016033713/https://code.wvlegislature.gov/3-11-4/"
+  date: "2025-10-16"
+- what: ballot form - W. Va. Code 3-11-2 (ballot commissioners place the title and summary set in the joint resolution on the official ballot; ballot position follows the number the Legislature assigns)
+  source: "West Virginia Legislature, West Virginia Code 3-11-2"
+  url: "https://web.archive.org/web/20251217000323/https://code.wvlegislature.gov/3-11-2/"
+  date: "2025-12-17"
+- what: >-
+    legislative vote - House of Delegates adoption of SJR 9 (Roll No. 509, March 13, 2026): yeas 97, nays 0, 2 not
+    voting. The roll call lists members by name only, with no party, so by_party is null
+  source: "West Virginia House of Delegates, Roll Call 509, SJR 9, Adoption Joint Resolution"
+  url: "https://web.archive.org/web/20260319184732/https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00509.pdf"
+  date: "2026-03-19"
+- what: >-
+    legislative vote - Senate final vote on SJR 9 (Roll No. 638, March 14, 2026, concurring in the House amendment
+    and adopting): yea 34, nay 0, none absent. The roll call lists members by name only, with no party, so by_party
+    is null. The Senate's first adoption (Roll No. 310, March 3, 2026) was 33-0 with 1 absent
+  source: "West Virginia Senate, Roll Call 638, SJR 9 (Concur and Pass)"
+  url: "https://web.archive.org/web/20260319192510/https://www.wvlegislature.gov/legisdocs/2026/RS/votes/senate/03-14-0638.pdf"
+  date: "2026-03-19"
+- what: Senate first adoption of SJR 9 on third reading (Roll No. 310, March 3, 2026) - yea 33, nay 0, 1 absent; superseded as the final Senate vote by Roll No. 638
+  source: "West Virginia Senate, Roll Call 310, SJR 9 (3rd Reading)"
+  url: "https://web.archive.org/web/20261030040931/http://www.wvlegislature.gov/legisdocs/2026/RS/votes/senate/03-03-0310.pdf"
+  date: "2026-10-30"
+- what: >-
+    SJR 9 action history (Senate adoption March 3, Roll No. 310; House committee amendment and adoption March 13,
+    Roll No. 509; Senate concurrence and adoption March 14, Roll No. 638); used to identify the final votes
+  source: "West Virginia Legislature, Senate Joint Resolution 9 history, 2026 Regular Session"
+  url: "https://web.archive.org/web/20261015184657/https://www.wvlegislature.gov/Bill_Status/resolution_history.cfm?year=2026&sessiontype=RS&input4=9&billtype=JR&houseorig=S"
+  date: "2026-10-15"
+- what: fiscal note - none; the SJR 9 history lists no fiscal note, and the Secretary of State's notice prints no cost estimate
+  source: "West Virginia Legislature, Senate Joint Resolution 9 history, 2026 Regular Session"
+  url: "https://web.archive.org/web/20261015184657/https://www.wvlegislature.gov/Bill_Status/resolution_history.cfm?year=2026&sessiontype=RS&input4=9&billtype=JR&houseorig=S"
+  date: "2026-10-15"
+- what: official arguments - none; West Virginia publishes no official arguments for or against amendments (the Secretary of State's notice prints only the title, summary of purpose and full text)
+  source: "West Virginia Secretary of State, public notice of the proposed amendment"
+  url: "https://web.archive.org/web/20261101165304/https://sos.wv.gov/article/secretary-warner-issues-public-notice-proposed-amendment-west-virginia-constitution-will"
+  date: "2026-11-01"
+- what: >-
+    supporter (West Virginia Republican Party) - its homepage lists a news post "Vote "YES" on 1" dated September 1,
+    2026, pointing to WVGOP.ORG/ONLYCITIZENSVOTE; Amendment 1 is the only amendment on the ballot. The post itself has
+    no pre-election capture. No position by the West Virginia Democratic Party (its 2026 news pages in the Internet
+    Archive index through October 2026 do not mention the amendment) or by the governor was found; the Secretary of
+    State takes no formal position on ballot issues
+  source: "West Virginia Republican Party, homepage (wvgop.org)"
+  url: "https://web.archive.org/web/20261026053235/https://wvgop.org/"
+  date: "2026-10-26"
+- what: >-
+    opponents (League of Women Voters of West Virginia, statement calling the amendment "completely unnecessary";
+    West Virginia Citizen Action Group); the Secretary of State's office does not take a formal position. Americans
+    for Citizen Voting, a national group that works to pass citizen-only voting amendments, appeared with the lead
+    sponsor in support; it is not listed in cues because it is neither a statewide group nor a registered committee
+  source: "West Virginia Watch, WV voters will decide on proposed citizen-only voting constitutional amendment in November (September 15, 2026)"
+  url: "https://web.archive.org/web/20261013081214/https://westvirginiawatch.com/2026/09/15/wv-voters-will-decide-on-proposed-citizen-only-voting-constitutional-amendment-in-november/"
+  date: "2026-10-13"
+- what: opponent (League of Women Voters of West Virginia recommends a no vote, calling the amendment "unnecessary and serves dubious purposes")
+  source: "WV MetroNews, West Virginia voters could specify in state Constitution that only citizens may vote (October 25, 2026)"
+  url: "https://web.archive.org/web/20261028220440/https://wvmetronews.com/2026/10/25/west-virginia-voters-could-specify-in-state-constitution-that-only-citizens-may-vote/"
+  date: "2026-10-28"
+- what: pass threshold and effective date (art. XIV, sec. 2 - in force from the time of ratification if a majority of the qualified voters voting on the question ratify it); current text of art. IV, sec. 1
+  source: "West Virginia Legislature, Constitution of West Virginia"
+  url: "https://web.archive.org/web/20261030041045/https://www.wvlegislature.gov/WVCODE/WV_CON.cfm"
+  date: "2026-10-30"
+
+provenance:
+- what: framing and briefing (amended text, title and summary of purpose)
+  source: "West Virginia Legislature, Enrolled Committee Substitute for Senate Joint Resolution 9; Secretary of State public notice"
+  url: "https://web.archive.org/web/20261102091638/https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sjr9%20sub1%20enr.htm&yr=2026&sesstype=RS&i=9&houseorig=s&billtype=jr"
+  date: "2026-11-02"
+- what: current constitutional text (art. IV, sec. 1) and effective-on-ratification rule (art. XIV, sec. 2)
+  source: "West Virginia Legislature, Constitution of West Virginia"
+  url: "https://web.archive.org/web/20261030041045/https://www.wvlegislature.gov/WVCODE/WV_CON.cfm"
+  date: "2026-10-30"
+- what: current statute barring non-U.S. citizens from voting in federal, state, county, municipal or special elections (W. Va. Code 3-1-3(a)(5))
+  source: "West Virginia Legislature, West Virginia Code 3-1-3"
+  url: "https://web.archive.org/web/20251209035554/https://code.wvlegislature.gov/3-1-3/"
+  date: "2025-12-09"
+- what: >-
+    effect of the change as explained by the Secretary of State's deputy and chief legal counsel (only the U.S.
+    citizenship qualification changes; no documentary proof of citizenship; registration attestation unchanged;
+    stated intent to close a possible municipal loophole), and opponents' arguments (already illegal under state
+    and federal law; sworn registration under penalty of prosecution and deportation; false and exaggerated claims;
+    restrictive voting laws; suspicion of immigrants)
+  source: "WV MetroNews explainer, October 25, 2026"
+  url: "https://web.archive.org/web/20261028220440/https://wvmetronews.com/2026/10/25/west-virginia-voters-could-specify-in-state-constitution-that-only-citizens-may-vote/"
+  date: "2026-10-28"
+- what: supporters' arguments (statute can change each session; constitution not explicit about U.S. citizenship; stronger enforcement; noncitizens who registered by mistake; cities in other states allowing noncitizen voting) and opponents' arguments (unnecessary; existing safeguards)
+  source: "West Virginia Watch explainer, September 15, 2026"
+  url: "https://web.archive.org/web/20261013081214/https://westvirginiawatch.com/2026/09/15/wv-voters-will-decide-on-proposed-citizen-only-voting-constitutional-amendment-in-november/"
+  date: "2026-10-13"
+- what: noncitizen voting extremely rare nationally and in the state; state statute already bars it
+  source: "WV MetroNews commentary, What Amendment One Would-and Would Not-Change, October 29, 2026"
+  url: "https://web.archive.org/web/20261102075929/https://wvmetronews.com/2026/10/29/what-amendment-one-would-and-would-not-change/"
+  date: "2026-11-02"

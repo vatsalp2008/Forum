@@ -1,0 +1,212 @@
+measure_id: ut_ca_a
+title: "Utah Constitutional Amendment A — Publication of proposed constitutional amendments"
+year: 2026
+state: UT
+designation: "Constitutional Amendment A"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "if a majority of the electors voting thereon shall approve the same, such amendment or amendments shall become part of this Constitution"
+  share: 50
+  source: "Utah Const. art. XXIII, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Utah is considering a policy that would amend the state constitution to drop
+  its requirement that proposed constitutional amendments be published in at
+  least one newspaper in every county for two months before the election, and
+  instead require that they be published for the 60 days immediately before
+  the general election in a manner set by state law. Should the policy be
+  enacted?
+briefing: >-
+  Utah's legislature can propose constitutional amendments by a two-thirds vote
+  of each house, and voters then decide them at the next general election.
+  Before that election, the constitution requires each proposed amendment to be
+  published in at least one newspaper in every county where a newspaper is
+  published, for two months. The proposal would instead require publication
+  for the 60 calendar days immediately before the general election, in a
+  manner set by state law. A companion law already enacted would then take
+  effect, requiring the lieutenant governor to post the full text of all
+  proposed amendments and other legislative ballot questions on the state's
+  public notice website and the lieutenant governor's website for those 60
+  days. How amendments are proposed and decided would not change. The official
+  fiscal analysis says the change could cut state costs by up to $1.4 million
+  every two years. If adopted, it would take effect on January 1 after the
+  election. Courts had earlier removed two proposed amendments from a ballot
+  partly because the newspaper requirement was not met. Supporters say most
+  residents now get information online, so the change modernizes notice,
+  improves access and saves money. No organized opposition has emerged; points
+  against it include that printed notices still reach residents without
+  reliable internet access, and that leaving the method to statute would let
+  future legislatures change it by ordinary law.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot title and full text
+- The state voter information pamphlet, with the impartial analysis, fiscal effects and the argument in favor
+- Nonpartisan news reports on the proposal, its companion law and the earlier court rulings on publication
+pro_arguments:
+- >-
+  Most residents now get information from websites, phones and other digital
+  sources, so publishing proposed amendments online would reach more voters
+  than print notices in county newspapers.
+- >-
+  Taxpayers spend hundreds of thousands of dollars on newspaper notices that
+  fewer people read, while posting the full text on public websites would cost
+  far less.
+- >-
+  The amendment keeps a guaranteed notice period before every general election
+  while letting the method adapt as technology changes, without altering how
+  amendments are proposed or decided.
+con_arguments:
+- >-
+  Not every resident has reliable internet access, and printed notices in local
+  newspapers still reach older and rural voters who may never visit a state
+  website.
+- >-
+  Taking the publication method out of the constitution and leaving it to
+  statute would let future legislatures change how amendments are publicized
+  by an ordinary majority vote.
+- >-
+  Newspaper publication creates an independent public record outside
+  government control, and the legislature would be loosening a notice rule
+  that courts have enforced against it.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Shall the Utah Constitution be amended to change how proposed constitutional
+    amendments are published, requiring publication for 60 days immediately
+    before the general election in a manner established by state law instead of
+    in newspapers?
+
+    If voters approve Constitutional Amendment A, state statute would change to
+    require the Lieutenant Governor to publish the full text of all proposed
+    constitutional amendments and other ballot questions from the Legislature,
+    on the Utah Public Notice Website and on the Lieutenant Governor’s website
+    for 60 days immediately before the general election.
+  summary: >-
+    Current Provisions of the Utah Constitution
+
+    Under the Utah Constitution, the Legislature may propose a constitutional
+    amendment with a two-thirds vote in each house. The proposed amendment is
+    then submitted to voters at a general election for approval or rejection.
+
+    Before the election, the Constitution requires the Legislature to publish
+    the proposed amendment in a newspaper in each county for two months.
+
+    Effect of Constitutional Amendment A
+
+    Constitutional Amendment A would require publication of a proposed
+    constitutional amendment for 60 calendar days immediately before the general
+    election in a manner set by state law rather than requiring publication in
+    newspapers for two months immediately before the general election.
+
+    Constitutional Amendment A would not change how constitutional amendments
+    are proposed or approved by voters.
+
+    Implementing Legislation
+
+    If voters approve Constitutional Amendment A, H.B. 481, Ballot Proposition
+    Requirements, enacted during the 2025 General Session, will take effect.
+    H.B. 481 requires the Lieutenant Governor to publish the full text of all
+    proposed constitutional amendments and other ballot questions from the
+    Legislature, on the Utah Public Notice Website and on the Lieutenant
+    Governor’s website for 60 calendar days immediately before the general
+    election.
+  fiscal_note: >-
+    If approved, Constitutional Amendment A, together with H.B. 481, could
+    reduce state costs by up to $1.4 million every two years, based on recent
+    estimates. The savings from changing the publication requirement for
+    proposed constitutional amendments from newspapers to publicly operated
+    websites would vary depending on the length of each proposed constitutional
+    amendment and newspaper publication rates.
+  arguments_for:
+  - >-
+    The Utah Constitution currently requires public notices about
+    constitutional amendments and statewide initiatives to be published in
+    print newspapers in all 29 counties. While that made sense when newspapers
+    were the primary source of information, most Utahns now rely on digital
+    sources, mobile devices, and online platforms to stay informed. Amendment A
+    updates Utah’s public notice requirements to reflect how people access
+    information today while preserving transparency and public awareness. Utah
+    taxpayers currently spend approximately $800,000 to publish these notices
+    in newspapers statewide. Despite that expense, print notices are
+    increasingly unlikely to reach the broad audience they once did.
+  arguments_against:
+  - >-
+    Because Amendment A was adopted unanimously by the Legislature, no argument
+    against Amendment A was submitted.
+
+cues:
+  legislative_vote:
+  - chamber: "Senate (H.J.R. 10, 2025 General Session)"
+    yes: 29
+    no: 0
+    by_party: null
+  - chamber: "House (H.J.R. 10, 2025 General Session)"
+    yes: 70
+    no: 0
+    by_party: null
+  supporters:
+  - "Rep. Anthony Loubet (signer of the voter pamphlet's argument in favor)"
+  - "Sen. Daniel McCay (signer of the voter pamphlet's argument in favor)"
+  opponents: []
+
+checker_allow:
+- "are proposed or approved by voters"   # verbatim impartial analysis: a statement about the amendment process, not an outcome
+
+packet_provenance:
+- what: "ballot question (the pamphlet's 'Ballot Title' for Constitutional Amendment A, with the implementing-legislation statement printed under it and listed under 'What's on my ballot?'), impartial analysis (Current Provisions, Effect, and Implementing Legislation; the section label 'Impartial Analysis' omitted), and fiscal effects, all verbatim"
+  source: "Utah Lieutenant Governor, 2026 Utah Voter Information Pamphlet"
+  url: "https://web.archive.org/web/20261003210649/https://vote.utah.gov/wp-content/uploads/2026/09/2026-Voter-Information-Pamphlet.pdf"
+  date: "2026-10-03"
+- what: "cross-check of the Amendment A pages (separate pamphlet extract; identical ballot title, legislative votes, analysis, fiscal effects, arguments and full text)"
+  source: "Utah Lieutenant Governor, 2026 Voter Information Pamphlet, Ballot Questions: Amendment A"
+  url: "https://web.archive.org/web/20261028155335/https://vote.utah.gov/wp-content/uploads/2026/10/2026-Voter-Information-Pamphlet-Ballot-Questions-Amendment-A.pdf"
+  date: "2026-10-28"
+- what: "official argument in favor (by Rep. Anthony Loubet and Sen. Daniel McCay): the first five sentences verbatim (99 words); the rest of the argument (its last sentence of the second paragraph, the 'What Amendment A Does' list, the closing paragraphs and the call to vote FOR) is cut to fit 120 words. Official argument against: the pamphlet prints under 'Argument Against' only the statement quoted, and likewise prints no rebuttal to the argument in favor"
+  source: "Utah Lieutenant Governor, 2026 Utah Voter Information Pamphlet"
+  url: "https://web.archive.org/web/20261003210649/https://vote.utah.gov/wp-content/uploads/2026/09/2026-Voter-Information-Pamphlet.pdf"
+  date: "2026-10-03"
+- what: "legislative vote (pamphlet's 'Legislative Votes' for H.J.R. 10, 2025 General Session, Proposal to Amend Utah Constitution - Publication Amendments): Senate 29 yes, 0 no, 0 not present; House 70 yes, 0 no, 5 not present. No party breakdown is printed; the Legislature's bill-status page loads its vote data by script and that data was not archived, so the pamphlet is the record used"
+  source: "Utah Lieutenant Governor, 2026 Utah Voter Information Pamphlet"
+  url: "https://web.archive.org/web/20261003210649/https://vote.utah.gov/wp-content/uploads/2026/09/2026-Voter-Information-Pamphlet.pdf"
+  date: "2026-10-03"
+- what: "legislative vote cross-check (HB481 and HJR10 'passed with unanimous support from both bodies'); sponsor's argument for dropping newspaper publication"
+  source: "Utah News Dispatch, Utah lawmakers move to set higher bar for ballot initiatives — but voters will have a say in 2026 (March 10, 2025)"
+  url: "https://web.archive.org/web/20261013092438/https://utahnewsdispatch.com/2025/03/10/utah-lawmakers-move-to-set-higher-bar-for-ballot-initiatives/"
+  date: "2026-10-13"
+- what: "supporters (signers of the official argument in favor, as printed in the pamphlet); opponents - none found: 'There is no known organized effort to oppose the amendment' (Utah News Dispatch, October 13, 2026), the Amendment B opposition committee 'has not taken a position on Amendment A' (Utah News Dispatch, September 28, 2026), and no governor's or state party statement was found in archived pre-election pages"
+  source: "Utah News Dispatch, What's up with amendments A & B? Lawmakers are asking voters to change the Utah Constitution (again) (Katie McKellar, October 13, 2026)"
+  url: "https://web.archive.org/web/20261015070425/https://utahnewsdispatch.com/2026/10/13/utah-ballot-amendments-a-b-ask-to-change-utah-constitution/"
+  date: "2026-10-15"
+- what: "opponents cross-check (Utahns Protecting Our Constitution has not taken a position on Amendment A)"
+  source: "Utah News Dispatch, Utah lawmakers want a higher bar for ballot initiatives that raise taxes. Will voters sign off? (Katie McKellar, September 28, 2026)"
+  url: "https://web.archive.org/web/20260929031740/https://utahnewsdispatch.com/2026/09/28/utah-amendment-b-ballot-question-higher-bar-for-ballot-initiatives/"
+  date: "2026-09-29"
+- what: "pass threshold (art. XXIII, sec. 1, as reprinted in the pamphlet's full text of Amendment A; the ratification clause is unchanged by the amendment), and the pamphlet's explanation: 'If more than half of Utah voters vote in favor of an amendment, the Utah Constitution is amended.' Effective date if adopted: January 1, 2027 (H.J.R. 10, sec. 3)"
+  source: "Utah Lieutenant Governor, 2026 Utah Voter Information Pamphlet"
+  url: "https://web.archive.org/web/20261003210649/https://vote.utah.gov/wp-content/uploads/2026/09/2026-Voter-Information-Pamphlet.pdf"
+  date: "2026-10-03"
+
+provenance:
+- what: current publication requirement, the proposed change, the implementing law, fiscal effects, effective date, and supporters' arguments (digital sources, cost of newspaper notices, adaptability)
+  source: "Utah Lieutenant Governor, 2026 Utah Voter Information Pamphlet"
+  url: "https://web.archive.org/web/20261003210649/https://vote.utah.gov/wp-content/uploads/2026/09/2026-Voter-Information-Pamphlet.pdf"
+  date: "2026-10-03"
+- what: unanimous legislative support, no organized opposition, and the earlier court rulings voiding two amendments partly over the newspaper publication requirement
+  source: "Utah News Dispatch, What's up with amendments A & B? (October 13, 2026)"
+  url: "https://web.archive.org/web/20261015070425/https://utahnewsdispatch.com/2026/10/13/utah-ballot-amendments-a-b-ask-to-change-utah-constitution/"
+  date: "2026-10-15"
+- what: sponsor's argument that newspaper notices cost money and reach few readers
+  source: "Utah News Dispatch, Utah lawmakers move to set higher bar for ballot initiatives (March 10, 2025)"
+  url: "https://web.archive.org/web/20261013092438/https://utahnewsdispatch.com/2025/03/10/utah-lawmakers-move-to-set-higher-bar-for-ballot-initiatives/"
+  date: "2026-10-13"
+- what: "con arguments: no official argument against, rebuttal or organized opposition was published, so the three counterpoints are drafted from the measure's own mechanics (method moved from the constitution to statute; online-only notice) and the court history reported above"
+  source: "Curator's note, based on the pamphlet and the news reports above"
+  url: "https://web.archive.org/web/20261015070425/https://utahnewsdispatch.com/2026/10/13/utah-ballot-amendments-a-b-ask-to-change-utah-constitution/"
+  date: "2026-10-15"

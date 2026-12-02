@@ -1,0 +1,223 @@
+measure_id: co_prop135
+title: "Colorado Proposition 135 — Ban on sex-characteristic surgery for minors"
+year: 2026
+state: CO
+designation: "Proposition 135"
+election_date: "2026-11-03"
+topic: LGBT
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (initiated statute)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(a); Blue Book: \"Passes with a majority vote\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would create a state law prohibiting
+  health care professionals and others from performing surgery on anyone under
+  18 to alter biological sex characteristics in response to the minor's
+  perception of sex or gender, and barring state or federal funds, Medicaid or
+  insurance from paying for such surgery. Male circumcision and treatment of
+  disorders of sex development or acquired abnormalities would be exempt.
+  Should the policy be enacted?
+briefing: >-
+  Colorado law currently protects access to surgery that alters minors'
+  biological sex characteristics, and medically necessary gender- and sex-based
+  surgeries may be covered by private insurance or public health programs. The
+  proposal would bar any health care professional or other person from
+  performing surgery on someone under 18 to alter biological sex
+  characteristics as a treatment in response to the minor's perception of sex
+  or gender. It lists no specific procedures; the ban turns on the reason for
+  the surgery, so it covers gender-affirming surgeries and could limit other
+  surgeries if they are seen as responding to sex or gender perception. Male
+  circumcision, treatment of medically verifiable disorders of sex development
+  or acquired abnormalities, and non-surgical care such as counseling would
+  remain allowed. State or federal funds, Medicaid and private insurance could
+  not pay for the banned surgeries. One study of national insurance claims
+  found such surgery rare among teens, about two per 100,000 youths aged 15 to
+  17, and the state's three large pediatric surgical providers say they do not
+  perform it on transgender patients under 18. Legislative staff expect minimal
+  state and local costs and small savings. It would take effect the following
+  January 1. Supporters say minors are too young to make permanent,
+  irreversible medical decisions. Opponents say the ban is overly broad and
+  blocks care that families and doctors agree is needed.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed statute and its ballot title
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  Minors lack the maturity to make permanent, life-altering medical decisions,
+  so the most irreversible treatments should wait until a person is an adult who
+  can fully weigh the risks and benefits.
+- >-
+  More long-term evidence is needed on whether such surgery is necessary before
+  adulthood, and some young people may come to regret irreversible procedures,
+  so less invasive care should come first.
+- >-
+  The state already shields children from other permanent, potentially
+  life-altering choices, and other states have limited these treatments for
+  minors, including surgery.
+con_arguments:
+- >-
+  Because the ban turns on the purpose of a surgery rather than a list of
+  procedures, its narrow exceptions could limit needed or cosmetic surgeries for
+  any minor and make doctors and insurers wary.
+- >-
+  It would block medically recommended care even when parents, patients and
+  doctors all agree it is needed, overriding individualized treatment based on
+  established standards of care.
+- >-
+  Restricting this care could worsen anxiety, depression, isolation and suicide
+  risk among transgender youth, and such personal decisions belong to families
+  and doctors, not the ballot box.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only "Proposition 135 (STATUTORY)" and the ballot title below, which is the question
+  ballot_question: >-
+    Shall there be a change to the Colorado Revised Statutes modifying existing
+    law by prohibiting surgery on a minor for the purpose of altering the
+    minor’s biological sex characteristics, and, in connection therewith,
+    prohibiting any health-care professional or other person from knowingly
+    performing, prescribing, administering, or providing any surgery to a minor
+    for the purpose of altering the minor’s biological sex characteristics and
+    prohibiting the use of state or federal funds, Medicaid reimbursement, or
+    insurance coverage to pay for this type of surgery?
+  summary: >-
+    A “yes” vote on Proposition 135 prohibits surgeries on minors that would
+    alter their biological sex characteristics as a treatment in response to a
+    minor’s perception of sex or gender, and prohibits the use of government
+    funds or health insurance to pay for the surgeries. A “no” vote on
+    Proposition 135 maintains Colorado law, which protects access to surgery
+    altering minors’ biological sex characteristics and allows public and
+    private health insurance programs to pay for these surgeries. The measure
+    does not list specific surgical procedures that are prohibited; instead, the
+    prohibition is based on the reason that a surgery is performed on a minor.
+    The prohibition includes gender-affirming surgeries, which are a range of
+    procedures that may be provided to transgender individuals to make their
+    physical appearance match their gender identity. The measure may also limit
+    other surgeries for minors, including non-transgender minors, if the
+    treatment is interpreted as being in response to the minor’s sex or gender
+    perception. Proposition 135 allows male circumcision and treatments for
+    medically verifiable disorders of sex development or acquired physical or
+    chemical abnormalities. Non-surgical gender-related treatments, such as
+    social transition options and counseling, are also not restricted by the
+    measure. The three large pediatric surgical providers in Colorado—Children’s
+    Hospital Colorado, Rocky Mountain Children’s, and Denver Health—report that
+    they do not perform gender- or sex-based surgeries on transgender patients
+    under 18 years of age.
+  fiscal_note: >-
+    Proposition 135 will minimally increase workload and costs for the
+    Department of Regulatory Agencies, which regulates health care professionals
+    and insurers, to update rules and materials pertaining to gender- and
+    sex-based surgeries and to handle complaints if prohibited surgeries are
+    performed or paid for. Assuming health care professionals, insurance companies, and government agencies comply with
+    the measure, any impact on state and local spending is expected to be
+    minimal. Proposition 135 may also slightly decrease state spending on health
+    programs and employee health insurance from no longer paying for certain
+    surgeries for minors related to gender perception. Specifically, to the
+    extent the state Medicaid program covers these surgeries for minors,
+    spending will decrease. Similarly, if private insurance companies no longer
+    cover these surgeries, it may minimally contribute to lower health insurance
+    premiums for state and local governments. Overall, any savings are expected
+    to be minimal.
+  arguments_for:
+  - >-
+    Minors lack the maturity to make permanent, life-altering medical decisions.
+    Like many other age-restricted rights and activities, gender-affirming
+    surgeries should require a heightened level of maturity and the ability to
+    make fully informed decisions. Until an individual is a legal adult, less
+    invasive, non-surgical methods of providing gender-related care should be
+    used. This ensures that the most permanent interventions are reserved for
+    when a person is able to fully understand the risks and benefits of surgery
+    as an adult.
+  - >-
+    More long-term data is needed to determine whether gender-affirming surgery
+    is a necessary treatment option prior to adulthood. Some minors may regret
+    undergoing irreversible gender-affirming surgical procedures. Surgeries have
+    risks, and surgery on minors should only be contemplated if there are no
+    other viable treatment options. Other states have limited gender-related
+    treatment options available to minors, including surgical care.
+  arguments_against:
+  - >-
+    The measure creates an overly broad ban on gender- and sex-based surgeries
+    that interferes with needed care for both transgender and non-transgender
+    minors. In addition to banning gender-affirming surgeries, the narrow
+    exceptions under the measure could limit the ability of any youths to have
+    surgeries for a range of reasons, both medical and cosmetic. The measure’s
+    ban is based on a minor’s purpose in seeking treatment, which could lead to
+    uncertainty for patients, physicians, and insurers. Insurers may use this
+    ban to limit their coverage for a wide variety of treatments, and medical
+    professionals may reduce the care they are willing to provide for fear of
+    legal repercussions.
+  - >-
+    The measure delays medically recommended care, even when parents, patients,
+    and medical providers all agree the care is necessary. Medical care
+    decisions for minors should be individualized based on a patient’s unique
+    needs and well-established standards of care. Transgender youth already
+    face stigmatization, harassment, and discrimination, and restricting
+    gender-affirming surgical care may worsen mental health outcomes for minors,
+    including anxiety, depression, social isolation, eating disorders, and risk
+    for self-harm and suicide. Important medical decisions should be left to
+    patients, families, and health care providers, not legislated at the ballot
+    box.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Protect Kids Colorado – Issue Committee (registered issue committee in favor)"
+  - "Protect Our Children (registered issue committee in favor)"
+  opponents:
+  - "Colorado Democratic Party"
+  - "The People’s No (registered issue committee opposed)"
+  - "Families not Politics (registered issue committee opposed)"
+  - "No on 134 and 135 (registered issue committee opposed)"
+  - "Protect Trans Kids (registered issue committee opposed)"
+  - "Vote Common Sense (registered issue committee opposed)"
+  - "People for a Fair Colorado (registered issue committee opposed)"
+  - "Make Good Change (registered issue committee opposed)"
+  - "Watchdog for the People (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title; Colorado prints no separate title), from the Quick Ballot Reference Guide and Title and Text of Proposition 135
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), full accessible booklet"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: "summary (\"What Your Vote Means\" plus sentences from \"What medical treatments are prohibited by Proposition 135?\" and the last sentence of \"How often are these procedures performed on minors in the United States?\"; headings, the first sentence and the examples sentence of the treatments section, the coverage section and the national study statistics trimmed for length), official arguments for and against (numbering dropped, text complete), and fiscal note (\"Fiscal Impact of Proposition 135\"; section heading omitted; the second sentence, on state and local agencies that employ health care professionals updating their policies, and the third, \"Legal costs may also increase for the state and local governments to respond to any allegations of noncompliance.\", trimmed for length)"
+  source: "Blue Book, Proposition 135: Prohibit Surgery on Minors in Response to Perception of Sex or Gender, pp. 59-61"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: fiscal note cross-check and effective date (Legislative Council Staff fiscal impact statement for Proposition 135, dated 2026-09-10; takes effect January 1, 2027)
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: "ballot question cross-check, pass threshold (\"Passes with a majority vote.\"), and supporters and opponents (registered issue committees in favor and opposed; the designated representatives are listed as individuals with no organization)"
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: "opponent (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists \"Proposition 135: Prohibit Certain Surgeries on Minors\" under \"opposes\")"
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: "Colorado Republican Party - no published position on Proposition 135 found (its 2026 state assembly resolutions address school sports and parental rights but not this initiative; the Colorado Compact and homepage captures list no ballot measures)"
+  source: "Colorado Republican Party website, Resolutions page"
+  url: "https://web.archive.org/web/20260517212752/https://colorado.gop/resolutions/"
+  date: "2026-05-17"
+- what: "governor - no published position on Proposition 135 found; the governor's website has no pre-election archive captures for August-November 2026, and no other official statement was found"
+  source: "Colorado Republican Party website (colorado.gop), homepage capture checked for a later ballot-measure guide (none posted)"
+  url: "https://web.archive.org/web/20261015103355/https://colorado.gop/?guid=1d5d0c90-cfb8-48eb-b7b2-b24ee79bfc13"
+  date: "2026-10-15"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis and arguments; the third pro point also draws on the measure's legislative declaration in the Blue Book's text of the measure)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Proposition 135: Prohibit Surgery on Minors in Response to Perception of Sex or Gender"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: cost estimates and effective date
+  source: "Legislative Council Staff fiscal impact statement, Proposition 135, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"

@@ -1,0 +1,183 @@
+measure_id: mo_a7
+title: "Missouri Amendment 7 — Show-Me Prosperity Fund to replace state taxes"
+year: 2026
+state: MO
+designation: "Amendment 7"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (constitutional amendment proposed by the General Assembly)"
+  share: 50
+  source: "Mo. Const. art. XII, sec. 2(b): \"If a majority of the votes cast thereon is in favor of any amendment, the same shall take effect at the end of thirty days after the election.\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Missouri is considering a policy that would amend the state constitution to
+  create a permanent public endowment fund, filled by legislative
+  appropriations and donations and invested in stock index funds, whose
+  earnings would be used to eliminate all state-imposed taxes once they are
+  large enough to replace them, with no withdrawals allowed before then. Should
+  the policy be enacted?
+briefing: >-
+  Missouri pays for state government largely through taxes, including
+  individual and corporate income taxes and the state sales and use tax, and
+  has no permanent endowment fund. The proposal would add to the constitution a
+  permanent public endowment in the state treasury, made up of money the
+  legislature chooses to appropriate plus gifts, grants and bequests. The state
+  treasurer would invest it in exchange-traded funds tracking the S&P 500
+  stock index. Nothing could be spent from the fund until the treasurer
+  reports, and the legislature confirms, that a year's net investment earnings
+  could replace all state-imposed taxes; earnings would then be used only to
+  eliminate the income, sales and use, corporate and other state taxes, with
+  yearly withdrawals capped at 3 percent of the fund's average value over the
+  prior five years. The principal could never be spent, pledged or borrowed
+  against. Once taxes were eliminated they could not be reimposed, unless the
+  fund became insolvent or fell short, in which case the legislature could
+  raise taxes again. The state auditor would audit the fund at least every
+  three years. State and local agencies estimate no costs or savings, since
+  the proposal itself sets aside no money. It would take effect 30 days after
+  the election. Supporters say it offers a long-term path to smaller government
+  and, eventually, no state taxes. Opponents say it concentrates financial
+  power in state politicians without clear voter oversight or guardrails.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its official ballot title and the secretary of state's fair ballot language
+- The state auditor's fiscal note on the resolution
+- The legislative research summary of the resolution
+- The state political parties' published ballot guides
+pro_arguments:
+- >-
+  Dedicating investment returns to tax relief instead of new spending offers a
+  long-term path to smaller government and, eventually, a state with no income
+  or sales tax.
+- >-
+  Locking away the principal and capping yearly withdrawals at 3 percent of the
+  fund's average value keeps any future legislature from raiding or draining
+  it.
+- >-
+  Permanent funds elsewhere, such as Alaska's, let states go without broad
+  taxes, and building such a fund for future generations is worthwhile even if
+  it takes decades.
+con_arguments:
+- >-
+  It creates a permanent public fund managed by the state without clear tools
+  for voter oversight or guardrails, concentrating financial power in the hands
+  of state politicians.
+- >-
+  Money placed in the fund could not be spent on schools, roads or other needs
+  until its earnings could replace every state tax, which could take
+  generations.
+- >-
+  The promise of a tax-free state is not guaranteed: if the fund falls short,
+  lawmakers keep full power to raise taxes again, and its value would rise and
+  fall with the stock market.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Missouri prints "Constitutional Amendment No. 7", the proposing General Assembly and resolution, then the official ballot title: the question below followed by the fiscal note summary
+  ballot_question: >-
+    Shall the Missouri Constitution be amended to establish a permanent public
+    endowment fund to support state government instead of taxing Missouri
+    residents, prohibit the General Assembly from appropriating or diverting the
+    fund, and eliminate state-imposed taxes once the fund generates sufficient
+    revenue to replace them?
+  summary: >-
+    A “yes” vote will amend the Missouri Constitution to establish the “Show-Me
+    Prosperity Fund,” a permanent public endowment fund to support state
+    government with the goal of eliminating state-imposed taxes without
+    impairing the real value of the fund’s principal; prohibit the General
+    Assembly from appropriating or diverting monies from the fund until
+    notification is given by the State Treasurer that the net investment
+    earnings of the fund are sufficient to eliminate state-imposed taxes; cap
+    the total amount of moneys that may be appropriated from the fund in a
+    fiscal year to three percent of the average market value of the fund over
+    the preceding five fiscal years; and prohibit the General Assembly from
+    enacting the eliminated state-imposed taxes, provided, however, that in the
+    event the fund is unable to meet its obligations due to insolvency, revenue
+    shortfall, or program failure, the General Assembly shall retain full
+    authority to appropriate funds from any lawful source and to enact
+    legislation establishing or increasing taxes or other revenues as necessary.
+    A “no” vote will not amend the Missouri Constitution to establish a
+    permanent public endowment fund to support state government with the goal of
+    eliminating state-imposed taxes. If passed, this measure will have no
+    immediate impact on taxes but could lead to the elimination of state-imposed
+    taxes if the net investment earnings of the fund become sufficient to
+    support that outcome.
+  fiscal_note: >-
+    State and local governmental entities estimate no costs or savings.
+  arguments_for: null      # Missouri publishes no official arguments
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 22
+    no: 7
+    by_party: null       # the journal's roll call lists senators by name only
+  - chamber: House
+    yes: 85
+    no: 56
+    by_party: null       # the journal's roll call lists members by name only
+  supporters:
+  - "Missouri Republican Party (November 2026 ballot guide: \"Yes on A, 3, 7 & 8\")"
+  opponents:
+  - "Missouri Democratic Party (2026 general election page: \"NO on Amendment 7\")"
+
+packet_provenance:
+- what: "ballot question (official ballot title question), fiscal note summary as printed after it, and summary (the secretary of state's fair ballot language, complete)"
+  source: "Missouri Secretary of State, 2026 Ballot Measures (Amendment 7, proposed by the 103rd General Assembly, Second Regular Session, SS SCS SJR 95)"
+  url: "https://web.archive.org/web/20260927153202/https://www.sos.mo.gov/elections/petitions/2026BallotMeasures"
+  date: "2026-09-27"
+- what: "fiscal note (the State Auditor's fiscal note summary, complete; the fiscal note itself, dated 2026-06-18, reports no fiscal impact from responding agencies, with the Department of Revenue deferring to the State Treasurer)"
+  source: "Missouri State Auditor's Office, Fiscal Note 26-SS SCS SJR 95"
+  url: "https://web.archive.org/web/20261029113418/https://auditor.mo.gov/FiscalNote/ViewFiscalNoteFile/1709"
+  date: "2026-10-29"
+- what: "legislative vote, Senate (third reading and passage of SS for SCS for SJR 95, March 23, 2026: yeas 22, nays 7, absent 4, absent with leave 1; names only, no party labels; no archive capture exists, so the journal is cited at its publication date)"
+  source: "Journal of the Senate, Second Regular Session, Thirty-Seventh Day, Monday, March 23, 2026, pp. 662-663"
+  url: "https://www.senate.mo.gov/26info/pdf-jrnl/DAY37.pdf"
+  date: "2026-03-23"
+- what: "legislative vote, House (SS SCS SJR 95 truly agreed to and finally passed, May 15, 2026: ayes 85, noes 56, present 1, absent with leave 16, vacancies 5; names only, no party labels)"
+  source: "Journal of the House, Second Regular Session, Seventy-First Day, Friday, May 15, 2026, pp. 2630-2631"
+  url: "https://web.archive.org/web/20260814173630/https://documents.house.mo.gov/BillTracking/bills261/jrnpdf/jrn071.pdf"
+  date: "2026-08-14"
+- what: "pass threshold (constitutional text as in force before the August 2026 primary; capture chosen to predate it)"
+  source: "Missouri Revisor of Statutes, Constitution of Missouri, art. XII, sec. 2(b)"
+  url: "https://web.archive.org/web/20260727035921/https://revisor.mo.gov/main/OneSection.aspx?section=XII++++2%28b%29"
+  date: "2026-07-27"
+- what: "supporter (Missouri Republican Party November Ballot Guide page, which links its ballot guide)"
+  source: "Missouri Republican Party, November 2026 Election Info"
+  url: "https://web.archive.org/web/20261003090715/https://missouri.gop/november-election-info/"
+  date: "2026-10-03"
+- what: "supporter (Missouri Republican Party ballot guide PDF: \"YES ON A, 3, 7 & 8 — NO ON 6\"; Amendment 7 page \"VOTE YES FOR A TAX-FREE MISSOURI\"; no archive capture exists, the server reports the file last modified 2026-10-02)"
+  source: "Missouri Republican Party, Ballot Guide: Know the Amendments & Propositions on Your Ballot"
+  url: "https://missouri.gop/wp-content/uploads/sites/26/2026/10/Ballot_Guide_Full-2.pdf"
+  date: "2026-10-02"
+- what: "opponent (Missouri Democratic Party, \"The Missouri Democratic Party unanimously endorsed the following position on each question appearing on this November's ballot\": \"NO on Amendment 7\")"
+  source: "Missouri Democratic Party, 2026 General Election page"
+  url: "https://web.archive.org/web/20261002071655/https://www.missouridemocrats.org/2026-general-election"
+  date: "2026-10-02"
+- what: "governor - no published position on Amendment 7 found (homepage capture of 2026-11-01 lists only unrelated releases; archived press-release addresses from August 2025 to November 2, 2026 include none on this measure)"
+  source: "Office of Missouri Governor Mike Kehoe, homepage"
+  url: "https://web.archive.org/web/20261101190949/https://governor.mo.gov/"
+  date: "2026-11-01"
+
+provenance:
+- what: framing and briefing (resolution text, legislative research summary and fiscal note)
+  source: "Missouri Senate, SS SCS SJR 95 truly agreed text and bill information page (Senate Research summary)"
+  url: "https://web.archive.org/web/20261029113416/https://www.senate.mo.gov/26info/pdf-bill/tat/SJR95.pdf"
+  date: "2026-10-29"
+- what: summary of the resolution by legislative research staff (bill information page)
+  source: "Missouri Senate, SJR 95 bill information page"
+  url: "https://web.archive.org/web/20261028004334/https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=370"
+  date: "2026-10-28"
+- what: "supporters' arguments (the state Republican party's ballot guide: tax relief instead of spending, the 3% cap, the Alaska model, a fund built for future generations)"
+  source: "Missouri Republican Party ballot guide PDF (file last modified 2026-10-02)"
+  url: "https://missouri.gop/wp-content/uploads/sites/26/2026/10/Ballot_Guide_Full-2.pdf"
+  date: "2026-10-02"
+- what: "opponents' arguments (the state Democratic party's stated reason, lack of voter oversight and guardrails; the second and third con points are drawn from the resolution's own terms, no withdrawals until earnings can replace all taxes, the insolvency clause and investment in a stock index, because only one published opposing rationale was found)"
+  source: "Missouri Democratic Party, 2026 General Election page"
+  url: "https://web.archive.org/web/20261002071655/https://www.missouridemocrats.org/2026-general-election"
+  date: "2026-10-02"

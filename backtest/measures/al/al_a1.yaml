@@ -1,0 +1,191 @@
+measure_id: al_a1
+title: "Alabama Statewide Amendment 1 — Lieutenant governor vacancy election and officers' pay"
+year: 2026
+state: AL
+designation: "Statewide Amendment 1"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of the qualified electors voting on the amendment"
+  share: 50
+  source: "Ala. Const. (2022) art. XVIII, secs. 284 and 285; Act 2026-341, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Alabama is considering a policy that would amend the state constitution to
+  require an election to fill a vacancy in the office of lieutenant governor
+  that arises more than 60 days before the next general election at which
+  state officers are elected, instead of leaving the office empty until the
+  next regular election for it. The same change would let the Legislature set
+  the pay of the lieutenant governor and the Legislature's officers by joint
+  resolution, and would require spending on legislators' travel to be
+  authorized by an officer elected by each chamber's members.
+  Should the policy be enacted?
+briefing: >-
+  Alabama's lieutenant governor presides over the state Senate and becomes
+  governor if that office falls vacant. The constitution calls for an election
+  only when both offices are vacant at once; if only the lieutenant governor's
+  office is empty, it stays vacant until the next regular election for it,
+  which can be nearly four years away, and the Senate's president pro tempore
+  presides in the meantime. The proposal would fill the office for the rest of
+  the term at the next general election at which any state officers are
+  elected, if the vacancy occurs more than 60 days before it; in practice, a
+  vacancy in the first two years of a term would be filled at the general
+  election held midway through it. It would also replace the rule that pays
+  the lieutenant governor and the officers of both chambers the state's
+  median household income with pay set by joint resolution, and require
+  legislators' travel spending to be authorized by an officer each chamber
+  elects; in the Senate that sign-off now belongs to the lieutenant governor.
+  The official explanation lists no costs or taxes, and the change would take
+  effect once ratified. Supporters say voters should not wait years to fill
+  the state's second-highest office, and that a vacancy leaves one senator
+  doing two jobs. Critics say the pay provision would give legislators control
+  over their leaders' pay, a power the constitution now deliberately withholds.
+briefing_sources:
+- The official plain-language ballot statement prepared by the state's nonpartisan ballot commission, with the ballot question
+- The legislative act proposing the amendment and the current constitutional provisions on succession and legislative pay and expenses
+- Nonpartisan news explainers presenting supporters' arguments and questions raised about the pay provision
+pro_arguments:
+- >-
+  A vacancy can leave the state's second-highest office empty for nearly four
+  years; holding an election at the next general election lets voters choose a
+  successor much sooner.
+- >-
+  When the office is vacant, the Senate's president pro tempore must preside
+  over the chamber while still carrying out other duties, which senators say
+  makes the Senate harder to run.
+- >-
+  The election would be held alongside an already scheduled general election,
+  so filling the office needs no separate election, and the official
+  explanation lists no costs or taxes.
+con_arguments:
+- >-
+  The pay provision would let the Legislature set the pay of its own leaders
+  and the lieutenant governor by resolution, undoing a rule that deliberately
+  took pay decisions out of lawmakers' hands.
+- >-
+  Public discussion has centered on filling a vacancy, so voters may not notice
+  that the same question also changes how legislative leaders' pay and travel
+  spending are handled.
+- >-
+  The sponsor himself described the vacancy fix as a stopgap and suggested a
+  different solution may follow, so voters would be writing a temporary patch
+  into the constitution.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Proposing an amendment to the Constitution of Alabama of 2022, to provide
+    for the election of a Lieutenant Governor if the Office of Lieutenant
+    Governor becomes vacant during the first two years of a term, to authorize
+    the Legislature to set the salary of the Lieutenant Governor and officers of
+    the Legislature, and to require any expenditure of legislative funds for
+    travel to be approved by a legislative officer. (Proposed by Act 2026-341)
+  summary: >-
+    Current law generally provides that if the office of Lieutenant Governor
+    becomes vacant during a term of office, the vacancy remains until the next
+    regular election for that office. The Alabama Constitution also sets the pay
+    of the Lieutenant Governor and certain legislative officers. If approved,
+    this amendment would require an election to fill the office of Lieutenant
+    Governor for the remainder of an unexpired term if the office becomes vacant
+    more than 60 days before the next general election in which state officers
+    are elected. The amendment would also authorize the Legislature to set the
+    pay of the Lieutenant Governor and officers of the Legislature by joint
+    resolution. In addition, the amendment would require expenditures of
+    legislative funds for travel by members of the Legislature to be approved by
+    an officer elected by the members of that legislative chamber. If the
+    majority of voters vote “yes” on Amendment 1, the Alabama Constitution will
+    be changed. If the majority of voters vote “no” on Amendment 1, the Alabama
+    Constitution will not be changed. There are no costs or taxes associated
+    with Amendment 1. The Constitutional authority for passage of Amendment 1 is
+    set forth in accordance with Sections 284 and 285 of the Constitution of
+    Alabama of 2022, and the election laws of the State of Alabama.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 29
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: ballot question as printed on the ballot face under the heading "STATEWIDE AMENDMENT 1" (Alabama prints no separate ballot title)
+  source: "Alabama Secretary of State, November 3, 2026 general election sample ballot, Autauga County"
+  url: "https://web.archive.org/web/20261016052400/https://www.sos.alabama.gov/sites/default/files/sample-ballots/2026/gen/Autauga-Sample.pdf"
+  date: "2026-10-16"
+- what: official summary - the Fair Ballot Commission's plain-language summary, part (4) of its ballot statement, given in full; the statement also confirms the ballot text, Act No. 2026-341 (Senate Bill 271, 2026 Regular Session) and that there is no implementing legislation
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 1 (Ala. Code sec. 17-6-81), posted by the Secretary of State"
+  url: "https://web.archive.org/web/20261101164725/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-1.pdf"
+  date: "2026-11-01"
+- what: official arguments - none; Alabama's official voter materials are the Fair Ballot Commission ballot statements, which carry no arguments for or against
+  source: "Alabama Secretary of State, Statewide Ballot Measures page (Fair Ballot Commission ballot statements)"
+  url: "https://web.archive.org/web/20261101164711/https://www.sos.alabama.gov/alabama-votes/voter/ballot-measures/statewide"
+  date: "2026-11-01"
+- what: fiscal note - none retrieved; none of the 255 archived Legislative Services Agency fiscal-note files for the 2026 Regular Session is for SB 271, and ALISON lists a bill's fiscal notes only through its interactive data service, which could not be used; the Fair Ballot Commission statement says there are no costs or taxes associated with the amendment
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 1"
+  url: "https://web.archive.org/web/20261101164725/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-1.pdf"
+  date: "2026-11-01"
+- what: legislative vote - Senate third reading, passed as amended on 19-Feb-26, Yeas 29, Nays 0, Abstains 0, as certified on the engrossed bill; the record gives no party breakdown
+  source: "Alabama Legislature (ALISON), SB 271 engrossed, 2026 Regular Session"
+  url: "https://web.archive.org/web/20260221005344/https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB271-eng.pdf"
+  date: "2026-02-21"
+- what: legislative vote - Senate roll call number for the 19-Feb-26 passage (Roll Call 485)
+  source: "Alabama Senate, Bill Status Report of Selected Day's Action, February 19, 2026"
+  url: "https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/S-Activity-14.pdf"
+  date: "2026-02-19"
+- what: legislative vote not recorded for the House - the House passed SB 271 as amended on 31-Mar-26 (Roll Call 1091) and the Senate concurred in the House amendment on 01-Apr-26, but those tallies appear only in ALISON's interactive roll-call viewer, which could not be used under the fetch-only rule; the House count is therefore left out rather than guessed
+  source: "Alabama House of Representatives, Bill Status Report of Selected Day's Action, March 31, 2026"
+  url: "https://alison.legislature.state.al.us/files/pdf/2026RS/EndOfDay/H-Activity-25.pdf"
+  date: "2026-03-31"
+- what: legislative vote context - a pre-election explainer reports the amendment passed unanimously in both chambers (no counts given)
+  source: "Alabama Reflector, Alabamians to vote on four statewide constitutional amendments in November (2026-08-05)"
+  url: "https://web.archive.org/web/20260806224905/https://alabamareflector.com/2026/08/05/alabamians-to-vote-on-four-statewide-constitutional-amendments-in-november/"
+  date: "2026-08-06"
+- what: pass threshold (art. XVIII, secs. 284 and 285; the act's sec. 3 repeats that it becomes valid when a majority of the qualified electors voting on it are in favor)
+  source: "Legislative Services Agency, Constitution of Alabama of 2022, statewide provisions"
+  url: "https://web.archive.org/web/20260907155728/https://alison.legislature.state.al.us/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf"
+  date: "2026-09-07"
+
+provenance:
+- what: framing and briefing (current succession rule in sec. 127; legislative pay at the median household income and travel-expense approval by the President of the Senate or the Speaker in sec. 49)
+  source: "Legislative Services Agency, Constitution of Alabama of 2022, statewide provisions"
+  url: "https://web.archive.org/web/20260907155728/https://alison.legislature.state.al.us/files/pdf/lsa/proposed-constitution/2022-constitution-statewide.pdf"
+  date: "2026-09-07"
+- what: framing and briefing (final text of the proposed amendment, Parts I and II, and its ballot description)
+  source: "Alabama Legislature (ALISON), SB 271 enrolled, 2026 Regular Session"
+  url: "https://web.archive.org/web/20260403210252/https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB271-enr.pdf"
+  date: "2026-04-03"
+- what: official plain-language explanation and cost statement
+  source: "Alabama Fair Ballot Commission, Ballot Statement for Statewide Amendment 1"
+  url: "https://web.archive.org/web/20261101164725/https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-1.pdf"
+  date: "2026-11-01"
+- what: past vacancy (office empty for about two years with the pro tem presiding), sponsor's rationale, no added spending, and his "Band-Aid approach" remark
+  source: "Alabama Reflector explainer, 2026-08-05"
+  url: "https://web.archive.org/web/20260806224905/https://alabamareflector.com/2026/08/05/alabamians-to-vote-on-four-statewide-constitutional-amendments-in-november/"
+  date: "2026-08-06"
+- what: vacancy could last four years; a senator's argument that the pro tem wearing two hats makes the Senate hard to run
+  source: "Alabama Daily News, Senate bill allows for replacement election of lieutenant governor early in a term (2026-02-16)"
+  url: "https://web.archive.org/web/20260217213327/https://aldailynews.com/senate-bill-allows-for-replacement-election-of-lieutenant-governor-early-in-a-term/"
+  date: "2026-02-17"
+- what: vacancy filled at the midway (presidential-year) general election; officers include the speaker and the presidents pro tempore
+  source: "Alabama Daily News, Fair Ballot Commission prepares four constitutional amendments (2026-08-05)"
+  url: "https://web.archive.org/web/20260807173334/https://aldailynews.com/fair-ballot-commission-prepares-four-constitutional-amendments-for-the-november-ballot/"
+  date: "2026-08-07"
+- what: current pay tied to median income, lawmakers unable to vote themselves raises
+  source: "AL.com, Alabama election guide 2026 (2026-10-04)"
+  url: "https://web.archive.org/web/20261004131240/https://www.al.com/news/2026/10/alabama-election-guide-2026-key-issues-races-and-ballot-amendments-to-watch.html"
+  date: "2026-10-04"
+- what: questions raised about the pay provision's fine print (who controls legislative leaders' pay)
+  source: "Alabama Political Reporter, Grocery tax reversal and Amendment 1's pay clause take center stage (2026-10-26)"
+  url: "https://web.archive.org/web/20261028100941/https://www.alreporter.com/2026/10/26/grocery-tax-reversal-and-amendment-1s-pay-clause-take-center-stage/"
+  date: "2026-10-28"

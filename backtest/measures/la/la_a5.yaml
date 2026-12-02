@@ -1,0 +1,199 @@
+measure_id: la_a5
+title: "Louisiana Amendment No. 5 — Letting state retirement systems apply surplus money to any pension debt"
+year: 2026
+state: LA
+designation: "Amendment No. 5"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  let each state retirement system apply the one-time surplus money it
+  receives from the state to any part of its unfunded pension debt, instead of
+  requiring it to pay its oldest debt first. Should the policy be enacted?
+briefing: >-
+  Louisiana's four state retirement systems pay pensions to retired state
+  employees, state troopers, teachers and school employees. Together they have
+  more than $13 billion less in assets than they need to pay future benefits,
+  a gap called the unfunded accrued liability. The constitution requires the
+  legislature to send at least 25% of any money the state's revenue
+  forecasting panel designates as nonrecurring, such as a surplus from a
+  closed budget year, to these systems to pay down that debt. Lawmakers decide
+  how to divide the money, and each system must apply what it receives to its
+  oldest debt first. The proposal would remove the oldest-first rule, so the
+  legislature, or a system itself if lawmakers set no plan, could choose which
+  debt to pay based on its financial effect, such as lower interest costs or
+  freeing money sooner for other uses. Benefits and the 25% requirement would
+  not change. If enacted, it would take effect twenty days after the
+  governor's proclamation. The legislative auditor's actuary found no
+  measurable effect on retirement costs or revenues, and the state may face
+  minor ballot costs. Supporters say the systems know their finances best and
+  should be free to pay the debt that saves taxpayers the most. Opponents say
+  the constitution's rules ensure decades-old debts get paid, and the systems
+  should keep retiring their oldest liabilities first.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The legislative auditor's actuarial note on the resolution, with the legislative fiscal office's state cost estimate
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  The retirement systems know their own finances best and should have the
+  flexibility to decide which pension debt is the smartest one to pay off
+  first.
+- >-
+  Some debt schedules cost more in interest or run longer, so targeting them
+  could save taxpayers more money than automatically paying the oldest debt.
+- >-
+  The change leaves benefits alone and keeps the requirement that a share of
+  every surplus go to pension debt; it changes only the order of payments.
+con_arguments:
+- >-
+  The constitution's protections for the retirement systems exist to make sure
+  pension debts get paid, and loosening them invites decisions driven by
+  short-term budget pressures.
+- >-
+  These debts have been on the books for decades, and paying the oldest first
+  deals with liabilities in the order they were created.
+- >-
+  A fixed rule is simple for the public to follow, while case-by-case choices
+  about which debt to pay would be harder for taxpayers to monitor.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to authorize a state retirement system to apply
+    any nonrecurring state monies it receives to any of its unfunded accrued
+    liability rather than requiring application to its oldest unfunded accrued
+    liability? (Amends Article VII, Section 10(D)(2)(b)(iii))
+  summary: >-
+    Abstract: Authorizes a state retirement system receiving nonrecurring state
+    monies to apply those monies to any of its outstanding unfunded accrued
+    liability (UAL) rather than its oldest UAL first
+
+    Present Constitution requires the legislature to appropriate no less than
+    twenty-five percent of any monies designated as nonrecurring in the Revenue
+    Estimating Conference’s official forecast to state retirement systems.
+
+    Proposed Constitutional Amendment retains present constitution.
+
+    Present Constitution requires the receiving statewide retirement system to
+    apply nonrecurring monies to the oldest unfunded accrued liability first.
+
+    Proposed Constitutional Amendment removes the requirement that a statewide
+    retirement system apply nonrecurring monies received to its oldest unfunded
+    accrued liability first.
+  fiscal_note: >-
+    Proposed law does not propose to make any changes to benefits of any
+    retirement system. To the extent nonrecurring monies are allocated to a
+    retirement system and the legislature does not include instructions for how
+    those monies are to be applied to the UAL, each retirement system receiving
+    such monies will need to establish a policy to define such allocation. The
+    impact of such an occurrence is not actuarially measurable. ... Nonrecurring
+    monies are not anticipated revenue by the retirement systems; therefore the
+    proposed legislation is not expected to have any measurable effects on
+    retirement related fiscal costs and revenues during the five-year
+    measurement period ... The Secretary of State may incur minimal ballot
+    processing costs associated with this measure. ... There is no anticipated
+    direct material effect on governmental revenues as a result of this measure
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 87
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 34
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 5, Act 606 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 5: abstract, present constitution and proposed amendment, given in full; the proposition and act line are left out because they are in ballot_question)"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 606, House Bill No. 27, enrolled, Section 3; Section 2 sets the November 3, 2026 election; the act sets no special effective date)"
+  source: "Louisiana Legislature, Act No. 606 (HB 27), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193446/https://legis.la.gov/legis/ViewDocument.aspx?d=1480365"
+  date: "2026-11-01"
+- what: "fiscal note: HB 27 has no separate Legislative Fiscal Office fiscal note; as a retirement bill it carries an actuarial note (Office of Legislative Auditor, HB 27 enrolled, May 29, 2026, required by R.S. 24:521), whose state-government section was prepared by the Legislative Fiscal Office. Excerpted at sentence boundaries to fit 150 words, omissions marked '...': from section I, the sentence that nonrecurring monies are not in the systems' expected contributions is omitted; section II is given in full; from section IV, the sentences on the Secretary of State's budgeting for up to 10 amendments and the sentence that there is no other direct material effect on state expenditures are omitted. The two sentences without final periods are unpunctuated in the original"
+  source: "Louisiana Legislative Auditor, Actuarial Note on HB 27 (Enrolled), with section IV by the Legislative Fiscal Office"
+  url: "https://web.archive.org/web/20260815015024/https://legis.la.gov/legis/ViewDocument.aspx?d=1478551"
+  date: "2026-08-15"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: House final passage 04/20/2026, yeas 87, nays 0; Senate final passage 05/28/2026, 34 yeas and 0 nays; returned to the House without amendments. The records list members by name with no party breakdown"
+  source: "Louisiana Legislature, HB27 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261022224921/https://legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB27"
+  date: "2026-10-22"
+- what: "legislative vote record, House final passage (sequence 575, 4/20/2026): yeas 87, nays 0, absent 18"
+  source: "Louisiana House of Representatives, roll call on HB 27"
+  url: "https://web.archive.org/web/20260815003705/https://legis.la.gov/legis/ViewDocument.aspx?d=1463767"
+  date: "2026-08-15"
+- what: "legislative vote record, Senate final passage (sequence 1509, 5/28/2026): yeas 34, nays 0, absent 5"
+  source: "Louisiana Senate, roll call on HB 27"
+  url: "https://web.archive.org/web/20260812022500/https://legis.la.gov/legis/ViewDocument.aspx?d=1478132"
+  date: "2026-08-12"
+- what: "supporters and opponents - none found: the nonpartisan guide makes no recommendation, and the archived pre-election pages of the state Republican Party, the state Democratic Party and the governor (next three entries) showed no position"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents check - Republican Party of Louisiana home page (its news page, captured 2026-10-05, and vote.lagop.com, captured 2026-09-04, were also checked): no position on the amendments"
+  source: "Republican Party of Louisiana, lagop.com"
+  url: "https://web.archive.org/web/20261026053435/https://lagop.com/"
+  date: "2026-10-26"
+- what: "supporters and opponents check - Louisiana Democratic Party home page: the only October capture before the election is a bot-verification page and later captures are 404s, so no position could be read"
+  source: "Louisiana Democratic Party, louisianademocrats.org"
+  url: "https://web.archive.org/web/20261017150909/http://louisianademocrats.org/"
+  date: "2026-10-17"
+- what: "supporters and opponents check - Office of the Governor home page and news listing (newsroom listing captured 2026-10-08 also checked): no statement on the amendments"
+  source: "Office of the Governor of Louisiana, gov.louisiana.gov"
+  url: "https://web.archive.org/web/20261101193535/https://gov.louisiana.gov/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it, effective twenty days after the governor's proclamation unless the amendment provides otherwise)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: the four state retirement systems, the size of the unfunded liability, the surplus rule, the proposed change, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text (no special effective date)
+  source: "Louisiana Legislature, Act No. 606 (HB 27), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193446/https://legis.la.gov/legis/ViewDocument.aspx?d=1480365"
+  date: "2026-11-01"
+- what: fiscal effects (no measurable effect on retirement costs or revenues; minor ballot costs)
+  source: "Louisiana Legislative Auditor, Actuarial Note on HB 27 (Enrolled)"
+  url: "https://web.archive.org/web/20260815015024/https://legis.la.gov/legis/ViewDocument.aspx?d=1478551"
+  date: "2026-08-15"
+- what: effective date of amendments (twenty days after the governor's proclamation)
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"

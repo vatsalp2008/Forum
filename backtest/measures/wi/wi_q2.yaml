@@ -1,0 +1,180 @@
+measure_id: wi_q2
+title: "Wisconsin Question 2 — Places of worship during emergencies"
+year: 2026
+state: WI
+designation: "Question 2"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if the people shall approve and ratify such amendment or amendments by a majority of the electors voting thereon, such amendment or amendments shall become part of the constitution)"
+  share: 50
+  source: "Wis. Const. art. XII, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Wisconsin is considering a policy that would amend the religious liberty
+  section of the state constitution to bar the state and local governments from
+  ordering places of worship closed, or forbidding gatherings in them, in
+  response to a declared emergency at any level, including a public health
+  emergency. Should the policy be enacted?
+briefing: >-
+  Wisconsin's constitution, like the First Amendment to the federal
+  constitution, protects the right to worship according to conscience. Under
+  current law, officials may limit public gatherings, including religious ones,
+  during a declared state of emergency, so long as religious and secular
+  gatherings are treated equivalently. The amendment would add to the religious
+  liberty section that neither the state nor any political subdivision may order
+  the closure of, or forbid gatherings in, places of worship in response to a
+  state of emergency at the national, state or local level, including one
+  related to public health. Officials could then not forbid gatherings in places
+  of worship even when other kinds of public gatherings have been closed. No
+  fiscal estimate was published. The proposal grew out of the closures and
+  gathering limits imposed during the coronavirus pandemic, which included
+  closing churches. Supporters say worship is a fundamental, inalienable right
+  that people need most in a crisis, and that access to churches should be
+  treated as no less essential than access to grocery stores. Opponents say
+  governments must be able to limit gatherings during a public health emergency
+  to prevent the spread of disease, and that houses of worship adapted during
+  the pandemic without losing their right to worship.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot question and the legislative reference bureau's analysis
+- The official explanatory statement in the state's referendum notice
+- Legislative committee testimony from supporters of the resolution
+- A nonpartisan news explainer presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Freedom of worship is a fundamental, inalienable right that should never
+  depend on an official's emergency declaration or be subject to government
+  control.
+- >-
+  In a crisis people need their faith more than ever, and access to places of
+  worship is as essential as access to grocery stores and other places that stay
+  open.
+- >-
+  Pandemic closures showed that officials can shut congregations during an
+  emergency, and a clear constitutional rule would keep that from happening
+  again.
+con_arguments:
+- >-
+  Governments must be able to limit large gatherings during a public health
+  emergency to prevent the spread of disease and protect the most vulnerable.
+- >-
+  Current law already requires that religious gatherings be treated no worse
+  than secular ones, so the change would exempt them even when every other
+  gathering is closed.
+- >-
+  Houses of worship adapted during the pandemic without losing their rights, and
+  a permanent constitutional exemption would make future emergencies harder to
+  manage.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Freedom to gather in places of worship during an emergency."
+  ballot_question: >-
+    Shall section 18 of article I of the constitution, which deals with
+    religious liberty, be amended to prohibit the state or a political subdivision
+    of the state from ordering the closure of, or forbidding gatherings in, places
+    of worship in response to a state of emergency, including a public health
+    emergency?
+  summary: >-
+    Under current law, Article I, section 18 of the Wisconsin Constitution, like
+    the First Amendment of the U.S. Constitution, protects religious rights. In a
+    declared state of emergency, officials may limit public gatherings, including
+    religious gatherings, so long as religious and secular gatherings are treated
+    equivalently. The proposed amendment would add a new clause to the end of
+    Article I, section 18, prohibiting the state and local governments from
+    ordering the closure or forbidding gatherings “in places of worship” when
+    there is a state of emergency. That language would prevent officials from
+    forbidding gatherings in places of worship even when other types of public
+    gatherings have been closed. A “yes” vote on Question 2 would vote to amend
+    Wis. Const. art. I, § 18. The amendment would prohibit the state and local
+    governments from closing or prohibiting gatherings in places of worship
+    during a state of emergency. A “no” vote on Question 2 would vote not to amend
+    Wis. Const. art. I, § 18 of the Wisconsin Constitution.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Assembly
+    yes: 56
+    no: 43
+    by_party: "Republicans 54-0, Democrats 2-43"
+  - chamber: Senate
+    yes: 18
+    no: 15
+    by_party: null
+  supporters:
+  - "Wisconsin Family Action"
+  - "Pro-Life Wisconsin"
+  opponents:
+  - "League of Women Voters of Wisconsin"
+
+packet_provenance:
+- what: ballot title and ballot question (Question 2 as numbered on the statewide notice; the title opens the quoted question)
+  source: "Wisconsin Elections Commission, Type A Notice of Referendum Election, November 3, 2026"
+  url: "https://web.archive.org/web/20261027144404/https://elections.wi.gov/sites/default/files/documents/Type%20A%20Notice%20of%20Referendum_November%202026%20General%20Election.pdf"
+  date: "2026-10-27"
+- what: summary (the explanatory statement regarding Question 2, in full)
+  source: "Wisconsin Elections Commission, Notice of Referendum Election (Type C notice), November 3, 2026, Explanatory Statements as to the Questions"
+  url: "https://web.archive.org/web/20261028222318/https://elections.wi.gov/sites/default/files/documents/Type%20C%20Notice%20for%20Ref%20for%20November%202026%20General%20Election_Final.pdf"
+  date: "2026-10-28"
+- what: ballot question cross-check (2025 Assembly Joint Resolution 10 as enrolled, which labels it Question 1; the statewide notice numbers it Question 2)
+  source: "Wisconsin Legislature, 2025 Assembly Joint Resolution 10, enrolled (Enrolled Joint Resolution 10)"
+  url: "https://web.archive.org/web/20260714230547/https://docs.legis.wisconsin.gov/2025/related/enrolled/ajr10"
+  date: "2026-07-14"
+- what: legislative history (second consideration; Assembly adopted 56-43 on January 13, 2026; Senate concurred 18-15 on January 21, 2026). First consideration was 2023 Senate Joint Resolution 54 (2023 Enrolled Joint Resolution 11). The history lists no fiscal estimate
+  source: "Wisconsin Legislature, 2025 Assembly Joint Resolution 10 history"
+  url: "https://web.archive.org/web/20261102001256/https://docs.legis.wisconsin.gov/2025/proposals/ajr10"
+  date: "2026-11-02"
+- what: legislative vote, Assembly adoption, 56-43; the roll call lists each member's party, tallied as Republicans 54-0 and Democrats 2-43
+  source: "Wisconsin Legislature, 2025 Assembly Vote 136"
+  url: "https://web.archive.org/web/20260731080151/https://docs.legis.wisconsin.gov/2025/related/votes/assembly/av0136"
+  date: "2026-07-31"
+- what: legislative vote, Senate concurrence, 18-15, January 21, 2026; the roll call lists names only, with no party
+  source: "Wisconsin Legislature, 2025 Senate Vote 137"
+  url: "https://web.archive.org/web/20260219155702/https://docs.legis.wisconsin.gov/2025/related/votes/senate/sv0137"
+  date: "2026-02-19"
+- what: fiscal note and official arguments - none; Wisconsin's referendum notices print only the questions, the resolution texts and the explanatory statements, and the resolution history lists no fiscal estimate
+  source: "Wisconsin Elections Commission, Notice of Referendum Election (Type C notice), November 3, 2026"
+  url: "https://web.archive.org/web/20261028222318/https://elections.wi.gov/sites/default/files/documents/Type%20C%20Notice%20for%20Ref%20for%20November%202026%20General%20Election_Final.pdf"
+  date: "2026-10-28"
+- what: supporters (appearances for - Pro-Life Wisconsin, WI Family Action, two churches; registrations for - WI Family Action; appearances and registrations against - two individuals only; public hearing May 7, 2025); fetched live on 2026-12-01 because no archive copy exists (a fixed committee record showing only pre-election committee actions, the last on May 21, 2025)
+  source: "Wisconsin Assembly Committee on Judiciary, Record of Committee Proceedings, 2025 Assembly Joint Resolution 10"
+  url: "https://docs.legis.wisconsin.gov/2025/related/records/assembly/judiciary/1958991.pdf"
+  date: "2025-05-21"
+- what: supporters' testimony (Wisconsin Family Action and Pro-Life Wisconsin, in support); hearing materials fetched live on 2026-12-01 because no archive copy exists (fixed testimony from the May 7, 2025 hearing only)
+  source: "Wisconsin Legislative Council, hearing testimony and materials for 2025 Assembly Joint Resolution 10, May 7, 2025"
+  url: "https://docs.legis.wisconsin.gov/misc/lc/hearing_testimony_and_materials/2025/ajr10/ajr0010_2025_05_07.pdf"
+  date: "2025-05-07"
+- what: opponent (League of Women Voters of Wisconsin; its executive director is quoted among the amendment's opponents, saying "conflating disease prevention with the right to worship is completely wrong-minded")
+  source: "Wisconsin Examiner, Three constitutional amendments on Wisconsin ballots this fall (September 28, 2026)"
+  url: "https://web.archive.org/web/20260928151852/https://wisconsinexaminer.com/2026/09/28/three-constitutional-amendments-on-wisconsin-ballots-this-fall/"
+  date: "2026-09-28"
+- what: pass threshold (art. XII, sec. 1)
+  source: "Wisconsin Legislature, Wisconsin Constitution (PDF)"
+  url: "https://web.archive.org/web/20261020085037/https://docs.legis.wisconsin.gov/constitution/wi.pdf"
+  date: "2026-10-20"
+
+provenance:
+- what: framing and briefing (current law on emergency limits, equal treatment of religious and secular gatherings, effect of the amendment)
+  source: "Wisconsin Elections Commission, Type C notice explanatory statement regarding Question 2; 2025 Assembly Joint Resolution 10 as enrolled"
+  url: "https://web.archive.org/web/20261028222318/https://elections.wi.gov/sites/default/files/documents/Type%20C%20Notice%20for%20Ref%20for%20November%202026%20General%20Election_Final.pdf"
+  date: "2026-10-28"
+- what: LRB analysis of the amendment
+  source: "Wisconsin Legislature, 2025 Assembly Joint Resolution 10 as introduced (fetched live; introduced February 24, 2025)"
+  url: "https://docs.legis.wisconsin.gov/2025/related/proposals/ajr10.pdf"
+  date: "2025-02-24"
+- what: supporters' arguments (inalienable right not subject to emergency declarations; worship as essential as grocery stores)
+  source: "Wisconsin Legislative Council, hearing testimony for 2025 Assembly Joint Resolution 10 (Wisconsin Family Action, Pro-Life Wisconsin), fetched live"
+  url: "https://docs.legis.wisconsin.gov/misc/lc/hearing_testimony_and_materials/2025/ajr10/ajr0010_2025_05_07.pdf"
+  date: "2025-05-07"
+- what: origin in pandemic closures of churches; supporters' and opponents' arguments (public health response, worship not compromised, permanence of constitutional changes)
+  source: "Wisconsin Examiner explainer, 2026-09-28"
+  url: "https://web.archive.org/web/20260928151852/https://wisconsinexaminer.com/2026/09/28/three-constitutional-amendments-on-wisconsin-ballots-this-fall/"
+  date: "2026-09-28"

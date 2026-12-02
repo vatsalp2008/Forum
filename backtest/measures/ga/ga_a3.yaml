@@ -1,0 +1,150 @@
+measure_id: ga_a3
+title: "Georgia Amendment 3 — Georgia Next Generation 9-1-1 Fund"
+year: 2026
+state: GA
+designation: "Amendment 3"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (ratified by a majority of the electors voting thereon)"
+  share: 50
+  source: "Ga. Const. art. X, sec. I, para. II"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Georgia is considering a policy that would amend the state constitution to
+  let the legislature create a dedicated, non-lapsing state fund for 911
+  emergency systems and deposit revenue from specified sources into it, to be
+  used only to expand, maintain and operate 911 systems statewide, including
+  the move to internet-based next-generation 911. Should the policy be
+  enacted?
+briefing: >-
+  Georgia's constitution generally bars the legislature from dedicating the
+  proceeds of a particular tax or fee to a specific purpose and requires state
+  revenue to go into the general fund, with listed exceptions. 911 centers
+  are run locally, and Georgians pay a $1.50 monthly fee on cell phone bills
+  meant to fund local 911 systems. The state
+  is moving to next-generation 911, an internet-based system that can locate
+  callers more precisely and accept texts, photos and video; a county
+  association official said only 17 of the state's 159 counties were
+  compliant. The proposal would let the legislature create the Georgia Next
+  Generation 9-1-1 Fund by general law and dedicate revenue from specified
+  sources to it. The money could be used only for 911 systems, any other
+  appropriation from the fund would be void, and balances would not lapse at
+  the end of the year. The amendment itself would move no money; a separate
+  law would be needed, which the sponsor said would turn the local 911 fee
+  into a state fee and set how funds are shared with local governments. No
+  official fiscal estimate was published. Supporters say a dedicated fund
+  would bring the same level of 911 service to every county and keep 911
+  money from being diverted. Opponents worry the money could pay for police
+  surveillance technology such as license plate reader cameras.
+briefing_sources:
+- The legislative resolution placing the amendment on the ballot, with its ballot question
+- The official summary of the amendment and the state constitution's provisions on appropriations and the general fund
+- A nonpartisan news explainer presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  A dedicated fund would let the state finish moving to next-generation 911,
+  so callers in the smallest county get the same service as those in the
+  largest.
+- >-
+  Money placed in the fund could not be diverted to other purposes and would
+  roll over from year to year instead of lapsing.
+- >-
+  Modern 911 can locate cell phone callers precisely and accept texts, photos
+  and video, helping dispatchers send the right help faster.
+con_arguments:
+- >-
+  Broad wording could let the money buy police surveillance technology, such
+  as automated license plate reader cameras, rather than core 911 service.
+- >-
+  The amendment names no revenue source and puts no money in the fund,
+  leaving lawmakers to decide later how much of the existing fees to
+  redirect.
+- >-
+  Turning the local 911 fee into a state fee would give the legislature,
+  not the counties and cities that run 911 centers, control over the money.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "Authorizes creation of Georgia Next Generation 9-1-1 Fund for 9-1-1 systems expansion, maintenance, and operation."
+  ballot_question: >-
+    Shall the Constitution of Georgia be amended so as to authorize the General
+    Assembly to dedicate certain existing revenues, including revenues
+    reallocated by law, to a nonlapsing fund to be used exclusively for the
+    expansion, maintenance, and operation of emergency 9-1-1 systems in this
+    state?
+  summary: >-
+    This proposal authorizes the General Assembly to provide by general law for
+    the creation of the Georgia Next Generation 9-1-1 Fund. It amends Article
+    III, Section IX, Paragraph VI of the Georgia Constitution, relating to
+    appropriations to be for specific sums, by adding a new subparagraph (s). A
+    copy of this entire proposed constitutional amendment is on file in the
+    office of the judge of the probate court and is available for public
+    inspection.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Georgia 911 Directors Association"
+  opponents:
+  - "Galvanize Georgia"
+
+packet_provenance:
+- what: ballot title (the short caption adopted by the Constitutional Amendments Publication Board), ballot question, and official summary prepared by the Attorney General, Secretary of State and Legislative Counsel (House Resolution No. 1243, Ga. L. 2026, p. 1109)
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments, General Election, November 3, 2026 (booklet)"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: ballot question and amendment text cross-check (House Resolution No. 1243 as printed in the booklet, Sections 1 and 2)
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments booklet, text of HR 1243"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: "legislative vote: recorded as null. The Georgia Constitution requires a two-thirds roll-call vote in each house, and the composite status reports show HR 1243 adopted by the House on 3/4/2026 and by the Senate on 3/19/2026, but they give no vote counts, and no pre-election capture of the roll calls (vote pages, journals or daily status reports for those days) was available. A pre-election news explainer reports the resolution passed both chambers with unanimous support"
+  source: "Georgia House of Representatives, 2026 Composite Status (HR 1243 line)"
+  url: "https://web.archive.org/web/20261005140536/https://www.legis.ga.gov/api/document/docs/default-source/house-calendars/20252026/hcomposite8e0ed763e5394e828987c524d59e9ec6.pdf"
+  date: "2026-10-05"
+- what: "legislative action cross-check (Senate composite status, session final, May 14, 2026: HR 1243 read, reported and adopted 3/19 in the Senate after House adoption 3/4)"
+  source: "Georgia State Senate, 2026 Composite Status"
+  url: "https://web.archive.org/web/20260814182617/https://www.legis.ga.gov/api/document/docs/default-source/senate-calendars/20252026/scomposite788080b4702048e088a9bb803b278911.pdf?sfvrsn=b3a0c845_84"
+  date: "2026-08-14"
+- what: fiscal note - none published; the OPB and Department of Audits fiscal-note list for the 2026 session has no note for HR 1243 or any 911 legislation
+  source: "Governor's Office of Planning and Budget, Fiscal Notes, 2025-2026 Regular Session"
+  url: "https://web.archive.org/web/20260813003332/https://opb.georgia.gov/budget-information/fiscal-notes/2025-2026-regular-session"
+  date: "2026-08-13"
+- what: official arguments - none; Georgia's official booklet prints only the amendment texts and summaries
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments booklet"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: "supporter (Georgia 911 Directors Association: its president, Forsyth County emergency management director Thomas Cisco, quoted in support, saying a designated fund would let unused money roll over and prevent its diversion and would bring 'the same level of service in any county'); opponent (Galvanize Georgia, a grassroots organization that 'voiced opposition to the measure' over possible use of the funds for license plate reader cameras); the article also reports the resolution 'passed through both chambers of the Legislature early this year with unanimous support'. No pre-election position of the state parties or the governor was found"
+  source: "Georgia Recorder, Ballot amendment would pave the way for dedicated funding to upgrade Georgia's 911 system (October 21, 2026)"
+  url: "https://web.archive.org/web/20261022043006/https://georgiarecorder.com/2026/10/21/ballot-amendment-would-pave-the-way-for-dedicated-funding-to-upgrade-georgias-911-system/"
+  date: "2026-10-22"
+- what: pass threshold and two-thirds roll-call requirement for proposals (art. X, sec. I, para. II); appropriations and general fund rules the amendment overrides (art. III, sec. IX, para. VI(a); art. VII, sec. III, para. II)
+  source: "Georgia Secretary of State, Constitution of the State of Georgia"
+  url: "https://web.archive.org/web/20260831145433/https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf"
+  date: "2026-08-31"
+
+provenance:
+- what: framing and briefing (amendment text, ballot question and official summary)
+  source: "Georgia Secretary of State, Proposed Constitutional Amendments booklet; HR 1243 as printed"
+  url: "https://web.archive.org/web/20261028221412/https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf"
+  date: "2026-10-28"
+- what: current constitutional limits on dedicating revenue (art. III, sec. IX, para. VI(a); art. VII, sec. III, para. II)
+  source: "Georgia Secretary of State, Constitution of the State of Georgia"
+  url: "https://web.archive.org/web/20260831145433/https://sos.ga.gov/sites/default/files/2022-02/state_constitution.pdf"
+  date: "2026-08-31"
+- what: 911 fee, county compliance figures, next-generation 911 description, enabling legislation plans, and supporters' and opponents' arguments
+  source: "Georgia Recorder explainer, 2026-10-21"
+  url: "https://web.archive.org/web/20261022043006/https://georgiarecorder.com/2026/10/21/ballot-amendment-would-pave-the-way-for-dedicated-funding-to-upgrade-georgias-911-system/"
+  date: "2026-10-22"
+- what: summary of the measure and of opponents' concerns
+  source: "Georgia Recorder, Voter Guide: 2026 General Election, Amendment 3"
+  url: "https://web.archive.org/web/20261030191708/https://georgiarecorder.com/voter-guides/ballot-measures/2026-ballot-measure-no-3/"
+  date: "2026-10-30"

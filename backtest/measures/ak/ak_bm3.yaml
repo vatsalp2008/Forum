@@ -1,0 +1,142 @@
+measure_id: ak_bm3
+title: "Alaska Ballot Measure No. 3 (25USCV) — Only U.S. citizens may vote"
+year: 2026
+state: AK
+designation: "Ballot Measure No. 3 (25USCV)"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if a majority of the votes cast on the proposition favor its adoption, the initiated measure is enacted)"
+  share: 50
+  source: "Alaska Const. art. XI, sec. 6"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Alaska is considering a policy that would amend state law to say that only a person who is a
+  U.S. citizen, is at least 18, has lived in the state and house district for 30 days before the
+  election, and is registered to vote in Alaska may vote in any election in the state. Should the
+  policy be enacted?
+briefing: >-
+  Alaska law lists four qualifications for voting: a person must be a U.S. citizen, be at least 18
+  years old, have lived in Alaska and the house district for at least 30 days before the election,
+  and be registered to vote in Alaska and not elsewhere. The statute says who may vote but does not
+  say that only people who meet all four requirements may vote. The proposal would reword it to say
+  that only a person who meets all four qualifications may vote at any election. According to the
+  official nonpartisan summary, it would not change the requirements or qualifications to vote. Its
+  sponsors say it would make clear that noncitizens, even if lawfully present, may not register or
+  vote in state or local elections, as some cities in other states have begun to allow in local
+  races. State agencies estimate costs of about $114,000, for petition review, public hearings and
+  translations. As an initiated law, it would take effect 90 days after the election is certified.
+  Supporters say it closes a gap in the law, gives clear guidance to election officials and voters,
+  and protects confidence that only legal votes count. Critics of such measures say only citizens
+  can already vote in state elections, so the change is largely symbolic, and that it could cast
+  suspicion on eligible voters or limit local choices.
+briefing_sources:
+- The official ballot language and the legislative agency's neutral summary in the state's official election pamphlet
+- The official statement of costs and the full text of the proposed law
+- The statement in support printed in the pamphlet (no statement in opposition was submitted)
+pro_arguments:
+- >-
+  Current law says citizens may vote but never says only citizens may vote; the change closes that
+  gap and makes Alaska law unmistakably clear.
+- >-
+  As some cities elsewhere let noncitizens vote in local elections, it ensures voting at every level
+  in Alaska stays a right reserved for citizens.
+- >-
+  A simple, clear rule helps election officials and agencies keep voter lists accurate and reduces
+  honest mistakes, strengthening confidence in elections.
+con_arguments:
+- >-
+  Only citizens can already vote in state elections, so the change adds nothing new and spends
+  public time and money on a problem that does not exist.
+- >-
+  It would take away Alaska communities' ability to decide for themselves who may vote in purely
+  local elections.
+- >-
+  Treating a rare problem as a threat can sow doubt about elections and make naturalized citizens
+  feel their eligibility is under suspicion.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "An Act Addressing Voter Qualification"
+  ballot_question: >-
+    Alaska law requires that someone must be a United States citizen and meet other requirements to
+    vote. This act would specify that only those who are United States citizens and meet the other
+    requirements may vote. This act would not change the requirements to vote. Should this
+    initiative become law?
+  summary: >-
+    Alaska statute has four requirements a person must meet before they can vote. First, the person
+    must be a citizen of the United States. Second, the person must be at least 18 years of age or
+    older. Third, the person must be a resident of Alaska and the applicable state house district for
+    30 days before the election. And fourth, the person must have registered to vote in Alaska and
+    cannot be registered to vote in another jurisdiction. This Act would reword that statute so that
+    it says only a person who meets all four requirements may vote. This Act would not change the
+    requirements or qualifications to vote.
+  fiscal_note: >-
+    Agency Cost Summary: Office of the Lieutenant Governor: $15,000; Office of the Lieutenant
+    Governor – Division of Elections: $99,050; TOTAL: $114,050. As required by AS 15.45.090(a)(3),
+    the Office of the Lieutenant Governor and the Division of Elections have prepared the following
+    statement of costs to implement the proposed ballot initiative. The minimum cost to the Division
+    of Elections associated with certification of the initiative application and review of the
+    initiative petition, excluding legal costs to the state and the costs to the state of any
+    challenge to the validity of the petition, is estimated to be $99,050.
+  arguments_for:
+  - >-
+    By Sponsors John Coghill, Mike Chenault, and Josh Revak What is Ballot Measure 25USCV? Ballot
+    Measure 25USCV is a citizens’ initiative that would add clarity to Alaska law by stating that only
+    United States citizens may be qualified voters in Alaska elections. Current law says citizens may
+    vote, but it does not specifically state that only citizens may vote. This measure closes that gap
+    and makes Alaska law unmistakably clear. It does not change who is a U.S. citizen or affect
+    federal immigration law. It clarifies Alaska election law so it reflects what most voters already
+    understand: when Alaskans cast ballots for local, state, or federal offices, they are
+    participating in a uniquely American act of self-government reserved for citizens.
+  arguments_against:
+  - "After posting to the Alaska Online Public Notice System and solicitations, the Division of Elections did not receive a response for the Statement in Opposition for this ballot measure."
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "John Coghill Jr., former state Senator (initiative sponsor)"
+  - "Charles M. Chenault, former Speaker of the House (initiative sponsor)"
+  - "Joshua C. Revak, former Alaska State Senator (initiative sponsor)"
+  opponents: []
+
+packet_provenance:
+- what: "ballot title and ballot question (Ballot Language, as printed, with its closing question; the section heading prints the measure as 'Ballot Measure No. 3 - USCV'), p. 100; the Region I edition was used, and each of the five regional editions carries the statewide ballot measures"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "official summary: the Legislative Affairs Agency Summary, complete, p. 100"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "fiscal note: the Statement of Costs, pp. 100-101, trimmed: the Agency Cost Summary table (rendered as label: amount pairs), the opening paragraph, and the Division of Elections' minimum-cost sentence; omitted the Lieutenant Governor's public-hearing paragraph ($15,000 travel), the Division's itemized hours, printing and translation costs, and the category table"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "official arguments: Statement in Support (p. 103), opening 120 words including its byline, ending at a sentence boundary; Statement in Opposition (p. 104): none was submitted, and arguments_against carries the Division's printed notice verbatim"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "supporters: the sponsors who signed the Statement in Support (John Coghill Jr., Former Senator; Charles M. Chenault, Former Speaker of the House; Joshua C. Revak, Former Alaska State Senator), p. 103; opponents: none found (no statement in opposition was submitted). The pamphlet's political party pages (pp. 143-145) take no position on ballot measures, and no other pre-election position of the state parties or the governor was found in archived official or party pages; legislative_vote is null because this is a citizen initiative"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "pass threshold (art. XI, sec. 6: if a majority of the votes cast on the proposition favor its adoption, the initiated measure is enacted; an initiated law becomes effective ninety days after certification)"
+  source: "Constitution of the State of Alaska, article XI (Office of the Lieutenant Governor)"
+  url: "https://web.archive.org/web/20240102230308/https://ltgov.alaska.gov/information/alaskas-constitution/"
+  date: "2024-01-02"
+
+provenance:
+- what: "framing and briefing: ballot language, Legislative Affairs Agency Summary, Statement of Costs, full text of the proposed law, and the statement in support (pp. 100-104); with no statement in opposition submitted, the opposing points summarize common objections to such measures (redundancy with existing law, local control, and effects on public trust)"
+  source: "State of Alaska, Division of Elections, Official Election Pamphlet, General Election, November 3, 2026, Region I (English PDF, last modified October 21, 2026)"
+  url: "https://web.archive.org/web/20261029220810/https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf"
+  date: "2026-10-29"
+- what: "effective date of initiated laws (ninety days after certification)"
+  source: "Constitution of the State of Alaska, article XI, sec. 6 (Office of the Lieutenant Governor)"
+  url: "https://web.archive.org/web/20240102230308/https://ltgov.alaska.gov/information/alaskas-constitution/"
+  date: "2024-01-02"

@@ -1,0 +1,179 @@
+measure_id: la_a8
+title: "Louisiana Amendment No. 8 — Barring expropriation of property by foreign adversaries"
+year: 2026
+state: LA
+designation: "Amendment No. 8"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  prohibit any private entity that is a foreign adversary, or an agent of a
+  foreign adversary as defined by state law, from taking or damaging private
+  property through expropriation. Should the policy be enacted?
+briefing: >-
+  Louisiana's constitution allows private property to be taken through
+  expropriation only for a public and necessary purpose and with just
+  compensation to the owner, and owners can contest a taking in court. State
+  law lets certain private companies expropriate property for projects such as
+  railroads, pipelines, power lines and water plants. State law already bars
+  entities connected to a foreign adversary from expropriating property within
+  50 miles of a military base and from buying or leasing land in the state.
+  The proposal would add a constitutional ban: no private entity that is a
+  foreign adversary or an agent of one, as defined by law, could take or
+  damage property. A companion state law ties the definition to a federal list
+  of foreign adversaries, now including China, Cuba, Iran, North Korea, Russia
+  and Venezuela's Maduro regime, and counts as an agent anyone under the
+  power, direction, management or policies of a listed country or person. If
+  enacted, it would take effect twenty days after the governor's proclamation;
+  no fiscal note was issued on the proposal. Supporters say that although no
+  such taking has been documented, the ban is a needed guardrail against
+  foreign influence over Louisiana land. Opponents say the state would not
+  control the federal list, and the broad agent definition could sweep in
+  companies with minority foreign ownership or financing and block important
+  projects.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The state constitution's provisions on the right to property and on when amendments take effect
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Even without evidence that it has happened, a constitutional ban is a
+  sensible guardrail to keep companies tied to hostile governments from
+  seizing Louisiana land.
+- >-
+  Expropriation is a powerful tool, and it should never be available to
+  entities acting for countries whose conduct threatens national security.
+- >-
+  The state already bars these entities from buying land or expropriating near
+  military bases, so a statewide ban closes a remaining gap.
+con_arguments:
+- >-
+  Louisiana would not control the federal list of foreign adversaries, so a
+  future administration could add countries that state leaders do not
+  consider adversaries.
+- >-
+  The definition of an agent of a foreign adversary is so broad that it could
+  sweep in companies with only minority foreign ownership or outside
+  financing.
+- >-
+  With no evidence of such takings, the change targets a problem that has not
+  occurred while risking delays to important infrastructure projects.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to prohibit expropriation of property by a
+    foreign adversary or an agent of a foreign adversary? (Amends Article I,
+    Section 4(B)(4))
+  summary: >-
+    Abstract: Prohibits expropriation of property by a foreign adversary or an
+    agent of a foreign adversary
+
+    Present Constitution provides that property shall not be taken or damaged by
+    any private entity authorized by law to expropriate property, except when a
+    judicial determination finds that the expropriation is for a public and
+    necessary purpose, and just compensation is paid to the owner.
+
+    Proposed Constitutional Amendment retains the present constitution and adds
+    a prohibition that no private entity that is a foreign adversary or an agent
+    of a foreign adversary, as defined by law, shall take or damage property.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 100
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 36
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 8, Act 277 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 8: abstract, present constitution and proposed amendment, given in full; the proposition and act line are left out because they are in ballot_question)"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 277, House Bill No. 192, enrolled, Section 3; Section 2 sets the November 3, 2026 election; the act sets no special effective date)"
+  source: "Louisiana Legislature, Act No. 277 (HB 192), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193541/https://legis.la.gov/legis/ViewDocument.aspx?d=1476539"
+  date: "2026-11-01"
+- what: "fiscal note - none: the bill page's document lists show no Legislative Fiscal Office fiscal note for any version of HB 192, so fiscal_note is null"
+  source: "Louisiana Legislature, HB192 bill page (2026 Regular Session), documents and notes"
+  url: "https://web.archive.org/web/20261005180151/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB192&sbi=y"
+  date: "2026-10-05"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: House final passage 04/21/2026, yeas 100, nays 0; Senate final passage 05/21/2026, 36 yeas and 0 nays; returned to the House without amendments. The Senate roll call (#1134) has no archive capture before the election, so its count comes from the archived bill history; the records list members by name with no party breakdown"
+  source: "Louisiana Legislature, HB192 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261005180151/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB192&sbi=y"
+  date: "2026-10-05"
+- what: "legislative vote record, House final passage (sequence 636, 4/21/2026): yeas 100, nays 0, absent 5"
+  source: "Louisiana House of Representatives, roll call on HB 192"
+  url: "https://web.archive.org/web/20260811081259/https://legis.la.gov/Legis/ViewDocument.aspx?d=1464493"
+  date: "2026-08-11"
+- what: "supporters and opponents - none found: the nonpartisan guide makes no recommendation, and the archived pre-election pages of the state Republican Party, the state Democratic Party and the governor (next three entries) showed no position"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents check - Republican Party of Louisiana home page (its news page, captured 2026-10-05, and vote.lagop.com, captured 2026-09-04, were also checked): no position on the amendments"
+  source: "Republican Party of Louisiana, lagop.com"
+  url: "https://web.archive.org/web/20261026053435/https://lagop.com/"
+  date: "2026-10-26"
+- what: "supporters and opponents check - Louisiana Democratic Party home page: the only October capture before the election is a bot-verification page and later captures are 404s, so no position could be read"
+  source: "Louisiana Democratic Party, louisianademocrats.org"
+  url: "https://web.archive.org/web/20261017150909/http://louisianademocrats.org/"
+  date: "2026-10-17"
+- what: "supporters and opponents check - Office of the Governor home page and news listing (newsroom listing captured 2026-10-08 also checked): no statement on the amendments"
+  source: "Office of the Governor of Louisiana, gov.louisiana.gov"
+  url: "https://web.archive.org/web/20261101193535/https://gov.louisiana.gov/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it, effective twenty days after the governor's proclamation unless the amendment provides otherwise)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: current expropriation law, existing restrictions on foreign adversaries, the proposed ban, the companion law's definitions, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text (no special effective date)
+  source: "Louisiana Legislature, Act No. 277 (HB 192), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193541/https://legis.la.gov/legis/ViewDocument.aspx?d=1476539"
+  date: "2026-11-01"
+- what: no fiscal note issued
+  source: "Louisiana Legislature, HB192 bill page (2026 Regular Session)"
+  url: "https://web.archive.org/web/20261005180151/https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=HB192&sbi=y"
+  date: "2026-10-05"
+- what: effective date of amendments (twenty days after the governor's proclamation)
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"

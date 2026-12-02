@@ -1,0 +1,189 @@
+measure_id: ca_prop5
+title: "California Proposition 5 — Recall elections without a replacement contest"
+year: 2026
+state: CA
+designation: "Proposition 5"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (an amendment proposed by two-thirds of each house of the Legislature takes effect if approved by a majority of votes cast thereon)"
+  share: 50
+  source: "Cal. Const. art. XVIII, secs. 1 and 4"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would amend the state constitution so that a recall
+  election for a state officer asks voters only whether to remove the officer, not who should
+  replace them. A recalled governor would be succeeded by the lieutenant governor, other vacancies
+  would be filled by special election or appointment under existing law, and a recalled officer
+  could run in a later special election for the seat. Should the policy be enacted?
+briefing: >-
+  The state constitution lets voters remove state officials before their terms end through a
+  recall. Once enough signatures qualify a recall, the ballot asks two questions: whether to remove
+  the official and, if so, who should replace them, and the replacement candidate with the most
+  votes takes office. Offices left vacant for other reasons
+  are filled in different ways: legislative seats by special election, the governorship by the
+  lieutenant governor, and most other offices by the governor's appointment. The proposal would
+  drop the replacement question. A recalled official's office would become vacant and be filled
+  under the existing vacancy rules, and a recalled governor would be succeeded by the lieutenant
+  governor, who would serve until a new governor is chosen at a future statewide election or, if
+  the recall comes late in the term, for the rest of the term. A recalled official could run in a
+  later special election for the seat. The state's nonpartisan fiscal analyst says the net fiscal
+  effect is unknown, with possible costs or savings of millions of dollars per recall depending on
+  the office and timing. The change would take effect shortly after the vote is certified.
+  Supporters say it closes a loophole that lets a replacement take office with a small fraction of
+  the vote. Opponents say it takes away voters' right to choose a replacement and hands that choice
+  to politicians or a costly later election.
+briefing_sources:
+- The official voter guide's summary of the amendment and the nonpartisan fiscal analyst's analysis
+- The text of the proposed constitutional amendment
+- The official arguments for and against printed in the voter guide
+pro_arguments:
+- >-
+  A replacement can now take office with far less than half the vote; ending the second question
+  means no one gains a state office through a recall without majority support.
+- >-
+  Recalls would return to their original purpose of removing corrupt or abusive officials, not
+  serve as a shortcut for partisan operatives to overturn regular elections.
+- >-
+  Without a crowded replacement contest, recalls would cost less and invite less gamesmanship, and
+  most states with recalls already fill vacancies by succession or a separate election.
+con_arguments:
+- >-
+  Voters would lose the right to choose who replaces an official they remove, a power
+  Californians have exercised for more than a century.
+- >-
+  Politicians would often appoint the replacement, or the seat would sit empty until another
+  costly, taxpayer-funded special election months later.
+- >-
+  The official just removed for failure or corruption could run again in that later election,
+  weakening accountability for politicians who break promises or abuse their office.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "CHANGES RECALL ELECTION PROCESS FOR STATEWIDE OFFICERS. LEGISLATIVE CONSTITUTIONAL AMENDMENT."
+  ballot_question: >-
+    Under current law, voters elect replacement candidates at the same time as the recall election.
+    This measure instead fills recall vacancies by subsequent special election or appointment.
+    Fiscal Impact: Net fiscal effect unknown. In the event of a recall, savings or costs of millions
+    of dollars to administer the election depending on the office recalled. Supporters: None
+    submitted Opponents: None submitted
+  summary: >-
+    • Under current law, voters decide at the same election whether (1) to recall a state officer,
+    and (2) who will replace that officer if recalled. • Under this measure: • if the Governor is
+    recalled, the Lieutenant Governor becomes Governor for the remainder of the term or until a
+    successor is elected; • for all other recalled officers, the office will remain vacant until
+    filled by a subsequent special election or appointment as specified in existing law; and • a
+    recalled officer may be a candidate in a special election to fill the office.
+  fiscal_note: >-
+    • Net fiscal effect unknown. Possible state and local government savings or costs of millions of
+    dollars to administer recall elections. These costs or savings would be rare, and depend on the
+    office recalled and how often recalls occur.
+  arguments_for:
+  - >-
+    California’s recall process should protect our democracy by allowing for the removal of an
+    elected official who is corrupt or abusing their power. It should never be used as a tactic to
+    ‘redo’ an election as a political or partisan scheme. Proposition 5 will restore the recall to
+    its original purpose by making it fair, democratic, and accountable to the will of the majority.
+    Under current law, a statewide recall ballot asks voters two questions in sequence: (1) Should
+    the official be recalled? (2) If so, who should replace them? By being connected, these two
+    questions create a dangerous loophole. An elected official can be removed by a narrow majority.
+  - >-
+    Don’t be misled. Proposition 5 preserves your power to recall an official by majority vote while
+    closing the loophole that allows a replacement candidate to take office with a small fraction of
+    the vote. Under current law, voters decide whether to remove an official by majority vote, but
+    the replacement can win with far less than a majority. In 2021, a replacement candidate could
+    have become Governor with support from 28% of recall voters. That is not majority rule.
+    Opponents want you to believe Proposition 5 takes away your right to choose. It does not. The
+    real question is whether someone should become Governor with support from only a small fraction
+    of California voters.
+  arguments_against:
+  - >-
+    Proposition 5 will take away your voice and erode your ability to remove and replace failed or
+    corrupt politicians from office. California politicians already have too much power.
+    Proposition 5 gives them even more—and it does it by taking power away from you, the voters. For
+    over 100 years, California’s recall process has given us the ability to remove elected officials
+    who abuse their office, break promises or fail to do the job they were elected to do. And, when
+    that happens, the current process allows you—not politicians—to choose who replaces them.
+    Proposition 5 changes that system forever and takes power away from the people.
+  - >-
+    Disregard the mental gymnastics the other side is doing here to tie us in knots and try to make
+    sense of the truly nonsensical. They say Proposition 5 “protects democracy.” It does the
+    opposite—it erodes one of the fundamental elements of our recall process: to choose who replaces
+    the recalled politician. That’s not protecting democracy—that’s protecting political elites.
+    They call California’s system a “dangerous loophole.” It’s worked for 100 years, ousting
+    politicians who abuse their office and replacing them with whoever the voters decide will do
+    better. Proposition 5 would create a loophole, not close one. The other side is gaslighting
+    you. They think you won’t notice. Don’t be fooled. If it ain’t broke, don’t fix it.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 32
+    no: 8
+    by_party: null
+  - chamber: Assembly
+    yes: 59
+    no: 17
+    by_party: null
+  supporters:
+  - "California Democratic Party"
+  - "League of Women Voters of California"
+  - "California Common Cause"
+  - "Dan Schnur, former Chair, California Fair Political Practices Commission"
+  opponents:
+  - "California Republican Party"
+  - "Senate Minority Leader Brian W. Jones"
+  - "Assemblymember Joe Patterson"
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 7: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists, both 'None submitted'); the PDF text layer drops fi/ff ligatures on that page, restored as printed in 'fills', 'fiscal effect' and 'office'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official title and summary prepared by the Attorney General (summary; ligatures restored as printed in 'officer(s)', 'office', 'filled', 'specified', 'fill') and the summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 34"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "legislative vote: final votes cast by the Legislature on SCA 1 (Resolution Chapter 204, Statutes of 2024): Senate Ayes 32, Noes 8; Assembly Ayes 59, Noes 17, p. 34; the record gives totals only, with no party breakdown, so by_party is null"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 38-39), excerpted verbatim from the start: argument in favor: opening 110 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument against (listed under arguments_for): opening 114 words, cut at the sentence boundary before the limit; argument against: opening 105 words, cut at the sentence boundary before the limit; rebuttal to argument in favor (listed under arguments_against): opening 117 words, cut at the sentence boundary before the limit"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: signers of the official arguments and rebuttals (League of Women Voters of California, California Common Cause, Dan Schnur; Senate Minority Leader Brian W. Jones, Assemblymember Joe Patterson), pp. 38-39; the ballot label lists 'None submitted' on both sides"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "registered committees: 'No committees identified as of 10/22/2026' in support or in opposition"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: Proposition 5 - SCA 1 (Newman) Elections: recall of state officers"
+  url: "https://web.archive.org/web/20261029032200/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-5-sca-1-newman-elections-recall-state-officers-res-ch-204-2024"
+  date: "2026-10-29"
+- what: "supporter (California Democratic Party: Proposition 5, Support)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (dated August 2, 2026)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "supporter, cross-check (California Democratic Party: 5 YES)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "opponent (California Republican Party: Prop 5 – No)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "pass threshold (art. XVIII, sec. 1: the Legislature may propose an amendment by rollcall vote with two-thirds of the membership of each house concurring; sec. 4: takes effect if approved by a majority of votes cast thereon)"
+  source: "California Constitution, article XVIII (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20250826165324/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=XVIII"
+  date: "2025-08-26"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (recall background, vacancy rules, proposal, fiscal effects), text of the proposed amendment, and the official arguments and rebuttals (pp. 34-39, 118)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

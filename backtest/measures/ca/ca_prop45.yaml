@@ -1,0 +1,209 @@
+measure_id: ca_prop45
+title: "California Proposition 45 — Faster environmental review for essential projects"
+year: 2026
+state: CA
+designation: "Proposition 45"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (an initiative statute approved by a majority of votes cast thereon takes effect on the fifth day after the Secretary of State files the statement of the vote)"
+  share: 50
+  source: "Cal. Const. art. II, sec. 10(a)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would change the state's environmental review process
+  for projects it defines as essential, such as most housing, water, clean energy, health,
+  transportation, school and wildfire projects. It would set deadlines for agencies and courts,
+  let applicants offer a single project alternative for review, and limit what courts may consider
+  and order in lawsuits over approvals. Should the policy be enacted?
+briefing: >-
+  State law requires state and local agencies to consider how a proposed public or private project
+  could harm the environment before approving it. If impacts could be significant, the agency
+  prepares a detailed environmental impact report that analyzes them and considers alternatives
+  that could reduce them. After approval, people who think the agency did not follow the law can
+  sue, and a court can halt the whole project until the problem is fixed. The proposal would create an optional new process for projects it defines as
+  essential: housing, water systems, clean energy (not nuclear), health facilities, fire and police
+  stations, wildfire risk reduction, broadband, education facilities and transportation (not
+  high-speed rail). It would set binding deadlines for reviews, permits and lawsuits; judge impacts
+  under the rules in place when an application is filed; let the applicant develop a single
+  alternative; cap public comment periods; limit tribal consultation to federally recognized
+  tribes; and let courts halt only the deficient part of a project. The state's nonpartisan fiscal
+  analyst estimates initial state and local costs likely in the high tens of millions of dollars a
+  year, possibly over $100 million, partly covered by fees, with uncertain longer-term effects. It
+  would take effect shortly after the vote is certified. Supporters say cutting delays and lawsuits
+  would lower housing, energy and project costs.
+  Opponents say it guts environmental protections, curbs public input and lets polluting projects
+  advance with less scrutiny.
+briefing_sources:
+- The official voter guide's summary of the initiative and the nonpartisan fiscal analyst's analysis
+- The text of the proposed statute
+- The official arguments for and against printed in the voter guide
+pro_arguments:
+- >-
+  Endless delays, red tape and frivolous lawsuits drive up the cost of housing, electricity and
+  water; enforceable timelines would make essential projects faster and cheaper to build.
+- >-
+  Judging projects under the rules in place when an application is filed, and speeding legal
+  challenges, would make approvals predictable and curb cost overruns on public projects.
+- >-
+  Every project would still have to meet all environmental laws, and cities, counties and residents
+  would keep their power to approve or deny projects, comment and sue.
+con_arguments:
+- >-
+  It weakens the state's most important air and water protection law, letting large projects move
+  forward with far less scrutiny of their harms to air, water and health.
+- >-
+  It cuts back the public's chance to be heard and makes it harder for communities to challenge
+  projects built near homes, schools and drinking water supplies.
+- >-
+  Nothing in it requires lower rents or utility bills, while its corporate backers profit and
+  taxpayers may be left paying to clean up pollution.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "MODIFIES ENVIRONMENTAL REVIEW FOR CERTAIN PROJECTS. INITIATIVE STATUTE."
+  ballot_question: >-
+    Amends California Environmental Quality Act (CEQA) to expedite environmental review for certain
+    projects (including most housing, transportation, water, and health projects) by setting
+    deadlines to complete environmental review and resolve lawsuits challenging project approvals.
+    Fiscal Impact: Initial costs for state and local governments, likely in the high tens of
+    millions of dollars—potentially exceeding $100 million—annually, partly covered by fees.
+    Uncertain, potentially more significant positive or negative longer-term fiscal effects.
+    Supporters: California Children’s Hospital Association; California Water Association;
+    California Council for Affordable Housing Opponents: Coalition for Clean Air; CA Environmental
+    Voters; Physicians for Social Responsibility, LA; National Wildlife Federation
+  summary: >-
+    • Amends California Environmental Quality Act (CEQA) to expedite environmental review for
+    specified project categories (including most housing, transportation, water, health, wildfire
+    mitigation, educational facility, internet access, and clean energy projects). For these types
+    of projects, this measure: • Sets deadlines for public agencies to complete environmental review
+    and take required actions. • Allows expedited review of environmental impacts, limiting public
+    agencies’ current obligation to consider a range of feasible project alternatives to reduce
+    environmental impacts. • Establishes deadlines for filing and resolving lawsuits challenging
+    project approvals; limits evidence courts may consider and relief courts can order.
+  fiscal_note: >-
+    • Initial costs for state and local governments, likely in the high tens of millions of dollars
+    annually—potentially exceeding $100 million annually—to implement new project review and court
+    challenge procedures for eligible projects. Fees paid by project applicants and people filing
+    lawsuits would partly cover these costs. • In the longer term, uncertain, but potentially more
+    significant positive or negative fiscal effects for state and local governments. The overall
+    effect depends, in part, on how the new procedures change the number of eligible projects that
+    get built and whether those projects have different environmental impacts.
+  arguments_for:
+  - >-
+    LENGTHY DELAYS AND RED TAPE ARE BLOCKING ESSENTIAL PROJECTS & DRIVING UP OUR COST OF LIVING.
+    Families cannot afford to live in California because we are failing to deliver the basics.
+    California’s outdated system for approving essential housing, water, clean energy, roads,
+    schools, hospitals, and wildfire prevention projects is too slow, too bureaucratic, and too
+    costly—driving up the cost of living for everyone. Endless delays, red tape, and frivolous
+    lawsuits make life more expensive and block the projects Californians need—driving up costs for
+    housing, electricity, and water; wasting taxpayer dollars; worsening wildfire risk; increasing
+    traffic; overcrowding schools; and delaying hospital and infrastructure upgrades.
+  - >-
+    PROP. 45 IS THE CHANGE WE NEED TO BUILD A MORE AFFORDABLE CALIFORNIA. The status quo is failing
+    California. Families cannot afford to live here because we’re failing to deliver the basics.
+    Endless delays, lawsuits and red tape are driving up the cost of essentials—housing, water,
+    electricity, schools, roads, healthcare and wildfire protection. We have a choice: accept the
+    failing status quo—or fix it. PROP. 45 FIXES OUR BROKEN PROJECT APPROVAL SYSTEM by eliminating
+    unnecessary delays for essential projects—lowering our cost of living and improving our quality
+    of life. PROP. 45’s OPPONENTS ARE MISLEADING VOTERS TO PROTECT THE BROKEN STATUS QUO. The same
+    opponents fighting Prop. 45 have spent decades using these same scare tactics to block even
+    modest reforms.
+  arguments_against:
+  - >-
+    PROPOSITION 45 LIMITS ENVIRONMENTAL AND PUBLIC REVIEW OF PROJECTS BUILT IN YOUR COMMUNITY. VOTE
+    NO ON PROP. 45 TO PROTECT WATER, AIR QUALITY AND PUBLIC HEALTH. Proposition 45 limits both the
+    environmental review of major new development projects and the public’s right to be heard. Prop.
+    45 lets projects move forward with far less scrutiny of their harms to air, water and public
+    health. PROP. 45 WEAKENS CRITICAL PROTECTIONS FOR AIR AND WATER QUALITY BY GUTTING THE
+    CALIFORNIA ENVIRONMENTAL QUALITY ACT (CEQA). CEQA is California’s most important air and water
+    quality protection law. It requires public agencies to identify, publicly disclose, and consider
+    reducing harm to air, water, and wildlife before approving projects.
+  - >-
+    PROPOSITION 45 WON’T LOWER YOUR COSTS. It doesn’t require a single project to lower your rent,
+    your mortgage, or your utility bills. 45’s corporate funders profit while you bear the cost of
+    their pollution. PROP. 45 DOESN’T DELIVER AN AFFORDABLE CALIFORNIA. IT LIMITS ENVIRONMENTAL AND
+    PUBLIC REVIEW AND RISKS PUBLIC HEALTH. Prop. 45 could have been about building what California
+    needs. It isn’t. Funded by gas and electric utilities and corporate PACs, Prop. 45 cuts their
+    costs, not yours. Prop. 45 flips California law to protect their projects, harming public health
+    and our air and water. PROP. 45 PUTS YOUR HEALTH AT RISK AND STICKS YOU WITH THE BILL.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "California Republican Party"
+  - "California Children’s Hospital Association"
+  - "California Water Association"
+  - "California Council for Affordable Housing"
+  - "Family Business Association of California"
+  - "Ruben Grijalva, former California State Fire Marshal"
+  - "Yes on 45 - Building a More Affordable California, a Coalition of Water, Affordable Housing, Clean Energy, Small Business, Healthcare & Community Leaders"
+  - "California Building Industry Association Issues Committee Supporting Proposition 45"
+  - "Building Industry Association of Southern California Issues PAC - Yes on 45"
+  - "Building Resilient Infrastructure for a Decarbonized Green Economy Issues PAC (BRIDGE Issues) Yes on Prop 45, Funded by PG&E Corporation"
+  opponents:
+  - "California Democratic Party"
+  - "Coalition for Clean Air"
+  - "California Environmental Voters"
+  - "Physicians for Social Responsibility—Los Angeles"
+  - "National Wildlife Federation"
+  - "Clean Water Action"
+  - "American Nurses Association, California"
+  - "California Nurses for Environmental Health and Justice"
+  - "No on Prop 45, Sponsored by Labor, Health and Environmental Organizations"
+  - "No on Prop 45 - Protect California Communities"
+  - "Campaign for People Over Polluters, No on Prop. 45, Sponsored by Environmental & Healthcare Organizations"
+  - "No on Prop. 45, SMART Local 105 PAC"
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 11: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists as printed); the PDF text layer drops fi/ff ligatures on that page, restored as printed in 'significant', 'fiscal effects' and 'Affordable'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official title and summary prepared by the Attorney General (summary) and the summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 74; ligatures dropped by the text layer restored as printed in 'specified', 'wildfire', 'filing' (twice), 'significant', 'fiscal effects', 'effect' and 'different'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 78-79), excerpted verbatim from the start: argument in favor: opening 103 words, cut at the sentence boundary before the 120-word limit; rebuttal to argument against (listed under arguments_for): opening 120 words, ending at a sentence boundary; argument against: opening 113 words, cut at the sentence boundary before the limit; rebuttal to argument in favor (listed under arguments_against): opening 109 words, cut at the sentence boundary before the limit; headings kept as printed"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: signers of the official arguments and rebuttals (California Children’s Hospital Association, California Water Association, California Council on Affordable Housing [the ballot label spells it 'for'; the label spelling is used], Ruben Grijalva, Family Business Association of California; Coalition for Clean Air, Clean Water Action, California Environmental Voters, American Nurses Association, California Nurses for Environmental Health and Justice, Physicians for Social Responsibility—Los Angeles) and the ballot label lists (adds National Wildlife Federation), pp. 11 and 78-79"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "registered committees: four formed to support and four to oppose (listed); a multi-measure slate committee opposing Propositions 39, 43 and 45 not listed"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: Proposition 45 - Modifies Environmental Review for Certain Projects. Initiative Statute. (data through October 22, 2026)"
+  url: "https://web.archive.org/web/20261029091701/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-45-modifies-environmental-review-certain-projects-initiative-statute"
+  date: "2026-10-29"
+- what: "opponent (California Democratic Party: Proposition 45, Oppose)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (dated August 2, 2026)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "opponent, cross-check (California Democratic Party: 45 NO)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "supporter (California Republican Party: Prop 45 – Yes)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "Governor Gavin Newsom: reported as having taken no position yet on Proposition 45 (not listed)"
+  source: "CalMatters, \"Gavin Newsom backs measure to kill the billionaire tax and ban future wealth taxes\" (October 9, 2026, updated October 13, 2026)"
+  url: "https://web.archive.org/web/20261029032157/https://calmatters.org/politics/2026/10/newsom-tax-propositions-november-election/"
+  date: "2026-10-29"
+- what: "pass threshold (art. II, sec. 10(a): an initiative statute approved by a majority of votes cast thereon takes effect on the fifth day after the statement of the vote is filed)"
+  source: "California Constitution, article II (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20261003181217/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=II"
+  date: "2026-10-03"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (how the review process and lawsuits work, eligible project types in Figure 1, proposed changes, fiscal effects), text of the proposed statute, and the official arguments and rebuttals (pp. 74-79, 157)"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

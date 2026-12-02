@@ -1,0 +1,167 @@
+measure_id: vt_proposal3
+title: "Vermont Proposal 3 — Constitutional right to collectively bargain"
+year: 2026
+state: VT
+designation: "Proposal 3"
+election_date: "2026-11-03"
+topic: labor-wages
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority of the voters voting thereon)"
+  share: 50
+  source: "Vt. Const. ch. II, sec. 72"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Vermont is considering a policy that would amend the state constitution to
+  add a right for employees to organize or join a union and bargain
+  collectively over wages, hours and working conditions, and to bar any law
+  that interferes with that right or that prohibits contracts requiring union
+  membership as a condition of employment. Should the policy be enacted?
+briefing: >-
+  Vermont's constitution says nothing about labor rights. Federal labor law
+  protects organizing for many private-sector workers but leaves out some
+  groups, such as farmworkers, and state law also protects collective
+  bargaining. The proposal would add an article to the constitution's
+  declaration of rights stating that employees have a right to organize or
+  join a labor organization to bargain collectively with their employer,
+  through an exclusive representative of their choosing, over wages, hours and
+  working conditions and to protect their economic welfare and safety at work.
+  No law could interfere with, negate or diminish that right, or prohibit
+  agreements requiring union membership as a condition of employment, which
+  would rule out a so-called right-to-work law. Federal law would still limit
+  its reach; such membership requirements are already barred nationwide for
+  public employees. A constitutional law professor who advised lawmakers said
+  it would likely protect organizing by more workers than current statutes
+  cover. It has no direct cost; if ratified, it would become part of
+  the constitution as of the election. Supporters say bargaining rights deserve
+  lasting protection from future legislatures and from national efforts to
+  weaken unions. Opponents say it would take away workers' freedom to decide
+  whether to join or pay a union, put existing labor laws in doubt and deter
+  jobs and investment.
+briefing_sources:
+- The proposal of amendment as adopted by both houses of two successive legislatures, with its purpose statement and article text
+- The state constitution's amendment procedure and the state law on ratifying amendments
+- A nonpartisan news explainer presenting supporters' and opponents' views
+- A published commentary by a fiscal policy group opposing the amendment
+pro_arguments:
+- >-
+  Collective bargaining is a form of workplace democracy, and placing it in the
+  constitution protects it from being weakened by a future legislature.
+- >-
+  National campaigns to restrict unions and spread right-to-work rules make
+  durable state protection necessary for today's workers and their children.
+- >-
+  Strong unions help workers secure fair wages, safe conditions and economic
+  security, narrowing inequality and building wealth for working families.
+con_arguments:
+- >-
+  Workers should be free to decide whether to join or financially support a
+  union without risking their jobs, and this amendment would prevent that.
+- >-
+  The broad wording could bar lawmakers from ever limiting what unions demand
+  and put existing labor laws, such as limits on public-employee strikes, in
+  doubt.
+- >-
+  Ruling out right-to-work laws could cost the state jobs and investment and
+  raise long-term costs for taxpayers.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Article 23. [Right to collectively bargain] That employees have a right to
+    organize or join a labor organization for the purpose of collectively
+    bargaining with their employer through an exclusive representative of their
+    choosing for the purpose of negotiating wages, hours, and working
+    conditions and to protect their economic welfare and safety in the
+    workplace. Therefore, no law shall be adopted that interferes with,
+    negates, or diminishes the right of employees to collectively bargain with
+    respect to wages, hours, and other terms and conditions of employment and
+    workplace safety, or that prohibits the application or execution of an
+    agreement between an employer and a labor organization representing the
+    employer’s employees that requires membership in the labor organization as
+    a condition of employment.
+  summary: >-
+    This proposal would amend the Constitution of the State of Vermont to
+    provide that the citizens of the State have a right to collectively
+    bargain.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: "Senate (2025-2026 session)"
+    yes: 29
+    no: 0
+    by_party: null
+  - chamber: "House (2025-2026 session)"
+    yes: 125
+    no: 15
+    by_party: null
+  supporters:
+  - "Vermont AFL-CIO"
+  - "Yes on 3 campaign (Rep. Conor Casey)"
+  opponents:
+  - "Right for Vermont Foundation"
+  - "Fiscal Alliance Foundation"
+
+packet_provenance:
+- what: "ballot question: the text of the proposed Article 23 as adopted by both houses (the version as amended in the House and concurred in, which drops the 2023 Senate draft's clause on collecting dues). The printed ballot could not be verified: Vermont law leaves the ballot form to the Secretary of State (17 V.S.A. sec. 1844(b)), and the Secretary of State's 2026 amendment pages and voter guide were not archived before the election (captures return errors)"
+  source: "Vermont General Assembly, PR.3 (2025-2026 session), Proposal 3 as adopted by the Senate, official text"
+  url: "https://web.archive.org/web/20260311063417/https://legislature.vermont.gov/Documents/2026/Docs/BILLS/PR0003/PR0003%20As%20adopted%20by%20the%20Senate%20Official.pdf"
+  date: "2026-03-11"
+- what: "official summary: Sec. 1 (Purpose) of the proposal, verbatim. Used because the Secretary of State's published 'summary of proposed changes' (17 V.S.A. sec. 1844(a)) was not available in pre-election captures"
+  source: "Vermont General Assembly, PR.3, Proposal 3 as adopted by the Senate, official text"
+  url: "https://web.archive.org/web/20260311063417/https://legislature.vermont.gov/Documents/2026/Docs/BILLS/PR0003/PR0003%20As%20adopted%20by%20the%20Senate%20Official.pdf"
+  date: "2026-03-11"
+- what: "fiscal note - none; the bill page reports 'No fiscal documents found for PR.3 in the Regular Session 2025-2026'. Last recorded action: delivered to the Secretary of State on June 3, 2026 under ch. II, sec. 72"
+  source: "Vermont General Assembly, Bill Status PR.3 (2025-2026 session)"
+  url: "https://web.archive.org/web/20261029050441/https://legislature.vermont.gov/bill/status/2026/PR.3"
+  date: "2026-10-29"
+- what: "official arguments - none; Vermont publishes no official arguments for or against proposals of amendment"
+  source: "Vermont General Assembly, 17 V.S.A. chapter 32 (publication and ratification of amendments)"
+  url: "https://web.archive.org/web/20250401221634/https://legislature.vermont.gov/statutes/fullchapter/17/032"
+  date: "2025-04-01"
+- what: "legislative vote, Senate, 2025-2026 session (concurrence by the succeeding legislature), 3/20/2025: 'Shall the Senate concur in Proposal 3 to the Constitution, and request the concurrence of the House?' yes 29, no 0, absent 1 (SJ p. 309); the archived roll call page gives totals only, so no party breakdown"
+  source: "Vermont General Assembly, Roll Call PR.3, roll call 21 (2025-2026)"
+  url: "https://web.archive.org/web/20261002181605/https://legislature.vermont.gov/bill/roll-call/2026/21"
+  date: "2026-10-02"
+- what: "legislative vote, House, 2025-2026 session, 5/1/2025: 'Shall the House adopt the constitutional proposal in concurrence?' yes 125, no 15, absent 9 (HJ p. 1222); totals only, no party breakdown"
+  source: "Vermont General Assembly, Roll Call PR.3, roll call 55 (2025-2026)"
+  url: "https://web.archive.org/web/20261002011343/https://legislature.vermont.gov/bill/roll-call/2026/55"
+  date: "2026-10-02"
+- what: "legislative vote, first legislature (2023-2024 session): not recorded. The 2023-2024 bill page shows three roll calls and the last action '4/30/2024 - As adopted by Senate and House', but none of those roll call pages was archived and the detailed status is not in the captured page"
+  source: "Vermont General Assembly, Bill Status PR.3 (2023-2024 session)"
+  url: "https://web.archive.org/web/20260418075701/https://legislature.vermont.gov/bill/status/2024/PR.3"
+  date: "2026-04-18"
+- what: "supporters (Vermont AFL-CIO, whose president Larry Moquin has pushed for the amendment since 2022; the 'Yes on 3' campaign mounted by Rep. Conor Casey) and opponent (Right for Vermont Foundation, a free-market think tank whose head argued against it); also reports that no senator voted against it in 2025 and 15 House members did"
+  source: "VTDigger, Vermonters will vote on constitutional amendment enshrining labor protections in November (September 7, 2026)"
+  url: "https://web.archive.org/web/20260907153140/https://vtdigger.org/2026/09/07/vermonters-will-vote-on-constitutional-amendment-enshrining-labor-protections-in-november/"
+  date: "2026-09-07"
+- what: "opponent (Fiscal Alliance Foundation: commentary against Proposal 3 by its Vermont state director, Elizabeth Brown). No pre-election statement of position by the governor or the state parties was found"
+  source: "VTDigger commentary, Can Vermont afford Proposal 3? (October 1, 2026)"
+  url: "https://web.archive.org/web/20261001214826/http://vtdigger.org/2026/10/01/opinion-can-vermont-afford-proposal-3/"
+  date: "2026-10-01"
+- what: "pass threshold (ch. II, sec. 72: a proposed amendment submitted to the voters becomes part of the constitution if approved by a majority of the voters voting thereon)"
+  source: "Vermont General Assembly, Constitution of the State of Vermont"
+  url: "https://web.archive.org/web/20261030012558/https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/"
+  date: "2026-10-30"
+
+provenance:
+- what: framing and briefing (article text, purpose, effective date as of the general election when ratified)
+  source: "Vermont General Assembly, PR.3, Proposal 3 as adopted by the Senate, official text"
+  url: "https://web.archive.org/web/20260311063417/https://legislature.vermont.gov/Documents/2026/Docs/BILLS/PR0003/PR0003%20As%20adopted%20by%20the%20Senate%20Official.pdf"
+  date: "2026-03-11"
+- what: federal law's coverage and exclusions, the nationwide bar on membership requirements for public employees, right-to-work laws, a constitutional law professor's view, and supporters' and opponents' arguments
+  source: "VTDigger explainer, 2026-09-07"
+  url: "https://web.archive.org/web/20260907153140/https://vtdigger.org/2026/09/07/vermonters-will-vote-on-constitutional-amendment-enshrining-labor-protections-in-november/"
+  date: "2026-09-07"
+- what: opponents' arguments (existing state-law protection, limits on public-employee strikes, jobs, investment and taxes)
+  source: "VTDigger commentary by the Fiscal Alliance Foundation, 2026-10-01"
+  url: "https://web.archive.org/web/20261001214826/http://vtdigger.org/2026/10/01/opinion-can-vermont-afford-proposal-3/"
+  date: "2026-10-01"

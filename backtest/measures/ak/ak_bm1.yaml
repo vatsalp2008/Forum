@@ -1,0 +1,165 @@
+measure_id: ak_bm1
+title: "Alaska Ballot Measure No. 1 (23RCF2) — Campaign contribution limits"
+year: 2026
+state: AK
+designation: "Ballot Measure No. 1 (23RCF2)"
+election_date: "2026-08-18"
+topic: elections-voting
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "simple majority (if a majority of the votes cast on the proposition favor its adoption, the initiated measure is enacted)"
+  share: 50
+  source: "Alaska Const. art. XI, sec. 6"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Alaska is considering a policy that would restore limits on contributions to campaigns for state
+  and local office, letting an individual give a candidate up to $2,000 per election cycle and a
+  political party or other group up to $5,000 a year, with higher limits for groups and for joint
+  campaigns for governor and lieutenant governor, adjusted for inflation every ten years. Should
+  the policy be enacted?
+briefing: >-
+  Alaska law once capped how much individuals and groups could give to candidates, including $500 a
+  year from an individual to a candidate. A federal court struck down the limits on individual
+  contributions, and since then individuals may give unlimited amounts directly to candidates for
+  state and local office. The proposal would set new limits per election cycle rather than per
+  year: an individual could give a candidate $2,000 and a joint campaign for governor and
+  lieutenant governor $4,000, and groups other than political parties could give a candidate
+  $4,000 and a joint campaign $8,000. Individuals and groups could give up to $5,000 a year to a
+  political party or other group. The limits would not apply to contributions to groups that make
+  only independent expenditures, and the state campaign finance commission would adjust them for
+  inflation every ten years, with the first adjustment early in the next decade. Contributions made
+  before the law takes effect would not be covered. The official statement of costs totals about
+  $120,500, mostly the election division's petition review and translation costs, and the campaign
+  finance commission expects no added cost. As an initiated law, it would take effect 90 days after
+  the election is certified. Supporters say unlimited donations, often from outside the state, let
+  wealthy interests drown out ordinary Alaskans and invite corruption. Opponents say contributions
+  are protected political speech and that caps favor incumbents and lose value to inflation between
+  adjustments.
+briefing_sources:
+- The official ballot language and the legislative agency's neutral summary in the state's ballot measure pamphlet
+- The official statement of costs and the full text of the proposed law
+- The statements in support and in opposition printed in the pamphlet
+pro_arguments:
+- >-
+  Unlimited donations let wealthy and outside interests, often from the Lower 48, drown out the
+  voices of everyday Alaskans in state and local races.
+- >-
+  When one donor can give a candidate hundreds of thousands of dollars, it invites quid pro quo
+  corruption, or at least the appearance of it.
+- >-
+  Per-cycle limits put challengers on equal footing with incumbents who start raising money early,
+  and inflation adjustments keep the limits reasonable over time.
+con_arguments:
+- >-
+  Giving to a candidate is a form of political speech, and capping donations limits Alaskans'
+  ability to support the causes and candidates they believe in.
+- >-
+  Caps make it harder for new or outsider candidates to raise enough money to be heard, handing an
+  advantage to incumbents with name recognition.
+- >-
+  Limits adjusted only once a decade lose value to inflation every year, forcing candidates to
+  spend more time fundraising and less with voters.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "23RCF2 - An Act Limiting Contributions to Campaigns"
+  ballot_question: >-
+    This act would change the amount of money that people and groups can give to state and local
+    political campaigns. A court ruling in 2021 removed the limits on contributions by individuals.
+    With this act, individuals could give $2,000 to candidates and $5,000 to political parties.
+    Groups besides political parties could give $4,000 to candidates and $5,000 to other parties or
+    groups. Individuals could also give $4,000 to joint campaigns for governor and lieutenant
+    governor, and groups could give $8,000. These limits would increase with inflation every ten
+    years beginning in 2031. Should this initiative become law?
+  summary: >-
+    The bill sets limits on campaign donations. The bill applies to both state and local elections.
+    Under the bill, a person may give a candidate $2,000 each election cycle. A person may give a
+    joint campaign for the governor’s office $4,000 each cycle. A person may give a political party
+    or a group $5,000 a year. A group may give a candidate $4,000 each cycle. A group may give a joint
+    campaign for the governor’s office $8,000 each cycle. A group may give a group or an organization
+    $5,000 a year. An organization may give a candidate $4,000 each cycle. An organization may give
+    an organization or a group $5,000 a year. The bill provides for the limits to keep pace with
+    inflation. The bill makes clear that the limits do not apply to a donation made to a group that
+    only makes independent expenditures. The bill does not apply to a donation made before the bill
+    takes effect.
+  fiscal_note: >-
+    Multi Agency Cost Summary: Alaska Public Offices Commission: $0; Office of the Lieutenant
+    Governor: $15,000; Office of the Lieutenant Governor – Division of Elections: $105,503; TOTAL:
+    $120,503. As required by AS 15.45.090(a)(4), the Alaska Public Offices Commission (APOC) has
+    prepared the following statement of costs to implement the proposed ballot initiative. The
+    proposed initiative seeks to impose political campaign contribution limits and calls for
+    inflation-proofing the limits, by regulation, every 10 years. Although the initiative would
+    require filer education and outreach activities, APOC does not anticipate additional costs
+    associated with those activities. The minimum cost to the Division of Elections associated with
+    certification of the initiative application and review of the initiative petition, excluding
+    legal costs to the state and the costs to the state of any challenge to the validity of the
+    petition, is estimated to be $105,503.
+  arguments_for:
+  - >-
+    Summary Today, individuals from anywhere in the country can donate unlimited funds directly to
+    candidates in Alaska’s local and state elections. This means that the floodgates are open for
+    wealthy and special interests, particularly those from the Lower 48 who may not share Alaskan
+    values, to drown out the voices of everyday Alaskans. When a single donor can spend hundreds of
+    thousands, or even millions, of dollars on a single candidate, it creates a dangerous
+    environment. It not only grants undue influence to the ultra-wealthy, but also exposes our
+    elected officials to the risk and perception of quid pro quo corruption.
+  arguments_against:
+  - >-
+    Prop 1 wants you to think it is for “fairness,” but it actually limits your right to support the
+    causes you believe in. While the goal is to change how much money people can give to campaigns,
+    the actual results would hurt freedom of speech and ignore how the real world works. Protecting
+    Your Voice Campaign contributions are a form of political speech. To limit someone’s ability to
+    support a candidate is to limit their voice in the democratic process. In 2021, a court ruled
+    that individuals should not have these types of limits on their donations. This is because
+    giving money to a candidate is a way of expressing a political opinion.
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Citizens Against Money in Politics (statement in support signed by Bruce Botelho, Calvin Schrage and David Monson)"
+  opponents:
+  - "Liz Vazquez, former member of the Alaska House of Representatives"
+  - "David Wilson, former member of the Alaska State Senate"
+  - "Ben Carpenter, former member of the Alaska House of Representatives"
+  - "Edna DeVries, former state Senator"
+  - "Larry Baker, former state Representative"
+
+packet_provenance:
+- what: "ballot title (the measure's title line as printed on the sample ballot under 'Ballot Measure No. 1', p. 16) and ballot question (the ballot language with its closing question, as printed on the sample ballot and in the Ballot Language section, pp. 16-17)"
+  source: "State of Alaska, Division of Elections, Ballot Measure Pamphlet, Primary Election, August 18, 2026 (English PDF, created July 1, 2026)"
+  url: "https://web.archive.org/web/20260816020818/https://www.elections.alaska.gov/doc/bmp/2026/2026%20Alaska%20Primary%20BMP_ENG_web.pdf"
+  date: "2026-08-16"
+- what: "official summary: the Legislative Affairs Agency Summary, complete, p. 17"
+  source: "State of Alaska, Division of Elections, Ballot Measure Pamphlet, Primary Election, August 18, 2026 (English PDF, created July 1, 2026)"
+  url: "https://web.archive.org/web/20260816020818/https://www.elections.alaska.gov/doc/bmp/2026/2026%20Alaska%20Primary%20BMP_ENG_web.pdf"
+  date: "2026-08-16"
+- what: "fiscal note: the Statement of Costs, p. 18, trimmed to fit 150 words: the Multi Agency Cost Summary table (rendered as label: amount pairs), the Alaska Public Offices Commission estimate paragraph, and the Division of Elections' minimum-cost sentence; omitted the Lieutenant Governor's public-hearing paragraph ($15,000 travel), the Division's itemized hours and translation costs, and the category table. 'inflation-proofing' keeps the hyphen printed at a line break, which the text layer drops"
+  source: "State of Alaska, Division of Elections, Ballot Measure Pamphlet, Primary Election, August 18, 2026 (English PDF, created July 1, 2026)"
+  url: "https://web.archive.org/web/20260816020818/https://www.elections.alaska.gov/doc/bmp/2026/2026%20Alaska%20Primary%20BMP_ENG_web.pdf"
+  date: "2026-08-16"
+- what: "official arguments: Statement in Support (p. 22), opening 101 words including its 'Summary' heading, cut at the sentence boundary before the 120-word limit; Statement in Opposition (p. 23), opening 113 words, cut at the sentence boundary before the limit; headings kept as printed; the pamphlet prints no rebuttals"
+  source: "State of Alaska, Division of Elections, Ballot Measure Pamphlet, Primary Election, August 18, 2026 (English PDF, created July 1, 2026)"
+  url: "https://web.archive.org/web/20260816020818/https://www.elections.alaska.gov/doc/bmp/2026/2026%20Alaska%20Primary%20BMP_ENG_web.pdf"
+  date: "2026-08-16"
+- what: "supporters and opponents: signers of the Statement in Support (Bruce Botelho, Calvin Schrage, David Monson, Citizens Against Money in Politics) and of the Statement in Opposition (former legislators Liz Vazquez, David Wilson, Ben Carpenter; the statement says it is also supported by former state Senator Edna DeVries and former state Representative Larry Baker), pp. 22-23. No pre-election position of the state Democratic or Republican party or the governor was found in archived official or party pages; legislative_vote is null because this is a citizen initiative"
+  source: "State of Alaska, Division of Elections, Ballot Measure Pamphlet, Primary Election, August 18, 2026 (English PDF, created July 1, 2026)"
+  url: "https://web.archive.org/web/20260816020818/https://www.elections.alaska.gov/doc/bmp/2026/2026%20Alaska%20Primary%20BMP_ENG_web.pdf"
+  date: "2026-08-16"
+- what: "pass threshold (art. XI, sec. 6: if a majority of the votes cast on the proposition favor its adoption, the initiated measure is enacted; an initiated law becomes effective ninety days after certification)"
+  source: "Constitution of the State of Alaska, article XI (Office of the Lieutenant Governor)"
+  url: "https://web.archive.org/web/20240102230308/https://ltgov.alaska.gov/information/alaskas-constitution/"
+  date: "2024-01-02"
+
+provenance:
+- what: "framing and briefing: ballot language, Legislative Affairs Agency Summary, Statement of Costs, full text of the proposed law (including the struck prior limits), and the statements in support and opposition (pp. 16-23)"
+  source: "State of Alaska, Division of Elections, Ballot Measure Pamphlet, Primary Election, August 18, 2026 (English PDF, created July 1, 2026)"
+  url: "https://web.archive.org/web/20260816020818/https://www.elections.alaska.gov/doc/bmp/2026/2026%20Alaska%20Primary%20BMP_ENG_web.pdf"
+  date: "2026-08-16"
+- what: "effective date of initiated laws (ninety days after certification)"
+  source: "Constitution of the State of Alaska, article XI, sec. 6 (Office of the Lieutenant Governor)"
+  url: "https://web.archive.org/web/20240102230308/https://ltgov.alaska.gov/information/alaskas-constitution/"
+  date: "2024-01-02"

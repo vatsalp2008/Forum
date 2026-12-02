@@ -1,0 +1,302 @@
+measure_id: nm_ca4
+title: "New Mexico Constitutional Amendment 4 — Legislator salaries tied to median household income"
+year: 2026
+state: NM
+designation: "Constitutional Amendment 4"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast on the question); the three-fourths rule in the same section covers only amendments affecting the elective-franchise and certain education sections, which this amendment does not"
+  share: 50
+  source: "N.M. Const. art. XIX, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  New Mexico is considering a policy that would amend the state constitution to
+  let state legislators, who now receive only per diem and mileage, be paid an
+  annual salary set by law equal to the state's median household income, about
+  $68,000, rising or falling as that income changes, beginning with the
+  legislature that takes office about two years after the vote, and to remove
+  the ban on legislators receiving other perquisites or allowances. Should the
+  policy be enacted?
+briefing: >-
+  New Mexico is the only state that pays its legislators no salary. Its 112
+  part-time lawmakers receive the federal per diem for Santa Fe, about $247 a
+  day, for session days and interim committee meetings, plus mileage, and most
+  take part in a state pension plan; the constitution bars any other
+  compensation, perquisite or allowance. Regular sessions last 60 days in
+  odd-numbered years and 30 days in even-numbered years, and most legislators
+  hold outside jobs. The proposal would keep per diem and mileage and allow
+  compensation, set by law, equal to the state's annual median household income,
+  about $68,000, adjusted up or down as that income changes. It would also
+  remove the ban on other perquisites and allowances. Pay would begin with the
+  legislature that takes office about two years after the vote, and details
+  such as what counts as legislative service and which income measure applies
+  would be left to later laws. The legislature's fiscal analysts estimate the
+  salaries would cost the general fund about $7.6 million a year, before payroll
+  taxes and any benefits, and put the cost of printing and publishing the
+  amendment at $35,000 to $50,000. Supporters say a salary would let working
+  people, parents and younger residents afford to serve and give lawmakers time
+  to do the job well. Opponents say the pay would be generous next to many
+  part-time legislatures, would favor incumbents, and leaves benefits and
+  outside income unaddressed.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot title
+- The nonpartisan legislative staff summary, background and arguments for and against in the official voter guide
+- The legislature's fiscal impact report on the joint resolution, with the attorney general's comments
+pro_arguments:
+- >-
+  Because service is unpaid, the legislature draws heavily on retirees, the
+  wealthy and people with flexible jobs; a salary tied to median household income
+  would let working parents, young people and lower-income residents afford to
+  run.
+- >-
+  Lawmakers who must hold outside jobs have little time between sessions to study
+  issues, oversee state agencies and serve constituents; a salary would let them
+  treat legislative work as a priority.
+- >-
+  A salary would reduce legislators' reliance on outside income and support,
+  including from lobbyists and interest groups, and help a part-time legislature
+  act as a true coequal of the governor and the courts.
+con_arguments:
+- >-
+  Pay equal to the median household income would exceed what many other
+  part-time legislatures pay, yet the amendment requires no extra time in session
+  and places no limits on outside jobs or earnings.
+- >-
+  Incumbents would draw a salary while challengers often have to give up income
+  to campaign, adding to the advantages that sitting legislators already enjoy in
+  fundraising and visibility.
+- >-
+  The amendment leaves major questions to later laws, including what counts as
+  legislative service, which income measure applies and what benefits follow,
+  after lifting the ban on perquisites and allowances.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    PROPOSING TO AMEND ARTICLE 4, SECTION 10 OF THE CONSTITUTION OF NEW MEXICO TO
+    ALLOW LEGISLATIVE COMPENSATION THAT IS LIMITED TO THE MEDIAN HOUSEHOLD INCOME
+    FOR NEW MEXICO, TO REQUIRE LEGISLATIVE COMPENSATION TO BE REDUCED IF THE
+    MEDIAN HOUSEHOLD INCOME FOR NEW MEXICO FALLS, TO ALLOW LEGISLATIVE
+    COMPENSATION TO BE INCREASED ONLY IF THE MEDIAN HOUSEHOLD INCOME FOR NEW
+    MEXICO RISES AND TO PROVIDE FOR DELAYED IMPLEMENTATION.
+  summary: >-
+    Constitutional Amendment 4 proposes to amend Article 4, Section 10 of the
+    Constitution of New Mexico to entitle each member of the legislature to
+    compensation for the member's service in addition to the per diem and mileage
+    reimbursement to which the member is currently entitled. The proposed
+    amendment would go into effect when the members of the Fifty-Ninth
+    Legislature are sworn in and seated in 2029 and would allow the legislature to
+    enact a law that provides compensation for each legislator in an amount equal
+    to the annual median household income for New Mexico, which is approximately
+    $68,000 in 2026. Also, the proposed amendment would remove the prohibition on
+    legislators receiving other perquisites or allowances.
+  fiscal_note: >-
+    If approved by voters, based on 112 legislators and a median household income
+    of about $67.8 thousand, the cost to the general fund on an annual basis could
+    be approximately $7.6 million.
+
+    Under Section 1-16-4 NMSA 1978 and the New Mexico Constitution, the Secretary
+    of State (SOS) is required to print samples of the text of each constitutional
+    amendment in both Spanish and English in an amount equal to 10 percent of the
+    registered voters in the state. The number of constitutional amendments on the
+    ballot may impact the ballot page size or cause the ballot to be more than one
+    page, also increasing costs. The estimated cost per constitutional amendment
+    is $35 thousand to $50 thousand, depending on the size and number of ballots
+    and if additional ballot stations are needed.
+  arguments_for:
+  - >-
+    1. Legislative compensation could result in legislators spending more time on
+    legislative work and less time on outside employment. Because legislators
+    currently receive only per diem and mileage for their legislative service,
+    some may have to prioritize outside employment and be less able to take time
+    off for legislative work during the interim. Paying each legislator a salary
+    equal to the median household income in New Mexico would give legislators the
+    financial ability to either take more time off from their outside employment
+    or even forego outside employment altogether. This would allow legislators to
+    devote more time to legislative work and be more accessible to their
+    constituents.
+  - >-
+    2. Legislative compensation would diversify the pool of potential legislators.
+    Legislators currently serve as volunteers, so many legislators have to balance
+    the demands of outside employment with the responsibilities of elected office.
+    Legislators who have outside employment are required to take off either 30 or
+    60 days each year, at minimum, to carry out their constitutional duties. Even
+    with the provision of per diem and mileage, not being able to fully engage in
+    outside employment during session is a significant financial burden.
+  - >-
+    3. Legislative compensation could improve the balance in state government.
+    Like the government of the United States, New Mexico's government is divided
+    into three separate branches that are supposed to be equal in exercising their
+    constitutional duties: the legislature makes the laws; the executive carries
+    out the laws; and the judiciary interprets the laws. From a practical sense,
+    because New Mexico legislators are subject to financial burdens that officers
+    of the other branches are not, the legislature as a whole and its individual
+    members are unable to dedicate the same amount of time necessary to be truly
+    coequal with the executive and judiciary.
+  - >-
+    4. Legislative compensation provides a second of three steps in
+    professionalizing the legislature. Studies have identified resources,
+    compensation and length of sessions as the necessary elements of a
+    professional legislature. State legislators now have district legislative
+    aides as resources for the legislative business of the respective districts.
+    Legislative compensation could provide legislators with the ability to spend
+    more time as active participants in state government through interim
+    committees and possibly longer sessions. The length of sessions continues to
+    be discussed by the legislature, and legislative compensation could provide
+    the flexibility to allow legislators to participate in longer sessions that
+    may otherwise affect their loss of income.
+  arguments_against:
+  - >-
+    1. Legislative salaries could provide legislators with incumbency advantages
+    not available to other candidates. Legislative compensation could create
+    advantages in fundraising and campaigning for legislators who would continue
+    receiving compensation while other candidates in primary or general elections
+    may have to forego income from regular employment to raise funds or campaign.
+    Incumbent legislators could rely on legislative campaign funds to pay for
+    campaign expenses while continuing to receive legislative compensation and per
+    diem and mileage reimbursement. Candidates for those positions would be trying
+    to raise funds to sustain a campaign while possibly having to forego income
+    and other employment opportunities and benefits.
+  - >-
+    2. The amendment would provide for a legislative salary that is
+    disproportionate when compared to other states. Technically, New Mexico is the
+    only state that does not pay legislators a "salary"; however, legislative
+    salaries in some states amount to much less than what New Mexico legislators
+    receive in per diem and pension benefits. For example, New Hampshire
+    legislators receive an annual salary of $100, are not entitled to per diem and
+    are not eligible for any kind of retirement benefit, so in addition to
+    donating their time for legislative service, New Hampshire legislators also
+    have to donate their money to cover their expenses for traveling, lodging and
+    meals during their legislative service.
+  - >-
+    3. Constitutional Amendment 4 does not address a number of issues that may
+    have to be addressed by subsequent legislation or constitutional amendment. It
+    may be necessary for the legislature to address issues such as the following,
+    which is not an exhaustive list: (1) a definition of "legislative service";
+    e.g., attendance at meetings of interim committees to which members have been
+    appointed; (2) whether the median household income is determined by the
+    commonly accepted Current Population Survey Annual Social and Economic
+    Supplement conducted by the United States Census Bureau or some other source;
+    (3) employee benefits or other perquisites or allowances that may be allowed
+    for legislators;
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 41
+    no: 26
+    by_party: null
+  - chamber: Senate
+    yes: 23
+    no: 19
+    by_party: null
+  supporters:
+  - "Democratic Party of New Mexico"
+  opponents: []
+
+packet_provenance:
+- what: >-
+    ballot question (the joint resolution's title, which the guide says is the only language that appears on the
+    ballot; New Mexico prints no separate ballot title), official summary (Legislative Council Service summary,
+    complete) and official arguments for and against (written by Legislative Council Service staff). Arguments for
+    1 and 4 and against 1 are complete. Four were cut to stay within 120 words: for 2 (82 of 157 words; the omitted
+    last two sentences say that with per capita income of about $36,000, most New Mexicans cannot afford to take one
+    or two months off each year to serve, and that a salary could ease that burden and let more New Mexicans run);
+    for 3 (103 of 186 words; the omitted last three sentences say a salary would strengthen the legislature by
+    giving members the financial flexibility to be more responsive, more proactive on policy and agency oversight
+    in the interim, and better able to balance the co-equal branches year-round); against 2 (112 of 431 words; the
+    omitted remainder compares pay in Wyoming, Utah, New York, California, Michigan and Arizona, gives the national
+    average base salary of $44,320, notes that four states tie salaries to median household income, and closes by
+    saying the amendment may provide salaries disproportionate to most other states, requires no service beyond the
+    30- or 60-day sessions, opens the door to employee-type benefits and imposes no restrictions on outside
+    employment or earnings); against 3 (107 of 174 words; cut after item (3) of its five-item list, since the list
+    is one sentence; the omitted items are (4) whether retirement contributions stay as they are or mirror state
+    employer and employee levels and (5) whether legislators may receive per diem for interim meetings held where
+    they live)
+  source: "New Mexico Legislative Council Service, Summary of and Arguments For and Against the Constitutional Amendments Proposed by the Legislature in 2025 and 2026"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: >-
+    cross-check - the Secretary of State's voter guide prints the same ballot question, the same summary (as
+    "Purpose") and the same arguments for and against. Its "Full Text of Legislation" reprints the introduced
+    resolution's submission clause ("at the 2028 general election"); the enrolled HJR 5/a and the Legislative Council
+    Service guide submit the amendment at the next general election, and both guides place it on the November 3,
+    2026 ballot (the fiscal impact report says a House committee amendment made this change after the attorney
+    general flagged the 2028 date)
+  source: "New Mexico Secretary of State, 2026 General Election Voter Guide"
+  url: "https://web.archive.org/web/20261029063735/https://www.sos.nm.gov/wp-content/uploads/2026/09/2026-Voter-Guide-English.pdf"
+  date: "2026-10-29"
+- what: >-
+    fiscal note - the Fiscal Implications section of the Legislative Finance Committee's fiscal impact report on HJR
+    5/aHGEIC (last updated 2/16/2026). The first paragraph is complete; from the second paragraph, the sentence on
+    publishing the samples once a week for four weeks in newspapers in every county was cut to stay within 150 words
+    (155 in full), keeping the cost estimates. The operating-budget table shows $3,800.0 thousand recurring for the
+    Legislative Council Service in the last half of FY29 and $35.0 thousand nonrecurring for the Secretary of State,
+    and notes the amounts exclude employer payroll taxes (10-12 percent) and benefits (up to 30 percent)
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, House Joint Resolution 5/aHGEIC (2026 regular session)"
+  url: "https://web.archive.org/web/20260920042004/https://www.nmlegis.gov/Sessions/26%20Regular/firs/HJR05.PDF"
+  date: "2026-09-20"
+- what: legislative vote on HJR 5 - House final passage 41-26 (3 excused) on 2026-02-13; the official roll call lists members by name with no party breakdown
+  source: "New Mexico House of Representatives, Official Roll Call, HJR 5/a, Final Passage, RCS# 107"
+  url: "https://web.archive.org/web/20260218223950/https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR05HVOTE.pdf"
+  date: "2026-02-18"
+- what: >-
+    legislative vote on HJR 5 - Senate passage 23-19 on 2026-02-17; the official roll call lists members by name
+    with no party breakdown; the Senate Rules Committee reported it with a plain do-pass recommendation, the enrolled
+    text is the House-amended HJR 5/a and the history shows no concurrence vote, so no further House vote was needed
+  source: "New Mexico State Senate, Official Roll Call, House Joint Resolution 5, as amended, RCS# 147"
+  url: "https://web.archive.org/web/20260613001846/https://www.nmlegis.gov/Sessions/26%20Regular/votes/HJR05SVOTE.PDF"
+  date: "2026-06-13"
+- what: bill history (sponsors Reps. Cristina Parajón, Angelica Rubio and Michelle Paulene Abeyta and Sens. Cindy Nava and Angel M. Charley, with 18 co-sponsors; passed House 41-26 and Senate 23-19; designated Constitutional Amendment 4)
+  source: "New Mexico Legislature, HJR 5, 2026 Regular Session, legislation page"
+  url: "https://web.archive.org/web/20260721011042/https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=JR&legNo=5&year=26"
+  date: "2026-07-21"
+- what: enrolled text of HJR 5/a, checked against the guide (same title, same compensation paragraph and fifty-ninth-legislature effective date, submission at the next general election)
+  source: "New Mexico Legislature, HJR 5/a, final version"
+  url: "https://web.archive.org/web/20260617123808/https://www.nmlegis.gov/Sessions/26%20Regular/final/HJR05.PDF"
+  date: "2026-06-17"
+- what: >-
+    supporters - the Democratic Party of New Mexico: press release dated October 13, 2026, "DPNM Backs Constitutional
+    Amendment 4", announcing the party's support after an executive committee vote held October 8-10, with a
+    statement by party chair Sara Attleson encouraging every voter to vote for the amendment
+  source: "Democratic Party of New Mexico, \"DPNM Backs Constitutional Amendment 4\""
+  url: "https://web.archive.org/web/20261014021825/https://www.nmdemocrats.org/news/dpnm-backs-constitutional-amendment-four"
+  date: "2026-10-14"
+- what: >-
+    opponents - none found: no published position by the Republican Party of New Mexico, the governor, or a
+    statewide group or campaign committee was found; the Republican Party's archived news and voting pages carry no
+    statement on the ballot questions, and the guide's arguments are written by legislative staff, not by advocates
+  source: "Republican Party of New Mexico, early-vote plan page"
+  url: "https://web.archive.org/web/20260909060447/https://newmexico.gop/early-vote-plan/"
+  date: "2026-09-09"
+- what: >-
+    governor - no statement on the ballot questions in the governor's press-release list captured October 29, 2026
+    (releases from September 30 to October 28, 2026) or among the homepage's featured news captured November 1, 2026
+  source: "Office of the Governor, Michelle Lujan Grisham, press releases page"
+  url: "https://web.archive.org/web/20261029173620/https://www.governor.state.nm.us/press-releases/"
+  date: "2026-10-29"
+- what: pass threshold (majority of votes cast on the question; the guide states that none of this year's amendments affects a section requiring a three-fourths majority)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, General Information (citing N.M. Const. art. XIX, sec. 1)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+
+provenance:
+- what: framing and briefing (amendment text, current per diem, mileage and pension, session lengths, outside employment, median household income, effective date, unresolved details)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026 (HJR 5 text, summary, background, arguments)"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"
+- what: annual cost estimate, payroll-tax and benefit caveat, printing and publication cost; who can afford to serve and reliance on lobbyists and interest groups
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, HJR 5/aHGEIC"
+  url: "https://web.archive.org/web/20260920042004/https://www.nmlegis.gov/Sessions/26%20Regular/firs/HJR05.PDF"
+  date: "2026-09-20"
+- what: supporters' and opponents' arguments (time for legislative work, broader pool of candidates, coequal branches; disproportionate pay, incumbency advantage, unresolved issues)
+  source: "New Mexico Legislative Council Service, Constitutional Amendments 2026, arguments for and against"
+  url: "https://web.archive.org/web/20261028221318/https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf"
+  date: "2026-10-28"

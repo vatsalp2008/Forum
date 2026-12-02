@@ -1,0 +1,150 @@
+measure_id: ca_prop37
+title: "California Proposition 37 — Loan program for middle-income buyers of new homes"
+year: 2026
+state: CA
+designation: "Proposition 37"
+election_date: "2026-11-03"
+topic: housing
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (an initiative statute approved by a majority of votes cast thereon takes effect on the fifth day after the Secretary of State files the statement of the vote)"
+  share: 50
+  source: "Cal. Const. art. II, sec. 10(a)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  California is considering a policy that would create a state loan program for middle-income
+  buyers of newly built homes. The state housing finance agency could sell up to $25 billion in
+  revenue bonds to make fixed-rate loans covering up to 17 percent of a qualifying home's price,
+  with the bonds repaid by the homeowners' loan payments rather than by the state. Should the
+  policy be enacted?
+briefing: >-
+  Most homebuyers pay part of the price up front, typically 3 to 20 percent, and borrow the rest
+  through a mortgage. The state housing finance agency already runs some down payment assistance
+  programs for low- and moderate-income buyers. The proposal would let the agency sell up to $25 billion in revenue bonds to fund
+  fixed-rate loans covering up to 17 percent of the price of a newly built home, or the first sale
+  of a converted nonresidential building, priced below about $1 million to $1.5 million depending
+  on the county. Borrowers would have to have lived in the state for a year, live in the home, earn
+  less than twice the area's median income and put at least 3 percent down. Their payments would
+  repay the bonds and the program's costs, and the agency would decide how many bonds to issue and
+  when. Builders choosing a special option would meet higher labor standards in exchange for
+  different construction-defect rules. The state's nonpartisan fiscal analyst estimates no direct
+  state or local costs; the program's reach would depend on investor demand and how the loans
+  compare with other options. It would take effect shortly after the vote is certified. Supporters
+  say it gives working families a fair shot at owning a home at no cost to taxpayers. Critics of
+  such programs say extra loans can push up prices and mainly help builders of pricier new homes.
+briefing_sources:
+- The official voter guide's summary of the initiative and the nonpartisan fiscal analyst's analysis
+- The text of the proposed statute
+- The official argument in favor printed in the voter guide (no argument against was printed)
+pro_arguments:
+- >-
+  Teachers, nurses, veterans and firefighters who can afford monthly payments but not a large down
+  payment would get a fair shot at owning a home where they work.
+- >-
+  Loans are funded by private bond investors and repaid by borrowers, so the program creates no
+  cost or risk for taxpayers.
+- >-
+  Helping buyers purchase newly built homes would spur construction and good-paying jobs, with
+  audits and consumer protections such as limits on lender fees.
+con_arguments:
+- >-
+  Adding a second loan on top of a mortgage piles more debt on buyers and could push up the prices
+  of new homes rather than make them affordable.
+- >-
+  Help is limited to newly built homes priced up to about $1.5 million, steering aid toward builders
+  and higher earners rather than those most in need.
+- >-
+  Builders taking the special option would get looser construction-defect rules, and the program's
+  reach depends on uncertain investor demand.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "CREATES LOAN PROGRAM FOR MIDDLE-INCOME BUYERS OF QUALIFIED NEW HOMES. INITIATIVE STATUTE."
+  ballot_question: >-
+    Authorizes $25 billion in bonds to offer eligible buyers fixed-rate mortgages for up to 17% of
+    purchase price of a newly constructed home priced below about $1.5 million. Borrowers must be
+    California residents, occupy the home, meet income limits, and pay at least 3% down. Bonds
+    repaid by mortgage payments, not State. Fiscal Impact: No direct state or local costs.
+    Supporters: United Nurses Associations of California; California Conference of Carpenters;
+    California State Treasurer Fiona Ma Opponents: None submitted
+  summary: >-
+    • Authorizes up to $25 billion in bonds to offer eligible buyers fixed-rate mortgages for up to
+    17% of the purchase price of a “qualified new home” (new construction or first sale of converted
+    nonresidential property, priced below about $1 million–$1.5 million, depending on county,
+    adjusted annually). • Borrowers must be California residents for one year, occupy the home, earn
+    less than twice the area’s median income, and pay at least 3% down. • Requires that bonds be
+    repaid by homeowners’ mortgage payments, not the State.
+  fiscal_note: >-
+    • No direct state or local costs.
+  arguments_for:
+  - >-
+    VOTE YES ON PROPOSITION 37: the California Middle-Class Homeownership & Family Home Construction
+    Act. Proposition 37 creates affordable homeownership opportunities for working and middle-class
+    Californians and encourages new home construction—with ZERO COST TO TAXPAYERS. California has
+    the second-worst homeownership rate in the nation; rising costs push homeownership further out
+    of reach every year. With the statewide median home price now exceeding $930,000, a traditional
+    20% down payment can require saving over $186,000 just to get in the door. Teachers, nurses,
+    veterans, and firefighters work hard and pay their bills. They can afford monthly mortgage
+    payments but are locked out of homeownership in the communities where they live and work
+    because down payment requirements are too high.
+  arguments_against:
+  - "NO ARGUMENT AGAINST PROPOSITION 37 WAS SUBMITTED."
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "California Democratic Party"
+  - "United Nurses Associations of California"
+  - "California Conference of Carpenters"
+  - "California State Treasurer Fiona Ma"
+  - "California State Commanders Veterans Council"
+  - "Yes on 37, California Homeownership"
+  opponents: []
+
+packet_provenance:
+- what: "ballot title and ballot label (Quick Reference Guide, p. 7: the condensed summary with fiscal impact, followed by the Supporters and Opponents lists as printed); the PDF text layer drops fi/ff ligatures on that page, restored as printed in 'offer' and 'fixed-rate'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official title and summary prepared by the Attorney General (summary; a stray page-tab number between bullets in the text layer omitted) and the summary of the Legislative Analyst's estimate of net state and local government fiscal impact (fiscal_note), p. 40"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "official arguments (pp. 42-43): argument in favor, opening 116 words, cut at the sentence boundary before the 120-word limit; 'Middle-Class' keeps the hyphen printed at a line break, which the text layer drops. No argument against was submitted, so no rebuttals were printed; arguments_against carries the guide's printed notice verbatim"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "supporters: signers of the argument in favor (California Conference of Carpenters; Fiona Ma, signing as CalHFA board member and listed on the ballot label as California State Treasurer; California State Commanders Veterans Council) and the ballot label list (adds United Nurses Associations of California), pp. 7 and 42; opponents: ballot label 'None submitted'"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"
+- what: "registered committees: Yes on 37, California Homeownership (support; shown in capitals on the page, capitalization normalized here); in opposition, 'No committees identified as of 10/06/2026'"
+  source: "California Secretary of State, 2026 ballot measure contribution totals: Proposition 37 - Creates Loan Program for Middle-Income Buyers of Qualified New Homes. Initiative Statute. (data through October 6, 2026)"
+  url: "https://web.archive.org/web/20261016021846/https://www.sos.ca.gov/campaign-lobbying/helpful-resources/measure-contributions/2026-ballot-measure-contribution-totals/proposition-37-creates-loan-program-middle-income-buyers-qualified-new-homes-initiative-statute"
+  date: "2026-10-16"
+- what: "supporter (California Democratic Party: Proposition 37, Support)"
+  source: "California Democratic Party, 2026 General Election Endorsements & Ballot Measure Positions (dated August 2, 2026)"
+  url: "https://web.archive.org/web/20261022005344/https://cadem.org/wp-content/uploads/2026/08/FINAL-2026-General-Election-Endorsements.pdf"
+  date: "2026-10-22"
+- what: "supporter, cross-check (California Democratic Party: 37 YES)"
+  source: "California Democratic Party, 2026 Propositions guide (PDF created September 29, 2026)"
+  url: "https://web.archive.org/web/20261030023618/https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-2.pdf"
+  date: "2026-10-30"
+- what: "California Republican Party position: Prop 37 – Neutral (not listed as supporter or opponent)"
+  source: "California Republican Party, CRP 2026G Statewide Voter Guide (PDF created October 16, 2026)"
+  url: "https://web.archive.org/web/20261101012641/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide-1.pdf"
+  date: "2026-11-01"
+- what: "pass threshold (art. II, sec. 10(a): an initiative statute approved by a majority of votes cast thereon takes effect on the fifth day after the statement of the vote is filed)"
+  source: "California Constitution, article II (leginfo.legislature.ca.gov)"
+  url: "https://web.archive.org/web/20261003181217/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&article=II"
+  date: "2026-10-03"
+
+provenance:
+- what: "framing and briefing: Attorney General's summary, Legislative Analyst's analysis (revenue bonds, down payment assistance, construction defect law, proposal, fiscal effects), and the official argument in favor (pp. 40-43); with no argument against printed, the opposing points draw on the analyst's stated uncertainties (investor demand, how the loans compare with other options) and the measure's eligibility and builder terms"
+  source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF)"
+  url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
+  date: "2026-11-01"

@@ -1,0 +1,189 @@
+measure_id: ma_q9
+title: "Massachusetts Question 9 — Referendum on the 2024 firearms law"
+year: 2026
+state: MA
+designation: "Question 9"
+election_date: "2026-11-03"
+topic: firearms
+split: test
+type: veto referendum
+identity: open
+
+pass_threshold:
+  rule: "majority of votes on the question to keep the law; a law that does not get one is still not repealed if the no votes are less than 30% of all ballots cast in the election"
+  share: 50
+  source: "Mass. Const. amend. art. XLVIII, The Referendum, pt. III, secs. 3-4, as amended by amend. art. LXXXI, secs. 4-5"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would keep in force a broad firearms law,
+  enacted by the legislature and signed by the governor, that penalizes untraceable
+  ghost guns, treats devices that make guns fire automatically as machine guns, tightens
+  rules on assault-style weapons, requires owners of semiautomatic rifles and shotguns
+  to be 21, and expands extreme risk protection orders. On the ballot, a yes vote keeps
+  the law in place and a no vote repeals it. Should the policy be enacted?
+briefing: >-
+  The firearms law at issue is already in effect and being implemented; a citizen
+  petition placed it on the ballot, where a yes vote keeps it and a no vote repeals it.
+  The law lets school administrators and licensed health care providers ask a court for
+  an extreme risk protection order requiring a dangerous person to surrender firearms
+  and licenses, and lets courts order firearm surrender with harassment prevention
+  orders. It penalizes possessing, making or transferring untraceable ghost guns,
+  including 3D-printed guns, and requires serial numbers on all firearms other than
+  antiques and relics. It requires people to be 21 to own semiautomatic rifles or
+  shotguns, adds bump stocks, trigger cranks and auto sears to the definition of machine
+  guns, clarifies which assault-style weapons are prohibited and when current owners may
+  keep them, bars carrying guns in government buildings, voting sites and schools with
+  exceptions, requires training and a test for new license applicants, and creates a
+  public dashboard of firearm data. The state's finance office says the state has
+  invested in training, new licensing processes and technology to carry out the law, and
+  repeal would require spending to suspend or redirect those investments. Supporters say
+  the law closes dangerous gaps such as ghost guns and conversion devices and helps keep
+  the state's gun death rate far below the national average. Opponents say it is a
+  costly, confusing overreach that burdens police and treats law-abiding owners like
+  criminals.
+briefing_sources:
+- "The official voter guide's summary of the existing law, statement of fiscal consequences and arguments for and against"
+- "The voter guide's explanation of what yes and no votes do on a referendum on an existing law"
+- "The full text of the existing law printed in the official voter guide"
+pro_arguments:
+- >-
+  The law closes dangerous gaps by penalizing untraceable ghost guns and outlawing
+  devices that turn semi-automatic weapons into machine guns.
+- >-
+  Wider access to extreme risk protection orders and a public firearm data dashboard
+  help prevent suicides and mass shootings and track gun trafficking.
+- >-
+  The state's gun death rate is far below the national average, and repealing a law that
+  is already being implemented would make people less safe.
+con_arguments:
+- >-
+  The state already had some of the strictest gun laws in the country, and this lengthy
+  overhaul adds bureaucracy without improving public safety.
+- >-
+  It mandates a costly electronic tracking system the state has not funded and forces
+  local police to enforce vague rules instead of fighting violent crime.
+- >-
+  Agencies have struggled to explain the law, issuing many clarifications for rules that
+  treat law-abiding hobbyists and historical re-enactors like criminals.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints only the header and question below; the guide's heading is not printed
+  ballot_question: |-
+    QUESTION 9 - REFERENDUM ON AN EXISTING LAW
+    Do you approve of a law summarized below, which was approved by the House of Representatives on July 18, 2024 by a vote of 124 to 33, and approved by the Senate on July 18, 2024 by a vote of 35 to 5?
+    SUMMARY
+    This law makes a number of changes to Massachusetts laws governing firearms. The law adds school administrators and licensed healthcare providers as parties permitted to ask a court to issue an Extreme Risk Protection Order - requiring an individual to surrender or relinquish their firearm licenses, permits, and firearms - if an individual is a present danger to self or others. The law also provides that, when issuing an Harassment Prevention Order, a court may also order the surrender of firearms licenses, permits, and firearms. The law imposes penalties for possessing, creating, and transferring untraceable 'ghost gun' firearms and requires all firearms except antiques and relics, including unfinished frames and receivers that can be readily made into a finished product, to have serial numbers. The law includes privately-made guns like 3D-printed guns within the provisions governing untraceable 'ghost gun' firearms. The law changes firearms licensing requirements to: (1) allow local licensing authorities to request prior license and permit information from the state, as well as access petitions for involuntary mental health commitments denied by a court in addition to prior involuntary commitments, as a part of their review of applications for licenses to carry firearms, firearm ID cards, and licenses to sell firearms; (2) require an individual to be 21 years of age to own semiautomatic rifles or shotguns; (3) add the possibility of incarceration of up to six months for a second offense of failing to report a firearm loss or theft; and (4) enable 12-15 year olds to apply for a self-defense spray permit with parental permission, and 15 to 18 year olds to apply independently. The law allows local firearm licensing authorities to transfer the responsibility to inspect firearm dealers to the State Police. The law requires local licensing authorities to attend statewide training regarding those inspections. It requires dealers to confiscate expired or suspended licenses and report them to the state and to local licensing authorities. The law changes the definition of 'machine gun' to include bump stocks, trigger cranks, Glock switches and auto sears among the devices whose possession and use are subject to penalties. It expands the definition of 'silencer' to include the parts used to construct a silencer. The law clarifies how to determine whether a firearm is an assault-style weapon and the circumstances under which a person may continue to possess assault-style weapons and large capacity feeding devices they already own. The law requires the state Firearm Control Advisory Board and the state Secretary of Public Safety and Security to review and update the rosters of prohibited assault-style firearms, approved firearms, and approved firearms sold for target shooting. The law clarifies requirements relating to the carry and transport of firearms in motor vehicles and ATVs. It prohibits the carrying of firearms in government buildings, polling locations, and schools, with certain exceptions. The law expands data compilation and reporting requirements to and from the state, and creates a publicly-accessible dashboard of anonymized aggregate firearm data, along with a commission to study that data. The law requires the State Police to provide training and a test for new applicants for licenses to carry or Firearm ID cards. The law establishes two special legislative commissions - one to examine funding for violence prevention services, and one to study emerging firearms technology. The law criminalizes discharging a firearm and striking a building in use.
+    A YES VOTE would keep in place the law, which increases the regulation of firearms, including ghost guns, machine guns, and assault-style weapons.
+    A NO VOTE would repeal this law.
+  summary: >-
+    This law makes a number of changes to Massachusetts laws governing firearms.
+
+    The law adds school administrators and licensed healthcare providers as parties
+    permitted to ask a court to issue an Extreme Risk Protection Order – requiring an
+    individual to surrender or relinquish their firearm licenses, permits, and firearms
+    - if an individual is a present danger to self or others.
+
+    The law imposes penalties for possessing, creating, and transferring untraceable
+    “ghost gun” firearms and requires all firearms except antiques and relics, including
+    unfinished frames and receivers that can be readily made into a finished product, to
+    have serial numbers. The law includes privately-made guns like 3D-printed guns
+    within the provisions governing untraceable “ghost gun” firearms.
+
+    The law changes the definition of “machine gun” to include bump stocks, trigger
+    cranks, Glock switches and auto sears among the devices whose possession and use are
+    subject to penalties.
+
+    The law clarifies how to determine whether a firearm is an assault-style weapon and
+    the circumstances under which a person may continue to possess assault-style weapons
+    and large capacity feeding devices they already own.
+
+    It prohibits the carrying of firearms in government buildings, polling locations,
+    and schools, with certain exceptions.
+
+    The law expands data compilation and reporting requirements to and from the state,
+    and creates a publicly-accessible dashboard of anonymized aggregate firearm data,
+    along with a commission to study that data.
+
+    The law requires the State Police to provide training and a test for new applicants
+    for licenses to carry or Firearm ID cards.
+  fiscal_note: >-
+    Since the passage of this safety law in 2024, the Commonwealth has made significant
+    investments to implement the law including training employees, promulgating new gun
+    licensure processes, and developing IT infrastructure. Repealing the law would
+    require the Commonwealth to expend resources in suspending or re-directing those
+    investments.
+  arguments_for:
+  - >-
+    A YES vote will keep in place Massachusetts’ lifesaving 2024 gun safety law. The law
+    made vital updates, including banning ghost guns; outlawing devices that turn
+    semi-automatic weapons into machine guns; expanding tools to help prevent firearm
+    suicide and mass shootings; creating a firearms data dashboard to better understand
+    gun trafficking; and more.
+
+    Thanks to our comprehensive approach to gun violence prevention, Massachusetts has a
+    gun death rate 70% lower than the national average. Critical elements of the 2024
+    law are actively being implemented; they are already helping keep our communities
+    safe.
+
+    To continue driving the rate of gun violence even lower, we must maintain the strong
+    policies included in this existing law.
+  arguments_against:
+  - >-
+    A No vote on Question 9 repeals an unnecessary reinvention of state firearms law.
+    Before the new law, the state already had some of the strictest gun laws in the
+    country. Chapter 135 isn’t about public safety—it is a deeply flawed, 116-page piece
+    of bureaucratic overreach that wastes valuable tax dollars and burdens local
+    communities. Passed without proper planning, the law mandates an expensive,
+    real-time electronic tracking system that the state hasn’t funded and doesn’t know
+    how to build. It also forces local police departments to enforce a confusing
+    patchwork of vague rules, pulling officers away from investigating violent crime to
+    plow through piles of administrative paperwork.
+
+cues:
+  legislative_vote: null   # veto referendum on an enacted law (a citizen petition, not a legislative referral); the printed ballot question itself states the House (124-33) and Senate (35-5) votes on the law
+  supporters:
+  - "Vote Yes for a Safe Massachusetts (author of the official argument in favor of keeping the law)"
+  opponents:
+  - "The Civil Rights Coalition (author of the official argument against the law)"
+
+packet_provenance:
+- what: "ballot question as printed (header, question, summary, and yes/no statements); no separate title is printed"
+  source: "Massachusetts Secretary of the Commonwealth, State Election ballot sample (Where Do I Vote / View My Ballot)"
+  url: "https://web.archive.org/web/20261005045028/https://www.sec.state.ma.us/WhereDoIVoteMa/ShowBallot/ViewMyBallot/BallotOut/ST/207/8/3"
+  date: "2026-10-05"
+- what: "summary of the existing law (Attorney General; kept: the opening sentence and the sentences on extreme risk protection orders, ghost guns and serial numbers, 3D-printed guns, the machine gun definition, assault-style weapons, carrying in government buildings, polling locations and schools, data reporting and the dashboard, and training for new applicants; omitted for length: harassment prevention orders, the four-part licensing sentence including the age-21 rule, dealer inspections, silencers, weapon rosters, motor-vehicle carry, the two commissions and discharging at buildings), statement of fiscal consequences (Executive Office for Administration and Finance), argument in favor of the existing law (the last two sentences, 'A YES vote will preserve this law ...' and 'Repealing it would make everyone in Massachusetts less safe.', omitted for length), and argument against (the last three sentences, from 'State agencies have struggled to explain the law ...' through 'Demand common-sense, transparent legislation ...', omitted for length)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: the guide names Vote Yes for a Safe Massachusetts as author of the argument in favor of the existing law and The Civil Rights Coalition as author of the argument against"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "party positions checked: no position on the 2026 ballot questions found on the Massachusetts Democratic Party's home page (this capture), nor among the Massachusetts Republican Party's 2026 pages listed in the Internet Archive's URL index"
+  source: "Massachusetts Democratic Party home page"
+  url: "https://web.archive.org/web/20261027141817/https://www.massdems.org/"
+  date: "2026-10-27"
+- what: "party resolutions checked: the Massachusetts Democratic Party's resolutions page lists no resolution on the 2026 ballot questions"
+  source: "Massachusetts Democratic Party, Resolutions page"
+  url: "https://web.archive.org/web/20260811045124/https://www.massdems.org/resolutions"
+  date: "2026-08-11"
+- what: "governor checked: no ballot-question statement among the pre-election press releases on the governor's re-election campaign news page; the campaign's home and voting pages (captures of the same date) carry none either"
+  source: "Healey-Driscoll campaign, News page"
+  url: "https://web.archive.org/web/20261029064235/https://maurahealey.com/news/"
+  date: "2026-10-29"
+- what: "pass threshold (referendum on an existing law) and the effect of a no vote"
+  source: "Massachusetts Legislature, Constitution of the Commonwealth, amend. art. XLVIII (The Referendum, pt. III, secs. 3-4) and amend. art. LXXXI, secs. 4-5"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+
+provenance:
+- what: "framing, briefing and both sides' arguments (Attorney General summary, fiscal statement, arguments for and against, the guide's explanation of referendum questions and the full text of the existing law); effective date: already in effect; if repealed, thirty days after the election (Mass. Const. amend. art. XLVIII, The Referendum, pt. III, sec. 4)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "effect of a no vote on a referendum"
+  source: "Mass. Const. amend. art. LXXXI, sec. 5"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"

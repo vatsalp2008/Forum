@@ -1,0 +1,261 @@
+measure_id: wy_ip1
+title: "Wyoming Initiative Proposition No. 1 — 50% homeowner property tax exemption"
+year: 2026
+state: WY
+designation: "Initiative Proposition No. 1"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: citizen initiated statute
+identity: open
+
+pass_threshold:
+  rule: "more than 50% of those voting in the general election (\"If votes in an amount in excess of fifty percent (50%) of those voting in the general election are cast in favor of adoption of an initiated measure, the measure is enacted\"); the base is everyone who votes in the general election, not only those voting on the measure"
+  share: null
+  source: "Wyo. Const. art. 3, sec. 52(f)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Wyoming is considering a policy that would exempt half of the assessed value
+  of a qualifying homeowner's primary residence, the house itself but not the
+  land under it, from property tax, for owners who have lived in the state for
+  at least a year and in the home for at least six months of the prior year,
+  with no cap on the home's value. Should the policy be enacted?
+briefing: >-
+  Wyoming taxes homes on 9.5 percent of their market value multiplied by local
+  mill levies; about two-thirds of property tax revenue funds K-12 schools, and
+  the rest goes to counties, towns, community colleges and special districts
+  such as fire departments. After home values rose sharply, the Legislature
+  capped yearly growth in taxable value at 4 percent, exempted 25 percent of the
+  first $1 million of value on most owner-occupied homes, created a 50 percent
+  exemption for long-term homeowners aged 65 and older, and expanded a refund
+  program.
+  The proposal would exempt half the assessed value of an owner's primary
+  residence, covering the dwelling but not the land, with no value cap;
+  legislative staff say it would stack on the 25 percent exemption, and no
+  replacement revenue is provided. The official ballot estimate puts the
+  state's revenue loss at about $93 million in the first affected fiscal year,
+  not counting local governments; legislative staff later estimated total tax
+  savings of about $109 million in the first year, roughly a quarter of it in
+  wealthy Teton County. The law would take effect 90 days after the vote is certified.
+  Supporters say homeowners are being taxed out of homes they own and that
+  governments holding large reserves can absorb the cut. Opponents say it
+  would drain money from schools and local services and mostly benefit owners
+  of expensive homes.
+briefing_sources:
+- The proposed law's text and the ballot proposition with the official fiscal impact estimate
+- The state constitution's provisions on citizen-initiated laws
+- Legislative staff fiscal analyses of the exemption and of recent property tax laws
+- Nonpartisan news reports presenting supporters' and opponents' arguments
+- Supporters' paid statements published in a statewide news outlet
+pro_arguments:
+- >-
+  Home values and tax bills have soared, and because property tax is owed every
+  year even on a house that is fully paid off, seniors on fixed incomes, people
+  with disabilities and longtime owners can be taxed out of homes they own.
+- >-
+  The state, counties and towns hold billions of dollars in reserves and
+  savings, so governments can absorb a cut that is a small share of total
+  property tax collections, and lawmakers can backfill schools from those
+  funds.
+- >-
+  Lower taxes would make it easier for young families to buy homes and stay in
+  their communities, and would make governments live within their means instead
+  of expecting families to keep adjusting to rising tax bills.
+con_arguments:
+- >-
+  It would take more than $100 million a year from schools, counties, towns,
+  fire departments and other local services without providing any replacement,
+  and some current and former lawmakers warn it could invite an income tax.
+- >-
+  With no cap on home value, the largest savings would go to owners of the most
+  expensive homes, and about a quarter of all savings would flow to residents of
+  the state's wealthiest county.
+- >-
+  It comes on top of several rounds of relief already enacted, and much of the
+  state's savings is legally restricted or comes from finite mineral revenue, so
+  shifting local costs onto state funds would not be sustainable.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "PROPOSED INITIATIVE PROPOSITION NUMBER ONE"
+  ballot_question: >-
+    Shall a law be enacted:
+
+    Establishing a property tax exemption for qualified homeowners’ primary
+    residence in the amount of fifty percent (50%) of the assessed value of the
+    dwelling; AND
+
+    Defining “homeowner” and “primary residence”; providing that no more than
+    one exemption shall apply to a single property or be claimed by a single
+    owner per year; requiring a homeowner to be a resident of Wyoming for at
+    least one year and to have occupied the primary residence for at least six
+    months of the previous tax year to qualify; requiring an initial sworn claim
+    to be filed with the county assessor by the fourth Monday in May; providing
+    for continuing the exemption in subsequent years through annually confirming
+    eligibility; providing a penalty for false claims; clarifying that the
+    exemption applies to the residential structure; and specifying
+    applicability?
+  summary: >-
+    Statewide ballot propositions appear on the General Election Ballot. In
+    order to pass, they must be approved by a majority of those voting in the
+    General Election.
+
+    PROPOSED INITIATIVE PROPOSITION NUMBER ONE
+
+    Shall a law be enacted:
+
+    Establishing a property tax exemption for qualified homeowners’ primary
+    residence in the amount of fifty percent (50%) of the assessed value of the
+    dwelling; AND
+
+    Defining “homeowner” and “primary residence”; providing that no more than
+    one exemption shall apply to a single property or be claimed by a single
+    owner per year; requiring a homeowner to be a resident of Wyoming for at
+    least one year and to have occupied the primary residence for at least six
+    months of the previous tax year to qualify; requiring an initial sworn claim
+    to be filed with the county assessor by the fourth Monday in May; providing
+    for continuing the exemption in subsequent years through annually confirming
+    eligibility; providing a penalty for false claims; clarifying that the
+    exemption applies to the residential structure; and specifying
+    applicability?
+  fiscal_note: >-
+    Estimated Fiscal Impact:
+
+    Anticipated Revenue / (decrease)
+
+    Fiscal Year 2028 ($92,614,266)
+
+    Fiscal Year 2029 ($95,855,766)
+
+    The above estimate is based on residential property assessed value and
+    property tax data from the Computer Assisted Mass Appraisal (CAMA) system
+    provided by the Department of Revenue in 2023. The future fiscal impact
+    estimates are derived by using the January 2023 Consensus Revenue Estimating
+    Group (CREG) report, estimating annual growth of 3.5% for properties in the
+    future years. This is an estimate of fiscal impact to the State of Wyoming
+    only and does not include an estimate of any impact upon political
+    subdivisions. The proposition references a beginning in 2025, but if passed
+    in 2026 the earliest applicable tax year would be 2027, with impact to the
+    state beginning in 2028. Fiscal impact will apply to each year so long as
+    the exemption is in place. Future impacts depend on unpredictable economic
+    conditions.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Wyoming Republican Party"
+  - "BCR Voter Initiatives"
+  opponents:
+  - "Vote No On Prop. 1"
+  - "Wyoming Education Association"
+
+packet_provenance:
+- what: >-
+    ballot title (the heading under which the Secretary of State prints the proposition), ballot question (the
+    ballot language "as it will appear on the 2026 General Election ballot", followed on the ballot by the
+    estimated fiscal impact and "FOR" and "AGAINST"), and fiscal note (the Secretary of State's "Estimated Fiscal
+    Impact" printed with the ballot language, complete, 149 words). The document also attaches the full text of
+    the "People's Initiative to Limit Property Tax in Wyoming through a Homeowner's Property Exemption"
+  source: "Wyoming Secretary of State, 2026 General Election Statewide Ballot Propositions (PDF, revised September 2, 2026)"
+  url: "https://web.archive.org/web/20261101183359/https://sos.wyo.gov/Elections/Docs/2026/2026_Statewide_Ballot_Propositions.pdf"
+  date: "2026-11-01"
+- what: >-
+    official summary - the Secretary of State's voter guide text: the general statement on ballot propositions
+    (p. 2) and the measure's entry (p. 3), which prints the same ballot proposition and fiscal impact; the fiscal
+    impact, given separately in fiscal_note, is not repeated in summary. Under W.S. 22-24-317(a) the ballot
+    proposition itself is the "true and impartial summary of the proposed law" prepared by the Secretary of State
+    with the Attorney General's assistance; no separate explanation is published
+  source: "Wyoming Secretary of State, 2026 Wyoming Voter's Guide"
+  url: "https://web.archive.org/web/20261030052444/https://sos.wyo.gov/Elections/Docs/2026/2026_Voter_Guide.pdf"
+  date: "2026-10-30"
+- what: >-
+    official arguments - none; Wyoming's voter guide and ballot propositions document print only the ballot
+    proposition, the fiscal impact and the initiative text. Ballot proposition contents and fiscal impact
+    requirements checked in W.S. 22-24-309 (fiscal impact to the state only) and 22-24-317 (ballot proposition)
+  source: "Wyoming Legislature (LSO), Wyoming Statutes Title 22"
+  url: "https://web.archive.org/web/20261014003838/https://wyoleg.gov/statutes/compress/title22.pdf"
+  date: "2026-10-14"
+- what: >-
+    legislative vote - none; a citizen-initiated statute. Qualification: the Secretary of State certified the
+    initiative for the 2026 general election ballot with 30,251 valid signatures (scanned certificate, read by OCR);
+    the initiative page lists it as the one completed initiative for the 2026 ballot
+  source: "Wyoming Secretary of State, Certification of Initiative for 2026 General Election Ballot"
+  url: "https://web.archive.org/web/20260306231048/https://sos.wyo.gov/Elections/Docs/Property_Tax_Initiative_Certificate.pdf"
+  date: "2026-03-06"
+- what: initiative listing (official name; circulation complete and filed; links to the certification and the 2026 ballot proposition)
+  source: "Wyoming Secretary of State, Initiative & Referendum page"
+  url: "https://web.archive.org/web/20261030051042/https://sos.wyo.gov/elections/initiativereferenduminfo.aspx"
+  date: "2026-10-30"
+- what: >-
+    supporter (Wyoming Republican Party) - sponsored content "from the Wyoming Republican Party" dated October 28,
+    2026, closing "Vote Republican and Vote Yes on Proposition 1"
+  source: "Cowboy State Daily, Wyoming Republicans Urge Voters to Back GOP Candidates, Vote Yes on Proposition 1 (sponsored, October 28, 2026)"
+  url: "https://web.archive.org/web/20261102164142/https://cowboystatedaily.com/2026/10/28/sponsored-wyoming-republicans-urge-voters-to-back-gop-candidates-vote-yes-on-proposition-1/"
+  date: "2026-11-02"
+- what: supporter (Wyoming Republican Party) - the party chair supports the measure and "the state party leadership officially supports the measure as well"
+  source: "Cowboy State Daily, If Proposition 1 Passes, Teton County Residents Will Benefit The Most (October 14, 2026)"
+  url: "https://web.archive.org/web/20261024111505/https://cowboystatedaily.com/2026/10/14/if-proposition-1-passes-teton-county-residents-will-benefit-the-most/"
+  date: "2026-10-24"
+- what: >-
+    supporter (BCR Voter Initiatives, described as the pro-initiative group in Wyoming campaign finance reports) and
+    opponents (Vote No On Prop. 1, a Wyoming political action committee opposing the measure, chaired by the
+    president of the Wyoming Education Association; the Wyoming Education Association contributed $50,000 to it, and
+    the National Education Association is its largest funder). No published position by the Wyoming Democratic
+    Party (homepage captured October 22, 2026; news and resolutions pages) or by the governor (no 2026 news release
+    on the measure in the Internet Archive index) was found
+  source: "Cowboy State Daily, National Education Association Pours $1.8 Million Into Beating Prop. 1 (October 29, 2026)"
+  url: "https://web.archive.org/web/20261102164141/https://cowboystatedaily.com/2026/10/29/national-education-association-pours-1-8-million-into-beating-prop-1/"
+  date: "2026-11-02"
+- what: >-
+    pass threshold (art. 3, sec. 52(f): enacted if votes in excess of fifty percent of those voting in the general
+    election are cast in favor; it counts all ballots cast in the election, so share is null) and effective date
+    (90 days after certification; not subject to veto; not repealable by the legislature within two years of its
+    effective date, though it may be amended at any time)
+  source: "Wyoming Legislature (LSO), Wyoming Statutes Title 97 (Constitution of the State of Wyoming)"
+  url: "https://web.archive.org/web/20260911075710/https://wyoleg.gov/statutes/compress/title97.pdf"
+  date: "2026-09-11"
+
+provenance:
+- what: framing and briefing (exemption terms, residency and occupancy requirements, dwelling only, official state fiscal estimate)
+  source: "Wyoming Secretary of State, 2026 Statewide Ballot Propositions (ballot language, fiscal impact and initiative text)"
+  url: "https://web.archive.org/web/20261101183359/https://sos.wyo.gov/Elections/Docs/2026/2026_Statewide_Ballot_Propositions.pdf"
+  date: "2026-11-01"
+- what: effective 90 days after certification of the returns
+  source: "Constitution of the State of Wyoming, art. 3, sec. 52(f) (Wyoming Statutes Title 97)"
+  url: "https://web.archive.org/web/20260911075710/https://wyoleg.gov/statutes/compress/title97.pdf"
+  date: "2026-09-11"
+- what: total estimated savings of $109.4 million versus $54.0 million for the existing 25% exemption; no cap; Teton County $27.05 million; the two exemptions would be cumulative under current law
+  source: "Wyoming Legislative Service Office and Department of Revenue, Property Tax Comparison: 50% People's Initiative Compared to 25% Property Tax Exemption (Joint Revenue Interim Committee, August 28, 2026)"
+  url: "https://web.archive.org/web/20261015004031/https://wyoleg.gov/InterimCommittee/2026/03-20260831PropertyTaxComparison.pdf"
+  date: "2026-10-15"
+- what: recent property tax legislation (long-term homeowner exemption made permanent; its recipients could not also receive the initiative's exemption) and an earlier LSO and Department of Revenue estimate of the initiative's revenue effect
+  source: "Wyoming Legislative Service Office, memorandum to the Joint Revenue Interim Committee, Property Tax, People's Initiative, and Real Estate Transfer Tax Information (May 20, 2026)"
+  url: "https://web.archive.org/web/20261031100012/https://wyoleg.gov/InterimCommittee/2026/03-202606082-01PropertyTaxPeoplesInitiativeandRealEstateTransferTaxInformation.pdf"
+  date: "2026-10-31"
+- what: assessment rate (9.5%), distribution of property tax revenue (69% to K-12 schools), Teton County share (24.7%), supporters' arguments (homes taxed after being paid off; reserves; young families) and opponents' arguments (local control; restricted state accounts)
+  source: "Cowboy State Daily news report, October 14, 2026"
+  url: "https://web.archive.org/web/20261024111505/https://cowboystatedaily.com/2026/10/14/if-proposition-1-passes-teton-county-residents-will-benefit-the-most/"
+  date: "2026-10-24"
+- what: existing relief (4% cap, 25% exemption, 50% long-term homeowner exemption for those over 65, expanded refund program), dwelling-only exemption, Teton County as the wealthiest county, opponents' arguments (harm to schools and local services; no backfill; designated state funds and finite severance revenue)
+  source: "Cowboy State Daily news report, October 20, 2026"
+  url: "https://web.archive.org/web/20261024232219/https://cowboystatedaily.com/2026/10/20/steve-harshman-once-the-champion-of-property-tax-cuts-says-he-cant-vote-for-prop-1/"
+  date: "2026-10-24"
+- what: opponents' argument that the cut could lead to a state income tax; existing relief; LSO estimate of $109.4 million
+  source: "Cowboy State Daily news report, October 27, 2026"
+  url: "https://web.archive.org/web/20261101013820/https://cowboystatedaily.com/2026/10/27/economists-say-state-income-tax-on-the-table-if-proposition-1-passes/"
+  date: "2026-11-01"
+- what: about two-thirds of local property tax revenue funds K-12 schools; proponents' and opponents' arguments
+  source: "Cowboy State Daily news report, October 29, 2026"
+  url: "https://web.archive.org/web/20261102164141/https://cowboystatedaily.com/2026/10/29/national-education-association-pours-1-8-million-into-beating-prop-1/"
+  date: "2026-11-02"
+- what: supporters' arguments (fixed incomes and disabilities; young families; reserves; spending)
+  source: "Paid statement by the initiative's organizer, Cowboy State Daily partner content, August 11, 2026"
+  url: "https://web.archive.org/web/20261030050920/https://cowboystatedaily.com/2026/08/11/sponsored-the-50-property-tax-exemption-wyomings-first-real-step-toward-ending-the-governments-grip-on-homeowners/"
+  date: "2026-10-30"
+- what: supporters' arguments (government can absorb a decrease under 4% of property tax collections; reserves; make government adjust)
+  source: "Wyoming Republican Party sponsored content, Cowboy State Daily, October 28, 2026"
+  url: "https://web.archive.org/web/20261102164142/https://cowboystatedaily.com/2026/10/28/sponsored-wyoming-republicans-urge-voters-to-back-gop-candidates-vote-yes-on-proposition-1/"
+  date: "2026-11-02"

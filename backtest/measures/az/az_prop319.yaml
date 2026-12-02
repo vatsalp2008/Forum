@@ -1,0 +1,291 @@
+measure_id: az_prop319
+title: "Arizona Proposition 319 — Ban on new photo traffic enforcement; local votes on existing cameras"
+year: 2026
+state: AZ
+designation: "Proposition 319"
+election_date: "2026-11-03"
+topic: criminal-justice
+split: test
+type: legislatively referred statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast thereon); the 60% rule in the same paragraph applies only to measures that approve a tax"
+  share: 50
+  source: "Ariz. Const. art. IV, pt. 1, sec. 1(5)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arizona is considering a policy that would bar state agencies and local
+  governments from using speed or red-light cameras to ticket drivers unless they
+  have a signed contract by the end of the calendar year in which the vote is
+  held, and would require cities and towns with existing camera programs to
+  obtain approval from their own voters at their next general election, and
+  every ten years after that, to keep using them. Should the policy be enacted?
+briefing: >-
+  Some cities and towns, under state rules, use photo enforcement systems,
+  meaning radar units or sensors linked to cameras that photograph a vehicle's
+  license plate, to ticket drivers for speeding or running red lights. The
+  proposal would bar any state agency or local government from using such
+  systems unless it has a signed contract to operate one by the end of the
+  calendar year in which the vote is held. Cities, towns and other local
+  authorities with contracts would have to put continued use to their own voters
+  at their next general election; if those voters decline, the cameras must stop
+  within 90 days, and if they agree, the program may run for ten years, with a
+  new local vote every ten years after that. State agencies with contracts would
+  not face a vote. The stated intent is to keep enforcement in the hands of
+  trained officers, prevent abuses from outsourcing enforcement to private
+  for-profit companies, and keep enforcement from serving as a revenue source. No
+  official cost estimate was published. Because voters would enact it, lawmakers
+  could later change it only by a three-fourths vote of each chamber and only to
+  further its purpose. Supporters say camera programs are profit-driven, intrude
+  on privacy and due process, and should exist only where local voters want them.
+  Opponents say red-light and speed cameras are a proven safety tool that reduces
+  serious crashes and that each community should decide for itself.
+briefing_sources:
+- The legislative resolution placing the statute on the ballot, with the statute's text and statement of legislative intent
+- The nonpartisan legislative staff analysis, the voter-protection notice and the ballot's descriptive title and yes and no statements, printed in the state's official election guide
+- Arguments for and against printed in the official election guide
+pro_arguments:
+- >-
+  Photo enforcement cameras are run by private, for-profit companies and turn
+  roads into revenue machines, treating law-abiding drivers like ATMs instead of
+  improving safety.
+- >-
+  Automated cameras record drivers' movements without warrants or real
+  oversight, and tickets by mail undercut due process compared with a stop by a
+  trained officer.
+- >-
+  Requiring a local vote, renewed every ten years, puts the decision about
+  cameras in residents' hands rather than with unelected officials and camera
+  vendors.
+con_arguments:
+- >-
+  Red-light and speed cameras are a proven safety tool; studies and local police
+  data show fewer serious and fatal crashes where cameras operate.
+- >-
+  The ban would permanently deny every city and town without a contract the
+  option of cameras, even at dangerous intersections and in school zones.
+- >-
+  Trained officers already review camera evidence before a citation is issued,
+  and communities, not the legislature, should choose the safety tools that fit
+  their own streets.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    PROPOSITION 319
+
+    REFERRED TO THE PEOPLE BY THE LEGISLATURE RELATING TO PHOTO ENFORCEMENT SYSTEMS
+
+    OFFICIAL TITLE
+
+    AMENDING SECTION 28-1201, ARIZONA REVISED STATUTES; AMENDING TITLE 28, CHAPTER
+    3, ARTICLE 21, ARIZONA REVISED STATUTES, BY ADDING SECTION 28-1207.
+  ballot_question: >-
+    DESCRIPTIVE TITLE
+
+    PROHIBITS STATE AGENCIES AND LOCAL GOVERNMENTS FROM USING PHOTO ENFORCEMENT
+    SYSTEMS FOR TRAFFIC ENFORCEMENT UNLESS PROVIDED BY CONTRACT AS OF DECEMBER 31,
+    2026; REQUIRES LOCAL GOVERNMENTS TO OBTAIN VOTER APPROVAL TO CONTINUE THEIR USE.
+
+    A “yes” vote shall have the effect of: (1) prohibiting state agencies and local
+    governments from using photo enforcement systems to identify violators of
+    traffic laws unless the agency or government contracts to use those systems by
+    December 31, 2026; and (2) requiring local governments to obtain voter approval
+    of existing photo enforcement systems at the next regular general election and
+    every 10 years afterward to continue using photo enforcement systems.
+
+    A “no” vote shall have the effect of maintaining the current laws governing
+    photo enforcement systems.
+  summary: >-
+    Proposition 319 would prohibit a local authority or state agency from using a
+    photo enforcement system for speeding or traffic control device violations
+    unless the local authority or state agency has a contract in place before
+    December 31, 2026 to operate a photo enforcement system. If the local authority
+    has a photo enforcement system contract in place before December 31, 2026,
+    Proposition 319 would require the local authority to seek approval from the
+    voters at the next general election to continue to operate the photo
+    enforcement system. If the voters fail to approve the continued operation of
+    the existing photo enforcement system, Proposition 319 would require that the
+    local authority cease operations of the photo enforcement system within 90
+    days after the election. If the voters approve the continued operation of the
+    existing photo enforcement system, Proposition 319 would allow the continued
+    operation of the photo enforcement system for a period of 10 years. At the
+    conclusion of each 10-year period, the local authority must seek approval from
+    the voters for the continued operation of the photo enforcement system for a
+    period of an additional 10 years.
+
+    Notice: Pursuant to proposition 105 (1998), these measures cannot be changed in
+    the future if approved on the ballot except by a three-fourths vote of the
+    members of each house of the legislature and if the change furthers the purpose
+    of the original ballot measure, by an initiative petition or by referring the
+    change to the ballot.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Vote YES on Prop 319 — these predatory, for-profit spy cameras are an
+    unconstitutional assault on every Arizona driver’s rights and must be banned.
+    Enough is enough: vote YES and stop the government from treating law-abiding
+    citizens like ATM machines.”
+  - >-
+    Vote YES on Prop 319 it is time to end the use of profit-driven, private camera
+    systems that strip Arizona drivers of their due process rights and turn our
+    roads into revenue machines. Arizona voters deserve control over how their
+    communities are policed, and this proposition puts that power exactly where it
+    belongs: in your hands.
+
+    Vera is the U.S. automated enforcement industry. Verra acquired both American
+    Traffic Solutions (ATS) and Redflex, making them the largest photo radar and
+    red-light enforcement provider in North America. They have an office in Mesa,
+    AZ. Verra Mobility, Traffic cam company
+  - >-
+    Vote YES on Proposition 319 – Stop Unauthorized Government Surveillance on Our
+    Roads
+
+    Arizona’s photo enforcement cameras represent a serious threat to our
+    constitutional rights. These systems enable unauthorized surveillance of
+    law-abiding citizens, tracking our movements and recording our daily lives
+    without warrants or sufficient oversight. Such blanket monitoring violates our
+    fundamental rights to privacy and freedom from unreasonable government
+    intrusion protected by the Arizona and U.S. Constitutions. Proposition 319 puts
+    an end to this overreach by prohibiting new photo enforcement systems and
+    requiring voter approval for existing ones.
+
+    These cameras do far more than catch traffic violations—they create a
+    pervasive surveillance network that collects extensive data on citizens.
+  arguments_against:
+  - >-
+    Vote No on Proposition 319 Because Red-Light Cameras Save Lives
+
+    Nobody likes getting a ticket in the mail. And we totally get why lots of
+    people are frustrated with cities that pepper their roads with speed cameras on
+    streets with unreasonably low speed limits, like Paradise Valley does.
+
+    But this proposition goes too far.
+
+    Why? Because it stops cities and towns from installing lifesaving red-light
+    cameras, not just the photo radar speed traps.
+
+    Red-light cameras aren’t the same as speed cameras. They’re placed at
+    dangerous intersections to stop people from running red lights. That matters
+    because red-light runners cause violent T-bone crashes that kill people and
+    cause serious injuries and lifelong disabilities.
+
+    Well-placed red-light cameras save lives.
+  - >-
+    Vote NO on the Arizona Prohibit New Photo Traffic Enforcement Systems Measure
+    for the following reasons:
+
+    1) Traffic fatalities in Arizona have increased 70% since 2010 per Arizona’s
+    Strategic Highway Safety Plan. On average, every day 3 people are killed and 10
+    people seriously injured on roads in Arizona. Many of these crashes can be
+    traced back to drivers speeding and/or disregarding traffic signals. This
+    public health crisis can be addressed using effective tools/strategies
+    statistically proven to reduce crash risk. Photo traffic enforcement systems
+    are one such tool, resulting in crash reductions of 20%-54% per FHWA’s Proven
+    Safety Countermeasures.
+  - >-
+    THE NEXT LIFE A RED LIGHT CAMERA SAVES COULD BE YOURS
+
+    This legislative referral is an attack on public safety, plain and simple. One
+    of the most important functions of state government is to ensure the health
+    and safety of Arizonans. While we’re never happy to get a ticket, photo radar
+    cameras are proven, time-tested ways to calm traffic and prevent serious injury
+    and death.
+
+    If you know anyone who has suffered serious injuries because of a speeding car
+    (we do), or been killed by a careless driver (we do), you will vote NO.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 16
+    no: 12
+    by_party: "Republicans 16-0, Democrats 0-12"
+  - chamber: House
+    yes: 37
+    no: 18
+    by_party: "Republicans 31-0, Democrats 6-18"
+  supporters: []
+  opponents:
+  - "Arizona Public Health Association"
+  - "Civic Engagement Beyond Voting"
+  - "Institute of Transportation Engineers Arizona Section"
+  - "AAA Arizona"
+  - "Arizonans for Freedom"
+
+packet_provenance:
+- what: >-
+    ballot title (heading and official title) and ballot question (descriptive title and the yes and no
+    statements) from the pamphlet's Ballot Format page (p. 137); official summary = Analysis by Legislative
+    Council with the Proposition 105 notice printed beneath it (p. 132), complete (244 words)
+  source: "Arizona Secretary of State, Arizona's General Election Guide: 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: ballot language cross-check (official title, descriptive title and yes/no statements for SCR 1004 of 2026 match the pamphlet)
+  source: "Arizona Secretary of State, 2026 ballot language (official titles, descriptive titles and yes/no statements)"
+  url: "https://web.archive.org/web/20261028160156/https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf"
+  date: "2026-10-28"
+- what: >-
+    official arguments (pp. 133-136) - the pamphlet prints 3 arguments for and 6 against; by a fixed rule the
+    first three printed on each side are given, each cut at a sentence boundary to 120 words or fewer where
+    needed: for - Emerson Jones (complete, 40 words, with its stray closing quotation mark), Mark Lewis
+    (complete, 97, ending with the printed line "Verra Mobility, Traffic cam company"), Kristin Baumgartner (109
+    of 272); against - Will Humble, Arizona Public Health Association (117 of 278), Michael Grandy (99 of 248;
+    "tools/ strategies", broken across a line in print, is written "tools/strategies"), Melinda Iyer and
+    Catherine Sigmon, Civic Engagement Beyond Voting (94 of 289, with its printed heading). Spelling and
+    punctuation as printed
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    fiscal note - none; the pamphlet prints no fiscal impact statement for this referral, and the Joint
+    Legislative Budget Committee posted no fiscal note for SCR 1004 of 2026 (none at the Legislature's
+    fiscal-note path for the bill and none in the Internet Archive's index of that folder)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    legislative vote on SCR 1004, Senate third reading 2026-02-26 - 16-12, 2 not voting; by_party tallied from
+    the member-by-member roll call, which lists each member's party (Republicans 16 yes, 1 not voting;
+    Democrats 12 no, 1 not voting). Read from the Legislature's bill status record (no archived copy holds the
+    roll call); only the floor-action fields were read
+  source: "Arizona Legislature, Bill Status Inquiry, SCR 1004 (57th Legislature, 2nd Regular Session), Senate third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=83695&billStatusActionId=242403&includeVotes=true"
+  date: "2026-02-26"
+- what: >-
+    legislative vote on SCR 1004, House third reading 2026-06-12 - 37-18, 5 not voting; by_party tallied from
+    the member-by-member roll call (Republicans 31 yes, 2 not voting; Democrats 6 yes, 18 no, 3 not voting)
+  source: "Arizona Legislature, Bill Status Inquiry, SCR 1004 (57th Legislature, 2nd Regular Session), House third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=83695&billStatusActionId=246549&includeVotes=true"
+  date: "2026-06-12"
+- what: passage and filing dates (SCR 1004 as transmitted - passed the Senate 2026-02-26 and the House 2026-06-12, filed with the Secretary of State 2026-06-15)
+  source: "Arizona Legislature, SCR 1004 (57th Legislature, 2nd Regular Session), transmitted version"
+  url: "https://web.archive.org/web/20260809132533/https://www.azleg.gov/legtext/57leg/2R/laws/scr1004.pdf"
+  date: "2026-08-09"
+- what: >-
+    supporters and opponents - organizations that signed or sponsored the pamphlet's official arguments. For:
+    none (all three arguments for were signed by individuals). Against: Arizona Public Health Association,
+    Civic Engagement Beyond Voting, Institute of Transportation Engineers Arizona Section, AAA Arizona,
+    Arizonans for Freedom (a traffic engineer's argument is listed as an individual's). No position by the
+    state Democratic or Republican party or the governor was found: the Internet Archive's index of azdem.org,
+    azgop.com, azgop.org, azgovernor.gov news and katiehobbs.com shows no pre-election page on the 2026
+    propositions
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: pass threshold (art. IV, pt. 1, sec. 1(5) - referendums become law when approved by a majority of the votes cast thereon; sixty percent only for a referendum to approve a tax)
+  source: "Arizona Legislature, Constitution of Arizona, art. IV, pt. 1, sec. 1"
+  url: "https://web.archive.org/web/20250206170135/https://www.azleg.gov/viewDocument/?docName=https://www.azleg.gov/const/4/1.p1.htm"
+  date: "2025-02-06"
+
+provenance:
+- what: framing and briefing (the photo enforcement definition, the contract deadline, local votes and the 90-day and ten-year rules, the vote requirement applying to local authorities only, legislative intent, the Proposition 105 notice, absence of an official cost estimate)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet (SCR 1004 text, Legislative Council analysis, Ballot Format)"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: cities using cameras and supporters' and opponents' arguments (for-profit vendors and revenue, privacy and due process, local control by vote; crash reductions, loss of the option for cities without contracts, officer review, local choice)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, arguments for and against"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"

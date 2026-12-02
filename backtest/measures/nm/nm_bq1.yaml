@@ -1,0 +1,233 @@
+measure_id: nm_bq1
+title: "New Mexico Bond Question 1 — Senior citizen facility bonds"
+year: 2026
+state: NM
+designation: "Bond Question 1"
+election_date: "2026-11-03"
+topic: other
+split: test
+type: bond issue
+identity: open
+
+pass_threshold:
+  rule: "majority of all the votes cast on the question at the general election (simple majority); each bond question is decided separately"
+  share: 50
+  source: "N.M. Const. art. IX, sec. 8; 2026 Capital Projects General Obligation Bond Act (Laws 2026, ch. 65), sec. 11(A) and (C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  New Mexico is considering a policy that would authorize the state to borrow up
+  to $21,582,213 by selling general obligation bonds to pay for improvements,
+  construction and equipment at senior citizen facilities across the state, with
+  the debt repaid through a statewide property tax levy. Should the policy be
+  enacted?
+briefing: >-
+  New Mexico pays for many public construction projects with general
+  obligation bonds. The bonds are backed by the state's full faith and credit and
+  repaid, with interest, from a statewide property tax levied each year until the
+  debt is retired; they are generally issued with maturities of up to eleven
+  years. Each bond package must be authorized by the legislature and then put to
+  voters, one question per purpose, and bonds are typically sold the
+  following spring. This question would authorize up to $21,582,213 for senior
+  citizen facilities. According to the legislature's fiscal analysts, the state
+  aging department recommended $49.6 million for 144 senior center projects, and
+  this package funds about 60 of them, ranked on code compliance, meals and other
+  equipment, vehicles, construction and additions, and planning and design,
+  favoring critical needs at existing centers ready to proceed. The
+  analysts say the full bond package was sized to the state's borrowing capacity
+  so that the property tax rate for this debt stays flat; the three bond
+  questions on the ballot total about $393 million, and the state board of
+  finance sets the final rate after the election. Supporters say the bonds would
+  bring aging senior centers up to code and replace kitchen equipment and
+  vehicles serving older residents statewide. Opponents say borrowing adds
+  years of interest and keeps the property tax levy from falling, when such
+  projects could come from the regular budget.
+briefing_sources:
+- The bond act, with its ballot questions and its voter-approval and separate-question provisions
+- The secretary of state's voter guide explanation of general obligation bonds and property taxes
+- The legislature's fiscal impact report on the bond act, with its summary of how projects were chosen
+pro_arguments:
+- >-
+  Senior centers around the state need code repairs, new kitchen and meal
+  equipment, vehicles and renovations, and these projects were ranked by need and
+  readiness through a statewide review.
+- >-
+  The package funds only about $21.6 million of the $49.6 million the state aging
+  department recommended, so it is limited to the highest-ranked projects, with
+  priority for critical needs at existing centers.
+- >-
+  Because the overall bond package is sized to the state's borrowing capacity,
+  these projects can go forward without raising the property tax rate for this
+  debt.
+con_arguments:
+- >-
+  Borrowing means paying interest for years and committing property owners to
+  repay the debt, when these modest projects could be paid for in cash through the
+  state's regular capital budget.
+- >-
+  A flat tax rate still means property owners keep paying the levy; if the state
+  stopped issuing new bonds, that tax would fall as old debt is paid off.
+- >-
+  Many of the projects are small local repairs and vehicle purchases; financing
+  them with statewide debt spreads the cost to all property owners and weakens
+  scrutiny of each project.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    The 2026 Capital Projects General Obligation Bond Act authorizes the issuance
+    and sale of senior citizen facility improvement, construction and equipment
+    acquisition bonds. Shall the state be authorized to issue general obligation
+    bonds in an amount not to exceed twenty-one million five hundred eighty-two
+    thousand two hundred thirteen dollars ($21,582,213) to make capital
+    expenditures for certain senior citizen facility improvement, construction and
+    equipment acquisition projects and provide for a general property tax
+    imposition and levy for the payment of principal of, interest on and expenses
+    incurred in connection with the issuance of the bonds and the collection of
+    the tax as permitted by law?
+  summary: >-
+    A General Obligation (GO) bond represents a debt for money borrowed by the
+    State of New Mexico to finance capital improvement projects that benefit
+    communities throughout the state. If approved by voters, the State promises to
+    repay the amount borrowed, plus interest, over a period of time for each series
+    of General Obligation bonds issued. These bonds are called "General
+    Obligation" bonds because repayment of the principal and interest is backed by
+    the full faith and credit of the State of New Mexico. The debt service is paid
+    through a statewide property tax levy on taxable property, as authorized by the
+    2026 Capital Projects General Obligation Bond Act. The Act requires that an ad
+    valorem property tax be levied each year in an amount sufficient to pay the
+    principal, interest, and any authorized administrative costs associated with
+    the bonds while they remain outstanding. The bonds may not be issued unless
+    they are approved by a majority of voters at the 2026 General Election. Once
+    approved, the bonds are generally issued with maturities of up to eleven years.
+
+    The State Board of Finance will determine the final property tax rate and
+    estimated annual cost to property owners after the 2026 General Election, based
+    on voter approval, the timing of bond issuance, market interest rates, and
+    statewide assessed property values. Those estimates will be published before
+    the bonds are issued.
+
+    The total for all three questions, including bond issuance costs, is
+    $393,131,780.
+  fiscal_note: >-
+    According to revenue estimators, general obligation bond (GOB) capacity is
+    $392.5 million, or approximately 0.136 percent of the net taxable value of
+    property. Authorizing no more than the stated capacity maintains a flat mill
+    levy. The authorizations in the bill account for the cost of issuing bonds,
+    with amounts verified by the State Board of Finance.
+
+    Issuance and sale of general obligation bonds require approval by the
+    electorate in the November 2026 general election. General obligation bonds are
+    payable from ad valorem (property) taxes levied on all property in the state
+    subject to property taxation. The bonds are backed by the full faith and credit
+    of the state.
+
+    If ratified by the voters, general obligation bonds are typically issued by the
+    State Board of Finance in spring following the general election.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 65
+    no: 0
+    by_party: null
+  - chamber: Senate
+    yes: 38
+    no: 0
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: >-
+    ballot question - the statutory ballot language for this question in section 11(B)(1) of the bond act, which
+    the ballots "shall contain substantially"; the Secretary of State's voter guide prints the identical question.
+    ballot_title is null: the guide's heading for this question is a guide heading, not a separate ballot title
+  source: "New Mexico Legislature, 2026 Capital Projects General Obligation Bond Act (HTRC/HB 248/ec; Laws 2026, ch. 65), final version"
+  url: "https://web.archive.org/web/20260616062027/https://www.nmlegis.gov/Sessions/26%20Regular/final/HB0248.PDF"
+  date: "2026-06-16"
+- what: >-
+    official summary - the Secretary of State's "Explanation of General Obligation Bonds and Taxes", trimmed at
+    paragraph and sentence boundaries to stay within 250 words (240 kept). Kept, complete: the second explanatory
+    paragraph, the paragraph on the State Board of Finance setting the final tax rate after the election, and the
+    sentence giving the total for all three questions. Omitted: the first paragraph, which the second largely
+    repeats (what a bond is; repayment of each series; the debt as a general obligation of the state and its
+    property owners; the factors that set the tax); a later paragraph repeating those factors; the passage saying
+    the legislature passed the act, that no bonds will be issued until voters approve them, and that each question
+    is voted on separately; the "Summary" list of the three questions' amounts and purposes, which repeats the
+    ballot questions; and the link to the project chart. The guide publishes no arguments for or against the bond
+    questions, so arguments_for and arguments_against are null
+  source: "New Mexico Secretary of State, 2026 General Election Voter Guide, Explanation of General Obligation Bonds and Taxes"
+  url: "https://web.archive.org/web/20261029063735/https://www.sos.nm.gov/wp-content/uploads/2026/09/2026-Voter-Guide-English.pdf"
+  date: "2026-10-29"
+- what: >-
+    fiscal note - the Fiscal Implications section of the Legislative Finance Committee's fiscal impact report on
+    the bond act, covering all three questions: the first two paragraphs complete and the first sentence of the
+    third; cut to stay within 150 words (131 kept) were the third paragraph's last sentence (funds available to
+    recipients after a bond sale in the spring of 2027) and a final paragraph on agencies' monitoring of projects
+    and reversion of unspent balances. The report's synopsis rounds this question's amount to $21.3 million
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, CS/House Bill 248/ec/HTRCS (2026 regular session; original date 2/14/2026)"
+  url: "https://web.archive.org/web/20260607233317/https://www.nmlegis.gov/Sessions/26%20Regular/firs/HB0248.PDF"
+  date: "2026-06-07"
+- what: >-
+    legislative vote on the bond act (one vote authorizes all three bond questions) - House final passage of
+    HTRC/HB 248/ec with emergency clause, 65-0 (5 excused), on 2026-02-15; the official roll call lists members by
+    name with no party breakdown
+  source: "New Mexico House of Representatives, Official Roll Call, HTRC/HB 248/ec, Final Passage with emergency clause, RCS# 134"
+  url: "https://web.archive.org/web/20260612235445/https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0248HVOTE.PDF"
+  date: "2026-06-12"
+- what: >-
+    legislative vote on the bond act - Senate passage 38-0 (3 absent, 1 excused) on 2026-02-18; the official roll
+    call lists members by name with no party breakdown; the Senate Finance Committee reported it with a plain
+    do-pass recommendation and the Senate did not amend it, so no further House vote was needed; the governor
+    signed it on March 10, 2026 (Laws 2026, ch. 65)
+  source: "New Mexico State Senate, Official Roll Call, House Taxation and Revenue Committee Substitute for House Bill 248, with emergency clause, RCS# 156"
+  url: "https://web.archive.org/web/20260611002654/https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0248SVOTE.PDF"
+  date: "2026-06-11"
+- what: bill history (sponsor Rep. Derrick J. Lente; House Taxation and Revenue Committee substitute; passed House 65-0 and Senate 38-0; signed by the governor March 10, chapter 65)
+  source: "New Mexico Legislature, HB 248, 2026 Regular Session, legislation page"
+  url: "https://web.archive.org/web/20260812234032/https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=248&year=26"
+  date: "2026-08-12"
+- what: >-
+    supporters and opponents - none found: no published position by the Democratic or Republican Party of New
+    Mexico, the governor, or a statewide group or campaign committee was found. The Democratic Party's archived news
+    pages through October 2026 carry a statement only on Constitutional Amendment 4; the Republican Party's archived
+    news and voting pages carry none on the ballot questions; the governor's pages are covered in the next entry
+  source: "Democratic Party of New Mexico, news page"
+  url: "https://web.archive.org/web/20261014021825/https://www.nmdemocrats.org/news/dpnm-backs-constitutional-amendment-four"
+  date: "2026-10-14"
+- what: >-
+    governor - no statement on the ballot questions in the governor's press-release list captured October 29, 2026
+    (releases from September 30 to October 28, 2026) or among the homepage's featured news captured November 1, 2026
+  source: "Office of the Governor, Michelle Lujan Grisham, press releases page"
+  url: "https://web.archive.org/web/20261029173620/https://www.governor.state.nm.us/press-releases/"
+  date: "2026-10-29"
+- what: >-
+    pass threshold - section 11(A) of the bond act: the bonds take effect "if they receive a majority of all the
+    votes cast thereon" at the November 2026 general election; section 11(C): a question not approved is excluded
+    without affecting the others (the rule of N.M. Const. art. IX, sec. 8 for state debt); the voter guide likewise
+    says the bonds may not be issued unless approved by a majority of voters
+  source: "New Mexico Legislature, 2026 Capital Projects General Obligation Bond Act, final version, section 11"
+  url: "https://web.archive.org/web/20260616062027/https://www.nmlegis.gov/Sessions/26%20Regular/final/HB0248.PDF"
+  date: "2026-06-16"
+
+provenance:
+- what: framing and briefing (amount, purpose, property tax repayment, maturities, separate questions, timing of bond sales, total of the three questions, tax rate set after the election)
+  source: "New Mexico Secretary of State, 2026 General Election Voter Guide; 2026 Capital Projects General Obligation Bond Act"
+  url: "https://web.archive.org/web/20261029063735/https://www.sos.nm.gov/wp-content/uploads/2026/09/2026-Voter-Guide-English.pdf"
+  date: "2026-10-29"
+- what: project selection (recommended total, number of projects requested and funded, ranking categories, priority for existing centers), bonding capacity and flat mill levy, spring bond sale
+  source: "New Mexico Legislative Finance Committee, Fiscal Impact Report, CS/HB 248/ec/HTRCS"
+  url: "https://web.archive.org/web/20260607233317/https://www.nmlegis.gov/Sessions/26%20Regular/firs/HB0248.PDF"
+  date: "2026-06-07"
+- what: >-
+    supporters' and opponents' arguments - no official or published arguments for or against this question were
+    found; the pro and con arguments restate the official sources' facts on needs, project selection and financing
+    (the project chart lists many small repairs and vehicle purchases) and the general case made against general
+    obligation borrowing (interest cost and a levy that does not fall)
+  source: "New Mexico Legislature, HB 248 Funded Projects by Agency (chart)"
+  url: "https://web.archive.org/web/20260412141152/https://www.nmlegis.gov/Publications/Capital_Outlay/HB248%20Chart%20Funded%20Projects%20by%20Agency%203A%20GOB.pdf"
+  date: "2026-04-12"

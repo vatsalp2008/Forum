@@ -1,0 +1,177 @@
+measure_id: ma_q6
+title: "Massachusetts Question 6 — Nature for All conservation fund"
+year: 2026
+state: MA
+designation: "Question 6"
+election_date: "2026-11-03"
+topic: climate-energy
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "majority of votes on the question, with yes votes equal to at least 30% of all ballots cast in the election"
+  share: 50
+  source: "Mass. Const. amend. art. LXXXI, sec. 2 (superseding amend. art. XLVIII, The Initiative, pt. V, sec. 1)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would create a dedicated state fund for
+  conserving land and water and for parks and trails, directing to it, subject to
+  legislative appropriation, half and later all of the existing state sales tax
+  collected on sporting goods, recreational vehicles and golf courses. Should the policy
+  be enacted?
+briefing: >-
+  Sales and use taxes on sporting goods, recreational vehicles and golf courses now flow
+  into the state's general budget, like most sales tax revenue. The proposal would
+  create a conservation fund that, subject to appropriation by the legislature, would
+  receive half of those taxes in its first year and all of them starting the following
+  July, apart from the shares already dedicated to the Boston-area transit system and
+  school building aid. The state's environmental office would spend the money on natural
+  resource conservation, such as protecting drinking water, rivers, lakes, coasts, farms
+  and forests, restoring lands of indigenous cultural significance, and creating and
+  managing parks, trails and outdoor recreation access, with grants available to state
+  agencies, municipalities, conservation charities and tribal governments. A 15-member
+  board, five state officials and ten public members named by the governor, would set
+  spending rules. No tax rate would change. The state's finance office estimates the
+  fund would divert tens of millions of dollars a year from the state operating budget
+  and says implementation costs would be substantial. The fund would begin about eight
+  months after the vote. Supporters say it would protect water, land and wildlife with
+  up to $100 million a year without raising taxes. Opponents say permanently earmarking
+  existing revenue would squeeze other programs, and that because the legislature
+  controls appropriations, the money may never reach the fund.
+briefing_sources:
+- "The official voter guide's summary, statement of fiscal consequences and arguments for and against"
+- "The legislative committee report on the proposal printed in the official voter guide"
+- "The full text of the proposed law"
+pro_arguments:
+- >-
+  It would protect clean drinking water, reduce pollution in rivers, lakes and the
+  ocean, and help prevent flooding and storm damage.
+- >-
+  It dedicates sales tax people already pay on sporting goods, up to $100 million a
+  year, to conservation without raising taxes or creating a new tax.
+- >-
+  Oversight and annual reporting would show how money is spent conserving forests,
+  family farms, wildlife habitat, parks and trails for future generations.
+con_arguments:
+- >-
+  Permanently earmarking up to all of these sales tax revenues creates an unstable
+  fiscal framework, since the money now supports other ongoing programs.
+- >-
+  Funds would have to be cut or shifted from other state initiatives, possibly
+  displacing existing infrastructure and environmental spending priorities.
+- >-
+  Because the legislature keeps sole control over appropriations, the fund may never
+  receive the money, while the law still limits administrative flexibility.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints only the header and question below; the guide's heading is not printed
+  ballot_question: |-
+    QUESTION 6 - LAW PROPOSED BY INITIATIVE PETITION
+    Do you approve of a law summarized below, on which no vote was taken by the Senate or the House of Representatives before May 6, 2026?
+    SUMMARY
+    This proposed law would establish a Nature for All Fund that, subject to appropriation by the Legislature, would receive 50% of state taxes collected from the sale and use of sporting goods, recreational vehicles, and golf courses for the first year of its operation. After July 1, 2028, the Nature for All Fund would begin receiving, subject to appropriation by the Legislature, 100% of state taxes collected on the sale and use of sporting goods, recreational vehicles, and golf courses. The sales tax revenue received by the Nature for All Fund would exclude sales tax revenue transferred to the Massachusetts Bay Transportation Authority State and Local Contribution Fund and the School Modernization and Reconstruction Trust Fund. The proposed law would allow the state Executive Office of Energy and Environmental Affairs to spend the money in the Nature for All Fund for natural resource conservation. The proposed law would allow public and private donations to the Nature for All Fund. The proposed law would prevent the state comptroller from transferring surplus funds in the Nature for All Fund at the end of the fiscal year. It would also allow state agencies, municipalities, public charities involved in natural resource conservation, tribal governments, and other regional public entities to receive money from the Nature for All Fund. Natural resource conservation would include the conservation or restoration of land to protect drinking water, streams, rivers, lakes, coasts, farms, forests, connectivity between open spaces, and lands and natural resources of indigenous cultural significance. Natural resource conservation would also include the creation, improvement, and management of parks, trails, greenspaces or outdoor recreation access. The proposed law would establish a 15-member Nature for All Board that consists of five state officials and ten members of the public appointed by the Governor. The proposed law would require the ten members of the public to include representatives of underserved communities and indigenous peoples and at least one person with expertise or experience in natural resource conservation. The proposed law would allow the state Executive Office of Energy and Environmental Affairs to spend money from the Nature for All Fund to hire staff to manage the fund. The proposed law would also require the Nature for All Board to establish rules about how the money in the Nature for All Fund should be spent, including rules regarding alignment with environmental justice principles, access to and restoration of lands and natural resources of indigenous cultural significance, promotion of affordable housing development, and other matters regarding spending and bond issuance. The proposed law would require the state Executive Office of Energy and Environmental Affairs to submit an annual report to various state committees regarding the funds spent to buy or improve land in cities and towns containing environmental justice populations. The proposed law would take effect on July 1, 2027.
+    A YES VOTE would create a fund that could be utilized for natural resource conservation that would receive some state taxes collected on the sale and use of sporting goods and recreational vehicles, and the use of golf courses.
+    A NO VOTE would not create this natural resource conservation fund or change how sales and use taxes are spent.
+  summary: >-
+    This proposed law would establish a Nature for All Fund that, subject to
+    appropriation by the Legislature, would receive 50% of state taxes collected from
+    the sale and use of sporting goods, recreational vehicles, and golf courses for the
+    first year of its operation. After July 1, 2028, the Nature for All Fund would begin
+    receiving, subject to appropriation by the Legislature, 100% of state taxes
+    collected on the sale and use of sporting goods, recreational vehicles, and golf
+    courses. The sales tax revenue received by the Nature for All Fund would exclude
+    sales tax revenue transferred to the Massachusetts Bay Transportation Authority
+    State and Local Contribution Fund and the School Modernization and Reconstruction
+    Trust Fund. The proposed law would allow the state Executive Office of Energy and
+    Environmental Affairs to spend the money in the Nature for All Fund for natural
+    resource conservation.
+
+    The proposed law would allow public and private donations to the Nature for All
+    Fund.
+
+    Natural resource conservation would include the conservation or restoration of land
+    to protect drinking water, streams, rivers, lakes, coasts, farms, forests,
+    connectivity between open spaces, and lands and natural resources of indigenous
+    cultural significance. Natural resource conservation would also include the
+    creation, improvement, and management of parks, trails, greenspaces or outdoor
+    recreation access.
+
+    The proposed law would establish a 15-member Nature for All Board that consists of
+    five state officials and ten members of the public appointed by the Governor.
+
+    The proposed law would take effect on July 1, 2027.
+  fiscal_note: >-
+    The proposed law would have a significant impact on state and local budgets. While a
+    full fiscal analysis is not feasible, it is estimated that, on an annual basis, the
+    proposed law would automatically divert tens of millions of dollars of tax receipts
+    that are currently supporting the state operating budget to the new fund. This
+    proposed law would also have substantial implementation costs.
+  arguments_for:
+  - |-
+    We all need clean water and nature. Voting YES on 6 protects water, land, and wildlife in Massachusetts — without raising taxes.
+    Voting YES dedicates as much as $100 million/year to:
+    • Protect clean drinking water
+    • Prevent flooding and storm damage
+    • Reduce pollution in rivers, lakes, and the ocean
+    • Create and improve parks, trails, and greenspaces for public use
+    • Conserve forests, family farms, and natural wildlife habitat
+    Question 6 doesn’t raise taxes or create a new tax. It dedicates the sales tax we already pay on sporting goods to protecting water and nature, and requires strict oversight and annual reporting so we can see how funds are spent.
+  arguments_against:
+  - >-
+    The proposed law creates an unstable fiscal framework by permanently earmarking up
+    to 100% of state sales tax revenues from sporting goods, recreational vehicles, and
+    golf courses. The proposal would rely on existing state revenue streams that are
+    currently allocated to other ongoing programs and priorities. Implementation of the
+    measure would require the reallocation or reduction of funds presently directed
+    toward other state initiatives, raising questions of opportunity costs and the
+    potential displacement of existing infrastructure and environmental funding
+    priorities.
+
+    Even if approved by the voters, the funds may not be allocated to the “Nature for
+    All Fund,” as the Legislature retains exclusive authority over appropriations
+    decisions.
+
+cues:
+  legislative_vote: null   # initiative petition; the guide states no vote was taken by either chamber before May 6, 2026
+  supporters:
+  - "Mass Audubon (author of the official argument in favor)"
+  opponents: []
+
+packet_provenance:
+- what: "ballot question as printed (header, question, summary, and yes/no statements); no separate title is printed"
+  source: "Massachusetts Secretary of the Commonwealth, State Election ballot sample (Where Do I Vote / View My Ballot)"
+  url: "https://web.archive.org/web/20261005045028/https://www.sec.state.ma.us/WhereDoIVoteMa/ShowBallot/ViewMyBallot/BallotOut/ST/207/8/3"
+  date: "2026-10-05"
+- what: "summary (Attorney General; omitted for length: the sentences on the comptroller and surplus funds and on eligible recipients, the sentences on the board's public members, staff and spending rules, and the paragraph on the annual report; kept: the first and third paragraphs whole, the first sentences of the second and fourth paragraphs, and the effective date), statement of fiscal consequences (Executive Office for Administration and Finance), argument in favor (list items kept in the order of the PDF text; the closing paragraph, 'Massachusetts is home to beautiful natural areas ...', omitted for length), and argument against (the sentence 'This constitutional framework ensures ...' and the closing paragraph omitted for length; compiled by the Secretary's office, in part from the legislative majority report, because \"As of the printing of this book, there was no organized group urging a 'No' vote on Question 6\")"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: the guide names Mass Audubon as author of the argument in favor and reports no organized No campaign"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "party positions checked: no position on the 2026 ballot questions found on the Massachusetts Democratic Party's home page (this capture), nor among the Massachusetts Republican Party's 2026 pages listed in the Internet Archive's URL index"
+  source: "Massachusetts Democratic Party home page"
+  url: "https://web.archive.org/web/20261027141817/https://www.massdems.org/"
+  date: "2026-10-27"
+- what: "party resolutions checked: the Massachusetts Democratic Party's resolutions page lists no resolution on the 2026 ballot questions"
+  source: "Massachusetts Democratic Party, Resolutions page"
+  url: "https://web.archive.org/web/20260811045124/https://www.massdems.org/resolutions"
+  date: "2026-08-11"
+- what: "governor checked: no ballot-question statement among the pre-election press releases on the governor's re-election campaign news page; the campaign's home and voting pages (captures of the same date) carry none either"
+  source: "Healey-Driscoll campaign, News page"
+  url: "https://web.archive.org/web/20261029064235/https://maurahealey.com/news/"
+  date: "2026-10-29"
+- what: "pass threshold"
+  source: "Massachusetts Legislature, Constitution of the Commonwealth, amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+
+provenance:
+- what: "framing, briefing and both sides' arguments (Attorney General summary, fiscal statement, arguments for and against, legislative committee reports and the full text of the proposed law); effective date: July 1, 2027, with the full share from July 1, 2028 (summary; full text, sections 3-4)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"

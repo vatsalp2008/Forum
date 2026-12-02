@@ -1,0 +1,211 @@
+measure_id: ok_sq845
+title: "Oklahoma State Question 845 (Legislative Referendum 379) — Judicial Nominating Commission membership"
+year: 2026
+state: OK
+designation: "State Question 845 (Legislative Referendum 379)"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of all the electors voting on the proposed amendment)"
+  share: 50
+  source: "Okla. Const. art. XXIV, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Oklahoma is considering a policy that would amend the state constitution to
+  change the membership rules of the fifteen-member commission that nominates
+  candidates for the governor to appoint to the state's appellate courts and to
+  some trial-court vacancies: members would be drawn from current congressional
+  districts, any member could be a lawyer or have lawyers in the family, limits
+  on how many members may belong to one political party would end, and members
+  could serve up to twelve consecutive years. Should the policy be enacted?
+briefing: >-
+  Oklahoma's judicial nominating commission screens applicants and sends
+  nominees to the governor, who fills appellate court seats and some
+  trial-court vacancies. It was created more than half a century ago after
+  a bribery scandal at the state's highest court. The governor appoints six
+  members and lawyers in the state bar elect six, each group including at least
+  one member from every congressional district as the districts stood when the
+  commission was created; one at-large member is chosen by the commission and
+  one each by the leaders of the Senate and the House. Apart from the six bar
+  members, no member may be a licensed lawyer or have an immediate family member
+  who is one, no more than three of the
+  governor's appointees or two at-large members may share a political party,
+  and members may not succeed themselves. The proposal would use the
+  congressional districts in place when members are chosen, let any member be a
+  lawyer licensed in Oklahoma or elsewhere or have lawyer relatives, drop the
+  party limits, and allow up to twelve consecutive years of service. Terms would
+  stay at six years, or two for at-large members, and the changes would apply as
+  seats open. The official ballot title states it will have no fiscal impact.
+  Supporters say it would let more lawyers serve, keep experienced
+  members and modernize district lines. Opponents say it would make the
+  commission more partisan, invite conflicts of interest and weaken
+  anti-corruption safeguards.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot and the attorney general's rewritten ballot title
+- The state constitution's article on legislative amendments
+- A policy-group fact sheet describing current law and presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Removing the ban on lawyers and on members with lawyer relatives would widen
+  the pool of qualified people, adding members who understand the courts to the
+  panel that screens judges.
+- >-
+  Allowing consecutive service up to twelve years would let experienced
+  commissioners stay on, keeping institutional knowledge instead of forcing
+  turnover after a single term.
+- >-
+  Basing seats on today's congressional districts, rather than lines drawn
+  generations ago, would bring the commission's geographic representation up to
+  date.
+con_arguments:
+- >-
+  Removing party-balance limits would let one party fill every seat, making the
+  commission more partisan and potentially leading to a more polarized court
+  system.
+- >-
+  Letting appointees be lawyers or have lawyers in their families opens the door
+  to conflicts of interest when commissioners screen candidates for the bench.
+- >-
+  The current safeguards were adopted to keep politics and corruption out of
+  judicial selection after a bribery scandal at the state's top court, and they
+  should stay.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    This measure amends article 7-B, section 3 of the Oklahoma Constitution,
+    changing the Judicial Nominating Commission’s structure. Currently
+    appointments are based on congressional districts as constituted in 1967.
+    If approved, appointments to the fifteen-member Commission will be as
+    follows: 1) Governor appoints six members, including one from each
+    congressional district as of the time of their appointment; 2) the Oklahoma
+    Bar Association appoints six members, including one from each congressional
+    district as of the date of selection; and 3) no less than eight members
+    select three at-large members. The measure will permit any number of the
+    commissioners to be licensed attorneys in Oklahoma or another state. The
+    prohibition against immediate family members from practicing law will be
+    removed. The measure changes terms so that at-large commissioners would serve
+    a two-year term, and all other commissioners would serve a six-year term.
+    Additionally, it removes restrictions on political party membership for
+    members appointed by the Governor and at-large members. The measure also
+    permits a commissioner to succeed himself or herself. Vacancies will be
+    filled in the same manner as a commissioner is appointed or selected for the
+    remainder of the relevant term. This measure will not have a fiscal impact.
+
+    Shall the proposal be approved?
+
+    For the proposal – YES
+
+    Against the proposal – NO
+  summary: >-
+    This measure amends article 7-B, section 3 of the Oklahoma Constitution,
+    changing the Judicial Nominating Commission’s structure. Currently
+    appointments are based on congressional districts as constituted in 1967.
+    If approved, appointments to the fifteen-member Commission will be as
+    follows: 1) Governor appoints six members, including one from each
+    congressional district as of the time of their appointment; 2) the Oklahoma
+    Bar Association appoints six members, including one from each congressional
+    district as of the date of selection; and 3) no less than eight members
+    select three at-large members. The measure will permit any number of the
+    commissioners to be licensed attorneys in Oklahoma or another state. The
+    prohibition against immediate family members from practicing law will be
+    removed. The measure changes terms so that at-large commissioners would serve
+    a two-year term, and all other commissioners would serve a six-year term.
+    Additionally, it removes restrictions on political party membership for
+    members appointed by the Governor and at-large members. The measure also
+    permits a commissioner to succeed himself or herself. Vacancies will be
+    filled in the same manner as a commissioner is appointed or selected for the
+    remainder of the relevant term. This measure will not have a fiscal impact.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 78
+    no: 13
+    by_party: null
+  - chamber: Senate
+    yes: 35
+    no: 8
+    by_party: null
+  supporters: []
+  opponents:
+  - "Oklahoma Policy Institute"
+
+packet_provenance:
+- what: >-
+    ballot question and official summary - the Attorney General's corrected Final Ballot Title (filed and certified
+    to the State Election Board 2026-08-13, replacing the 2026-05-29 version, which had "non-at-large" where the
+    corrected text says "at-large"), which Oklahoma prints on the ballot; it is the only official explanation (no
+    voter pamphlet is published), so the summary repeats its explanatory text without the question
+  source: "Oklahoma State Election Board, SQ 845, LR 379 Final Ballot Title, Corrected (CLEAN), accessible version"
+  url: "https://web.archive.org/web/20261028221324/https://oklahoma.gov/content/dam/ok/en/elections/state-questions/sq2026/sq845-final-ballot-title-accessible.pdf"
+  date: "2026-10-28"
+- what: ballot title cross-check and filing history - the Secretary of State's file holds the Attorney General's preliminary (2026-05-07), final (2026-05-29) and corrected final (2026-08-13) ballot titles and the certification letters; the corrected clean text is identical to the State Election Board's
+  source: "Oklahoma Secretary of State, State Question 845 file"
+  url: "https://web.archive.org/web/20261101204155/https://www.sos.ok.gov/documents/questions/845.pdf"
+  date: "2026-11-01"
+- what: >-
+    fiscal note - none; the bill page lists no fiscal impact statement for HJR 1024 in either chamber, and the
+    ballot title itself states that the measure will not have a fiscal impact
+  source: "Oklahoma Legislature, HJR 1024 bill information (2026 regular session)"
+  url: "https://web.archive.org/web/20261029012418/https://www.oklegislature.gov/BillInfo.aspx?Bill=HJR1024&Session=2600"
+  date: "2026-10-29"
+- what: official arguments - none; Oklahoma publishes no official voter pamphlet or arguments for state questions, and the Secretary of State's file holds only the ballot titles and correspondence
+  source: "Oklahoma Secretary of State, State Question 845 file"
+  url: "https://web.archive.org/web/20261101204155/https://www.sos.ok.gov/documents/questions/845.pdf"
+  date: "2026-11-01"
+- what: >-
+    legislative vote on HJR 1024 - House third reading 78-13 on 2025-03-12 (first session); Senate, after adopting
+    a floor amendment (39-7), passed it 35-8 on 2026-04-09; a Senate motion for a special election failed (27-17,
+    and 29-15 on reconsideration on 2026-04-14), so the question goes to the general election. The enrolled
+    resolution records House passage on 2025-03-12 and no further House vote appears in the history; the enrolled
+    text matches the House-engrossed text (captured 2026-03-04) except that subsection (j) now cites the 2nd rather
+    than the 1st Session. The record gives no party breakdown
+  source: "Oklahoma Legislature, HJR 1024 bill information and history"
+  url: "https://web.archive.org/web/20261029012418/https://www.oklegislature.gov/BillInfo.aspx?Bill=HJR1024&Session=2600"
+  date: "2026-10-29"
+- what: House roll call on HJR 1024 (third reading RCS# 173, 78 yeas, 13 nays, 2025-03-12; members listed by name only, so by_party is null)
+  source: "Oklahoma House of Representatives, House Votes, HJR 1024"
+  url: "https://web.archive.org/web/20260617093017/https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HJR1024_VOTES.HTM"
+  date: "2026-06-17"
+- what: Senate roll call on HJR 1024 (amendment RCS# 390, 39-7; third reading RCS# 391, 35 ayes, 8 nays; special election RCS# 392, 27-17; all 2026-04-09; members listed by name only)
+  source: "Oklahoma State Senate, Senate Votes, HJR 1024"
+  url: "https://web.archive.org/web/20260413141617/https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/HJR1024_VOTES.HTM"
+  date: "2026-04-13"
+- what: >-
+    opponent (Oklahoma Policy Institute, a statewide policy group: "after carefully reviewing both proposals, OK
+    Policy is urging voters to vote NO on both state questions", i.e. this question and the property-assessment
+    question on the same ballot). No published position by the Oklahoma Democratic or Republican party, the
+    governor, or a registered campaign committee was found before the election (the governor's archived newsroom
+    and the Democratic Party's archived site show none; gap: the Republican Party's archived site could not be
+    searched, because the Internet Archive's URL index repeatedly timed out on it)
+  source: "Oklahoma Policy Institute, Vote NO on SQ 845 and SQ 847"
+  url: "https://web.archive.org/web/20261029111536/https://okpolicy.org/noinnov/"
+  date: "2026-10-29"
+- what: pass threshold (art. XXIV, sec. 1 - an amendment becomes part of the constitution if a majority of all the electors voting on it vote in favor; it is referred at the next regular general election unless both houses order a special election by two-thirds)
+  source: "Oklahoma State Senate, Oklahoma Constitution, Article XXIV"
+  url: "https://web.archive.org/web/20250701233733/https://oksenate.gov/sites/default/files/2022-05/oc24.pdf"
+  date: "2025-07-01"
+
+provenance:
+- what: framing and briefing (current and amended text of art. VII-B, sec. 3 - districts, lawyer and family limits, party limits, succession, twelve-year limit, terms, applicability as seats open; ballot title's no-fiscal-impact statement)
+  source: "Oklahoma Legislature, Enrolled House Joint Resolution No. 1024 (with struck and added text)"
+  url: "https://web.archive.org/web/20261029040747/https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hres/HJR1024%20ENR.PDF"
+  date: "2026-10-29"
+- what: the commission's role and origin after a bribery scandal at the state's highest court, current membership rules, and supporters' and opponents' arguments
+  source: "Oklahoma Policy Institute, SQ 845 fact sheet"
+  url: "https://web.archive.org/web/20261029005206/https://okpolicy.org/sq845/"
+  date: "2026-10-29"
+- what: attorney general's corrected final ballot title
+  source: "Oklahoma State Election Board, SQ 845 final ballot title (corrected)"
+  url: "https://web.archive.org/web/20261028221324/https://oklahoma.gov/content/dam/ok/en/elections/state-questions/sq2026/sq845-final-ballot-title-accessible.pdf"
+  date: "2026-10-28"

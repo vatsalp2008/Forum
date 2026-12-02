@@ -1,0 +1,177 @@
+measure_id: mt_ci132
+title: "Montana CI-132 — Nonpartisan judicial elections in the state constitution"
+year: 2026
+state: MT
+designation: "CI-132"
+election_date: "2026-11-03"
+topic: government-admin
+split: test
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (approved by a majority voting thereon)"
+  share: 50
+  source: "Mont. Const. art. XIV, sec. 9(3)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Montana is considering a policy that would amend the state constitution to
+  require that elections for judges remain nonpartisan, as they are now under
+  state law, so that a future legislature could not make races for the state
+  supreme court and district courts partisan by statute.
+  Should the policy be enacted?
+briefing: >-
+  Montana has elected its supreme court justices and district court judges in
+  nonpartisan races for roughly nine decades, but under state law rather than
+  the constitution, so the legislature could change the system by statute.
+  During the most recent legislative session, more than half a dozen bills
+  sought to add party identification to judicial races, several by making them
+  fully partisan, and the governor urged lawmakers to let voters know judicial
+  candidates' parties. Only one became law, allowing political parties to give
+  money directly to judicial candidates, and legislative leaders said they
+  would return to the issue. The proposal would add one sentence to the
+  judicial article of the constitution: judicial elections shall remain
+  nonpartisan. It would not change how judicial races are run today, but
+  undoing it would then require another statewide vote. No fiscal statement
+  accompanies the ballot statement. Constitutional initiatives take effect the
+  July 1 after the vote unless they provide otherwise. Eight states elect
+  supreme court justices in partisan races, and 13 bar party labels for
+  judges. Supporters say courtrooms should focus on the facts and the law, and
+  party politics would color decisions and deny people a fair hearing.
+  Opponents say judges already have political leanings, and a party label
+  would give voters useful information instead of making them vote
+  blindfolded.
+briefing_sources:
+- The petition's ballot statement and the complete text of the proposed amendment
+- The state constitution's provision on amendments proposed by initiative
+- Nonpartisan news coverage of the measure, of the legislative push for partisan judicial elections, of arguments printed in the state voter guide, and of a state party resolution
+pro_arguments:
+- >-
+  Courtrooms should be about the facts, the law and the constitution; bringing
+  party labels into judicial races would color every ruling with politics.
+- >-
+  People who go to court over traffic, family, property or job disputes
+  deserve an unbiased, fair hearing from a judge who does not answer to a
+  political party.
+- >-
+  Nonpartisan judicial elections have served the state for generations, and
+  putting them in the constitution would stop a future legislature from
+  undoing them by statute.
+con_arguments:
+- >-
+  Judges are human and already hold political views; listing a party on the
+  ballot would bring those preferences into the open instead of hiding them
+  from voters.
+- >-
+  Judicial races draw little attention, and a party label would tell voters
+  something real about a candidate's values instead of leaving them to vote
+  blindfolded.
+- >-
+  The effort is bankrolled largely by out-of-state special interests, and
+  calling the current system nonpartisan only obscures the politics that is
+  already in it.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    CONSTITUTIONAL INITIATIVE NO. 132
+
+    A CONSTITUTIONAL AMENDMENT PROPOSED BY INITIATIVE PETITION
+  ballot_question: >-
+    CI-132 amends the Montana Constitution to require that judicial elections
+    remain nonpartisan.
+
+    [] YES on Constitutional Amendment CI-132
+
+    [] NO on Constitutional Amendment CI-132
+  summary: >-
+    CI-132 amends the Montana Constitution to require that judicial elections
+    remain nonpartisan. THE COMPLETE TEXT OF CONSTITUTIONAL INITIATIVE NO. 132
+    (CI-132) BE IT ENACTED BY THE PEOPLE OF THE STATE OF MONTANA: NEW SECTION.
+    Section 1. Article VII of The Constitution of the State of Montana is
+    amended by adding a new section 12 that reads: Section 12. Nonpartisan
+    Judicial Elections. Judicial elections shall remain nonpartisan.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote: null
+  supporters:
+  - "Montanans for Nonpartisan Courts"
+  - "Montana Federation of Public Employees"
+  - "ACLU of Montana"
+  - "Montana Trial Lawyers Association"
+  - "Montana Conservation Voters"
+  - "Wild Montana"
+  opponents:
+  - "Montana Republican Party"
+  - "Montana Family Foundation"
+
+packet_provenance:
+- what: >-
+    ballot title, ballot question (the ballot statement with its YES and NO lines) and complete text,
+    from the Secretary of State's ballot-language document for CI-132 (linked from its 2026 ballot
+    issues page). The official summary is that ballot statement followed by the complete text, verbatim,
+    because the voter information pamphlet could not be retrieved (see below)
+  source: "Montana Secretary of State, Ballot Language for Constitutional Initiative No. 132 (CI-132)"
+  url: "https://web.archive.org/web/20260402180000/https://sosmt.gov/wp-content/uploads/wpfd/preview_files/CI-132(3a70e31b2fe58baa619ffb1d9b23c8ff).pdf"
+  date: "2026-04-02"
+- what: qualification status (CI-132, Ballot Issue #5, qualified for the 2026 general election ballot on 8/17/2026) and the link to the ballot language
+  source: "Montana Secretary of State, Proposed 2026 Ballot Issues"
+  url: "https://web.archive.org/web/20261101015457/https://sosmt.gov/elections/ballot_issues/proposed-2026-ballot-issues/"
+  date: "2026-11-01"
+- what: >-
+    official arguments and fiscal note - not retrieved. The 2026 Voter Information Pamphlet prints
+    arguments and rebuttals for and against each ballot issue, but its PDF has no archive capture and a
+    direct request to sosmt.gov was refused (HTTP 403), so arguments_for and arguments_against are null
+    for that reason, not because the state publishes none. The ballot statement carries no fiscal
+    statement and no fiscal note was found, so fiscal_note is null. This capture is the Secretary of
+    State's viewer page for the pamphlet, which shows it was posted by this date
+  source: "Montana Secretary of State, 2026 Voter Information Pamphlet (viewer page)"
+  url: "https://web.archive.org/web/20261007072557/https://sosmt.gov/wp-admin/admin-ajax.php?juwpfisadmin=false&action=wpfd&task=file.download&wpfd_category_id=35&wpfd_file_id=77619&token=c4ef8b9f51434e00a7a58950f02fec1f&preview=1&utm_source=chatgpt.com"
+  date: "2026-10-07"
+- what: >-
+    supporters (Montanans for Nonpartisan Courts, the committee behind the initiative, and supporting
+    state organizations Wild Montana, Montana Conservation Voters, the Montana Trial Lawyers Association
+    and the Montana Federation of Public Employees) and opponents (the Montana Republican Party, which
+    officially opposes the initiative, and the Montana Family Foundation, whose representative wrote
+    against it in the voter pamphlet)
+  source: "Daily Montanan, Voters to decide if Montana judiciary needs to be more political (2026-10-06)"
+  url: "https://web.archive.org/web/20261007163717/https://dailymontanan.com/2026/10/06/voters-to-decide-if-montana-judiciary-needs-to-be-more-political/"
+  date: "2026-10-07"
+- what: >-
+    opponent cross-check (the state Republican Party executive board's resolution formally opposing
+    CI-132) and the committee's coalition members, including the ACLU of Montana. No published
+    position by the governor on the initiative itself, or by the state Democratic Party, was found;
+    the governor's 2025 call for party labels on judicial candidates predates the initiative and is not
+    counted as a position on it
+  source: "Daily Montanan, Montana GOP financially backs Wilson for SupCo, opposes nonpartisan judicial elections (2026-04-08)"
+  url: "https://web.archive.org/web/20260409005553/https://dailymontanan.com/2026/04/08/montana-gop-financially-backs-wilson-for-supco-opposes-nonpartisan-judicial-elections/"
+  date: "2026-04-09"
+- what: pass threshold ("If approved by a majority voting thereon, it shall become a part of the constitution effective the first day of July following its approval, unless the amendment provides otherwise")
+  source: "Montana Legislature, Constitution of the State of Montana, art. XIV, sec. 9"
+  url: "https://web.archive.org/web/20260112170118/https://archive.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html"
+  date: "2026-01-12"
+
+provenance:
+- what: framing and briefing (amendment text; no fiscal statement on the ballot statement)
+  source: "Montana Secretary of State, Ballot Language for CI-132"
+  url: "https://web.archive.org/web/20260402180000/https://sosmt.gov/wp-content/uploads/wpfd/preview_files/CI-132(3a70e31b2fe58baa619ffb1d9b23c8ff).pdf"
+  date: "2026-04-02"
+- what: effective date of constitutional initiatives (July 1 after the vote unless provided otherwise)
+  source: "Mont. Const. art. XIV, sec. 9"
+  url: "https://web.archive.org/web/20260112170118/https://archive.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html"
+  date: "2026-01-12"
+- what: >-
+    background (nonpartisan judicial races since the 1930s, the legislative session's bills and the one
+    that became law, the governor's remarks, other states' practices) and both sides' arguments,
+    including those printed in the voter pamphlet as reported
+  source: "Daily Montanan, 2026-10-06"
+  url: "https://web.archive.org/web/20261007163717/https://dailymontanan.com/2026/10/06/voters-to-decide-if-montana-judiciary-needs-to-be-more-political/"
+  date: "2026-10-07"
+- what: opponents' arguments (nonpartisan elections obscure politics; out-of-state funding)
+  source: "Daily Montanan, 2026-04-08"
+  url: "https://web.archive.org/web/20260409005553/https://dailymontanan.com/2026/04/08/montana-gop-financially-backs-wilson-for-supco-opposes-nonpartisan-judicial-elections/"
+  date: "2026-04-09"

@@ -1,0 +1,194 @@
+measure_id: la_a10
+title: "Louisiana Amendment No. 10 — Optional property tax exemption for rehabilitated blighted or derelict property"
+year: 2026
+state: LA
+designation: "Amendment No. 10"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  create an optional property tax exemption for blighted or derelict property
+  that has been rehabilitated, with the legislature setting the definitions,
+  the length of the exemption and the rules local governments would follow to
+  offer it. Should the policy be enacted?
+briefing: >-
+  Louisiana's constitution sets an exclusive list of property exempt from
+  property taxes, such as public lands, burial places and property of certain
+  nonprofits, and authorizes some optional exemptions. Property taxes are one
+  of the chief sources of money for local government services. The proposal
+  would add an optional exemption for blighted or derelict property that has
+  been rehabilitated, and require the legislature to define those terms and
+  set the exemption's length and the procedures local governments would use.
+  A companion law, effective only if the change is enacted, covers land or
+  buildings declared a public nuisance or a fire, safety or health hazard that
+  are then rehabilitated. Parishes choosing to take part could exempt up to
+  75% of a rehabilitated residential property's assessed value for up to 20
+  years, and up to 25% of the assessed value of vacant land next to a home or
+  business for up to 10 years. The change would take effect at the start of
+  the next calendar year. The legislature's fiscal office said the revenue
+  effect cannot be determined and depends on how many parishes offer the
+  exemption and how much rehabilitation follows. Supporters say the break
+  could clear eyesores, return properties to commerce and add housing, while
+  parishes that cannot afford it need not offer it. Opponents say such breaks
+  erode local revenue, the exemption is too large and long, and it could
+  reward developers and house flippers more than homeowners.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The legislative fiscal office's fiscal note on the resolution
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Blighted property drags down neighboring home values and creates safety
+  problems, and a tax break for rehabilitating it could help clean up
+  neighborhoods.
+- >-
+  Bringing derelict properties back into use returns them to commerce and
+  adds to the housing supply in communities that badly need more homes.
+- >-
+  The program is optional, so a parish that decides it cannot afford the tax
+  break never has to offer it to anyone.
+con_arguments:
+- >-
+  Special property tax breaks erode the money local governments need for
+  services and shift the tax burden onto fewer taxpayers.
+- >-
+  The exemption is too large and lasts too long, and the companion law does
+  not even require the property to remain habitable.
+- >-
+  Developers and house flippers could use the break for financial gain,
+  capturing benefits that are supposed to help homeowners and neighborhoods.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to allow property tax exemptions for blighted or
+    derelict properties that have been rehabilitated, and to require the
+    legislature to enact laws providing for administration of these exemptions?
+    (Effective January 1, 2027) (Adds Article VII, Section 21(P))
+  summary: >-
+    Abstract: Authorizes an exemption from property taxes for blighted or
+    derelict property that has been rehabilitated and requires the legislature
+    to enact laws relative to implementation and administration of the
+    exemption
+
+    Present Constitution provides for the classification and assessment of
+    property subject to ad valorem property taxation, provides an exclusive list
+    of types of property that are exempt from ad valorem taxation, and
+    authorizes certain optional ad valorem property tax exemptions.
+
+    Proposed Constitutional Amendment retains the present constitution and adds
+    an optional property tax exemption for blighted or derelict property that
+    has been rehabilitated.
+
+    Proposed Constitutional Amendment provides that the legislature shall enact
+    laws defining blighted property, derelict property, and any other terms that
+    may be necessary to implement the exemption.
+
+    Proposed Constitutional Amendment requires further that the legislature
+    establish in law the term of the exemption and the conditions, requirements,
+    and procedures necessary for a political subdivision to administer the
+    exemption.
+  fiscal_note: >-
+    There is no anticipated direct material effect on governmental expenditures
+    as a result of this measure. Implementation of the exemption will require
+    local tax system adjustments for processing the new exemption, but the cost
+    is not expected to be significant. The impact of the proposed exemption on
+    local property tax revenues is indeterminable and will depend on the extent
+    to which parishes adopt the exemption, the extent to which the proposed
+    exemption causes an increase in rehabilitation of blighted or derelict
+    property, and the magnitude of the subsequent change in property values
+    following rehabilitation. ... Because blighted and derelict property values
+    are generally low, revenue impacts would be felt primarily in the form of
+    foregone revenue on the increase in property values pursuant to
+    rehabilitation.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 80
+    no: 12
+    by_party: null
+  - chamber: Senate
+    yes: 33
+    no: 2
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 10, Act 272 of the 2026 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 10: abstract, present constitution and proposed amendment, given in full; the proposition and act line are left out because they are in ballot_question)"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 272, House Bill No. 214, enrolled, Section 4; Section 2 sets the January 1, 2027 effective date; Section 3 sets the November 3, 2026 election)"
+  source: "Louisiana Legislature, Act No. 272 (HB 214), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193529/https://legis.la.gov/legis/ViewDocument.aspx?d=1475810"
+  date: "2026-11-01"
+- what: "fiscal note (Legislative Fiscal Office, HB 214 enrolled, May 20, 2026). Trimmed at sentence boundaries to fit 150 words, omission marked '...': from the revenue explanation, the sentence that the amendment does not specify the amount or duration of the exemption (left to the legislature) and the last two paragraphs (millages could be adjusted upward after a reappraisal, shifting the cost to taxpayers; possible effects on the MFP school formula) are omitted; the expenditure explanation is given in full"
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 214 (Enrolled)"
+  url: "https://web.archive.org/web/20261029104233/https://legis.la.gov/legis/ViewDocument.aspx?d=1474951"
+  date: "2026-10-29"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote: House final passage 04/20/2026, yeas 80, nays 12; Senate final passage 05/19/2026, 33 yeas and 2 nays; returned to the House without amendments. The roll-call PDFs (House #577, Senate #1008) have no archive capture before the election, so the counts come from the archived bill history; Louisiana roll calls list members by name with no party breakdown"
+  source: "Louisiana Legislature, HB214 bill page (2026 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261101204957/https://legis.la.gov/legis/BillInfo.aspx?b=HB214&sbi=y&s=26RS"
+  date: "2026-11-01"
+- what: "supporters and opponents - none found: the nonpartisan guide makes no recommendation, and the archived pre-election pages of the state Republican Party, the state Democratic Party and the governor (next three entries) showed no position"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents check - Republican Party of Louisiana home page (its news page, captured 2026-10-05, and vote.lagop.com, captured 2026-09-04, were also checked): no position on the amendments"
+  source: "Republican Party of Louisiana, lagop.com"
+  url: "https://web.archive.org/web/20261026053435/https://lagop.com/"
+  date: "2026-10-26"
+- what: "supporters and opponents check - Louisiana Democratic Party home page: the only October capture before the election is a bot-verification page and later captures are 404s, so no position could be read"
+  source: "Louisiana Democratic Party, louisianademocrats.org"
+  url: "https://web.archive.org/web/20261017150909/http://louisianademocrats.org/"
+  date: "2026-10-17"
+- what: "supporters and opponents check - Office of the Governor home page and news listing (newsroom listing captured 2026-10-08 also checked): no statement on the amendments"
+  source: "Office of the Governor of Louisiana, gov.louisiana.gov"
+  url: "https://web.archive.org/web/20261101193535/https://gov.louisiana.gov/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: existing property tax exemptions, the proposed optional exemption, the companion law's eligibility rules and limits, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text and effective date
+  source: "Louisiana Legislature, Act No. 272 (HB 214), 2026 Regular Session"
+  url: "https://web.archive.org/web/20261101193529/https://legis.la.gov/legis/ViewDocument.aspx?d=1475810"
+  date: "2026-11-01"
+- what: fiscal effects (indeterminable revenue effect, mainly forgone taxes on post-rehabilitation value gains)
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 214 (Enrolled)"
+  url: "https://web.archive.org/web/20261029104233/https://legis.la.gov/legis/ViewDocument.aspx?d=1474951"
+  date: "2026-10-29"

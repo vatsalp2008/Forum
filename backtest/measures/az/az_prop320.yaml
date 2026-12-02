@@ -1,0 +1,305 @@
+measure_id: az_prop320
+title: "Arizona Proposition 320 — 60% instructional spending requirement for large school districts"
+year: 2026
+state: AZ
+designation: "Proposition 320"
+election_date: "2026-11-03"
+topic: education
+split: test
+type: legislatively referred statute
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of the votes cast thereon); the 60% rule in the same paragraph applies only to measures that approve a tax"
+  share: 50
+  source: "Ariz. Const. art. IV, pt. 1, sec. 1(5)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Arizona is considering a policy that would require school districts with at
+  least 7,500 students, or that operate a school in a county of at least 500,000
+  people, to spend at least 60 percent of their operational spending on direct
+  instructional expenses, with districts below that level required to raise the
+  share by at least half a percentage point a year and facing escalating cuts to
+  their allocation from a dedicated state classroom fund if they do not comply.
+  Should the policy be enacted?
+briefing: >-
+  Current law sets no required share of school district budgets for classroom
+  instruction, though the state auditor general reports district spending. The
+  proposal would require each school district
+  with at least 7,500 students, or that operates a school in a county of at least
+  500,000 people, to spend at least 60 percent of its operational spending on
+  direct instructional expenses, terms the auditor general would define.
+  Beginning with the fiscal year that starts the July after the vote, a covered
+  district below 60 percent would have to raise that share by at least half a
+  percentage point each year until it complies. A district that falls short would
+  lose 25 percent of its allocation from the state classroom site fund, which
+  helps pay teacher salaries and other classroom costs, rising to 50, 75 and then
+  100 percent after consecutive years of noncompliance, with the withheld money
+  going to compliant districts; the state superintendent could grant limited
+  one-year waivers. It does not apply to charter schools. No official cost
+  estimate was published. Because voters would enact it, lawmakers could later
+  change it only by a three-fourths vote of each chamber and only to further its
+  purpose. Supporters say it moves money from administration to classrooms and
+  could raise teacher pay. Opponents say the definition of instruction leaves out
+  counselors, nurses, buses, safety and maintenance, that almost no district meets
+  the target, and that penalties take money from classrooms.
+briefing_sources:
+- The legislative resolution placing the statute on the ballot, with the statute's text
+- The nonpartisan legislative staff analysis, the voter-protection notice and the ballot's descriptive title and yes and no statements, printed in the state's official election guide
+- Arguments for and against printed in the official election guide
+pro_arguments:
+- >-
+  Too little school funding reaches the classroom; requiring large districts to
+  spend at least 60 percent on instruction shifts money from administrative
+  overhead to teachers and students.
+- >-
+  Shifting spending toward instruction would free money for teacher pay, and
+  supporters point to audit findings that teachers could earn thousands of
+  dollars more each year.
+- >-
+  Reports of lavish conference travel, golf tickets and very high superintendent
+  pay show the need for a firm rule that puts students and teachers first in
+  district budgets.
+con_arguments:
+- >-
+  The narrow definition of instruction leaves out nurses, counselors, special
+  education services, buses, safety and maintenance, so districts could be
+  pushed to cut services students rely on.
+- >-
+  Almost no district meets the 60 percent target today, and the penalty takes
+  away classroom site fund money meant for teachers, making compliance even
+  harder.
+- >-
+  A rigid statewide formula ignores differences among districts and overrides
+  local school boards, while charter schools, which often spend less on
+  instruction, are left out.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: >-
+    PROPOSITION 320
+
+    REFERRED TO THE PEOPLE BY THE LEGISLATURE RELATING TO SCHOOL DISTRICT BUDGETS
+
+    OFFICIAL TITLE
+
+    AMENDING TITLE 15, CHAPTER 9, ARTICLE 1, ARIZONA REVISED STATUTES BY ADDING
+    SECTION 15-917.
+  ballot_question: >-
+    DESCRIPTIVE TITLE
+
+    REQUIRES CERTAIN SCHOOL DISTRICTS TO SPEND AT LEAST SIXTY PERCENT OF THEIR
+    OPERATIONAL SPENDING ON DIRECT INSTRUCTIONAL EXPENSES AS DEFINED BY THE AUDITOR
+    GENERAL; REDUCES CERTAIN STATE FUNDING FOR NON-COMPLIANT DISTRICTS.
+
+    A “yes” vote shall have the effect of: (1) requiring school districts with 7,500
+    or more students in any county or that operate in a county with 500,000 or more
+    people to spend at least 60% of their operational spending on direct
+    instructional expenses; (2) requiring the state Auditor General to define
+    “operational spending” and “direct instructional expenses”; (3) requiring
+    non-compliant school districts to gradually adjust their spending each year
+    until they are in compliance; and (4) requiring the state Department of
+    Education to reduce funding from the state Classroom Site Fund by 25% each year
+    for non-compliant districts, subject to limited waivers that the state
+    Superintendent of Public Instruction may authorize.
+
+    A “no” vote shall have the effect of maintaining the current laws governing
+    school district budgets.
+  summary: >-
+    Proposition 320 would require each school district that has a student count of
+    at least 7,500 or that operates a school in a county with a population of at
+    least 500,000 persons to spend at least 60 percent of the school district's
+    operational spending on direct instructional expenses. The proposition would
+    require the auditor general to define "direct instructional expenses" and
+    "operational spending" for the purposes of this requirement.
+
+    If a school district does not comply with these requirements, this proposition
+    would require the Arizona Department of Education to reduce the school
+    district's allocation from the classroom site fund for the budget year by 25
+    percent of the amount that would otherwise be allocated to the school district
+    from the classroom site fund for each year the school district did not comply,
+    up to a maximum of 100 percent of the amount if the school district did not
+    comply for four or more years, unless a waiver is granted. Monies that are not
+    distributed because of reductions would be allocated to compliant school
+    districts for the following school year.
+
+    Notice: Pursuant to proposition 105 (1998), these measures cannot be changed in
+    the future if approved on the ballot except by a three-fourths vote of the
+    members of each house of the legislature and if the change furthers the purpose
+    of the original ballot measure, by an initiative petition or by referring the
+    change to the ballot.
+  fiscal_note: null
+  arguments_for:
+  - >-
+    Vote YES on Prop 320 to protect teacher pay!
+
+    The Prioritize Teacher Pay Act ensures that funding for our schools goes to the
+    classroom, not to bureaucratic bloat. Over the last 20 years, the percentage of
+    funds used for classroom instruction has dropped to just 52%. This means that
+    barely 50 cents of every dollar now makes it to its most important destination:
+    classroom instruction.
+
+    This problem is so severe that the Arizona Auditor General found that Arizona’s
+    teachers would make $7,500 more per year if schools hadn’t diverted available
+    funds away from the classroom.
+  - >-
+    Vote YES on the 60% Classroom Spending Measure, Prop 320
+
+    Arizona Women of Action supports this positive reform requiring large school
+    districts to direct at least 60% of operational spending to direct classroom
+    instruction.
+
+    Students will benefit from more resources, better tools, and focused learning
+    that drives higher achievement.
+
+    Teachers will gain competitive pay, essential supplies, and the ability to
+    focus on inspiring students.
+
+    Families will see their tax dollars invested wisely in their children’s
+    education, building stronger schools and brighter futures.
+
+    Our communities will thrive with efficient, accountable spending that prepares
+    educated citizens who can contribute and strengthen Arizona.
+
+    This commonsense measure puts students and teachers first.
+
+    Vote YES for better classrooms and a stronger Arizona!
+  arguments_against:
+  - >-
+    As a school nurse, I am concerned that PROP 320 could have unintended
+    consequences for student health, safety, and academic success. While the
+    proposal focuses on increasing spending for what the state defines as "direct
+    classroom instruction," it overlooks the critical role that student support
+    services play in helping children learn and thrive.
+
+    Every day, school nurses manage student medications, respond to medical
+    emergencies, support students with chronic health conditions, and help prevent
+    the spread of illness. We are often the first line of support for students
+    facing physical, mental, and emotional health challenges. These services may
+    not fall under a narrow definition of classroom instruction, but they are
+    essential to keeping students healthy, safe, and ready to learn.
+  - >-
+    As a parent of a child with special needs, I am deeply concerned about PROP
+    320. While the proposal sounds like it prioritizes classroom spending, it fails
+    to recognize that many of the services my child relies on every day exist
+    outside the narrow definition of "direct classroom instruction."
+
+    Students with disabilities need more than a teacher in a classroom. They
+    depend on speech therapists, occupational therapists, behavioral specialists,
+    paraprofessionals, transportation services, counselors, and other support staff
+    who help them access their education safely and successfully. These services
+    are essential, yet PROP 320 could pressure districts to reduce funding for them
+    in order to meet an arbitrary spending requirement.
+
+    Every school district has unique needs.
+  - >-
+    Saturday Night Live’s legendary original cast were called the Not Ready for
+    Prime Time Players. Unfortunately, Prop. 320 does not come remotely close to
+    their standard. Prop 320 is truly not ready for prime time. Prop. 320 will make
+    it harder for districts to succeed and will especially hurt children from lower
+    income backgrounds. Vote No.
+
+    Prop. 320 requires only a small subset of larger districts in Maricopa and Pima
+    County to hit 60% of their operational budgets as instructional spending, a
+    target almost no district in Arizona currently hits. Failure to move toward
+    this goal leads to a loss of funding that is primarily earmarked for
+    instruction–making it even harder to hit the target.
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 16
+    no: 12
+    by_party: "Republicans 16-0, Democrats 0-12"
+  - chamber: House
+    yes: 31
+    no: 22
+    by_party: "Republicans 31-0, Democrats 0-22"
+  supporters:
+  - "The Goldwater Institute"
+  - "Arizona Women of Action"
+  opponents:
+  - "Civic Engagement Beyond Voting"
+  - "League of Women Voters of Arizona"
+  - "Education Forward Arizona"
+  - "Lumen Strategies"
+  - "Mi Familia Vota"
+  - "Rural Arizona Action"
+  - "Will of the People"
+
+packet_provenance:
+- what: >-
+    ballot title (heading and official title) and ballot question (descriptive title and the yes and no
+    statements) from the pamphlet's Ballot Format page (p. 152); official summary = Analysis by Legislative
+    Council with the Proposition 105 notice printed beneath it (p. 139), trimmed from 299 to 236 words by
+    dropping, at sentence boundaries, its second paragraph ("Beginning in fiscal year 2027-2028, Proposition 320
+    would require any school district that spends less than 60 percent ... to increase the portion ... by at
+    least one-half of one percent per year until the school district is in compliance."), which the ballot
+    question's yes statement item (3) also covers
+  source: "Arizona Secretary of State, Arizona's General Election Guide: 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: ballot language cross-check (official title, descriptive title and yes/no statements for SCR 1032 match the pamphlet)
+  source: "Arizona Secretary of State, 2026 ballot language (official titles, descriptive titles and yes/no statements)"
+  url: "https://web.archive.org/web/20261028160156/https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf"
+  date: "2026-10-28"
+- what: >-
+    official arguments (pp. 140-151) - the pamphlet prints 2 arguments for and 28 against; by a fixed rule the
+    first three printed on each side are given (both arguments for), each cut at a sentence boundary to 120
+    words or fewer where needed: for - Victor Riches, The Goldwater Institute (95 of 201 words), Kimberly
+    Miller, Arizona Women of Action (complete, 117); against - William "Will" Graham, school nurse (119 of 263),
+    Robb Vaules (115 of 220), Dave Wells (115 of 290). Spelling and punctuation as printed
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    fiscal note - none; the pamphlet prints no fiscal impact statement for this referral, and the Joint
+    Legislative Budget Committee posted no fiscal note for SCR 1032 (none at the Legislature's fiscal-note
+    path for the bill and none in the Internet Archive's index of that folder)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: >-
+    legislative vote on SCR 1032, Senate third reading 2026-03-23 - 16-12, 2 not voting; by_party tallied from
+    the member-by-member roll call, which lists each member's party (Republicans 16 yes, 1 not voting;
+    Democrats 12 no, 1 not voting). Read from the Legislature's bill status record (no archived copy holds the
+    roll call); only the floor-action fields were read
+  source: "Arizona Legislature, Bill Status Inquiry, SCR 1032 (57th Legislature, 2nd Regular Session), Senate third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85012&billStatusActionId=244781&includeVotes=true"
+  date: "2026-03-23"
+- what: >-
+    legislative vote on SCR 1032, House third reading 2026-06-13 - 31-22, 7 not voting; by_party tallied from
+    the member-by-member roll call (Republicans 31 yes, 2 not voting; Democrats 22 no, 5 not voting)
+  source: "Arizona Legislature, Bill Status Inquiry, SCR 1032 (57th Legislature, 2nd Regular Session), House third reading roll call"
+  url: "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85012&billStatusActionId=246650&includeVotes=true"
+  date: "2026-06-13"
+- what: passage and filing dates (SCR 1032 as transmitted - passed the Senate 2026-03-23 and the House 2026-06-13, filed with the Secretary of State 2026-06-15)
+  source: "Arizona Legislature, SCR 1032 (57th Legislature, 2nd Regular Session), transmitted version"
+  url: "https://web.archive.org/web/20260809145435/https://www.azleg.gov/legtext/57leg/2R/laws/scr1032.pdf"
+  date: "2026-08-09"
+- what: >-
+    supporters and opponents - organizations that signed or sponsored the pamphlet's official arguments
+    (individual signers, officeholders, school board members and a bookstore's co-founders are not listed).
+    For: The Goldwater Institute, Arizona Women of Action. Against: Civic Engagement Beyond Voting, League of
+    Women Voters of Arizona, Education Forward Arizona, Lumen Strategies (sponsor of three arguments by its
+    staff), Mi Familia Vota, Rural Arizona Action, Will of the People. No position by the state Democratic or
+    Republican party or the governor was found: the Internet Archive's index of azdem.org, azgop.com,
+    azgop.org, azgovernor.gov news and katiehobbs.com shows no pre-election page on the 2026 propositions
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: pass threshold (art. IV, pt. 1, sec. 1(5) - referendums become law when approved by a majority of the votes cast thereon; sixty percent only for a referendum to approve a tax)
+  source: "Arizona Legislature, Constitution of Arizona, art. IV, pt. 1, sec. 1"
+  url: "https://web.archive.org/web/20250206170135/https://www.azleg.gov/viewDocument/?docName=https://www.azleg.gov/const/4/1.p1.htm"
+  date: "2025-02-06"
+
+provenance:
+- what: framing and briefing (coverage thresholds, the 60 percent rule and its definitions, the phase-in and its start, classroom site fund reductions and redistribution, waivers, the statute applying to school districts only, the Proposition 105 notice, absence of an official cost estimate)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet (SCR 1032 text, Legislative Council analysis, Ballot Format)"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"
+- what: supporters' and opponents' arguments (classroom share and administrative spending, teacher pay and audit findings, district spending examples; narrow definition, unmet target and penalties, local control, charter schools left out)
+  source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, arguments for and against"
+  url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
+  date: "2026-10-28"

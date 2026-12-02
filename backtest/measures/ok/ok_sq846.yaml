@@ -1,0 +1,191 @@
+measure_id: ok_sq846
+title: "Oklahoma State Question 846 (Legislative Referendum 380) — Proof of identity to vote"
+year: 2026
+state: OK
+designation: "State Question 846 (Legislative Referendum 380)"
+election_date: "2026-08-25"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of all the electors voting on the proposed amendment)"
+  share: 50
+  source: "Okla. Const. art. XXIV, sec. 1"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Oklahoma is considering a policy that would amend the state constitution to
+  require every voter to present proof of identity to the appropriate election
+  official when voting in any election conducted by a county election board or
+  the State Election Board, for every method of voting allowed by law, whether
+  in person or by mail, and to direct the legislature to set by law what counts
+  as proof of identity. Should the policy be enacted?
+briefing: >-
+  Oklahoma already requires identification to vote, but only by statute, which
+  the legislature can change. Under current law, voters casting a ballot in
+  person must show a government-issued photo identification or the voter
+  registration card issued by the election board; a voter without either may
+  cast a provisional ballot after signing an affidavit with identifying details.
+  Mail ballots must generally be notarized or, in some circumstances, witnessed.
+  The proposal would add a new section to the state constitution requiring each
+  voter to present proof of identity to the appropriate election official when
+  voting in any election authorized by law and conducted by a county election
+  board or the State Election Board. The requirement would apply to every method
+  of voting authorized by law, and the legislature would have to pass laws
+  specifying what counts as proof of identity, so the detailed rules would be
+  set later in statute. The official ballot title states that the measure will
+  not have a fiscal impact. The legislature ordered a special statewide election
+  for the question. Supporters say putting the requirement in the constitution
+  would strengthen election security and public trust and keep a future
+  legislature from dropping voter identification without a statewide vote.
+  Opponents say the state already has voter identification and secure
+  elections, and that the broad wording could let lawmakers impose stricter
+  rules that make voting harder, especially by mail.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot and the attorney general's rewritten ballot title
+- The state constitution's article on legislative amendments
+- Nonpartisan policy-group explainers describing current identification rules and presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  Writing proof of identity into the constitution would strengthen election
+  security by guaranteeing that every voter, whatever the method of voting,
+  shows who they are before a ballot counts.
+- >-
+  Requiring identification helps make sure only eligible people vote, which
+  builds public confidence in how the state's elections are run and in the
+  integrity of every ballot.
+- >-
+  Today the requirement is only a statute that a future legislature could
+  weaken or repeal; this would make sure identification cannot be dropped
+  without a statewide vote.
+con_arguments:
+- >-
+  The state already requires voter identification and runs some of the most
+  secure and accurate elections in the country, so the change adds little
+  security while risking access for eligible voters.
+- >-
+  The wording hands the legislature broad power to define proof of identity,
+  opening the door to much stricter documentation rules like those in recent
+  federal proposals.
+- >-
+  Applying the requirement to every method of voting could significantly change
+  the mail voting process and might make it impractical for most voters who
+  rely on it.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    This measure adds a new section 6 to article 3 of the Oklahoma Constitution
+    to require proof of identity to vote in any election authorized by law and
+    conducted by a county election board or the State Election Board. The
+    measure requires proof of identity for all authorized methods of voting. The
+    measure requires the Legislature to enact laws to specify requirements for
+    proof of identity for voting. The measure will not have a fiscal impact.
+
+    Shall the proposal be approved?
+
+    For the proposal – YES
+
+    Against the proposal – NO
+  summary: >-
+    This measure adds a new section 6 to article 3 of the Oklahoma Constitution
+    to require proof of identity to vote in any election authorized by law and
+    conducted by a county election board or the State Election Board. The
+    measure requires proof of identity for all authorized methods of voting. The
+    measure requires the Legislature to enact laws to specify requirements for
+    proof of identity for voting. The measure will not have a fiscal impact.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 39
+    no: 8
+    by_party: null
+  - chamber: House
+    yes: 80
+    no: 13
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: >-
+    election date and source cutoff - enrolled SJR 47, sec. 3, ordered a special election on August 25, 2026 (not
+    November 3), so every source here was published, or captured by the Internet Archive, on or before 2026-08-24
+  source: "Oklahoma Legislature, Enrolled Senate Joint Resolution No. 47 (2nd Session, 60th Legislature)"
+  url: "https://web.archive.org/web/20260428112538/https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SRES/SJR47%20ENR.PDF"
+  date: "2026-04-28"
+- what: >-
+    ballot question and official summary - the Attorney General's Final Ballot Title (filed 2026-05-29, certified
+    by the Secretary of State to the State Election Board 2026-06-01), which Oklahoma prints on the ballot; it is
+    the only official explanation (no voter pamphlet is published), so the summary repeats its explanatory text
+    without the question. The file's later capture of 2026-08-20 is byte-identical
+  source: "Oklahoma Secretary of State, State Question 846 file (Attorney General's preliminary and final ballot titles and certification letters)"
+  url: "https://web.archive.org/web/20260716050848/https://www.sos.ok.gov/documents/questions/846.pdf"
+  date: "2026-07-16"
+- what: >-
+    ballot title cross-check - the State Election Board's posted SQ 846, LR 380 Final Ballot Title (a scanned
+    page; its text, read by OCR, is word-for-word identical to the Attorney General's final ballot title)
+  source: "Oklahoma State Election Board, SQ 846 final ballot title"
+  url: "https://web.archive.org/web/20260821043646/https://oklahoma.gov/content/dam/ok/en/elections/state-questions/sq2026/sq846-final-ballot-title.pdf"
+  date: "2026-08-21"
+- what: >-
+    fiscal note - none; the bill page lists no fiscal impact statement for SJR 47 in either chamber, and the
+    ballot title itself states that the measure will not have a fiscal impact
+  source: "Oklahoma Legislature, SJR 47 bill information (2026 regular session)"
+  url: "https://web.archive.org/web/20260710150405/https://www.oklegislature.gov/BillInfo.aspx?Bill=SJR47&Session=2600"
+  date: "2026-07-10"
+- what: official arguments - none; Oklahoma publishes no official voter pamphlet or arguments for state questions, and the Secretary of State's file holds only the ballot titles and correspondence
+  source: "Oklahoma Secretary of State, State Question 846 file"
+  url: "https://web.archive.org/web/20260716050848/https://www.sos.ok.gov/documents/questions/846.pdf"
+  date: "2026-07-16"
+- what: >-
+    legislative vote on SJR 47 - Senate third reading 39-8 on 2026-03-26 (special election 39-8); House third
+    reading 80-13 on 2026-04-15 (special election provision 78-15); no amendments, so these are the final passage
+    votes. The bill history gives no party breakdown
+  source: "Oklahoma Legislature, SJR 47 bill information and history (2026 regular session)"
+  url: "https://web.archive.org/web/20260710150405/https://www.oklegislature.gov/BillInfo.aspx?Bill=SJR47&Session=2600"
+  date: "2026-07-10"
+- what: Senate roll call on SJR 47 (third reading RCS# 358 and special election RCS# 359, each 39 ayes, 8 nays; members listed by name only, so by_party is null)
+  source: "Oklahoma State Senate, Senate Votes, SJR 47"
+  url: "https://web.archive.org/web/20260810173910/https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/SJR47_VOTES.HTM"
+  date: "2026-08-10"
+- what: House roll call on SJR 47 (third reading RCS# 1580, 80 yeas, 13 nays, 2026-04-15; special election motion RCS# 1581, 78-15; members listed by name only)
+  source: "Oklahoma House of Representatives, House Votes, SJR 47"
+  url: "https://web.archive.org/web/20260428114022/https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/SJR47_VOTES.HTM"
+  date: "2026-04-28"
+- what: >-
+    supporters and opponents - none found: no published position on this question by the Oklahoma Democratic or
+    Republican party, the governor, or a statewide group or registered campaign committee was found dated before
+    the August election. The Democratic Party's voter-protection page (captured 2026-07-13) mentions voter guides
+    covering the August state questions but states no position, and no such guide was found in the archive; no
+    statement on it was found in the governor's archived newsroom; the policy-group explainers cited below present
+    both sides without taking a side. Gap: the Oklahoma Republican Party's archived site could not be searched,
+    because the Internet Archive's URL index repeatedly timed out on it
+  source: "Oklahoma Democratic Party, Voter Protection Program page"
+  url: "https://web.archive.org/web/20260713151245/https://www.okdemocrats.org/protectvoters"
+  date: "2026-07-13"
+- what: pass threshold (art. XXIV, sec. 1 - an amendment becomes part of the constitution if a majority of all the electors voting on it at the election vote in favor; a special election needs a two-thirds vote of each house, hence the separate special-election votes)
+  source: "Oklahoma State Senate, Oklahoma Constitution, Article XXIV"
+  url: "https://web.archive.org/web/20250701233733/https://oksenate.gov/sites/default/files/2022-05/oc24.pdf"
+  date: "2025-07-01"
+
+provenance:
+- what: framing and briefing (amendment text, all methods of voting, legislature to specify requirements, special election, ballot title's no-fiscal-impact statement)
+  source: "Oklahoma Legislature, Enrolled SJR 47; Oklahoma Secretary of State, State Question 846 file"
+  url: "https://web.archive.org/web/20260428112538/https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SRES/SJR47%20ENR.PDF"
+  date: "2026-04-28"
+- what: current identification rules (photo ID or voter registration card in person, notarized or witnessed mail ballots) and supporters' and opponents' arguments
+  source: "Oklahoma Policy Institute, SQ 846 fact sheet"
+  url: "https://web.archive.org/web/20260824183431/https://okpolicy.org/sq846/"
+  date: "2026-08-24"
+- what: provisional ballot by affidavit for voters without identification; the measure would leave the specific forms of identification to the legislature
+  source: "Oklahoma Council of Public Affairs, What Oklahoma voters should know about SQ 844 and SQ 846 (2026-07-28)"
+  url: "https://web.archive.org/web/20260813054919/https://ocpathink.org/post/analysis/what-oklahoma-voters-should-know-about-sq-844-and-sq-846"
+  date: "2026-08-13"

@@ -1,0 +1,195 @@
+measure_id: ri_q1
+title: "Rhode Island Question 1 — Higher education facilities bonds"
+year: 2026
+state: RI
+designation: "Question 1"
+election_date: "2026-11-03"
+topic: education
+split: test
+type: bond issue
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a project is approved if a majority of the people voting on the proposition vote to approve it)"
+  share: 50
+  source: "R.I. Const. art. VI, sec. 16; P.L. 2026, ch. 84, art. 5, sec. 3"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Rhode Island is considering a policy that would authorize the state to
+  borrow $275 million through general obligation bonds for public higher
+  education buildings: $165 million for a new integrated health building at the
+  state university's Kingston campus, $50 million to turn the state college's
+  main library into a student success and career readiness center, and $60
+  million for a workforce training center at the community college's Warwick
+  campus. Should the policy be enacted?
+briefing: >-
+  Rhode Island needs voters' consent before it borrows through general
+  obligation bonds. The proposal would let the state issue $275 million in bonds
+  for three projects at its public colleges. Up to $165 million would design and
+  build an integrated health building on the state university's Kingston campus
+  for health education, clinical training and workforce development. Up to $50
+  million would build a student success and career readiness center and
+  renovate the state college's main library. Up to $60 million would build a
+  workforce innovation center at the community college's Warwick campus, with
+  classrooms, laboratories and hands-on training spaces for fields such as
+  advanced manufacturing, the skilled trades, health care, information
+  technology and clean energy. The library and the workforce center are
+  expected to be ready about four years after the vote and the health building
+  about five. Repaid over 20 years at an assumed 5% interest rate, the bonds
+  would cost about $441.3 million in all. It is the largest of five bond
+  requests on the same ballot, which together total $600 million, the biggest
+  package the state has put to voters. Supporters say the projects would train
+  the nurses and other skilled workers the economy needs and help students
+  finish degrees and find jobs. Opponents say the state already carries one of
+  the nation's heaviest debt loads and should not add to it.
+briefing_sources:
+- The official state voter handbook's explanation, timetable and cost estimate for the bond
+- The budget law article placing the bond questions on the ballot
+- A nonpartisan news explainer on the bond package citing a fiscal research group's debt analysis
+- A pre-election commentary by a college alumni and foundation board leader supporting the bond
+pro_arguments:
+- >-
+  A new health building would help train the nurses and other health
+  professionals the state needs, easing shortages and strengthening its health
+  care workforce.
+- >-
+  A career readiness center would help students, many of them working parents
+  or the first in their families at college, graduate and connect with
+  employers; most of the college's graduates stay in the state.
+- >-
+  A workforce center designed with employers would prepare students and workers
+  for high-demand jobs in manufacturing, the skilled trades, technology and
+  clean energy.
+con_arguments:
+- >-
+  The state already ranks sixth in the nation in debt service relative to
+  revenue, and another $275 million in borrowing would deepen that burden.
+- >-
+  With interest, the bonds would cost about $441 million over 20 years, money
+  that future budgets would have to set aside instead of spending on other
+  needs.
+- >-
+  This is the largest piece of the biggest bond package ever put before the
+  state's voters, which analysts warn could reverse recent progress on reducing
+  debt.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "HIGHER EDUCATION FACILITIES - $275,000,000"
+  ballot_question: >-
+    Shall the act passed by the General Assembly at the January 2026 session,
+    allowing the State of Rhode Island to issue bonds, refunding bonds, and
+    temporary notes to pay for the projects listed below, be approved, and the
+    State be allowed to issue these bonds, refunding bonds, and temporary notes
+    as outlined in the law? ... 1. HIGHER EDUCATION FACILITIES - $275,000,000
+    For capital improvements to higher education facilities, to be allocated as
+    follows: a. University of Rhode Island Integrated Health Building -
+    $165,000,000 b. Rhode Island College Adams Library Renovations - $50,000,000
+    c. Community College of Rhode Island Workforce Innovation Center -
+    $60,000,000 Approve Reject
+  summary: >-
+    Your vote to “Approve” means that you support the State issuing
+    $275,000,000 in general obligation bonds for improvements to higher
+    education facilities. Your vote to “Reject” means that you are against the
+    State issuing $275,000,000 in general obligation bonds for improvements to
+    higher education facilities. Explanation and purpose of Question 1: a)
+    University of Rhode Island - Integrated Health Building - $165,000,000
+    Approval of this bond will provide one hundred and sixty-five million
+    dollars ($165,000,000) to design and construct a new facility and associated
+    infrastructure at the University of Rhode Island’s Kingston Campus, which
+    will significantly advance health education, clinical training, and
+    workforce development. [...] b) Rhode Island College - Adams Library
+    Renovations - $50,000,000 Approval of this bond will provide fifty million
+    dollars ($50,000,000) to finance the construction of a student success and
+    career readiness center and renovations to the Adams Library. [...] c)
+    Community College of Rhode Island - Workforce Innovation Center -
+    $60,000,000 Approval of this bond will provide sixty million dollars
+    ($60,000,000) to construct the Community College of Rhode Island Workforce
+    Innovation Center at the Knight Campus in Warwick. The Workforce Innovation
+    Center will serve as a centralized hub for workforce education and
+    training, increasing Rhode Island’s capacity to prepare students and workers
+    for high-demand careers in advanced manufacturing, construction and the
+    skilled trades, healthcare, information technology and cybersecurity, clean
+    energy, transportation and logistics, and other growing industries. [...]
+  fiscal_note: >-
+    How much money will be borrowed? $275,000,000 ... Total cost: PROJECT COSTS
+    Principal $273,900,000, Interest** $165,667,917; COST OF ISSUANCE* Principal
+    $1,100,000, Interest** $665,333; TOTAL PROJECT AND ISSUANCE COSTS Principal
+    $275,000,000, Interest** $166,333,250, Total Costs $441,333,250. * Cost of
+    issuance estimated at 0.4% of principal issued. ** Assumes an interest rate
+    of 5%, with bonds amortized with level payments over 20 years.
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 65
+    no: 10
+    by_party: null
+  - chamber: Senate
+    yes: 32
+    no: 6
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: >-
+    ballot question (the general bond question the handbook says voters will be asked, then Question 1 as it
+    will look on the ballot; '...' joins the two), ballot title, summary and fiscal note. The summary gives the
+    handbook's "Approve"/"Reject" statements and its "Explanation and purpose of Question 1", trimmed at sentence
+    boundaries to fit 250 words: the second and third sentences of part a) are cut at the first [...], the second
+    sentence of part b) at the second [...], and the third sentence of part c) at the third [...]; the project
+    timetable and "Useful life" notes are not included. The fiscal note is the handbook's borrowing amount and
+    total-cost table for Question 1, set out in one line with its two footnotes
+  source: "Rhode Island Department of State, Rhode Island Voter Information Handbook 2026 (A Guide to State Referenda and Voting Procedures), pp. 8-10 (PDF dated 2026-09-28)"
+  url: "https://web.archive.org/web/20261101191443/https://vote.sos.ri.gov/Forms/Elections/Guides/VoterRef26.pdf"
+  date: "2026-11-01"
+- what: proposition text and project descriptions as enacted (Article 5, Capital Development Program, sec. 1, project (1)), and the approval rule (sec. 3)
+  source: "Rhode Island General Assembly, Public Laws 2026, chapter 84, Article 5 as amended (2026-H 7127 Sub A)"
+  url: "https://web.archive.org/web/20261008032755/https://webserver.rilegislature.gov/PublicLaws/law26/law26084-05.htm"
+  date: "2026-10-08"
+- what: >-
+    legislative vote, House - final passage of the budget, 2026-H 7127 Sub A as amended, 65-10 on 2026-06-05
+    (report 22723); the House also voted separately on Article 5 (the bond questions), as amended, 62-9 (report
+    22700). The floor-vote summary gives counts only, with no party breakdown, so by_party is null
+  source: "Rhode Island General Assembly, House Floor Votes, Friday, June 5, 2026"
+  url: "https://web.archive.org/web/20260811200900/https://votes.rilegislature.gov/Votes/House/Session/20260605"
+  date: "2026-08-11"
+- what: legislative vote, Senate - passage of House Bill 7127 Sub A as amended, 32-6 on 2026-06-09 (floor amendments failed separately)
+  source: "Rhode Island General Assembly, Senate Floor Votes, Tuesday, June 9, 2026"
+  url: "https://web.archive.org/web/20260811210023/https://votes.rilegislature.gov/Votes/Senate/Session/20260609"
+  date: "2026-08-11"
+- what: Senate roll call on passage (sequence no. 462, yeas 32, nays 6; senators listed by name only, so by_party is null)
+  source: "Rhode Island General Assembly, Senate Vote Report 17782"
+  url: "https://web.archive.org/web/20260610014858/https://votes.rilegislature.gov/Votes/Senate/Report/17782"
+  date: "2026-06-10"
+- what: official arguments - none; the Rhode Island voter handbook prints explanations and costs but no arguments for or against the bond questions
+  source: "Rhode Island Voter Information Handbook 2026"
+  url: "https://web.archive.org/web/20261101191443/https://vote.sos.ri.gov/Forms/Elections/Guides/VoterRef26.pdf"
+  date: "2026-11-01"
+- what: >-
+    supporters and opponents - none from the listed categories: no published position of either state party, the
+    governor or a registered campaign committee on this question was found before the election (the governor's
+    archived press releases and the state parties' archived sites show none; news coverage of the budget signing
+    mentions the bond package without a statement urging a vote). A pre-election commentary by the chair of the
+    Rhode Island College Alumni and Foundation Board supports the question; as an individual he is not listed
+  source: "Rhode Island Current, The degree is not the finish line: Question 1 bond would prepare RIC students for what comes next (commentary, 2026-10-28)"
+  url: "https://web.archive.org/web/20261029091051/https://rhodeislandcurrent.com/2026/10/28/the-degree-is-not-the-finish-line-question-1-bond-would-prepare-ric-students-for-what-comes-next/"
+  date: "2026-10-29"
+
+provenance:
+- what: framing and briefing (projects, purposes, timetable, total cost with interest)
+  source: "Rhode Island Voter Information Handbook 2026, Question 1"
+  url: "https://web.archive.org/web/20261101191443/https://vote.sos.ri.gov/Forms/Elections/Guides/VoterRef26.pdf"
+  date: "2026-11-01"
+- what: package size (five questions, $600 million, the largest ever put to voters) and the debt-ranking analysis behind the opponents' arguments
+  source: "Rhode Island Current pre-election explainer, 2026-10-20"
+  url: "https://web.archive.org/web/20261021013600/https://rhodeislandcurrent.com/2026/10/20/rhode-island-voters-love-history-and-bond-issues-but-not-always-at-the-same-time/"
+  date: "2026-10-21"
+- what: supporters' arguments on the career readiness center (working-parent and first-generation students, most graduates staying in the state)
+  source: "Rhode Island Current commentary, 2026-10-28"
+  url: "https://web.archive.org/web/20261029091051/https://rhodeislandcurrent.com/2026/10/28/the-degree-is-not-the-finish-line-question-1-bond-would-prepare-ric-students-for-what-comes-next/"
+  date: "2026-10-29"

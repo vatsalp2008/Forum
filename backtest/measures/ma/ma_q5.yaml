@@ -1,0 +1,173 @@
+measure_id: ma_q5
+title: "Massachusetts Question 5 — State tax revenue limit and refunds"
+year: 2026
+state: MA
+designation: "Question 5"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "majority of votes on the question, with yes votes equal to at least 30% of all ballots cast in the election"
+  share: 50
+  source: "Mass. Const. amend. art. LXXXI, sec. 2 (superseding amend. art. XLVIII, The Initiative, pt. V, sec. 1)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would change the state's annual limit on
+  tax revenue, basing each year's cap on the previous year's actual net tax collections
+  grown by the recent average growth in state wages and salaries, and counting revenue
+  from the extra tax on incomes over $1 million toward the cap, with any excess refunded
+  to taxpayers the following year. Should the policy be enacted?
+briefing: >-
+  A decades-old state law caps state tax revenue each year at a limit that grows with
+  wages and salaries; when collections exceed the cap, the excess is returned to
+  taxpayers as a credit, which has happened only twice. Under the current formula each
+  year's cap builds on the prior year's cap, and revenue from the additional 4% tax on
+  incomes over $1 million, which is dedicated to education and transportation, is left
+  out. The proposal would instead base the cap on the prior year's actual net tax
+  revenue, increased by the average growth of wages and salaries over the most recent
+  three years, and would count the surtax revenue both in setting the cap and in
+  deciding whether it was exceeded. Excess revenue would be refunded to taxpayers the
+  following year. The state's finance office says the change would put stricter limits
+  on revenue growth, reducing money for the state budget, including local aid for
+  schools and municipalities, and for the rainy day reserve fund, and could change how
+  often refunds occur. It would apply from the state fiscal year beginning about eight
+  months after the vote. Supporters say it sets reasonable limits on government growth
+  and returns excess revenue to struggling taxpayers without cutting essential services.
+  Opponents say it would force repeated budget cuts, shrink reserves needed in
+  recessions and send frequent rebates to millionaires.
+briefing_sources:
+- "The official voter guide's summary, statement of fiscal consequences and arguments for and against"
+- "The legislative committee's majority and minority reports printed in the official voter guide"
+- "The full text of the proposed law and the state revenue-limit statute it amends"
+pro_arguments:
+- >-
+  Tying the cap to actual prior-year collections and wage growth sets reasonable limits
+  so state government grows no faster than taxpayers can afford.
+- >-
+  When the state collects more than it needs, families squeezed by housing, grocery and
+  child care costs deserve to get the excess back.
+- >-
+  Stronger fiscal guardrails would guard against future tax increases and make the state
+  more affordable without cutting education, transportation or health care.
+con_arguments:
+- >-
+  A strict limit on revenue would require repeated budget cuts, pushing cities and towns
+  to raise property taxes or lay off teachers and firefighters.
+- >-
+  It would shrink the rainy day fund and tend to trigger refunds just after recessions,
+  when money for jobs, schools and health care is needed most.
+- >-
+  Counting the tax on million-dollar incomes in the formula would give millionaires
+  frequent rebates and could threaten the state's bond rating.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints only the header and question below; the guide's heading is not printed
+  ballot_question: |-
+    QUESTION 5 - LAW PROPOSED BY INITIATIVE PETITION
+    Do you approve of a law summarized below, on which no vote was taken by the Senate or the House of Representatives before May 6, 2026?
+    SUMMARY
+    This proposed law would change the limit on how much revenue the state can collect in a given year. The proposal would limit state revenue in a given year to the net amount of state revenue from the year before, increased by a rate equal to the average growth of wages and salaries in Massachusetts over the most recent three years. If revenue collected by the state in a given year exceeds the limit, the excess amount would be refunded to taxpayers the following year. The proposed law would include all revenue from the surtax on incomes over $1 million when calculating the revenue limit and when determining whether state revenue exceeds the limit. The provisions of the proposed law would all be effective as of July 1, 2027. The proposed law states that, if any of its parts were declared invalid, the other parts would stay in effect.
+    A YES VOTE would change the limit on state revenue collection, tying it to prior year collections plus average wage and salary growth, and provide for a rebate of revenue exceeding that limit.
+    A NO VOTE would make no change in the law relative to state revenue collection.
+  summary: >-
+    This proposed law would change the limit on how much revenue the state can collect
+    in a given year. The proposal would limit state revenue in a given year to the net
+    amount of state revenue from the year before, increased by a rate equal to the
+    average growth of wages and salaries in Massachusetts over the most recent three
+    years. If revenue collected by the state in a given year exceeds the limit, the
+    excess amount would be refunded to taxpayers the following year. The proposed law
+    would include all revenue from the surtax on incomes over $1 million when
+    calculating the revenue limit and when determining whether state revenue exceeds the
+    limit.
+
+    The provisions of the proposed law would all be effective as of July 1, 2027.
+
+    The proposed law states that, if any of its parts were declared invalid, the other
+    parts would stay in effect.
+  fiscal_note: >-
+    The proposed law would put stricter limits on allowable annual revenue growth
+    available for budgeting. As a result, the proposal would reduce the amount of money
+    available to support the state budget, which includes local aid for schools and
+    municipal budgets. The proposal would also reduce the amounts available to build the
+    state’s Stabilization, or “rainy day,” Fund – a reserve of money set aside to help
+    Massachusetts manage economic downturns or emergencies without raising taxes or
+    making major spending cuts. Depending on future conditions, the proposal could
+    change the frequency of statutorily-required refunds to taxpayers.
+  arguments_for:
+  - >-
+    A YES vote sets reasonable limits on the growth of state government revenue and
+    ensures that taxpayers receive refunds when the Commonwealth collects more money
+    than it needs.
+
+    This proposal modernizes the state’s existing laws to create stronger fiscal
+    guardrails, promote accountability, guard against future tax increases, and ensure
+    government growth reflects what taxpayers can afford. It will not cut state spending
+    for important services like education, transportation, or healthcare.
+
+    Massachusetts families are struggling with the rising cost of housing, groceries,
+    and childcare. When government collects excess revenue, taxpayers deserve to get
+    that money back instead of seeing it absorbed into a state budget that is growing
+    faster than inflation.
+  arguments_against:
+  - >-
+    Vote NO on 5 to protect public schools, healthcare, and public safety.
+
+    Question 5 would put a strict limit on state revenue and investment, requiring
+    repeated budget cuts. Healthcare costs would rise, and cities and towns would have
+    to raise property taxes or lay off teachers and firefighters.
+
+    Question 5 would reduce the state’s ‘Rainy Day’ fund, forcing massive budget cuts to
+    schools, healthcare, affordable housing, and public safety during recessions, when
+    spending to create jobs and support residents is needed most.
+
+    Question 5 would include revenue from the ‘millionaires’ tax’ — which funds schools
+    and transportation — in the complex, unpredictable algorithm that sets the revenue
+    limit.
+
+cues:
+  legislative_vote: null   # initiative petition; the guide states no vote was taken by either chamber before May 6, 2026
+  supporters:
+  - "Taxpayers for an Affordable Massachusetts (author of the official argument in favor)"
+  opponents:
+  - "Protect Massachusetts’ Future (author of the official argument against)"
+
+packet_provenance:
+- what: "ballot question as printed (header, question, summary, and yes/no statements); no separate title is printed"
+  source: "Massachusetts Secretary of the Commonwealth, State Election ballot sample (Where Do I Vote / View My Ballot)"
+  url: "https://web.archive.org/web/20261005045028/https://www.sec.state.ma.us/WhereDoIVoteMa/ShowBallot/ViewMyBallot/BallotOut/ST/207/8/3"
+  date: "2026-10-05"
+- what: "summary (Attorney General; complete), statement of fiscal consequences (Executive Office for Administration and Finance), argument in favor (the closing paragraph, 'With Massachusetts continuing to lose residents ...', omitted for length), and argument against (the sentence 'Millionaires would get frequent tax rebates ...' and the last two paragraphs, 'Question 5 would even threaten ...' and 'The multi-millionaires funding Question 5 ... Vote NO on 5.', omitted for length)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: the guide names Taxpayers for an Affordable Massachusetts as author of the argument in favor and Protect Massachusetts’ Future as author of the argument against"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "party positions checked: no position on the 2026 ballot questions found on the Massachusetts Democratic Party's home page (this capture), nor among the Massachusetts Republican Party's 2026 pages listed in the Internet Archive's URL index"
+  source: "Massachusetts Democratic Party home page"
+  url: "https://web.archive.org/web/20261027141817/https://www.massdems.org/"
+  date: "2026-10-27"
+- what: "party resolutions checked: the Massachusetts Democratic Party's resolutions page lists no resolution on the 2026 ballot questions"
+  source: "Massachusetts Democratic Party, Resolutions page"
+  url: "https://web.archive.org/web/20260811045124/https://www.massdems.org/resolutions"
+  date: "2026-08-11"
+- what: "governor checked: no ballot-question statement among the pre-election press releases on the governor's re-election campaign news page; the campaign's home and voting pages (captures of the same date) carry none either"
+  source: "Healey-Driscoll campaign, News page"
+  url: "https://web.archive.org/web/20261029064235/https://maurahealey.com/news/"
+  date: "2026-10-29"
+- what: "pass threshold"
+  source: "Massachusetts Legislature, Constitution of the Commonwealth, amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+
+provenance:
+- what: "framing, briefing and both sides' arguments (Attorney General summary, fiscal statement, arguments for and against, legislative committee reports and the full text of the proposed law); effective date: July 1, 2027 (summary; full text, section 2)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"

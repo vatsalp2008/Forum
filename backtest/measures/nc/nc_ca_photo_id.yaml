@@ -1,0 +1,209 @@
+measure_id: nc_ca_photo_id
+title: "North Carolina Constitutional Amendment - Require Photo ID for Voting (S.L. 2024-58) — Photo ID for all voters, including those voting by mail"
+year: 2026
+state: NC
+designation: "Constitutional Amendment - Require Photo ID for Voting (S.L. 2024-58)"
+election_date: "2026-11-03"
+topic: elections-voting
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority (a majority of votes cast on the question in favor)"
+  share: 50
+  source: "N.C. Const. art. XIII, sec. 4; S.L. 2024-58, secs. 4-5"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  North Carolina is considering a policy that would amend the state
+  constitution so that all voters, not only those voting in person, must
+  present photo identification before voting, extending the constitutional
+  requirement to people who vote by mail. The legislature would still set the
+  identification rules and any exceptions by law.
+  Should the policy be enacted?
+briefing: >-
+  North Carolina's constitution requires voters offering to vote in person to
+  present photo identification, and directs the legislature to set the
+  requirements by general law, which may include exceptions. State statutes
+  list the acceptable forms of identification and allow exceptions for
+  religious objections, reasonable impediments and natural disasters. A
+  separate statute already requires absentee voters to include a copy of their
+  photo identification, or an affidavit claiming an exception, with their
+  returned ballot. The proposal would rewrite the two constitutional
+  provisions so that all voters, not just those voting in person, must present
+  photo identification before voting, with the legislature still setting the
+  details and any exceptions. In practice, it would place the existing
+  mail-ballot identification requirement in the constitution, where it could
+  be removed only by another statewide vote. No fiscal note was prepared for
+  the proposal. It would take effect when the vote is certified. Supporters
+  say it simply conforms the constitution to current law and holds every voter
+  to the same identification standard, however they cast a ballot. Opponents
+  say it would add another barrier to voting and that lawmakers rushed it
+  through with little public debate.
+briefing_sources:
+- The legislation placing the amendment on the ballot, with its ballot question
+- The legislature's nonpartisan staff summary of the enacted legislation, describing current constitutional and statutory identification rules
+- Nonpartisan news coverage of the legislative debate, a newsroom commentary, and an opinion column by the leader of an opposing advocacy group
+pro_arguments:
+- >-
+  State law already requires voters casting mail ballots to send a copy of
+  their photo identification, so the change simply makes the constitution
+  match the rules voters follow today.
+- >-
+  Every voter should meet the same identification standard whether they vote
+  at a voting site or by mail, so the rules no longer depend on how a ballot
+  is cast.
+- >-
+  Putting the mail-ballot requirement in the constitution would give it firmer
+  legal footing than a statute, after years of court fights over the state's
+  identification rules.
+con_arguments:
+- >-
+  Requiring identification from every voter would create another barrier to
+  voting at a time when record numbers of residents across party lines are
+  turning out.
+- >-
+  Lawmakers unveiled the change and moved it through the state Senate in a
+  matter of hours, a rushed process with little public debate for altering the
+  state's founding document.
+- >-
+  Voting rights advocates see it as part of a continuing campaign by the
+  legislative majority to restrict voting, pushed by the same leaders who drew
+  districts to protect their own seats.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: "CONSTITUTIONAL AMENDMENT - REQUIRE PHOTO ID FOR VOTING"
+  ballot_question: >-
+    [ ] FOR [ ] AGAINST Constitutional amendment to require all voters, not just
+    those presenting to vote in person, to present photo identification before
+    voting.
+  summary: >-
+    OVERVIEW: S.L. 2024-58 places a proposed amendment to the North Carolina
+    Constitution on the November 3, 2026, ballot to revise the language
+    regarding the requirement to present photo identification prior to voting.
+    If approved by the voters in the November 2026 election, the amendment to
+    the North Carolina Constitution will become effective upon certification of
+    the results of the referendum. CURRENT LAW: Sections 2 and 3 of Article VI
+    of the North Carolina Constitution require that any voter offering to vote
+    in person must present photo identification before voting. The General
+    Assembly must enact laws establishing the requirements of such photo
+    identification and any exceptions for this requirement. G.S. 163-166.16
+    establishes the requirements for photo identification when offering to vote
+    in person, including the types of acceptable photo identification. The
+    exceptions to presenting photo identification enacted to date by the
+    General Assembly are religious objections, reasonable impediments, and
+    natural disasters. G.S. 163-230.1 also requires a voter casting an absentee
+    ballot to submit a copy of their photo identification, or an affidavit of
+    an exception, with the returned application and voted ballot. BILL
+    ANALYSIS: S.L. 2024-58 submits to the voters the question of whether to
+    amend the North Carolina Constitution to require photo identification for
+    all voters, regardless of method of voting. ... EFFECTIVE DATE: If approved
+    by the voters in the November 2026 election, the amendment to the North
+    Carolina Constitution will become effective upon certification of the
+    results of the referendum.
+  fiscal_note: null
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: Senate
+    yes: 30
+    no: 19
+    by_party: "Republicans 30-0, Democrats 0-19"
+  - chamber: House
+    yes: 73
+    no: 45
+    by_party: "Republicans 72-0, Democrats 1-45"
+  supporters: []
+  opponents:
+  - "Carolina Federation"
+
+packet_provenance:
+- what: >-
+    ballot question (prescribed by Section 3; voters mark FOR or AGAINST), amendment text (Article VI,
+    secs. 2(4) and 3 as rewritten), effective date on certification (Section 5) and the majority rule
+    in Sections 4-5. This is the session-law edition of the bill (S921v3, printed as Session Law
+    2024-58); the separate Session Law PDF and HTML pages were archived only as blocked (403) captures
+  source: "North Carolina General Assembly, Session Law 2024-58 (Senate Bill 921), ratified 2024-12-13"
+  url: "https://web.archive.org/web/20241225015555/https://www.ncleg.gov/Sessions/2023/Bills/Senate/PDF/S921v3.pdf"
+  date: "2024-12-25"
+- what: >-
+    ballot title (the contest name in the State Board's referendum list; whether ballots print it as a
+    heading is not shown) and ballot wording cross-check (matches Section 3 of the session law)
+  source: "North Carolina State Board of Elections, Referendum Choices List Grouped by Referendum, election 11/03/2026 (report dated 2026-09-02)"
+  url: "https://web.archive.org/web/20261029031222/https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/statewide_referendums_20261103.pdf"
+  date: "2026-10-29"
+- what: >-
+    summary - the General Assembly's Legislative Analysis Division summary of S.L. 2024-58 (dated
+    2024-12-20), verbatim except that the BILL ANALYSIS sentence introducing the quoted ballot question,
+    and the quoted question itself, are omitted ('...') to fit 250 words (the question appears above as
+    the ballot question). No explanation by the Constitutional Amendments Publication Commission was
+    found in the archive (the Secretary of State's Commission page, last captured 2026-07-11, lists only
+    the 2018 amendments), so the legislative staff summary is used
+  source: "North Carolina General Assembly, Legislative Analysis Division, Senate Bill 921 bill summary S921-SMST-118(sl)-v-5"
+  url: "https://web.archive.org/web/20250321104409/https://dashboard.ncleg.gov/api/Services/BillSummary/2023/S921-SMST-118(sl)-v-5"
+  date: "2025-03-21"
+- what: >-
+    fiscal note - none; the bill record lists no fiscal note for Senate Bill 921. Also the bill history
+    (filed and read three times in the Senate on 2024-12-02, House passage on 2024-12-11, ratified
+    2024-12-13, chaptered as S.L. 2024-58; second readings carried the same tallies as the third
+    readings)
+  source: "North Carolina General Assembly, Bill Lookup, Senate Bill 921 (2023-2024 Session)"
+  url: "https://web.archive.org/web/20260628125237/https://www.ncleg.gov/BillLookUp/2023/S921"
+  date: "2026-06-28"
+- what: >-
+    legislative vote, Senate (Roll Call 677, third reading, 2024-12-02 - 30 ayes, 19 noes, 1 excused
+    absence); party lists in the record give Republicans 30 aye, Democrats 19 no (1 Democrat excused)
+  source: "North Carolina General Assembly, Senate Roll Call Vote Transcript #677 (2023-2024 Session), SB 921"
+  url: "https://web.archive.org/web/20261019000403/https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2023/S/677"
+  date: "2026-10-19"
+- what: >-
+    legislative vote, House (Roll Call 810, third reading, 2024-12-11 - 73 ayes, 45 noes, 2 excused
+    absences); party lists in the record give Republicans 72 aye, Democrats 1 aye and 45 no (2
+    Democrats excused)
+  source: "North Carolina General Assembly, House Roll Call Vote Transcript #810 (2023-2024 Session), SB 921"
+  url: "https://web.archive.org/web/20261019000232/https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2023/H/810"
+  date: "2026-10-19"
+- what: official arguments - none; North Carolina publishes no official arguments for or against constitutional amendments
+  source: "North Carolina State Board of Elections, referendum list (question wording only)"
+  url: "https://web.archive.org/web/20261029031222/https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/statewide_referendums_20261103.pdf"
+  date: "2026-10-29"
+- what: >-
+    opponent (Carolina Federation; its co-director's column urges a vote against all three amendments
+    and says the voter ID amendment "would create another barrier to voting")
+  source: "NC Newsline, 3 ballot amendments would cost everyday North Carolinians dearly (2026-10-23)"
+  url: "https://web.archive.org/web/20261023234833/https://ncnewsline.com/2026/10/23/three-ballot-amendments-would-cost-everyday-north-carolinians-dearly/"
+  date: "2026-10-23"
+- what: >-
+    supporters - none found; the state Republican Party's September statement covered only the two tax
+    amendments, and no published position of the governor, either state party or a registered referendum
+    committee on this amendment was found in archived pages. The state NAACP's criticism of the 2024
+    amendment proposals (quoted in 2024 coverage) predates this bill's filing and is not listed
+  source: "NC Newsline, NC groups launch campaign to defeat two tax amendments on November ballot (2026-09-08)"
+  url: "https://web.archive.org/web/20260909035209/https://ncnewsline.com/2026/09/08/nc-groups-launch-campaign-to-defeat-two-tax-amendments-on-november-ballot/"
+  date: "2026-09-09"
+
+provenance:
+- what: framing and briefing (amendment text, effective date on certification)
+  source: "Session Law 2024-58 (Senate Bill 921, session-law edition)"
+  url: "https://web.archive.org/web/20241225015555/https://www.ncleg.gov/Sessions/2023/Bills/Senate/PDF/S921v3.pdf"
+  date: "2024-12-25"
+- what: current law (in-person photo ID requirement, statutory exceptions, absentee-ballot identification requirement)
+  source: "Legislative Analysis Division summary of S.L. 2024-58"
+  url: "https://web.archive.org/web/20250321104409/https://dashboard.ncleg.gov/api/Services/BillSummary/2023/S921-SMST-118(sl)-v-5"
+  date: "2025-03-21"
+- what: supporters' argument (conforming the constitution to current state law), the pending litigation over the earlier amendments, and voting-rights advocates' criticism
+  source: "NC Newsline, NC Republicans unveil new constitutional amendments on income tax, voter ID (2024-12-02)"
+  url: "https://web.archive.org/web/20241202202403/https://ncnewsline.com/briefs/nc-republicans-unveil-new-constitutional-amendments-on-income-tax-voter-id/"
+  date: "2024-12-02"
+- what: opponents' argument (amendments unveiled and moved through the Senate in a few hours)
+  source: "NC Newsline commentary, Rapid approval of constitutional amendments makes a mockery of legislative process (2024-12-05)"
+  url: "https://web.archive.org/web/20241205115000/https://ncnewsline.com/2024/12/05/rapid-approval-of-constitutional-amendments-makes-a-mockery-of-legislative-process/"
+  date: "2024-12-05"
+- what: opponents' arguments (another barrier to voting amid strong turnout; leaders who drew the voting maps)
+  source: "NC Newsline opinion column, 2026-10-23"
+  url: "https://web.archive.org/web/20261023234833/https://ncnewsline.com/2026/10/23/three-ballot-amendments-would-cost-everyday-north-carolinians-dearly/"
+  date: "2026-10-23"

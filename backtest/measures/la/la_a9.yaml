@@ -1,0 +1,213 @@
+measure_id: la_a9
+title: "Louisiana Amendment No. 9 — Raising the income limit for the property tax assessment freeze"
+year: 2026
+state: LA
+designation: "Amendment No. 9"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: legislatively referred constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "a majority of the electors voting on the proposed amendment (statewide)"
+  share: 50
+  source: "La. Const. art. XIII, sec. 1(C)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Louisiana is considering a policy that would amend the state constitution to
+  raise the income limit for the property tax assessment freeze available to
+  seniors, disabled veterans and certain other homeowners from $100,000 to
+  $150,000 of adjusted gross income, and to postpone the start of yearly
+  inflation adjustments to that limit. Should the policy be enacted?
+briefing: >-
+  Louisiana homeowners receive a homestead exemption from most parish property
+  taxes on the first $75,000 of a home's value. Homeowners who are 65 or
+  older, have a service-connected disability rating of 50% or more, or are
+  permanently and totally disabled, among a few other groups, can also have
+  their home's assessed value frozen at its level in the first year they
+  qualify, so later rises in value do not raise their assessment. The freeze
+  applies to the assessment, not the tax rate, and only to primary residences.
+  Eligibility is limited to those with federal adjusted gross income of
+  $100,000 or less, with inflation adjustments scheduled to begin this year.
+  The proposal would raise the limit to $150,000 starting the next tax year,
+  with inflation adjustments beginning a year later. Any revenue decrease
+  would have to be absorbed by local taxing bodies rather than shifted to
+  other taxpayers. Nearly 233,000 people received the freeze last year. The
+  legislature's fiscal office said local revenue would decrease by an amount
+  that cannot be determined because income data for property owners is not
+  readily available. Supporters say a higher limit helps seniors on fixed
+  incomes stay in their homes amid inflation and attracts retirees to the
+  state. Opponents say special tax breaks erode local revenue and shift the
+  burden onto younger homeowners as the population ages.
+briefing_sources:
+- The joint resolution placing the amendment on the ballot, with its ballot proposition
+- The secretary of state's official statement of the proposed amendment
+- The legislative fiscal office's fiscal note on the resolution
+- A nonpartisan research group's guide presenting supporters' and opponents' arguments
+pro_arguments:
+- >-
+  A higher income limit helps senior citizens on fixed incomes stay in their
+  homes as inflation pushes up living costs and property values.
+- >-
+  Older homeowners should not have to worry about losing their homes because
+  rising assessments keep driving their property tax bills higher.
+- >-
+  Expanding the freeze can help Louisiana attract retirees and encourage
+  people who already live here to stay after they stop working.
+con_arguments:
+- >-
+  Special property tax breaks erode the money local governments need for
+  services, and this change extends a break to households earning up to
+  $150,000.
+- >-
+  The cost shifts to fewer taxpayers, often younger homeowners who may also
+  struggle to pay their tax bills but cannot qualify for a freeze.
+- >-
+  As the population ages, more homeowners will qualify and fewer will pay full
+  property taxes, leaving local governments without a stable tax base.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null
+  ballot_question: >-
+    Do you support an amendment to increase the maximum amount of income a
+    person may receive and still qualify for the special assessment level for
+    residential property receiving the homestead exemption? (Effective January
+    1, 2027) (Amends Article VII, Section 18(G)(1)(a)(ii))
+  summary: >-
+    Abstract: Increases the income limit for qualifying for the special
+    property tax assessment level from $100,000, to be adjusted annually for
+    inflation beginning in 2026, to $150,000, to be adjusted annually for
+    inflation beginning in 2028
+
+    ...
+
+    Present Constitution provides that the assessment of residential property
+    receiving the homestead exemption, which is owned and occupied by persons
+    qualified to receive the special assessment, shall not be increased above
+    the total assessment of that property for the first year that the owner
+    qualifies for and receives the special assessment level.
+
+    ...
+
+    Present Constitution limits eligibility for the special assessment level to
+    qualified persons whose adjusted gross income for the year prior to the
+    application for the special assessment level is $100,000 or less, with that
+    income limit to be adjusted annually for inflation beginning with the 2026
+    tax year.
+
+    Proposed Constitutional Amendment extends eligibility, beginning with tax
+    year 2027, to qualified persons whose adjusted gross income for the year
+    prior to an application for the special assessment level is $150,000 or
+    less, with the income limit being adjusted annually for inflation beginning
+    with the 2028 tax year.
+
+    Proposed Constitutional Amendment provides that a decrease in the total
+    amount of ad valorem tax collected by a taxing authority as a result of the
+    special assessment level shall be absorbed by the taxing authority and shall
+    not create any additional tax liability for other taxpayers in the taxing
+    district as a result of any subsequent reappraisal and valuation or millage
+    adjustment.
+  fiscal_note: >-
+    There is no anticipated direct material effect on governmental expenditures
+    as a result of this measure. ... The current law income limit is $100,000
+    growing by inflation beginning with tax year 2026. As income data related to
+    property ownership is not readily available, the magnitude of the repeal of
+    the income requirement cannot be determined. However, the bill can only
+    serve to decrease ad valorem tax revenue collections as a significant number
+    of properties immediately become eligible for the special assessment on Tax
+    Year 2027 bills and will forgo any increases in assessed value in the
+    future. Local revenue will decrease for any entity funded by a millage or
+    fee that is charged against a special assessment property as the bill
+    prohibits a millage adjustment to accommodate the lower assessments in the
+    bill (although this assessment freeze will presumably be automatically
+    rolled into quadrennial reassessment year adjustments).
+  arguments_for: null
+  arguments_against: null
+
+cues:
+  legislative_vote:
+  - chamber: House
+    yes: 91
+    no: 2
+    by_party: null
+  - chamber: Senate
+    yes: 35
+    no: 2
+    by_party: null
+  supporters: []
+  opponents: []
+
+packet_provenance:
+- what: "ballot proposition and ballot number (Proposed Amendment No. 9, Act 220 of the 2025 Regular Session, on the list for the November 3, 2026 election)"
+  source: "Louisiana Secretary of State, 2026 Proposed Constitutional Amendments, November 3, 2026 Election"
+  url: "https://web.archive.org/web/20261101193438/https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf"
+  date: "2026-11-01"
+- what: "official summary (the statement for No. 9). Trimmed at sentence boundaries to fit 250 words, omissions marked '...': the paragraph listing the four groups who qualify for the special assessment level and the two 'retains present constitution' lines are omitted, as is the last paragraph (implementation shall neither trigger nor cause a reappraisal or millage adjustment); the abstract and the other paragraphs are given in full. The proposition and act line are left out because they are in ballot_question"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026 (published under R.S. 18:431 and R.S. 18:552)"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "ballot proposition cross-check (Act 220, House Bill No. 300 of the 2025 Regular Session, enrolled, Section 4; Section 2 sets the January 1, 2027 effective date; Section 3 sets the November 3, 2026 election)"
+  source: "Louisiana Legislature, Act No. 220 (HB 300), 2025 Regular Session"
+  url: "https://web.archive.org/web/20261101193509/https://legis.la.gov/legis/ViewDocument.aspx?d=1425422"
+  date: "2026-11-01"
+- what: "fiscal note (Legislative Fiscal Office, HB 300 enrolled, June 10, 2025). Trimmed at sentence boundaries to fit 150 words, omission marked '...': from the expenditure explanation, the sentences on local tax-system adjustments, the Department of State's minimal ballot processing costs and the timing of any expenditure impact are omitted; from the revenue explanation, the first sentence (the widened eligibility pool, with the $150,000 limit) and the last two paragraphs (422,344 properties receiving special assessments in the 2024 Tax Commission report, with the next major impact expected on Tax Year 2028 payments; possible effects on the MFP school formula) are omitted. Some wording in this enrolled note ('removing the income limit', 'repeal of the income requirement') carries over from the bill's original version, which would have removed the income limit; it is kept verbatim"
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 300 (Enrolled), 2025 Regular Session"
+  url: "https://web.archive.org/web/20261029104302/https://legis.la.gov/legis/ViewDocument.aspx?d=1423903"
+  date: "2026-10-29"
+- what: "official arguments - none; Louisiana's official statements describe present and proposed law only and publish no arguments for or against"
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: "legislative vote (2025 Regular Session): House final passage 05/29/2025 (amended), yeas 91, nays 2; Senate final passage 06/09/2025, 35 yeas and 2 nays; returned to the House without amendments. The records list members by name with no party breakdown"
+  source: "Louisiana Legislature, HB300 bill page (2025 Regular Session), history and vote links"
+  url: "https://web.archive.org/web/20261025024155/https://legis.la.gov/legis/BillInfo.aspx?b=HB300&sbi=y&s=25RS"
+  date: "2026-10-25"
+- what: "legislative vote record, House final passage (sequence 713, 5/29/2025): yeas 91, nays 2, absent 12"
+  source: "Louisiana House of Representatives, roll call on HB 300 (2025 Regular Session)"
+  url: "https://web.archive.org/web/20261023134954/https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1419451"
+  date: "2026-10-23"
+- what: "legislative vote record, Senate final passage (sequence 779, 6/09/2025): yeas 35, nays 2, absent 2"
+  source: "Louisiana Senate, roll call on HB 300 (2025 Regular Session)"
+  url: "https://web.archive.org/web/20261023133718/https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1423319"
+  date: "2026-10-23"
+- what: "supporters and opponents - none found: the nonpartisan guide makes no recommendation, and the archived pre-election pages of the state Republican Party, the state Democratic Party and the governor (next three entries) showed no position"
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: "supporters and opponents check - Republican Party of Louisiana home page (its news page, captured 2026-10-05, and vote.lagop.com, captured 2026-09-04, were also checked): no position on the amendments"
+  source: "Republican Party of Louisiana, lagop.com"
+  url: "https://web.archive.org/web/20261026053435/https://lagop.com/"
+  date: "2026-10-26"
+- what: "supporters and opponents check - Louisiana Democratic Party home page: the only October capture before the election is a bot-verification page and later captures are 404s, so no position could be read"
+  source: "Louisiana Democratic Party, louisianademocrats.org"
+  url: "https://web.archive.org/web/20261017150909/http://louisianademocrats.org/"
+  date: "2026-10-17"
+- what: "supporters and opponents check - Office of the Governor home page and news listing (newsroom listing captured 2026-10-08 also checked): no statement on the amendments"
+  source: "Office of the Governor of Louisiana, gov.louisiana.gov"
+  url: "https://web.archive.org/web/20261101193535/https://gov.louisiana.gov/"
+  date: "2026-11-01"
+- what: "pass threshold (art. XIII, sec. 1(C): a proposed amendment becomes part of the constitution if a majority of the electors voting on it approve it)"
+  source: "Louisiana State Senate, State Constitution of 1974, Article XIII"
+  url: "https://web.archive.org/web/20260618010229/https://senate.la.gov/Documents/Constitution/Article13.htm"
+  date: "2026-06-18"
+
+provenance:
+- what: the homestead exemption, who qualifies for the assessment freeze, how the freeze works, the current and proposed income limits, the number of recipients, and supporters' and opponents' arguments
+  source: "Public Affairs Research Council of Louisiana, PAR Guide to the Fall 2026 Constitutional Amendments (October 2026)"
+  url: "https://web.archive.org/web/20261029104232/https://parlouisiana.org/wp-content/uploads/2026/10/PAR-Guide-to-the-Fall-2026-Constitutional-Amendments-FINAL.pdf"
+  date: "2026-10-29"
+- what: official statement of present and proposed law, including the rule that revenue decreases are absorbed by the taxing authority
+  source: "Louisiana Secretary of State, Statements of Proposed Constitutional Amendments, November 3, 2026"
+  url: "https://web.archive.org/web/20261023045142/https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf"
+  date: "2026-10-23"
+- what: amendment text and effective date
+  source: "Louisiana Legislature, Act No. 220 (HB 300), 2025 Regular Session"
+  url: "https://web.archive.org/web/20261101193509/https://legis.la.gov/legis/ViewDocument.aspx?d=1425422"
+  date: "2026-11-01"
+- what: fiscal effects (local revenue decrease of indeterminable size)
+  source: "Louisiana Legislative Fiscal Office, Fiscal Note on HB 300 (Enrolled), 2025 Regular Session"
+  url: "https://web.archive.org/web/20261029104302/https://legis.la.gov/legis/ViewDocument.aspx?d=1423903"
+  date: "2026-10-29"

@@ -1,0 +1,169 @@
+measure_id: ma_q7
+title: "Massachusetts Question 7 — Single-family homes on 5,000-square-foot lots"
+year: 2026
+state: MA
+designation: "Question 7"
+election_date: "2026-11-03"
+topic: housing
+split: test
+type: initiative to legislature
+identity: open
+
+pass_threshold:
+  rule: "majority of votes on the question, with yes votes equal to at least 30% of all ballots cast in the election"
+  share: 50
+  source: "Mass. Const. amend. art. LXXXI, sec. 2 (superseding amend. art. XLVIII, The Initiative, pt. V, sec. 1)"
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Massachusetts is considering a policy that would require cities and towns to allow a
+  single-family home, without a special permit, on any lot in a residential zoning
+  district that has at least 5,000 square feet, at least 50 feet of street frontage and
+  access to public water and sewer, while letting local governments reasonably regulate
+  such homes' size, setbacks, parking and short-term rental. Should the policy be
+  enacted?
+briefing: >-
+  Cities and towns set their own zoning rules, including minimum lot sizes and frontage
+  for single-family homes, which in many communities exceed 5,000 square feet. The
+  proposal would bar local zoning from prohibiting, unreasonably restricting, or
+  requiring a special permit or other discretionary approval for a single-family home in
+  any district that allows residential use, if the lot has at least 5,000 square feet of
+  area, at least 50 feet of frontage on a street or public way, and access to public
+  sewer and public water service. Communities could still apply reasonable rules on such
+  homes' height, bulk, distance from neighboring buildings, open space and parking, and
+  could restrict or prohibit short-term rentals. The state housing office could issue
+  guidance or regulations. The state's finance office says new housing could bring
+  growth revenue to municipalities but that the scale is hard to project, so it found no
+  discernible material fiscal consequences. The law would take effect 30 days after the
+  vote. Supporters say large minimum lot sizes drive up prices, block modest starter
+  homes and push young families and seniors out of the state. Opponents say a statewide
+  mandate would override local planning and ignore differences among communities'
+  neighborhoods, infrastructure and environmental conditions.
+briefing_sources:
+- "The official voter guide's summary, statement of fiscal consequences and arguments for and against"
+- "The legislative committee report on the proposal printed in the official voter guide"
+- "The full text of the proposed law and the state constitution's rule on when initiative laws take effect"
+pro_arguments:
+- >-
+  Huge minimum lot sizes make homes expensive and push builders toward large luxury
+  houses, locking out buyers who need a modest single-family home.
+- >-
+  Allowing homes on 5,000-square-foot lots, a size typical of suburbs nationwide, where
+  water and sewer already exist would add affordable starter homes.
+- >-
+  Young people are leaving the state and seniors cannot find smaller homes nearby; more
+  small homes would let families stay and downsize locally.
+con_arguments:
+- >-
+  A statewide mandate would override local planning, forcing every community to allow
+  small-lot homes regardless of existing neighborhoods or environmental conditions.
+- >-
+  Local officials accountable to residents best understand how to balance new housing
+  with traffic, schools, public safety, and water and sewer capacity.
+- >-
+  The proposal is vague about home size and how adequate infrastructure is judged, which
+  could lead to uneven application across communities.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # the ballot prints only the header and question below; the guide's heading is not printed
+  ballot_question: |-
+    QUESTION 7 - LAW PROPOSED BY INITIATIVE PETITION
+    Do you approve of a law summarized below, on which no vote was taken by the Senate or the House of Representatives before May 6, 2026?
+    SUMMARY
+    This proposed law would allow single-family homes to be built in a residentially zoned area as long as the land on which it is to be constructed is at least 5,000 square feet, has at least 50 feet of land bordering the street, road, or public way that it faces, and has access to public sewer and water services. The proposed law would allow cities and towns to reasonably regulate certain aspects of those single-family homes, including their height, distance from neighboring buildings, open space, parking requirements, and whether they can be rented out on a short-term basis. The proposed law would also allow the Executive Office of Housing and Livable Communities to issue guidance or regulations to administer the proposed law.
+    A YES VOTE would allow single-family homes to be built on lots of 5,000 square feet or more in residential areas, subject to reasonable local regulation of certain aspects of those homes.
+    A NO VOTE would make no change to the law relative to building single-family homes.
+  summary: >-
+    This proposed law would allow single-family homes to be built in a residentially
+    zoned area as long as the land on which it is to be constructed is at least 5,000
+    square feet, has at least 50 feet of land bordering the street, road, or public way
+    that it faces, and has access to public sewer and water services.
+
+    The proposed law would allow cities and towns to reasonably regulate certain aspects
+    of those single-family homes, including their height, distance from neighboring
+    buildings, open space, parking requirements, and whether they can be rented out on a
+    short-term basis. The proposed law would also allow the Executive Office of Housing
+    and Livable Communities to issue guidance or regulations to administer the proposed
+    law.
+  fiscal_note: >-
+    If the proposed law enables the growth of housing in communities, it could provide
+    positive new growth revenues to municipalities. However, it is difficult to project
+    the potential scale of new growth tied to the proposed law. The proposed law thus
+    has no discernible material fiscal consequences for state and municipal government
+    finances.
+  arguments_for:
+  - >-
+    Massachusetts is the hardest state in the country for young adults to buy a home.
+    The middle class is shrinking because housing costs have doubled since 2014. Many
+    seniors are stuck in their homes without somewhere nearby to downsize.
+
+    Massachusetts residents, especially young people, are leaving the state to find a
+    more affordable place to live, separating extended families and hurting our economy.
+
+    Requiring huge lot sizes to build a single-family home makes houses expensive,
+    reduces construction of new single-family housing, and encourages developers to
+    build giant McMansions to recoup land costs. Anyone who needs a low-cost,
+    single-family suburban home is all but locked out of the market.
+  arguments_against:
+  - >-
+    Vote NO on question 7.
+
+    Massachusetts needs more housing, but this statewide ballot measure is the wrong
+    approach. It would override local planning by requiring every city and town to allow
+    single-family homes on lots as small as 5,000 square feet, regardless of existing
+    neighborhoods, infrastructure or environmental conditions.
+
+    Local officials are directly responsible to taxpayers, and this would remove
+    significant oversight on behalf of their residents. They understand their
+    communities best, and work with residents to plan for housing while balancing public
+    safety, traffic, water and sewer capacity, schools, and environmental protection.
+    This proposal replaces thoughtful local planning with a one-size-fits-all mandate
+    that ignores the individual needs of all 351 Massachusetts cities and towns.
+
+cues:
+  legislative_vote: null   # initiative petition; the guide states no vote was taken by either chamber before May 6, 2026
+  supporters:
+  - "Legalize Starter Homes (author of the official argument in favor)"
+  opponents:
+  - "Massachusetts Municipal Association (author of the official argument against)"
+
+packet_provenance:
+- what: "ballot question as printed (header, question, summary, and yes/no statements); no separate title is printed"
+  source: "Massachusetts Secretary of the Commonwealth, State Election ballot sample (Where Do I Vote / View My Ballot)"
+  url: "https://web.archive.org/web/20261005045028/https://www.sec.state.ma.us/WhereDoIVoteMa/ShowBallot/ViewMyBallot/BallotOut/ST/207/8/3"
+  date: "2026-10-05"
+- what: "summary (Attorney General; complete), statement of fiscal consequences (Executive Office for Administration and Finance), argument in favor (the closing paragraph, 'A yes vote would reduce minimum lot size requirements ...', omitted for length), and argument against (the last two paragraphs, 'Communities should continue expanding housing ...' and 'Vote NO.', omitted for length)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "supporters and opponents: the guide names Legalize Starter Homes as author of the argument in favor and the Massachusetts Municipal Association as author of the argument against"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters (English)"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "party positions checked: no position on the 2026 ballot questions found on the Massachusetts Democratic Party's home page (this capture), nor among the Massachusetts Republican Party's 2026 pages listed in the Internet Archive's URL index"
+  source: "Massachusetts Democratic Party home page"
+  url: "https://web.archive.org/web/20261027141817/https://www.massdems.org/"
+  date: "2026-10-27"
+- what: "party resolutions checked: the Massachusetts Democratic Party's resolutions page lists no resolution on the 2026 ballot questions"
+  source: "Massachusetts Democratic Party, Resolutions page"
+  url: "https://web.archive.org/web/20260811045124/https://www.massdems.org/resolutions"
+  date: "2026-08-11"
+- what: "governor checked: no ballot-question statement among the pre-election press releases on the governor's re-election campaign news page; the campaign's home and voting pages (captures of the same date) carry none either"
+  source: "Healey-Driscoll campaign, News page"
+  url: "https://web.archive.org/web/20261029064235/https://maurahealey.com/news/"
+  date: "2026-10-29"
+- what: "pass threshold and effective date (thirty days after the election, as the law sets no other date)"
+  source: "Massachusetts Legislature, Constitution of the Commonwealth, amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"
+
+provenance:
+- what: "framing, briefing and both sides' arguments (Attorney General summary, fiscal statement, arguments for and against, legislative committee reports and the full text of the proposed law); effective date: thirty days after the election (full text, section 2, 'as provided in Article 48'; Mass. Const. amend. art. LXXXI, sec. 2)"
+  source: "Massachusetts Secretary of the Commonwealth, 2026 Information for Voters"
+  url: "https://web.archive.org/web/20261101172438/https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf"
+  date: "2026-11-01"
+- what: "effective date rule"
+  source: "Mass. Const. amend. art. LXXXI, sec. 2"
+  url: "https://web.archive.org/web/20261030151638/https://malegislature.gov/Laws/Constitution"
+  date: "2026-10-30"

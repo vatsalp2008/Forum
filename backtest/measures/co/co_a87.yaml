@@ -1,0 +1,272 @@
+measure_id: co_a87
+title: "Colorado Amendment 87 — Graduated income tax for schools, health care and child care"
+year: 2026
+state: CO
+designation: "Amendment 87"
+election_date: "2026-11-03"
+topic: taxes
+split: test
+type: citizen initiated constitutional amendment
+identity: open
+
+pass_threshold:
+  rule: "simple majority of votes on the measure (the Blue Book lists a majority vote: the measure's constitutional change only removes TABOR's flat-rate requirement, and an amendment limited to a repeal needs a simple majority)"
+  share: 50
+  source: "Colo. Const. art. V, sec. 1(4)(b) (the 55% rule does not apply to an amendment limited to a repeal); Blue Book: \"Passes with a majority vote\" and \"when a constitutional amendment is limited to a repeal, it requires a simple majority vote\""
+
+# ---- Redacted layer (ADR-004 rules)
+framing: >-
+  Colorado is considering a policy that would amend the state constitution to
+  allow a graduated income tax and replace the single 4.4 percent income tax
+  rate with six rates from 3.7 percent to 8.4 percent, cutting taxes on taxable
+  income under about $500,000 and raising them above it, and would dedicate the
+  added revenue, exempt from the state's revenue limit, to K-12 education,
+  health care and early childhood care and education. Should the policy be
+  enacted?
+briefing: >-
+  The state taxes all individual and business income at one flat rate, now 4.4
+  percent, and the taxpayer's bill of rights in the constitution requires a
+  flat rate. The proposal would remove that requirement and, from the following
+  tax year, tax income in six brackets: 3.7 percent on the first $25,000 of
+  taxable income, 4.2 percent up to $100,000, 4.4 percent up to $500,000, 7.4
+  percent up to $750,000, 7.9 percent up to $1 million and 8.4 percent above
+  that. Each rate applies only to income within its bracket, brackets are not
+  indexed to inflation, and home-sale gains stay at 4.4 percent.
+  Taxes would fall by up to $325 for those with taxable income under about
+  $500,000 and rise for those above it. Legislative staff estimate about $2
+  billion in added revenue in the first full year, and at most $2.7 billion.
+  That money would be exempt from the state revenue limit, would leave taxpayer
+  refunds under that limit unchanged, and must add to, not replace, spending on
+  K-12 education, health care and early childhood care and education. A
+  separate measure on the same ballot would cap income tax rates at 4.4
+  percent. Supporters say it cuts taxes for most households and small
+  businesses while top earners pay more, and funds strained schools, health
+  care and child care. Opponents say the multibillion-dollar tax increase would
+  push businesses and high earners away and replace a fair, predictable flat
+  tax.
+briefing_sources:
+- The official state ballot information booklet's analysis of the measure and its arguments for and against
+- The text of the proposed constitutional and statutory changes and the ballot title, including its table of estimated tax changes
+- The legislative staff fiscal impact statement for the measure
+pro_arguments:
+- >-
+  The graduated tax cuts taxes for most households and small businesses and
+  raises them only for top earners, who have the greatest ability to pay.
+- >-
+  The new revenue would fund education, health care and child care while
+  schools are underfunded and federal policy changes put Medicaid at risk.
+- >-
+  A graduated income tax is a proven approach used by the federal government and
+  27 other states, and it offsets sales and property taxes that weigh more on
+  lower-income households.
+con_arguments:
+- >-
+  A multibillion-dollar tax increase on higher incomes would make the state less
+  competitive for businesses and could drive high earners and jobs away.
+- >-
+  Because the brackets are not adjusted for inflation, more taxpayers will pay
+  the higher rates each year, eroding the fair and predictable flat tax.
+- >-
+  The state should better prioritize the tens of billions of dollars it already
+  collects instead of permanently expanding government spending.
+
+# ---- Open layer (ADR-005 B3)
+packet:
+  ballot_title: null    # Colorado prints only the measure's label and the ballot title below, which is the question
+  ballot_question: >-
+    SHALL STATE TAXES BE INCREASED $2.7 BILLION ANNUALLY, IN ORDER TO INCREASE
+    OR IMPROVE LEVELS OF PUBLIC SERVICES, INCLUDING K-12 PUBLIC SCHOOL
+    EDUCATION, HEALTH CARE, AND EARLY CHILD CARE AND EDUCATION SERVICES, BY AN
+    AMENDMENT TO THE COLORADO CONSTITUTION AND A CHANGE TO THE COLORADO REVISED
+    STATUTES REPEALING EXISTING LAW AND CREATING NEW LAW TO REPLACE THE UNIFORM
+    STATE INCOME TAX RATE WITH A GRADUATED INCOME TAX STRUCTURE, AND, IN
+    CONNECTION THEREWITH, AMENDING THE TAXPAYER’S BILL OF RIGHTS TO ELIMINATE
+    THE CONSTITUTIONAL REQUIREMENT FOR ALL TAXABLE NET INCOME TO BE TAXED AT ONE
+    RATE WITH NO ADDED TAX ON INCOME; ESTABLISHING VARIOUS INCOME TAX RATES
+    BASED ON THE AMOUNT OF TAXABLE INCOME EARNED BY INDIVIDUALS, ESTATES,
+    TRUSTS, AND CORPORATIONS, WHILE MAINTAINING THE CURRENT 4.4% TAX ON INCOME
+    FROM THE SALE OF A PRINCIPAL RESIDENCE, WHICH WILL RESULT IN THE ESTIMATED
+    CHANGE IN INCOME TAXES OWED BY INDIVIDUALS AS IDENTIFIED IN THE FOLLOWING
+    TABLE; AND AUTHORIZING THE STATE TO RETAIN AND SPEND ANY INCREASED REVENUE
+    FROM THE NEW TAX STRUCTURE, AS A VOTER-APPROVED REVENUE CHANGE, TO
+    SUPPLEMENT CURRENT LEVELS OF FUNDING FOR K-12 PUBLIC SCHOOL EDUCATION,
+    HEALTH CARE, AND EARLY CHILD CARE AND EDUCATION PROGRAMS?
+
+    Amendment 87
+    Change in Income Taxes Owed by Income Category
+      Income Categories: Current Average Income Tax Owed, Proposed Average Income Tax Owed, Proposed Change in Average Income Tax Owed if Passed + or -
+      $25,000 or less: $59, $50, -$9
+      $25,001 - $50,000: $751, $632, -$119
+      $50,001 - $100,000: $1,877, $1,666, -$210
+      $100,001 - $200,000: $4,126, $3,828, -$298
+      $200,001 - $500,000: $9,344, $9,019, -$325
+      $500,001 - $1,000,000: $19,288, $18,963, -$325
+      $1,000,001 - $2,000,000: $29,432, $34,196, +$4,764
+      $2,000,001 - $5,000,000: $41,196, $55,110, +$13,914
+
+    Income categories use adjusted gross income reported to the federal Internal
+    Revenue Service.
+  summary: >-
+    A “yes” vote on Amendment 87 creates a graduated state income tax that
+    increases revenue; uses the additional money for K-12 education, health
+    care, and early childhood care and education; and exempts additional revenue
+    collected from the state’s constitutional revenue limit. A “no” vote on
+    Amendment 87 keeps the current constitutional requirement for a flat state
+    income tax rate. The measure replaces the state’s current flat income tax
+    rate for individuals and businesses with a graduated income tax that lowers
+    taxes for taxable income below $500,000 and raises taxes for taxable income
+    above $500,000. The TABOR amendment in the state constitution requires that
+    income be taxed at a flat rate. Amendment 87 removes the constitutional
+    requirement that income be taxed at a flat rate and creates a graduated
+    income tax starting in 2027. Unlike the federal income tax, the new state
+    income tax brackets are not adjusted for inflation, so more of taxpayers’
+    incomes will fall into the higher brackets over time. Each tax rate is only
+    applied to the portion of taxable income that falls into that bracket.
+
+    Table 1
+    Graduated Income Tax Rates by Income Bracket Under Amendment 87
+      Taxable Income Bracket: Current Tax Rate, Amendment 87 Tax Rate, Difference
+      $25,000 or less: 4.4%, 3.7%, -0.7
+      $25,001 to $100,000: 4.4%, 4.2%, -0.2
+      $100,001 to $500,000: 4.4%, 4.4%, 0.0
+      $500,001 to $750,000: 4.4%, 7.4%, +3.0
+      $750,001 to $1,000,000: 4.4%, 7.9%, +3.5
+      More than $1,000,000: 4.4%, 8.4%, +4.0
+  fiscal_note: >-
+    Amendment 87 will decrease the amount of income tax owed by taxpayers with
+    Colorado taxable income of less than $510,834 and increase the amount of
+    income tax owed by taxpayers with Colorado taxable income of $510,834 and
+    above. The measure has no impact on current TABOR refunds or TABOR refund
+    mechanisms. By replacing the state flat income tax with a graduated income
+    tax, the measure increases revenue from income taxes by an estimated $958.4
+    million in budget year 2026-27, $1.972 billion in budget year 2027-28, and
+    increasing amounts in future years based on income and population growth.
+    The increased revenue is exempt from TABOR as a voter-approved revenue
+    change. Based on forecast error that could occur, the maximum dollar amount
+    of the change in state government revenue and fiscal year spending for
+    budget year 2027-28 is estimated as an increase of $2.7 billion.
+  arguments_for:
+  - >-
+    Amendment 87 cuts taxes for 97 percent of taxpayers, including most
+    households and small businesses, while increasing taxes only for top
+    earners who have the ability to pay. A graduated income tax is more
+    equitable than a flat tax because it recognizes a fundamental economic
+    reality: each dollar taxed on someone earning $30,000 imposes a far greater
+    hardship than each dollar taxed on someone earning $1 million. By aligning
+    tax rates with taxpayers’ financial means, a graduated tax distributes the
+    burden more justly across all income levels, lowers taxes for most
+    households and small businesses, and puts more money in the hands of
+    working families who will spend it in their local communities.
+  - >-
+    The measure funds critical services at a time when additional funding is
+    desperately needed. Crucial programs are at risk of further cuts because of
+    changes in federal policy. Revenue from the graduated tax will fund
+    education, health care, and child care, public services that many Colorado
+    households rely on. Colorado public schools are significantly underfunded,
+    and constraints on the state budget make Medicaid cuts increasingly likely.
+    Additional funding will provide more security for the people who depend on
+    these services.
+  - >-
+    The graduated income tax is not an experiment, but a proven approach for
+    funding essential public services. The federal government and 27 other
+    states already have a graduated income tax. This tax structure lessens
+    rising wealth inequality and increases funding for state programs. Sales and
+    property taxes place greater burdens on lower-income households, and a
+    graduated income tax corrects for this inequity while also funding services
+    for all Coloradans.
+  arguments_against:
+  - >-
+    The measure is a multibillion-dollar tax increase, and hiking taxes on
+    higher incomes will harm Colorado’s economy. Higher tax rates make Colorado
+    a less competitive place to start and grow a business, and may encourage
+    some high earners to leave the state entirely. When businesses and
+    high-earning individuals relocate, people at all income levels may lose
+    their jobs. Further, because the brackets do not increase with inflation,
+    more and more taxpayers will pay these higher taxes each year. Colorado
+    cannot risk employers and jobs fleeing the state because our taxes are too
+    high. Keeping taxes competitive for everyone fuels economic activity and
+    builds a stronger, more prosperous Colorado for all.
+  - >-
+    The measure is an attack on the fair and predictable tax system that TABOR
+    currently guarantees. The state’s current flat tax is fair because everyone
+    has equal access to state services, high-income earners already pay more
+    taxes, and low-income earners qualify for more tax deductions and credits.
+    The state should better prioritize the tens of billions of dollars it
+    already collects, rather than switch to a new, complicated tax system.
+  - >-
+    The measure will permanently expand the size of government, increase
+    careless and wasteful spending of taxpayer dollars, and hinder economic
+    growth. Instead of spending billions of dollars more on broadly defined
+    government services, state policy should focus on lowering taxes for
+    everyone or funding specific programs that are proven to help Colorado’s
+    residents.
+
+cues:
+  legislative_vote: null   # citizen initiative
+  supporters:
+  - "Colorado Democratic Party"
+  - "Protect Colorado’s Future Coalition (registered issue committee in favor)"
+  - "People for a Fair Colorado (registered issue committee in favor)"
+  - "Make Good Change (registered issue committee in favor)"
+  - "Watchdog for the People (registered issue committee in favor)"
+  opponents:
+  - "Americans For Prosperity Colorado Issue Committee (registered issue committee opposed)"
+  - "Your Family's Future Alliance (registered issue committee opposed)"
+  - "No on 87, Yes on 136 (registered issue committee opposed)"
+  - "Brighter Colorado (registered issue committee opposed)"
+  - "Affordable Colorado (registered issue committee opposed)"
+  - "Let’s Go Colorado (registered issue committee opposed)"
+  - "Don’t Price Us Out (registered issue committee opposed)"
+  - "Colorado Union of Taxpayers (registered issue committee opposed)"
+
+packet_provenance:
+- what: ballot question (the ballot title with its required table of estimated tax changes, printed in capitals as a tax-increase question; table cells kept verbatim and set out one row per line with commas between columns), checked against the Quick Ballot Reference Guide and the Title and Text section
+  source: "Colorado Legislative Council Staff, 2026 State Ballot Information Booklet (Blue Book), Research Publication No. 842, dated 2026-09-10: Quick Ballot Reference Guide and Title and Text of Amendment 87"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: summary ("What Your Vote Means" and "Summary and Analysis of Amendment 87", trimmed at sentence boundaries to fit 250 words; kept the first sentence of "What does Amendment 87 do?", the TABOR sentence from the current-structure section, three sentences of the graduated-structure section and its Table 1 (cells verbatim, one row per line); dropped the rest, including the examples, Figure 1, Table 2, the revenue, TABOR-refund and spending sections, and the section on a conflict with Proposition 136; question headings omitted), official arguments for and against (three each, complete; each under 120 words), and fiscal note ("Fiscal Impact of Amendment 87", trimmed to the first and last sentences of "Taxpayer Impacts", the first and fourth sentences of "State Revenue" and the last sentence of the following paragraph; Tables 3 to 5 and the spending sections omitted)
+  source: "Blue Book, Amendment 87: Graduated Income Tax (analysis, pp. 33-40)"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: effective date (Legislative Council Staff fiscal impact statement for Amendment 87, dated 2026-09-10)
+  source: "Colorado Legislative Council Staff, 2026 fiscal impact statements"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
+- what: ballot question and table cross-check (the Secretary of State prints no threshold line for this measure), supporters and opponents (registered issue committees in favor and opposed; the designated representatives are two individuals with no organization listed, so no group is named for them)
+  source: "Colorado Secretary of State, Amendments and Propositions on the 2026 Ballot (Initiative #195 - Graduated Income Tax)"
+  url: "https://web.archive.org/web/20261101163417/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html"
+  date: "2026-11-01"
+- what: supporter (Colorado Democratic Party State Central Committee positions; release dated 2026-09-08 lists Amendment 87 under "supports"; the party's ballot measures page, captured 2026-10-29, lists it the same way)
+  source: "Colorado Democratic Party press release, Colorado Democrats Finalize Positions on 2026 Ballot Measures"
+  url: "https://web.archive.org/web/20261029141658/https://www.coloradodems.org/press/colorado-democrats-finalize-positions-on-2026-ballot-measures"
+  date: "2026-10-29"
+- what: Colorado Democratic Party ballot measures page ("Colorado's 2026 Ballot Measures"), used to confirm the release's lists
+  source: "Colorado Democratic Party, 2026 ballot measures page"
+  url: "https://web.archive.org/web/20261029142126/https://www.coloradodems.org/2026-ballot-initiatives"
+  date: "2026-10-29"
+- what: opponent (Brighter Colorado 2026 voter guide, "No on 87 and NN"), corroborating its committee registration
+  source: "Brighter Colorado, 2026 Conservative Voter Guide"
+  url: "https://web.archive.org/web/20261029203111/https://brightercolorado.org/voterguide/"
+  date: "2026-10-29"
+- what: Colorado Republican Party - no published position on Amendment 87 found in pre-election captures (homepage captures of 2026-10-15 and 2026-10-26; issue petitions page of 2026-07-25; no ballot-measure page captured)
+  source: "Colorado Republican Party website (colorado.gop), homepage capture"
+  url: "https://web.archive.org/web/20261026053244/https://colorado.gop/"
+  date: "2026-10-26"
+- what: governor - no published position found; the governor's news page has no readable pre-election capture (the 2026-09-27 capture is an error page and later captures postdate the election, so they were not opened)
+  source: "Office of the Governor, news page (www.colorado.gov/governor/news), archive capture"
+  url: "https://web.archive.org/web/20260927123525/https://www.colorado.gov/governor/news/"
+  date: "2026-09-27"
+
+provenance:
+- what: framing, briefing and both sides' arguments (Blue Book analysis, including Table 1 rates, the revenue estimate, TABOR effects and the note on Proposition 136; the three official arguments a side condensed to one point each)
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Amendment 87: Graduated Income Tax"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: the text of the measure (art. X, sec. 20(8)(a) amended; sections 39-22-104(1.8), 39-22-301(1)(d)(I)(L) and 24-77-103.3, C.R.S., added) and its ballot title
+  source: "Colorado Legislative Council Staff, 2026 Blue Book, Titles and Text"
+  url: "https://web.archive.org/web/20261029001533/https://content.leg.colorado.gov/sites/default/files/2026-bluebook-english-accessible_1.pdf"
+  date: "2026-10-29"
+- what: revenue estimates and effective date
+  source: "Legislative Council Staff fiscal impact statement, Amendment 87, dated 2026-09-10"
+  url: "https://web.archive.org/web/20261029233016/https://content.leg.colorado.gov/sites/default/files/2026-fiscal-impact-statements-english-accessible.pdf"
+  date: "2026-10-29"
