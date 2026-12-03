@@ -250,18 +250,20 @@ ground_truth:
   passed: true
   yes_votes: 445181
   no_votes: 191159
-  certified: false
-  certified_date: null
+  certified: true
+  certified_date: '2026-11-20'
   count_as_of: '2026-11-20T16:02-07:00 (page: ''Results last updated: 11/20/2026 4:02
     PM MT'')'
 result_source:
-  source: New Mexico Secretary of State - Election Results (electionresults.sos.nm.gov)
+  source: New Mexico Secretary of State, election results, 'Official Results' (electionresults.sos.nm.gov,
+    eid 2917)
   url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY&eid=2917
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Contest ''Constitutional Amendment 3'' (Art. 12, Sec. 13 nominating commissions):
-    Yes 445,181 / No 191,159, total 636,340, 2204/2204 precincts. No winner marker,
-    so I applied the simple-majority rule (the three-fourths rule doesn''t apply):
-    passed. Certified: the page header reads ''Official Results''. No certification
-    date is shown (last update 2026-11-20), so certified_date is null.'
+  notes: Race 'Constitutional Amendment 3' (Article 12 Section 13, boards of regents);
+    precincts fully reported 2204/2204. The results page is headed 'Official Results',
+    and sos.nm.gov links it as '2026 General Election Official Results'. certified_date
+    is the page's last-updated date (2026-11-20). The State Canvassing Board's certification
+    date is not shown on either page and no canvass document was found. No outcome
+    declared, so passed applies the simple-majority rule.

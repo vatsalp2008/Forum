@@ -187,25 +187,19 @@ ground_truth:
   passed: true
   yes_votes: 598428
   no_votes: 268196
-  certified: false
-  certified_date: null
+  certified: true
+  certified_date: '2026-11-24'
   count_as_of: '2026-11-24T13:17:12.6324247Z'
 result_source:
-  source: Arkansas Secretary of State official election results (arkansas.tally-enr.com,
-    Tally ENR results API)
+  source: 'Arkansas Secretary of State election results (Tally ENR: arkansas.tally-enr.com),
+    results API'
   url: https://enr-results-api.totalresults.com/Contest/GetSingleContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide&contestID=ed4b81f1-d1b5-4be4-96fe-0793c4b0fd6c
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Election ''2026 General Election & Judical Runoff'' (2026-11-03); contest
-    ''ISSUE NO. 1'' (contestType Statewide), choices ''FOR ISSUE NO. 1'' / ''AGAINST
-    ISSUE NO. 1''. Each choice total = Absentee + Early Voting + Election Day (checked)
-    and equals the 75-county roll-up; 2768/2768 precincts reporting, 0 partial, no
-    recount. Feed version v239, lastUpdated 2026-11-24T13:17:12Z, and the feed flags
-    the election isOfficial=true. No passed/failed is declared (isWinner false for
-    both choices), so passed comes from the pass rule (simple majority of votes on
-    the measure: 69.05% yes). certified=false because no state certified canvass or
-    certification document for 2026 was found on the SOS election-results pages (latest
-    certification reports listed are from 2004); only the feed''s official flag. The
-    SOS site links to arkansas.tally-enr.com as its results site; the API routes came
-    from that app''s own bundle and appConfig.json.'
+  notes: Statewide contest 'ISSUE NO. 1' (FOR/AGAINST); 2768/2768 precincts. Totals
+    = Absentee + Early Voting + Election Day (sums verified). The ENR marks the election
+    Official (isOfficial=true; the app shows 'Official' results); last update 2026-11-24T13:17Z,
+    used as certified_date. sos.arkansas.gov links to this ENR for 2026 results, and
+    no separate 2026 certification document was found. The contest's choices carry
+    isWinner=false, so passed applies the simple-majority rule.

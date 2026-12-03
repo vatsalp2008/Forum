@@ -129,6 +129,64 @@ The job runs one room twice on an H200. It reports:
 
 The last one is FORUM's reproducibility guarantee, so it must hold on the cluster too.
 
+## 7. The test phase (ADR-005 F9–F13)
+
+Prepared on 2026-12-03. Nothing here runs before step 1, and step 1 waits for all 44 development results.
+
+1. **The choice (C4), on the Mac.**
+
+   ```bash
+   .venv/bin/python -m backtest.report_v04 dev backtest/test_set/dev_config_v04.json backtest/test_set/choice_v04.json
+   ```
+
+   `dev_config_v04.json` names the six merged development sweeps and the direct-forecast files (`backtest/runs/v04-baselines/direct-dev-{qwen,gemma}.json`). The choice file freezes the chosen candidate's calibrations, the type base rate and the direct baseline's calibrations.
+
+2. **The contamination probe (F10), both models, before any test room.**
+
+   ```bash
+   cd ~/forum
+   for M in qwen gemma; do sbatch --export=ALL,MODEL=$M,SPLIT=test hpc/probe.sbatch; done
+   ```
+
+   The report is `backtest/runs/<time>-contam/contamination.md`. Test measures show "actual: sealed".
+
+3. **Test rooms, blind (F11).**
+   - Use one shard file per (design, model). Each file covers all 108 test measures, so two files for the same pair would run every room twice.
+   - Run the chosen candidate's rooms first, then R (the before/after), then the other candidates (D2). D and the cold vote read C's rooms.
+
+   ```bash
+   # gpu partition, 7-hour blocks (4 jobs at once, 8 submitted):
+   sbatch --array=0-5%4 --exclude=d4053 --export=ALL,VARIANT=C,MODEL=qwen,SPLIT=test,SHARDS=hpc/shards_test_C.txt hpc/sweep.sbatch
+   sbatch --array=0-4%4 --exclude=d4053 --export=ALL,MODEL=qwen,SPLIT=test,SHARDS=hpc/shards_test_R.txt hpc/sweep_r.sbatch
+   # two more H200s on gpu-short, 2-hour blocks (array indices start at 10):
+   sbatch --partition=gpu-short --time=02:00:00 --array=10-36%2 --exclude=d4053 \
+       --export=ALL,VARIANT=C,MODEL=gemma,SPLIT=test,SHARDS=hpc/shards_test_C_2h.txt hpc/sweep.sbatch
+   ```
+
+   - **Expected GPU time,** from the development rooms on the H200s (2.0, 1.6 and 0.6 minutes per room): per model, C about 37 hours, R about 30 and P about 12 (1,080 rooms each).
+   - **Baselines on test,** at the same time:
+
+     ```bash
+     for M in qwen gemma; do sbatch --export=ALL,KIND=direct,MODEL=$M,SPLIT=test hpc/baseline.sbatch; done
+     sbatch --export=ALL,KIND=partisan,MODEL=qwen,SPLIT=test hpc/baseline.sbatch    # the main model, as in ADR-004
+     ```
+
+4. **Merge and check, on the Mac, as for development.**
+   - Copy the task folders without the server logs: `rsync -av --exclude='ollama_*' explorer:forum/backtest/runs/v04-test-* backtest/runs/`.
+   - Merge each sweep: `.venv/bin/python -m backtest.merge_runs v04-test-C-qwen v04-test-C-qwen-t0 ...`.
+   - Check each sweep: `FORUM_OLLAMA_MODEL=<model> .venv/bin/python -m forum.cli sensitivity --resume v04-test-C-qwen --blind`. This checks every room's stamp and measure hash, and makes no model call.
+   - R's rooms carry no stamp, so check R's task logs for "digest ok" and "replay ok" on an H200.
+
+5. **Test results (F12),** only after every scored test room has finished.
+   - Record them in two independent, script-filtered passes (A4), as for development.
+   - Tennessee's amendments follow the 2026-12-03 rule: pass or fail comes from the latest official governor-race count, rechecked in January 2027.
+
+6. **Report (F13):**
+
+   ```bash
+   .venv/bin/python -m backtest.report_v04 test backtest/test_set/test_config_v04.json backtest/test_set/choice_v04.json <report.md>
+   ```
+
 ## Everyday commands and rules
 
 | Command | What it does |

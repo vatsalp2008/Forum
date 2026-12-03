@@ -193,19 +193,22 @@ ground_truth:
   passed: true
   yes_votes: 2503666
   no_votes: 1640183
-  certified: false
-  certified_date: null
-  count_as_of: '2026-11-24 10:14 am ET (statewide row: last county import/submission;
-    results_0.txt Last-Modified 2026-11-24T16:00:48Z)'
+  certified: true
+  certified_date: '2026-11-24'
+  count_as_of: certified canvass 2026-11-24
 result_source:
-  source: North Carolina State Board of Elections - Election Results (er.ncsbe.gov)
-  url: https://er.ncsbe.gov/enr/20261103/data/results_0.txt
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  source: North Carolina State Board of Elections, State Composite Abstract Report
+    - Contest (State Board canvass, 2026-11-24)
+  url: https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Statewide contest ''CONSTITUTIONAL AMENDMENT - PROPERTY TAX LEVY LIMIT''
-    (lid 1393; the feed''s name omits ''(S.L. 2026-5)'', and it is the only statewide
-    contest with this name): For 2,503,666 (60.42%) / Against 1,640,183, 2626/2626
-    precincts. Each total equals Election Day + one-stop + absentee + provisional.
-    No pass flag, so I applied the simple-majority rule: passed. Not certified: the
-    statewide header reads ''11/03/2026 UNOFFICIAL GENERAL ELECTION RESULTS - STATEWIDE''.'
+  notes: 'Contest ''CONSTITUTIONAL AMENDMENT - PROPERTY TAX LEVY LIMIT'' (For/Against),
+    p.18 of the certified composite abstract (report dated Tuesday, November 24, 2026).
+    Total = Election Day + Early Voting + Abs Mail + Provisional (For [949090, 1479987,
+    63947, 10642], Against [398907, 1192383, 41332, 7561]; sums verified). It matches
+    the ENR feed exactly (er.ncsbe.gov/enr/20261103/data/results_0.txt). Certification:
+    NCSBE press release of 2026-11-24, ''State Board Unanimously Certifies Midterm
+    Elections''. The Board voted 5-0 to canvass and authenticate every ballot item
+    in its jurisdiction except two redacted candidate contests. The abstract declares
+    no outcome, so passed applies the simple-majority rule.'

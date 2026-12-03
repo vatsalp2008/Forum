@@ -1,0 +1,6 @@
+ak_bm1,ak_bm2,ak_bm3,al_a1,al_a2,al_a3,al_a4,ar_issue2,ar_issue3,ar_issue4,az_prop142,az_prop316,az_prop318,az_prop319,az_prop320,ca_prop1,ca_prop37,ca_prop45
+ca_prop5,co_a82,co_a84,co_a86,co_a87,co_prop132,co_prop133,co_prop134,co_prop135,co_prop136,co_prop137,fl_a3,ga_a3,hi_q1,hi_q2,ia_ca1,id_hjr6,in_pq2
+ks_hcr5004,ks_scr1611,ky_ca1,la_a1,la_a10,la_a4,la_a5,la_a7,la_a8,la_a9,ma_q1,ma_q4,ma_q5,ma_q6,ma_q7,ma_q8,ma_q9,md_q1
+md_q2,md_q3,mi_proposal1,mi_proposal2,mn_ca_school_fund,mo_a1,mo_a2,mo_a3,mo_a4,mo_a5,mo_a6,mo_a7,mo_a8,mo_prop_a,mt_ci132,mt_i194,nc_ca_income_tax_cap,nc_ca_photo_id
+nd_cm1,nd_icm2,ne_ca1,ne_im440,nh_q1,nm_bq1,nm_bq2,nm_bq3,nm_ca1,nm_ca2,nm_ca4,nv_q7,oh_issue3,ok_sq845,ok_sq846,ok_sq847,ri_q1,ri_q2
+ri_q5,sd_ca_j,sd_ca_k,tn_ca1,tn_ca3,ut_ca_a,ut_ca_b,va_q1,va_q2,vt_proposal3,vt_proposal4,wa_il26_001,wa_ip26_645,wi_q1,wi_q2,wi_q3,wv_a1,wy_ip1

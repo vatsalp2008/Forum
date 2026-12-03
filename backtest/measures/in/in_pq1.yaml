@@ -194,18 +194,17 @@ ground_truth:
   no_votes: 759197
   certified: false
   certified_date: null
-  count_as_of: 2026-12-01T16:03:19 (feed WriteTime, local Indiana time; data version
-    20261201_160109)
+  count_as_of: 2026-12-01T16:01:57.947 (Indiana ENR file write time, local)
 result_source:
-  source: Indiana Election Division - Election Night Reporting (enr.indianavoters.in.gov)
-  url: https://enr.indianavoters.in.gov/site/data/JurR_{FIPS}_B.json (all 92 county
-    files; settings at https://enr.indianavoters.in.gov/site/data/settings.json)
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  source: Indiana Election Division election night reporting (enr.indianavoters.in.gov),
+    referendum data file
+  url: https://enr.indianavoters.in.gov/site/data/statewideTickerR_B.json
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Statewide totals aren''t published as a single figure. The ENR app sums
-    the per-county referendum files for type ''Ratification Of State Constitutional
-    Amendment'', and I did the same for REFERENDUM_TITLE ''Public Question #1'': POSITIVE
-    (yes) 1,063,872 / NEGATIVE (no) 759,197 across all 92 counties. No pass flag,
-    so I applied the simple-majority rule: passed. Not certified: the feed''s settings.json
-    has Certified=''F''.'
+  notes: '''Public Question #1'' (type ''Ratification of State Constitutional Amendment'',
+    REFERENDUMID 1023): yes and no summed over its 92 county rows (all 92 counties
+    present). NOT certified: the ENR settings file (data/settings.json, WriteTime
+    2026-12-01T16:03:19.533) has Certified=''F''. The Indiana Election Commission
+    results page lists no 2026 certified canvass. No outcome declared (winner flags
+    appear only when certified), so passed applies the simple-majority rule.'

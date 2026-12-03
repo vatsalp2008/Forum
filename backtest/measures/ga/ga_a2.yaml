@@ -141,20 +141,21 @@ ground_truth:
   passed: true
   yes_votes: 2752872
   no_votes: 1274297
-  certified: false
-  certified_date: null
-  count_as_of: '2026-11-20T15:50:56Z'
+  certified: true
+  certified_date: '2026-11-20'
+  count_as_of: '2026-11-20T15:50:56.8414116Z'
 result_source:
-  source: Georgia Secretary of State - Election Results (results.sos.ga.gov)
+  source: Georgia Secretary of State, official election results (results.sos.ga.gov),
+    statewide data feed
   url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
-    only this ballot item was printed, matched by exact designation. Item ''Proposed
-    Constitutional Amendment 2'': Yes 2,752,872 / No 1,274,297 (159/159 counties),
-    equal to the sum of the four vote-type groups. No winner flag (isWinner null),
-    so I applied the simple-majority rule: passed. The feed flags isOfficialResults=true
-    (page label ''OFFICIAL RESULTS''), published 2026-11-20T15:51Z, which is GA''s
-    statutory state-certification deadline (17th day after the election). certified_date
-    is that official-results publish date, not a date read from a certification document. '
+  notes: Ballot item 'Proposed Constitutional Amendment 2' (id 01000000-3a82-a359-c8e6-08df23e5ff71);
+    159/159 counties reporting. Counts are the statewide totals (sum of Election Day,
+    Advance Voting, Absentee by Mail, Provisional groups; group sums verified). The
+    state's results page labels this election OFFICIAL RESULTS (isOfficialResults=true);
+    final publish 2026-11-20T15:51Z, the statutory deadline (17th day after the election)
+    for the Secretary of State's certification. No separate certification document
+    was found, so certified_date is that publish date. The feed does not set a winner
+    flag, so passed applies the simple-majority rule.

@@ -159,24 +159,23 @@ ground_truth:
   passed: true
   yes_votes: 1784160
   no_votes: 1407284
-  certified: false
-  certified_date: null
-  count_as_of: '2026-12-02T18:26:52Z'
+  certified: true
+  certified_date: '2026-11-24'
+  count_as_of: '2026-12-02T18:26:52.8690455Z'
 result_source:
-  source: Washington Secretary of State - Election Results (results.votewa.gov)
+  source: Washington Secretary of State, election results (results.votewa.gov), statewide
+    data feed
   url: https://results.votewa.gov/results/public/api/elections/washington/20261103/data
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
-    only this ballot item was printed, matched by exact designation. Item ''Initiative
-    Measure No. IL26-638'': Yes 1,784,160 / No 1,407,284 (39/39 counties). No winner
-    flag, so I applied the rule: majority met, and votes cast on the measure (3,191,444)
-    are at least one-third of total ballots cast. The measure''s ''Ballots Cast''
-    row in the official All Results Excel is 3,211,167, one-third of which is 1,070,389.
-    That Ballots Cast figure is below yes+no+over (109)+under (47,536) = 3,239,089,
-    but the condition holds by a wide margin either way, even against the 5,172,363
-    registered voters in the feed. So passed. Certified: the feed flags isOfficialResults=true,
-    shown as ''FINAL RESULTS'', published 2026-12-02T18:26Z. The site notice says
-    the election is certified on 2026-11-24 (county certification). certified_date
-    is the FINAL-flag publish date, not a date from the Secretary''s certificate.'
+  notes: 'Ballot item ''Initiative Measure No. IL26-638''; 39/39 counties. The page
+    labels results FINAL RESULTS (isOfficialResults=true; last publish 2026-12-02T18:26Z).
+    Its public message says results are unofficial until ''the election is certified
+    on November 24, 2026'', and certified_date uses that date (county canvass certification).
+    The Secretary of State''s own statewide certification is due by 2026-12-03 and
+    no document for it was found. No winner flag, so passed applies the rule: majority
+    yes (1784160 vs 1407284), and votes cast on the measure (3191444) must be at least
+    one-third of total ballots cast. Total ballots used = 3258747, the sum of the
+    39 county ''ballotsCast'' values in the same feed (localityElections); one-third
+    = 1086249.0, so the condition is met.'

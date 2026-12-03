@@ -154,18 +154,19 @@ ground_truth:
   no_votes: 1559115
   certified: false
   certified_date: null
-  count_as_of: 2026-11-25T15:12:19Z (feed asOf)
+  count_as_of: '2026-11-25T15:12:19.3473066Z'
 result_source:
-  source: Virginia Department of Elections - Election Results (enr.elections.virginia.gov)
+  source: Virginia Department of Elections, election results (enr.elections.virginia.gov),
+    statewide data feed
   url: https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
-    only this ballot item was printed, matched by exact designation. Item ''Proposed
-    Constitutional Amendment Question 3'': Yes 2,061,817 / No 1,559,115 (133/133 localities).
-    Each total equals the sum of the five vote-type groups (Early Voting, Election
-    Day, Mailed Absentee, Provisional, Post-Election). No winner flag, so I applied
-    the simple-majority rule: passed. Not certified: the feed has isOfficialResults=false
-    (label ''UNOFFICIAL RESULTS'') as of the latest publish. The Department''s historical-results
-    site redirected to a script search page, and I did not use it.'
+  notes: 'Ballot item ''Proposed Constitutional Amendment Question 3''; 133/133 localities
+    reporting. Counts are statewide totals (Early Voting + Election Day + Mailed Absentee
+    + Provisional + Post-Election; group sums verified). NOT certified: the results
+    site still marks this election unofficial (isOfficialResults=false, last publish
+    2026-11-25T15:12Z), although the same site marks earlier 2026 elections official
+    after certification (e.g. the Aug 4 primary on 2026-08-18). No certification notice
+    was found on elections.virginia.gov. No winner flag, so passed applies the simple-majority
+    rule.'

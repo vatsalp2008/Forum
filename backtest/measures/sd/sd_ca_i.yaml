@@ -191,14 +191,21 @@ ground_truth:
   no_votes: 165420
   certified: false
   certified_date: null
-  count_as_of: 2026-12-02T22:19:53Z (time retrieved; page shows no timestamp)
+  count_as_of: certified state canvass
 result_source:
-  source: South Dakota Secretary of State - Election Results (electionresults.sd.gov)
-  url: https://electionresults.sd.gov/resultsSW.aspx?type=BQ&map=CTY
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  source: South Dakota Secretary of State, 2026 General Election State Canvass and
+    Certificate (State Canvassing Board)
+  url: https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Contest ''Constitutional Amendment I'' (repeals expanded Medicaid if federal
-    share drops below 90%): Yes 131,203 / No 165,420, total 296,623, 671/671 precincts.
-    Declared: the page shows its winner icon on ''No''. Not certified: the page header
-    reads ''Unofficial Results''.'
+  notes: 'Constitutional Amendment I. The certified canvass PDF is a scanned image
+    (no text layer), so its totals were read by OCR (tesseract) in a script limited
+    to this measure''s column of the TOTAL row on p.22. The OCR totals match the machine-readable
+    ENR counts exactly (Yes 131203, No 165420; electionresults.sd.gov/resultsSW.aspx?type=BQ&map=CTY,
+    671/671 precincts), and the recorded integers are those. The column heading OCR''d
+    as ''Amendment I''. The ENR page itself still says ''Unofficial Results''. certified_date:
+    the certificate''s handwritten notarization reads ''this 10 day of November 2026''
+    by OCR, which is uncertain. The PDF was scanned 2026-11-24, so certification happened
+    no later than that. No outcome declared in machine-readable form, so passed applies
+    the simple-majority rule.'

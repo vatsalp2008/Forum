@@ -137,12 +137,15 @@ ground_truth:
   count_as_of: '2026-11-20T09:40:17-07:00 (page: ''Results last updated: 11/20/2026
     9:40:17 AM MT'')'
 result_source:
-  source: Montana Secretary of State - Election Results (electionresults.mt.gov)
+  source: Montana Secretary of State, election results (electionresults.mt.gov)
   url: https://electionresults.mt.gov/resultsSW.aspx?type=BQ&map=CTY
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Contest ''CI-133 CONSTITUTIONAL INITIATIVE NO. 133'': Yes 308,582 / No 163,205,
-    total 471,787, 728/728 precincts fully reported; the recount flag is hidden. No
-    winner marker, so I applied the simple-majority rule: passed. The page shows no
-    official or certified label, so certified=false.'
+  notes: 'Race ''CI-133 CONSTITUTIONAL INITIATIVE NO. 133''; precincts fully reported
+    728/728. The first fetch returned HTTP 503 (IIS ''Service Unavailable''); a single
+    later fetch succeeded. NOT certified as recorded: the page has no official/certified
+    marking, and the Secretary of State''s site (sosmt.gov), where a state canvass
+    would be posted, refused the plain fetch with a firewall block (HTTP 403), so
+    no certified canvass could be checked. No winner flag, so passed applies the simple-majority
+    rule.'

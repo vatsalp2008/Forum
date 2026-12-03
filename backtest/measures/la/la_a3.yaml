@@ -184,20 +184,20 @@ ground_truth:
   passed: true
   yes_votes: 972731
   no_votes: 461882
-  certified: false
-  certified_date: null
-  count_as_of: votes file has no version timestamp (VersionDateTime unset); race file
-    regenerated 2026-12-02T05:01
+  certified: true
+  certified_date: '2026-11-20'
+  count_as_of: official results (precincts 3722/3722)
 result_source:
-  source: Louisiana Secretary of State - Election Results (voterportal.sos.la.gov)
+  source: Louisiana Secretary of State, Graphical Election Results data feed (voterportal.sos.la.gov)
   url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Race ID 13834, ''CA No. 3 (ACT No. 271, 2026-RS - HB 51)'': YES 972,731
-    / NO 461,882, 3722/3722 precincts. Declared: the official feed sets Outcome=''Approved''
-    on YES. Certified: the election list feed (Data?blob=ElectionDates.htm) has ResultsOfficial=''1''
-    for 11/03/2026, so the app shows ''Official Results'' (it shows Approved/Defeated
-    outcomes only for official results). No certification date is shown; the official
-    human-readable results workbook on S3 was last modified 2026-11-20. certified_date
-    left null. '
+  notes: 'Race 13834: ''CA No.  3 (ACT No. 271, 2026-RS - HB 51) -- Prohibits releas...''.
+    Names come from the same feed''s 20261103/RacesCandidates_Multiparish.htm. 3722/3722
+    precincts and 64/64 absentee units reporting. passed is declared by the feed:
+    Outcome ''Approved'' (the app shows outcomes only for official results). The SOS
+    election list (ElectionDates.htm) marks 11/03/2026 ResultsOfficial=1. certified_date
+    2026-11-20 is the Last-Modified date of the SOS official results workbook for
+    this election (mediaresults.sos.la.gov .../Election Results (11-03-2026).xlsx).
+    No explicit certification date was found.'

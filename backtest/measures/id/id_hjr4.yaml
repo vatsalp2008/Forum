@@ -182,19 +182,20 @@ ground_truth:
   passed: false
   yes_votes: 240832
   no_votes: 472957
-  certified: false
-  certified_date: null
-  count_as_of: '2026-11-23T18:57:24Z'
+  certified: true
+  certified_date: '2026-11-23'
+  count_as_of: '2026-11-23T18:57:24.3263285Z'
 result_source:
-  source: Idaho Secretary of State - Election Results (results.voteidaho.gov)
+  source: Idaho Secretary of State, official election results (results.voteidaho.gov),
+    statewide data feed
   url: https://results.voteidaho.gov/results/public/api/elections/id/nov2026/data
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
-    only this ballot item was printed, matched by exact designation. Item ''Idaho
-    Constitutional Amendment: House Joint Resolution 4'': YES 240,832 / NO 472,957
-    (44/44 counties). The feed sets isWinner=false on both options, which is not a
-    declaration, so I applied the majority rule: failed. The feed flags isOfficialResults=true
-    (label ''OFFICIAL RESULTS''), published 2026-11-23T20:01Z. certified_date is that
-    official-results publish date, not a date read from a canvass document. '
+  notes: 'Ballot item ''Idaho Constitutional Amendment: House Joint Resolution 4''
+    (id 01000000-d17b-5755-41f6-08df23f5d77d); 44/44 counties reporting. The state''s
+    results page labels the election OFFICIAL RESULTS (isOfficialResults=true); final
+    publish 2026-11-23 (asOf 18:57Z). certified_date is that publish date: voteidaho.gov
+    links a canvass report for the May 2026 primary but not yet for the November general,
+    so no separate certification document was found. Both options carry isWinner=false
+    (no outcome declared), so passed applies the simple-majority rule.'

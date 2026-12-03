@@ -210,18 +210,22 @@ ground_truth:
   no_votes: 1613458
   certified: false
   certified_date: null
-  count_as_of: 2026-12-02 (time retrieved; page shows no timestamp)
+  count_as_of: 2026-12-03 retrieval (ElectionStats shows no count timestamp)
 result_source:
-  source: Massachusetts Secretary of the Commonwealth, Elections Division - ElectionStats
-    (PD43+)
-  url: https://electionstats.state.ma.us/ballot_questions/view/11791/
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  source: Massachusetts Secretary of the Commonwealth, Elections Division, PD43+ Election
+    Statistics (electionstats.state.ma.us)
+  url: https://electionstats.state.ma.us/ballot_questions/download/11791/precincts_include:0/
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Per-question page ''2026 - Statewide - Question 3'', Totals row: Yes 1,036,345
-    / No 1,613,458 / Blanks 99,806 / Total Votes Cast 2,749,609; the municipality
-    CSV sums to the same totals (351 municipalities). Pass: the page marks the statewide
-    No cell ''winner'', and yes is short of a majority, so it failed (yes would have
-    cleared the 30% threshold of 824,882.7). Certified: the Secretary''s site navigation
-    labels electionstats.state.ma.us ''Certified Election Results''. The page shows
-    no certification date, so certified_date is null. '
+  notes: '2026 Statewide Question 3: TOTALS row of the municipality CSV for the assigned
+    page (ballot_questions/view/11791); the 351 municipal rows sum to it. Blanks =
+    99806. No outcome declared, so passed applies the rule: majority of yes+no, and
+    yes >= 30% of all ballots cast. Total ballots used = 2749609, the question''s
+    ''Total Votes Cast'' (yes + no + blanks) on the same page; every ballot carried
+    this statewide question, and Q2 and Q3 show the same total. 30% = 824882.7; condition
+    met. certified=false because certification could not be confirmed: the SOC labels
+    ElectionStats its ''Certified Election Results'' site, but neither the page nor
+    the CSV gives a status or certification date for 2026. sec.state.ma.us could not
+    be checked: plain fetches hit a redirect loop that needs cookies. The counts may
+    already be the certified ones.'

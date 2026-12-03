@@ -1,0 +1,26 @@
+{
+  "pass": "B",
+  "group": "TN",
+  "recorded": "2026-12-03",
+  "derived_from": "dev_results_v04_passB_G2.json (counts recorded 2026-12-02); outcome added by the analyst under the owner's rule",
+  "measures": {
+    "tn_ca2": {
+      "yes_votes": 1334764,
+      "no_votes": 665146,
+      "yes_pct": 66.74,
+      "no_pct": 33.26,
+      "passed": true,
+      "certified": false,
+      "certified_date": null,
+      "count_as_of": "2026-12-01 (date printed on the document; PDF modified 2026-11-30 16:00 PST)",
+      "source": "Tennessee Secretary of State, Division of Elections - 'State of Tennessee - Totals, November 3, 2026 State General' (Results by Office), posted at sos.tn.gov/elections/results",
+      "source_url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Lines under 'Constitutional Amendment # 2': 1 Yes 1,334,764; 2 No 665,146; Total Votes 1,999,910. The election-night dashboard (elections.tn.gov, 'Tennessee Unofficial Election Results') now shows no results and points to sos.tn.gov/elections/results, where this document is listed. Passage needs yes > half of all votes cast for Governor. The SOS page says 'Official results for Governor will be posted upon certification by the General Assembly in January 2027', and no official Governor total was available, so passed is left null (not declared). Yes leads No (66.74%); the amendment passes unless more than 2,669,528 votes (2 x yes) were cast for Governor. The document carries no certification statement or date, so certified=false. | OUTCOME (owner's decision, 2026-12-03): recorded as passed under Tennessee's rule (more yes than no, and yes votes above half of all votes cast for Governor). Tennessee posts the governor total only after the General Assembly certifies it in January 2027. The amendment passes unless more than 2,669,528 votes (twice its yes votes) were cast for Governor, 33% more than the 1,999,910 votes cast on the amendment. To be confirmed against the certified governor total in January 2027.",
+      "rule_total": null,
+      "rule_total_source": "Governor vote total not available from any official source as of 2026-12-02 (SOS: official Governor results after General Assembly certification, January 2027)"
+    }
+  },
+  "not_recorded": {},
+  "exposures": []
+}

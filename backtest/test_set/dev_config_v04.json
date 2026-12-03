@@ -1,0 +1,22 @@
+{
+  "candidates": {
+    "R": {
+      "qwen": "v04-dev-R-qwen",
+      "gemma": "v04-dev-R-gemma"
+    },
+    "P": {
+      "qwen": "v04-dev-P-qwen",
+      "gemma": "v04-dev-P-gemma"
+    },
+    "C": {
+      "qwen": "v04-dev-C-qwen",
+      "gemma": "v04-dev-C-gemma"
+    }
+  },
+  "baselines": {
+    "direct": {
+      "qwen": "backtest/runs/v04-baselines/direct-dev-qwen.json",
+      "gemma": "backtest/runs/v04-baselines/direct-dev-gemma.json"
+    }
+  }
+}

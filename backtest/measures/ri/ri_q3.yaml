@@ -154,20 +154,20 @@ ground_truth:
   passed: false
   yes_votes: 162914
   no_votes: 178645
-  certified: false
-  certified_date: null
-  count_as_of: '2026-11-25T15:49:28Z'
+  certified: true
+  certified_date: '2026-11-25'
+  count_as_of: '2026-11-25T15:49:28.6342493Z'
 result_source:
-  source: Rhode Island Department of State - Election Results (electionresults.ri.gov)
-  url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data
-  retrieved: '2026-12-02'
-  recorded: '2026-12-02'
+  source: Rhode Island Board of Elections, official election results (electionresults.ri.gov),
+    ballot-item data feed
+  url: https://electionresults.ri.gov/results/public/api/elections/RhodeIsland/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-251e-08df1e27a51d
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
   passes: two independent passes agreed (ADR-005 A4)
-  notes: 'Parsed the official results app''s JSON data feed (Enhanced Voting platform);
-    only this ballot item was printed, matched by exact designation. Ballot item 01000000-59ac-daed-251e-08df1e27a51d
-    (the ID from the brief''s URL), named ''3. ECONOMIC DEVELOPMENT - $100,000,000''
-    (the only item numbered ''3.''): Approve 162,914 / Reject 178,645 (39/39 cities
-    and towns). Each total equals Election Day + Early Voting + Mail Ballots. No winner
-    flag, so I applied the majority rule: failed. The feed flags isOfficialResults=true
-    (label ''OFFICIAL RESULTS''), published 2026-11-25T15:49Z. certified_date is that
-    official-results publish date, not a date read from a certification document. '
+  notes: Ballot item '3. ECONOMIC DEVELOPMENT - $100,000,000' (id from the assigned
+    results page); 39/39 cities and towns; yes = Approve, no = Reject (Election Day
+    + Early Voting + Mail Ballots, sums verified). The page labels the election OFFICIAL
+    RESULTS (isOfficialResults=true); final publish 2026-11-25T15:49Z, used as certified_date.
+    The Board's own site (elections.ri.gov) returned a bot check (Cloudflare 'Just
+    a moment...'), so no separate certification document could be checked. No winner
+    flag, so passed applies the simple-majority rule.

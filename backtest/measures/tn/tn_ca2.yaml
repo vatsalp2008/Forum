@@ -217,3 +217,38 @@ provenance:
   source: "ACLU of Tennessee, What's on the ballot in Tennessee? (October 5, 2026); ACLU of Tennessee 2026 voter guide"
   url: "https://web.archive.org/web/20261101171825/https://www.aclu-tn.org/news/what-is-on-the-ballot-in-tennessee/"
   date: "2026-11-01"
+ground_truth:
+  yes_pct: 66.74
+  no_pct: 33.26
+  passed: true
+  yes_votes: 1334764
+  no_votes: 665146
+  certified: false
+  certified_date: null
+  count_as_of: 2026-12-01T16:24:18Z (Last-Modified of the official results PDF)
+result_source:
+  source: Tennessee Secretary of State, Division of Elections - Official Election
+    Results (sos.tn.gov/elections/results)
+  url: https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf
+  retrieved: '2026-12-02'
+  recorded: '2026-12-03'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'The results page in the brief (elections.tn.gov) is now a stub pointing
+    to the official results at sos.tn.gov/elections/results. ''State of Tennessee
+    - Totals'', block ''Constitutional Amendment # 2'': 1 Yes 1,334,764 / 2 No 665,146
+    / Total Votes 1,999,910; the precinct spreadsheet (https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyPrecinct.xlsx,
+    1,864 precinct rows, 95 counties) sums to the same figures. PASSED NOT DETERMINED
+    (null): nothing is declared, and the rule needs the governor-race total, which
+    isn''t available. The official page says ''Official results for Governor will
+    be posted upon certification by the General Assembly in January 2027'', and the
+    official files contain no governor race. Yes beats No; the amendment passes unless
+    governor-race votes reach 2,669,528 (2 x yes). For reference only, not the rule''s
+    total: the official U.S. Senate race total is 2,068,022, half of which is 1,034,011.
+    Certified: these are posted as official results (amendments certified; governor
+    pending). No certification date is shown, so certified_date is null. | OUTCOME
+    (owner''s decision, 2026-12-03): recorded as passed under Tennessee''s rule (more
+    yes than no, and yes votes above half of all votes cast for Governor). Tennessee
+    posts the governor total only after the General Assembly certifies it in January
+    2027. The amendment passes unless more than 2,669,528 votes (twice its yes votes)
+    were cast for Governor, 33% more than the 1,999,910 votes cast on the amendment.
+    To be confirmed against the certified governor total in January 2027.'
