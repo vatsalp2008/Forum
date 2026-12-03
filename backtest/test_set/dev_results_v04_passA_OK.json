@@ -1,0 +1,10 @@
+{
+  "pass": "A",
+  "group": "OK",
+  "recorded": "2026-12-03",
+  "measures": {},
+  "not_recorded": {
+    "ok_sq844": "No official results file is available from the permitted source. The source page (https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/august-runoff-primary-election.html, plain curl fetch on 2026-12-03, HTTP 200) has an 'OFFICIAL RESULTS' section whose only link is the OK Election Results app (https://results.okelections.us/OKER/?elecDate=20260825), and the page says county, race and precinct results are downloaded from that app's 'export' tab. This pass was not allowed to use the results app, so no count was taken. A scan of the raw page HTML found no PDF/XLSX/XLS/CSV/ZIP/TXT/DOC link and no /content/dam/ asset other than images. Two other State Election Board pages were checked, printing link URLs only: the parent 2026 Election Results page links no document, and the State Question Info page links only Secretary of State texts for SQ 845 and SQ 847, not results. Rather than fall back to an unofficial or uncertified source, the measure is left unrecorded. Getting the certified count needs either permission to use the results app's export or an official results file from the State Election Board."
+  },
+  "exposures": []
+}

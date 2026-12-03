@@ -1,0 +1,10 @@
+{
+  "pass": "B",
+  "group": "OK",
+  "recorded": "2026-12-03",
+  "measures": {},
+  "not_recorded": {
+    "ok_sq844": "No results file is posted on the page named in the State Election Board's reply (https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/august-runoff-primary-election.html, fetched 2026-12-03 with plain curl, HTTP 200). The page has no PDF, CSV, XLSX, ZIP or /content/dam/ document links. Its only results link goes to the results app (https://results.okelections.us/OKER/?elecDate=20260825). Its download and Export instructions point to that app too, as the page structure shows; the page text was not displayed. The parent page (https://oklahoma.gov/elections/elections-results/election-results/2026-election-results.html) links only to the per-election pages and also has no files. The pass rules forbid the results app and any key in it, so no count was taken. Recording this measure would need the official file by another route the rules allow, such as a direct file from the Board."
+  },
+  "exposures": []
+}
