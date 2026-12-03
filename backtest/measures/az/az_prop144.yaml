@@ -332,3 +332,43 @@ provenance:
   source: "Arizona Secretary of State, 2026 General Election Publicity Pamphlet, arguments for and against; Ballotpedia, Arizona Proposition 144 (2026), Support and Opposition"
   url: "https://web.archive.org/web/20261028023356/https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf"
   date: "2026-10-28"
+ground_truth:
+  yes_pct: 46.69
+  no_pct: 53.31
+  passed: false
+  yes_votes: 1162297
+  no_votes: 1327018
+  certified: true
+  certified_date: '2026-11-23'
+  count_as_of: '2026-11-23'
+result_source:
+  source: Arizona Secretary of State, Official Statewide Canvass, 2026 General Election
+  url: https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
+  retrieved: '2026-12-02'
+  recorded: '2026-12-02'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Page 16 of the 19-page scanned canvass (no text layer; pages rendered with
+    pdftoppm and OCR''d with Tesseract 5.5.3; page images never viewed). Read from
+    the ''PROPOSITION 144'' block, which sits between its own header and the next
+    proposition''s header: a YES row and a NO row, each with 15 county columns (Apache
+    to Yuma) and a statewide TOTAL column; yes_votes/no_votes are the TOTAL column.
+    Identical totals in three OCR runs (400 dpi psm 6, 400 dpi psm 3, 300 dpi psm
+    6); in every run the 15 county values sum exactly to the TOTAL in both rows (match:
+    yes), so no OCR doubt remains. Outcome as declared by the canvass: the NO row
+    is marked with an asterisk (row labels as OCR''d per run: [(''YES'', ''NO*''),
+    (''YES'', ''NO*''), (''YES'', ''NO*'')]) and the page legend reads ''* WINNER'',
+    so NO is declared the winner, i.e. passed=false; this agrees with the pass rule
+    (yes share 46.69% < 50). Certified: OCR of pages 18-19 shows the canvass certificates
+    (''hereby certify'', ''true and correct'', ''in the presence of'' with A.R.S.
+    16-648/16-650 references; Governor and Attorney General titles on p.18, Chief
+    Justice on p.19; ''In witness whereof ... set my hand ... Great Seal of the State
+    of Arizona''), executed the ''23rd day of November, 2026'' for the general election
+    of the ''3rd day of November, 2026''; every page is headed State of Arizona Official
+    Canvass, General Election, November 3, 2026, Secretary of State. Handwritten signatures
+    cannot be read by OCR; a pixel check (no image viewed) finds non-text ink not
+    explained by any OCR word above every signatory title line found on pp.18-19 (about
+    5.5-6% above the Secretary of State titles, each with a ruled signature line,
+    and 23-30% above the Governor and Attorney General titles, versus 0% in blank
+    margins), consistent with signatures but not proof of them; the PDF is a RICOH
+    scan created 2026-11-23. count_as_of is the certification date; the tabulation
+    pages are stamped ''Report ... 11/20/2026 4:10:04 PM''.'

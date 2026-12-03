@@ -1,0 +1,62 @@
+{
+  "pass": "B",
+  "group": "AZ",
+  "recorded": "2026-12-02",
+  "measures": {
+    "az_prop141": {
+      "yes_votes": 1245550,
+      "no_votes": 1197059,
+      "yes_pct": 50.99,
+      "no_pct": 49.01,
+      "passed": true,
+      "certified": true,
+      "certified_date": "2026-11-23",
+      "count_as_of": "2026-11-23",
+      "source": "Arizona Secretary of State, Official Statewide Canvass, 2026 General Election",
+      "source_url": "https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Canvass page 16 of 19, section 'PROPOSITION 141': county-by-county table (15 county columns plus a TOTAL column), rows YES and NO. Statewide totals read from the TOTAL column by macOS Vision OCR (VNRecognizeTextRequest, accurate, language correction off) of pdftoppm renders at 200 dpi and 400 dpi; both renders gave identical totals, each read with OCR confidence 1.00. Cross-check: in both renders the 15 county values sum exactly to the TOTAL for each row (match: yes). Passed as declared by the canvass: the YES row is marked '*' and each results page's legend reads '*Winner'; this agrees with the pass rule (simple majority of the qualified electors voting thereon, share 50): yes. yes_pct/no_pct are shares of yes+no, rounded to 2 decimals. Certified: OCR of the certification pages 18-19 reads '2026 GENERAL ELECTION OFFICIAL CANVASS CERTIFICATION' (header 'STATE OF ARIZONA OFFICIAL CANVASS, 2026 General Election - November 3, 2026, Compiled and Issued by the Arizona Secretary of State'): 'I, Adrian Fontes, Secretary of State, do hereby certify that the foregoing canvass is a true, correct and complete tabulation of the votes cast at the 2026 General Election held in the State of Arizona on the 3rd day of November, 2026 ... IN WITNESS WHEREOF, I have hereunto set my hand and affixed the Great Seal of the State of Arizona, this 23rd day of November, 2026', followed by Secretary of State, Governor and Attorney General signature blocks (p.18; Governor and Chief Justice blocks on p.19). The handwritten signatures themselves are not OCR-legible; the file is a scan created 2026-11-23 per its PDF metadata and is published as '...Canvass-Signed.pdf'."
+    },
+    "az_prop144": {
+      "yes_votes": 1162297,
+      "no_votes": 1327018,
+      "yes_pct": 46.69,
+      "no_pct": 53.31,
+      "passed": false,
+      "certified": true,
+      "certified_date": "2026-11-23",
+      "count_as_of": "2026-11-23",
+      "source": "Arizona Secretary of State, Official Statewide Canvass, 2026 General Election",
+      "source_url": "https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Canvass page 16 of 19, section 'PROPOSITION 144': county-by-county table (15 county columns plus a TOTAL column), rows YES and NO. Statewide totals read from the TOTAL column by macOS Vision OCR (VNRecognizeTextRequest, accurate, language correction off) of pdftoppm renders at 200 dpi and 400 dpi; both renders gave identical totals, each read with OCR confidence 1.00. Cross-check: in both renders the 15 county values sum exactly to the TOTAL for each row (match: yes). Passed as declared by the canvass: the NO row is marked '*' and each results page's legend reads '*Winner'; this agrees with the pass rule (simple majority of the qualified electors voting thereon, share 50): yes. yes_pct/no_pct are shares of yes+no, rounded to 2 decimals. Certified: OCR of the certification pages 18-19 reads '2026 GENERAL ELECTION OFFICIAL CANVASS CERTIFICATION' (header 'STATE OF ARIZONA OFFICIAL CANVASS, 2026 General Election - November 3, 2026, Compiled and Issued by the Arizona Secretary of State'): 'I, Adrian Fontes, Secretary of State, do hereby certify that the foregoing canvass is a true, correct and complete tabulation of the votes cast at the 2026 General Election held in the State of Arizona on the 3rd day of November, 2026 ... IN WITNESS WHEREOF, I have hereunto set my hand and affixed the Great Seal of the State of Arizona, this 23rd day of November, 2026', followed by Secretary of State, Governor and Attorney General signature blocks (p.18; Governor and Chief Justice blocks on p.19). The handwritten signatures themselves are not OCR-legible; the file is a scan created 2026-11-23 per its PDF metadata and is published as '...Canvass-Signed.pdf'."
+    },
+    "az_prop317": {
+      "yes_votes": 1404174,
+      "no_votes": 1073964,
+      "yes_pct": 56.66,
+      "no_pct": 43.34,
+      "passed": true,
+      "certified": true,
+      "certified_date": "2026-11-23",
+      "count_as_of": "2026-11-23",
+      "source": "Arizona Secretary of State, Official Statewide Canvass, 2026 General Election",
+      "source_url": "https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf",
+      "retrieved": "2026-12-02",
+      "notes": "Canvass page 17 of 19, section 'PROPOSITION 317': county-by-county table (15 county columns plus a TOTAL column), rows YES and NO. Statewide totals read from the TOTAL column by macOS Vision OCR (VNRecognizeTextRequest, accurate, language correction off) of pdftoppm renders at 200 dpi and 400 dpi; both renders gave identical totals, each read with OCR confidence 1.00. Cross-check: in both renders the 15 county values sum exactly to the TOTAL for each row (match: yes). Passed as declared by the canvass: the YES row is marked '*' and each results page's legend reads '*Winner'; this agrees with the pass rule (simple majority of the votes cast thereon, share 50): yes. yes_pct/no_pct are shares of yes+no, rounded to 2 decimals. Certified: OCR of the certification pages 18-19 reads '2026 GENERAL ELECTION OFFICIAL CANVASS CERTIFICATION' (header 'STATE OF ARIZONA OFFICIAL CANVASS, 2026 General Election - November 3, 2026, Compiled and Issued by the Arizona Secretary of State'): 'I, Adrian Fontes, Secretary of State, do hereby certify that the foregoing canvass is a true, correct and complete tabulation of the votes cast at the 2026 General Election held in the State of Arizona on the 3rd day of November, 2026 ... IN WITNESS WHEREOF, I have hereunto set my hand and affixed the Great Seal of the State of Arizona, this 23rd day of November, 2026', followed by Secretary of State, Governor and Attorney General signature blocks (p.18; Governor and Chief Justice blocks on p.19). The handwritten signatures themselves are not OCR-legible; the file is a scan created 2026-11-23 per its PDF metadata and is published as '...Canvass-Signed.pdf'."
+    }
+  },
+  "not_recorded": {},
+  "exposures": [
+    {
+      "designation": "unconfirmed: the proposition section printed between Propositions 141 and 144 on canvass page 16 (by numeric order probably Proposition 142)",
+      "status": "possible, inference only",
+      "detail": "A layout probe printed word-type codes (no text, no numbers, no designation) for lines just above the Proposition 144 header; one of them is a row label of this section, and once the canvass's '*Winner' legend was known its code could hint at the outcome. Outcome not recorded or stated."
+    },
+    {
+      "designation": "unconfirmed: the other proposition sections on canvass pages 16-17 (likely among Propositions 142, 316, 318, 319, 320)",
+      "status": "possible, aggregate inference only",
+      "detail": "An early structure probe printed per-page counts of unmarked YES/NO label words for all pages, before the meaning of the '*' mark was known; such counts can partly hint at outcomes on a page without tying any outcome to a designation. Outcome not recorded or stated."
+    }
+  ]
+}
