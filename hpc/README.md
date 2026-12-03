@@ -164,6 +164,7 @@ Prepared on 2026-12-03. Nothing here runs before step 1, and step 1 waits for al
    ```
 
    - **Expected GPU time,** from the development rooms on the H200s (2.0, 1.6 and 0.6 minutes per room): per model, C about 37 hours, R about 30 and P about 12 (1,080 rooms each).
+   - **When the H200 nodes are busy,** a model load can take longer than Ollama's 5-minute limit; on 2026-12-03 a Gemma load on d4055 took about 4.5 minutes. Add `APPTAINERENV_OLLAMA_LOAD_TIMEOUT=20m` to `--export`. It only changes how long the server waits, and the replay check still runs before any room. Rooms may also run slower than the times above, because each room reloads its model.
    - **Baselines on test,** at the same time:
 
      ```bash
