@@ -195,3 +195,50 @@ provenance:
   source: "California Secretary of State, Official Voter Information Guide, General Election, November 3, 2026 (complete English guide PDF; certified August 10, 2026)"
   url: "https://web.archive.org/web/20261101205301/https://vig.cdn.sos.ca.gov/2026/general/pdf/complete-vig.pdf"
   date: "2026-11-01"
+ground_truth:
+  yes_pct: 60.88
+  no_pct: 39.12
+  passed: true
+  yes_votes: 7939713
+  no_votes: 5102664
+  certified: false
+  certified_date: null
+  count_as_of: '2026-12-03 17:07 PT (page: ''reporting as of December 3, 2026, 5:07
+    p.m.'')'
+result_source:
+  source: California Secretary of State, Election Results (unofficial), State Ballot
+    Measures - Statewide Results
+  url: https://electionresults.sos.ca.gov/returns/ballot-measures
+  retrieved: '2026-12-03'
+  recorded: '2026-12-04'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Source file ca_ballot_measures.pdf (sha256 93a4025df1016d7d...; original
+    name ''State Ballot Measure | 2026 General Election | California Secretary of
+    State.pdf''), a 4-page PDF of the California Secretary of State page ''State Ballot
+    Measures - Statewide Results'' (electionresults.sos.ca.gov/returns/ballot-measures),
+    saved from the results site in Safari on 2026-12-03 at 20:01 PST by someone outside
+    the project and given to the project by its owner; nobody on the project opened
+    it. Text was extracted with pdftotext -layout and read only by script (blind pass
+    A); the owner decided on 2026-12-03 to record California''s development results
+    from these numbers rather than wait. Page status wording: ''Unofficial Election
+    Results''; as-of line: ''reporting as of December 3, 2026, 5:07 p.m.'' (no time
+    zone shown; Pacific time assumed). Unofficial, uncertified count: California''s
+    certified Statement of Vote is due by 2026-12-11, so totals may still change.
+    Card identified by matching its title text against the official ballot title after
+    normalizing case, curly quotes, spacing, punctuation and line wraps (the page
+    shows the official title in title case over 3 lines). Column-aware matching was
+    needed because pdftotext -layout puts each card''s number badge between or on
+    the title''s wrapped lines; the title was found exactly once and the badge on
+    its middle row reads 3. Checks: exactly ten cards matched, each title once: ok;
+    matched cards appear in the menu''s relative order (2, 3, 4, 38-44): ok; one result
+    row per card across the page, placed as the menu order implies: ok; titles sit
+    above or beside their result rows, never below: ok. Result row on the 3-line title''s
+    middle row; Yes/No confirmed by the page-level header line (Yes column left of
+    No) and by the counts sitting under those header words; the page''s own percents
+    (Yes 60.9%, No 39.1%) agree with the counts. yes_pct/no_pct computed from the
+    counts as shares of yes+no votes. That shared row also holds other text, which
+    was not printed or used; the values rest on column alignment and the matching
+    percents. passed: the page does not declare an outcome (no passed/failed/approved/rejected
+    wording in the card), so passed is set by the simple-majority pass rule (yes above
+    50% of yes+no votes): yes above 50%. The standalone Yes/No label lines were neither
+    viewed nor used.'

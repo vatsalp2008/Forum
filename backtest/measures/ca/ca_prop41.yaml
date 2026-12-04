@@ -15,20 +15,6 @@ pass_threshold:
   source: "Cal. Const. art. XVIII, sec. 4"
 
 # Official result, recorded after the scored runs finished (ADR-004 A3).
-ground_truth:
-  yes_pct: 44.7
-  no_pct: 55.3
-  passed: false
-
-result_source:
-  yes_votes: 5766490
-  no_votes: 7121789
-  status: unofficial
-  as_of: "2026-11-27T12:37-08:00"
-  threshold: "simple majority (Cal. Const. art. XVIII, sec. 4)"
-  url: "https://api.sos.ca.gov/returns/ballot-measures"
-  note: "California SOS statewide results feed, Proposition 41 ('Prohibits New State Taxes That Exclude Revenues From State Spending Limit. Requires Audits For New State Special Taxes. Initiative Constitutional Amendment.'), last updated November 27, 2026, 12:37 p.m. PT; counting continues until the SOS certifies the Statement of Vote. The SOS results page (electionresults.sos.ca.gov) is behind Incapsula bot protection, so the numbers come from the SOS JSON feed behind that page. The feed does not declare an outcome; passed is from the simple-majority rule. Conflicting Proposition 40 is also below 50% in the same feed (48.0% yes)."
-
 framing: >-
   California is considering a policy that would amend the state constitution
   to prohibit any new state tax whose revenue is excluded from the
@@ -211,3 +197,50 @@ packet_provenance:
   source: "California Constitution, art. XVIII, sec. 4"
   url: "https://web.archive.org/web/20260611031241/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&division=&title=&part=&chapter=&article=XVIII"
   date: "2026-06-11"
+ground_truth:
+  yes_pct: 44.74
+  no_pct: 55.26
+  passed: false
+  yes_votes: 5770329
+  no_votes: 7127227
+  certified: false
+  certified_date: null
+  count_as_of: '2026-12-03 17:07 PT (page: ''reporting as of December 3, 2026, 5:07
+    p.m.'')'
+result_source:
+  source: California Secretary of State, Election Results (unofficial), State Ballot
+    Measures - Statewide Results
+  url: https://electionresults.sos.ca.gov/returns/ballot-measures
+  retrieved: '2026-12-03'
+  recorded: '2026-12-04'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'Source file ca_ballot_measures.pdf (sha256 93a4025df1016d7d...; original
+    name ''State Ballot Measure | 2026 General Election | California Secretary of
+    State.pdf''), a 4-page PDF of the California Secretary of State page ''State Ballot
+    Measures - Statewide Results'' (electionresults.sos.ca.gov/returns/ballot-measures),
+    saved from the results site in Safari on 2026-12-03 at 20:01 PST by someone outside
+    the project and given to the project by its owner; nobody on the project opened
+    it. Text was extracted with pdftotext -layout and read only by script (blind pass
+    A); the owner decided on 2026-12-03 to record California''s development results
+    from these numbers rather than wait. Page status wording: ''Unofficial Election
+    Results''; as-of line: ''reporting as of December 3, 2026, 5:07 p.m.'' (no time
+    zone shown; Pacific time assumed). Unofficial, uncertified count: California''s
+    certified Statement of Vote is due by 2026-12-11, so totals may still change.
+    Card identified by matching its title text against the official ballot title after
+    normalizing case, curly quotes, spacing, punctuation and line wraps (the page
+    shows the official title in title case over 3 lines). Column-aware matching was
+    needed because pdftotext -layout puts each card''s number badge between or on
+    the title''s wrapped lines; the title was found exactly once and the badge on
+    its middle row reads 41. Checks: exactly ten cards matched, each title once: ok;
+    matched cards appear in the menu''s relative order (2, 3, 4, 38-44): ok; one result
+    row per card across the page, placed as the menu order implies: ok; titles sit
+    above or beside their result rows, never below: ok. Result row on the 3-line title''s
+    middle row; Yes/No confirmed by the page-level header line (Yes column left of
+    No) and by the counts sitting under those header words; the page''s own percents
+    (Yes 44.7%, No 55.3%) agree with the counts. yes_pct/no_pct computed from the
+    counts as shares of yes+no votes. That shared row also holds other text, which
+    was not printed or used; the values rest on column alignment and the matching
+    percents. passed: the page does not declare an outcome (no passed/failed/approved/rejected
+    wording in the card), so passed is set by the simple-majority pass rule (yes above
+    50% of yes+no votes): yes not above 50%. The standalone Yes/No label lines were
+    neither viewed nor used.'

@@ -180,7 +180,7 @@ Prepared on 2026-12-03. Nothing here runs before step 1, and step 1 waits for al
 
 5. **Test results (F12),** only after every scored test room has finished.
    - Record them in two independent, script-filtered passes (A4), as for development.
-   - Tennessee's amendments follow the 2026-12-03 rule: pass or fail comes from the latest official governor-race count, rechecked in January 2027.
+   - Tennessee Amendments 1 and 3 follow the 2026-12-03 rule in ADR-005. More no than yes votes fails outright. Otherwise the measure passes unless more than twice its yes votes were cast for governor, and a case that bound can't settle goes back to the owner. Confirm against the certified governor total in January 2027.
 
 6. **Report (F13):**
 

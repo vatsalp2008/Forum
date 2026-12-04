@@ -232,3 +232,41 @@ provenance:
   source: "Oklahoma House of Representatives, Bill Summary, HJR 1087, Floor Amendment 1 (2026-03-25)"
   url: "https://web.archive.org/web/20260327100609/https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/BILLSUM/House/HJR1087%20FA1%20BILLSUM.PDF"
   date: "2026-03-27"
+ground_truth:
+  yes_pct: 26.26
+  no_pct: 73.74
+  passed: false
+  yes_votes: 138814
+  no_votes: 389886
+  certified: true
+  certified_date: '2026-09-01'
+  count_as_of: 2026-12-03 21:45 CT (report generation time)
+result_source:
+  source: Oklahoma State Election Board, OK Election Results app, Official Results
+    export (Election Report PDF)
+  url: https://results.okelections.us/OKER/?elecDate=20260825
+  retrieved: '2026-12-03'
+  recorded: '2026-12-03'
+  passes: two independent passes agreed (ADR-005 A4)
+  notes: 'File Results.pdf (sha256 prefix 55fefbf7cb96f34e, matches the brief; PDF
+    title ''Election Report'', 11 pages), exported from the Oklahoma State Election
+    Board''s OK Election Results app and given to the project by its owner on 2026-12-03;
+    this pass fetched nothing. Read blind: text extracted with pdftotext -layout and
+    parsed by script, which displayed only SQ 844''s block (heading ''STATE QUESTION
+    NO. 844 LEGISLATIVE REFERENDUM NO. 378'', page 11, ''1984 of 1984 Precincts Completely
+    Reporting''), bounded at the next contest line, which was not displayed. Columns
+    seen: ABSENTEE MAIL, EARLY VOTING, ELECTION DAY, TOTAL, then an unlabeled percent
+    column; no other vote-type columns. Took TOTAL: ''FOR THE PROPOSAL - YES'' 6,555
+    + 10,486 + 121,773 = 138,814; ''AGAINST THE PROPOSAL - NO'' 13,914 + 28,740 +
+    347,232 = 389,886. Vote types add up to the total on both lines, and the unlabeled
+    row beneath them (20,469 / 39,226 / 469,005 / 528,700) equals yes+no in every
+    column. yes_pct/no_pct computed here from yes+no = 528,700 (yes 26.2557%); the
+    file''s percent column shows the same 26.26% / 73.74%. The report does not declare
+    an outcome (no passed/failed or winner marker in the extracted text; the PDF itself
+    was not viewed), so passed=false applies the pass rule (simple majority of all
+    electors voting on the measure): yes 26.26% < 50%. certified=true because all
+    11 page headers, including SQ 844''s page, read ''Official Results - Runoff Primary
+    Election 12/3/2026 9:45 PM CT'' and no line says ''unofficial''; certified_date
+    2026-09-01 comes from the State Election Board''s 2026-12-03 email to the owner
+    (state and federal results certified September 1, 2026; county results August
+    28, 2026), not from the PDF. count_as_of is that header''s report-generation time.'

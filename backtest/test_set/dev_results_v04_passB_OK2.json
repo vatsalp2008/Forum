@@ -1,0 +1,23 @@
+{
+  "pass": "B",
+  "group": "OK2",
+  "recorded": "2026-12-03",
+  "measures": {
+    "ok_sq844": {
+      "yes_votes": 138814,
+      "no_votes": 389886,
+      "yes_pct": 26.26,
+      "no_pct": 73.74,
+      "passed": false,
+      "certified": true,
+      "certified_date": "2026-09-01",
+      "count_as_of": "2026-12-03 21:45 CT (report generation time)",
+      "source": "Oklahoma State Election Board, OK Election Results app, Official Results export (Election Report PDF)",
+      "source_url": "https://results.okelections.us/OKER/?elecDate=20260825",
+      "retrieved": "2026-12-03",
+      "notes": "Source file Results.pdf (sha256 55fefbf7cb96f34e754a2c5da83ff5e9eac2cb8a362973a6175268246340407f), an 11-page 'Election Report' exported from the Oklahoma State Election Board's OK Election Results app (Official Results, Runoff Primary Election, statewide, no county rows) and given to the project by its owner on 2026-12-03; no internet fetch was made. Heading row: 'STATE QUESTION NO. 844 LEGISLATIVE REFERENDUM NO. 378 1984 of 1984 Precincts Completely Reporting'. Choice rows are labeled 'FOR THE PROPOSAL - YES' and 'AGAINST THE PROPOSAL - NO'. Columns seen (header stacked over two rows): ABSENTEE MAIL, EARLY VOTING, ELECTION DAY, TOTAL, plus an unlabeled percent column. yes_votes/no_votes are the TOTAL column (values right-aligned under the TOTAL header). Vote types add up to the total: YES 6,555 + 10,486 + 121,773 = 138,814; NO 13,914 + 28,740 + 347,232 = 389,886. An unlabeled totals row (20,469, 39,226, 469,005, 528,700) equals YES + NO in every column. yes_pct/no_pct computed as shares of yes + no (528,700), half-up to two decimals; they match the file's 26.26%/73.74%. The report declares no outcome (no passed/failed text or winner mark in SQ 844's rows), so passed comes from applying the pass rule (simple majority of all electors voting on the amendment, share 50): yes 26.26% is below 50, so passed = false. certified = true because every page header reads 'Official Results - Runoff Primary Election 12/3/2026 9:45 PM CT' (11 of 11 pages; the word 'unofficial' appears nowhere); certified_date 2026-09-01 is not printed in the PDF and comes from the State Election Board's 2026-12-03 email to the owner (state and federal results certified 2026-09-01; county results 2026-08-28). count_as_of is the report generation time in the page header. Extraction (pass B, blind, scripts only): poppler 'pdftotext -bbox' word boxes regrouped into visual rows and pypdf 6.7.0 layout mode give identical values. PyMuPDF 1.28.0 differed: on the choice rows it returned the per-cell labels FOR/AGAINST in place of each value's thousands group (e.g. 'FOR 814' for 138,814), and it garbled the page header. The PDF is tagged (StructTreeRoot, marked content, 308 /ActualText and 308 /Alt entries), and PyMuPDF appears to substitute that tagged text for the drawn glyphs. PyMuPDF's surviving trailing digits, the totals row and the percents (identical in all three engines) agree with the poppler/pypdf values and on their own pin the TOTAL column to 138,814 and 389,886 (26.26% of 528,700 allows only 138,811-138,863, and only 138,814 ends in 814). The SQ 844 block was bounded from its heading to the next row, which contains '846' (the sealed measure); no other contest's rows were printed or viewed."
+    }
+  },
+  "not_recorded": {},
+  "exposures": []
+}
